@@ -1,9 +1,11 @@
 import { appendFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { Auth } from './auth.mjs';
 import { Spotify } from './spotify.mjs';
 
 const auth = new Auth();
-const spotify = new Spotify(auth);
+const cacheFile = fileURLToPath(new URL('../.local/spotify-catalog-v1.json', import.meta.url));
+const spotify = new Spotify(auth, fetch, cacheFile);
 const string = { type: 'string' };
 const integer = { type: 'integer', minimum: 0 };
 const definitions = [

@@ -44,6 +44,14 @@ Plans expire after 30 minutes and are held in memory; restarting the MCP server 
 
 This initial implementation creates new private playlists. Editing, replacing or deleting existing playlists, background scheduled refresh, spreadsheet import and automatic historical recording identification are outside this slice.
 
+## Persistent catalog cache
+
+Restart the Spotify MCP server to load the cache implementation. Each successful search saves its page locally for 24 hours. The query, limit and offset must match. A recent complete, playable track can also satisfy a playlist preview lookup for 15 minutes. Repeating an older search never extends that shorter window. A fresh login starts a separate cache scope. Routine token refresh preserves it.
+
+The server keeps up to 1,500 entries in `.local/spotify-catalog-v1.json`. The file contains readable catalog metadata and hashed lookup keys. Expired entries are ignored and removed on the next catalog update. To clear it, stop the server and remove only that file. A separate `.retry` file preserves Spotify’s numeric Retry-After deadline across restarts. Requests are blocked during that interval. Both files stay out of Git.
+
+Account checks, playlist reads and writes always require Spotify. Plans and approvals stay in memory. The cache cannot recover searches made before it was enabled.
+
 ## Tools
 
 | Tool | Purpose |

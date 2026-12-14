@@ -95,7 +95,8 @@ export function review(key) {
   const lines = ['# ' + volume.name,'',
     rows.length + ' recording choices · ' + payload.uris.length + ' Spotify tracks · ' + minutes + ' minutes on Spotify · ' + catalog.asOf,'',
     'Dates and editions describe the historical target. Track links open the selected transfer. Each source link gives the basis for the choice. Spotify metadata alone cannot establish a take.',''];
-  if (omitted.length) lines.push('Outside the Spotify sequence · ' + omitted.join(', ') + '. Use the local links in the table.','');
+  if (omitted.length) lines.push('Outside the Spotify sequence · ' + omitted.join(', ') +
+    (rows.some(r => !r.spotify && r.listeningUrl) ? '. See the separate listening link in the table.' : '. Use the local links in the table.'),'');
   lines.push('| Guide order | Spotify | Date | Recording | Artist | Edition | Evidence | Listening notes |',
     '|---:|---:|---|---|---|---|---|---|');
   let play = 0;
@@ -104,6 +105,7 @@ export function review(key) {
     const source = '[' + r.ref + '](' + (url.startsWith('https:') ? url : '../' + url) + ')';
     const files = (r.local ?? []).map((f,n) => '[Local' + (r.local.length > 1 ? ' part ' + (n+1) : '') +
       '](../.local/audio/' + encodeURIComponent(f.file) + ')');
+    if (r.listeningUrl) files.push('[Listen separately](' + r.listeningUrl + ')');
     const title = [r.spotify ? link(r.title,r.spotify.uri) : r.title, ...files].join(' · ');
     lines.push('| ' + [i+1,r.spotify ? ++play : '—',r.date,title,r.artist,r.edition,source,
       r.note ?? catalog.research[r.research] ?? ''].join(' | ') + ' |');

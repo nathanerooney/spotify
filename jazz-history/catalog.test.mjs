@@ -93,6 +93,27 @@ test('Volume 3 follows Volume 2 in date order and matches the verified Spotify s
   assert.equal(read('volume-03/listening.md'),review('03'));
 });
 
+test('Volume 4 preserves the approved Spotify order and the separate Goodman side', () => {
+  const volume = volumes['04'], rows = selectVolume(volume);
+  const exported = JSON.parse(read('Jazz-History-01-04.json'));
+  const preview = JSON.parse(read('volume-04/spotify-preview.json'));
+  const {payload,omitted} = prepare(volume);
+  assert.equal(rows.length,112);
+  assert.equal(payload.uris.length,111);
+  assert.deepEqual(omitted,['1934-05-14-moonglow']);
+  assert.match(rows[29].artist,/Ethel Waters/);
+  assert.equal(rows[46].id,omitted[0]);
+  assert.deepEqual(payload.uris,preview.recordings.filter(r=>r.spotify).map(r=>r.spotify.uri));
+  assert.deepEqual(rows.map(r=>r.date),rows.map(r=>r.date).sort());
+  assert.equal(read('volume-04/listening.md'),review('04'));
+  const entries = exported.volumes.flatMap(v=>v.entries);
+  assert.equal(entries.length,446);
+  assert.equal(entries.filter(r=>r.spotify).length,443);
+  assert.equal(entries.filter(r=>r.medium==='Local MP3').length,2);
+  assert.deepEqual(exported.volumes[3].entries.map(r=>r.spotify?.uri),rows.map(r=>r.spotify?.uri));
+  assert.deepEqual(exported.volumes[3].entries.filter(r=>r.spotify).map(r=>r.spotifyPosition),payload.uris.map((_,i)=>i+1));
+});
+
 test('saved listening guides and source audit reflect current selections', () => {
   for (const key of ['01','02']) assert.equal(read('volume-'+key+'/listening.md'),review(key));
   assert.equal(read('volume-02/candidates.md'),poolReport('02'));

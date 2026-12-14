@@ -1,467 +1,122 @@
 # Jazz History Vol. 04 — 1932–1935
 
-**For review** · December 21, 1932 – December 23, 1935 · 108 performances across 112 proposed positions · about 5 h 42 min
-
-[Order](spotify-order.md) · [Listening guide](listening.md) · [Two-pass review](second-pass.md) · [Draft data](draft.json)
-
-## How to listen
-
-Try the three different answers to “I Wish I Were Twins” at 48, 73 and 75. Then compare the large and small Goodman groups around the July 1935 Wilson session. Save all four Ellington sides for one sitting.
-
-The linked identifiers describe the intended historical performance. Look up the matrix or leader in [Brian Rust’s discography](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) where applicable. A target take is a research criterion, not confirmation that a streaming edition contains it. The cues are listening suggestions.
-
-## 1932
-
-**1. Delta Bound** — Duke Ellington with Ivie Anderson  
-1932-12-21 · [B-12776-A](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Listen for the way Anderson stretches a line against the band’s short answers.
-
-**2. Doin’ the New Low-Down** — Don Redman with Bill Robinson  
-1932-12-29 · [Brunswick 6520 · B-12810](https://www.harlem-fuss.com/pdf/bands/harlem_fuss_bands_don_redman_and_his_orchestra.pdf#page=6)  
-Listen for Robinson’s taps as a percussion solo. Verify the guest by ear.
-
-**3. Doin’ the New Low-Down** — Don Redman with Cab Calloway and the Mills Brothers  
-1932-12-29 · [Brunswick 6517 · B-12811](https://www.harlem-fuss.com/pdf/bands/harlem_fuss_bands_don_redman_and_his_orchestra.pdf#page=6)  
-Compare the vocal exchanges with the tap side. Check for both guests.
-
-## 1933
-
-**4. I’ve Got the World on a String** — Louis Armstrong  
-1933-01-26 · [Victor 74891-1](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Compare the placement of the title phrase with Calloway in Volume 3.
-
-**5. I Gotta Right to Sing the Blues** — Louis Armstrong  
-1933-01-26 · [Victor 74892-1](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Follow the blues inflections from voice to trumpet.
-
-**6. Blue Prelude** — Glen Gray and the Casa Loma Orchestra  
-1933-01-31 · [Brunswick 6513 · B-13000](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Hear how much tension a slow dance arrangement can hold.
-
-**7. Rosetta** — Earl Hines  
-1933-02-13 · [B-13060](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Follow the piano accents through the dance pulse. Exclude the 1934 remake.
-
-**8. Cavernism** — Earl Hines  
-1933-02-13 · [B-13063](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Compare the band’s heavier attack on the same date. Check against September 1934.
-
-**9. Sophisticated Lady** — Duke Ellington  
-1933-02-15 · [265050-2](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Listen to the descent under the melody. Check February against May.
-
-**10. Drop Me Off in Harlem** — Duke Ellington  
-1933-02-17 · [B-13081-A](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Follow the tune through changes of orchestral color.
-
-**11. Tea for Two** — Art Tatum  
-1933-03-21 · [B-13162-A](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Try to keep the original tune in your head through the substitutions.
-
-**12. Tiger Rag** — Art Tatum  
-1933-03-21 · [B-13164-A](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Count the steady beats underneath the right-hand runs.
-
-**13. Sophisticated Lady** — Art Tatum  
-1933-03-21 · [B-13165-A](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Hear how one pianist redistributes Ellington’s orchestral voices.
-
-**14. Knockin’ on Wood** — Red Norvo  
-1933-04-08 · [B-13205-A](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Listen for the short decay of the mallets in the ensemble.
-
-**15. Nocturne** — Spike Hughes  
-1933-04-18 · [B-13257-A](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Trace the low voices in this British arranger’s American session.
-
-**16. Laughin’ Louie** — Louis Armstrong  
-1933-04-24 · [75422](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Stay through the comedy for the exposed trumpet playing.
-
-**17. Stormy Weather** — Ethel Waters  
-1933-05-03 · [Brunswick 6564 · B-13292-A](https://www.rodny.cz/?id=r8801396&lng=1)  
-Listen to how quietly Waters sets up the refrain.
-
-**18. Arabesque** — Spike Hughes  
-1933-05-18 · [B-13352-A](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Compare the interlocking lines with the darker Nocturne.
-
-**19. Harlem Speaks** — Duke Ellington  
-1933-08-15 · [B-13802-A](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Follow the riff from section to section. Exclude London’s July version.
-
-**20. Queer Notions** — Fletcher Henderson  
-1933-09-22 · [265135-2](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Listen to the whole-tone colors. Distinguish the same-day Vocalion 13829-1.
-
-**21. Heat Wave** — Ethel Waters  
-1933-10-10 · [Columbia 2826-D · 152521-1](https://www.theshedd.org/divp/series.aspx?artwork=349&event=5305&rec=166&series=0)  
-Compare her comic timing with the restraint of Stormy Weather.
-
-**22. Krazy Kapers** — Chocolate Dandies  
-1933-10-10 · [265159-2](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Listen for the handoffs between individual horn voices.
-
-**23. Symphony in Riffs** — Benny Carter  
-1933-10-16 · [Columbia 2898-D · 265162-2](https://jazzency.com/en/track/symphony-in-riffs-benny-carter/)  
-Hear how short phrases build a longer composition.
-
-**24. Temptation** — Bing Crosby  
-1933-10-22 · [Brunswick 6695](https://stevenlewis.info/crosby/1930s.htm)  
-A popular-song detour for the intimate microphone delivery. Check for a remake.
-
-**25. Zaz Zuh Zaz** — Cab Calloway  
-1933-11-02 · [78505-1](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Listen to the band reply to nonsense syllables.
-
-**26. The Eel** — Eddie Condon with Bud Freeman  
-1933-11-17 · [Brunswick 6743 · B-14193-C](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Follow Freeman’s winding tenor line. Check take C against October takes.
-
-**27. In a Mist** — Red Norvo  
-1933-11-21 · [B-14361-A](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Compare the mallet attacks with Beiderbecke’s piano original.
-
-**28. Gimme a Pigfoot** — Bessie Smith  
-1933-11-24 · [152578-2](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Listen to the punch lines and the spaces the horns leave open.
-
-**29. I’m Down in the Dumps** — Bessie Smith  
-1933-11-24 · [152580-2](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-A second side from Smith’s final session makes the blues phrasing easier to compare.
-
-**30. A Hundred Years from Today** — Jack Teagarden with Benny Goodman  
-1933-11-27 · [Columbia 2853-D · 152567](https://harlem-fuss.com/pdf/singers/harlem_fuss_singers_waters_ethel.pdf#page=20)  
-Hear the trombonist phrase as a singer. November 27 follows the session list. Check takes 1 and 2.
-
-**31. Your Mother’s Son-In-Law** — Benny Goodman with Billie Holiday  
-1933-11-27 · [152568-3](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Listen for Holiday’s short vocal entrance on her recording debut.
-
-**32. Daybreak Express** — Duke Ellington  
-1933-12-04 · [77201-1](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Trace the train from the first stirrings to full speed.
-
-**33. Riffin’ the Scotch** — Benny Goodman with Billie Holiday  
-1933-12-18 · [152600-2](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Compare Holiday’s rhythmic freedom with the November side.
-
-## 1934
-
-**34. Solitude** — Duke Ellington  
-1934-01-10 · [80149-1](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Listen for the long gaps between phrases. Check against September.
-
-**35. If Dreams Come True** — Chick Webb  
-1934-01-15 · [152686-3](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Hear the drums shape the ends of phrases.
-
-**36. Le jour où je te vis** — Jean Sablon with Django Reinhardt  
-1934-01-16 · [Columbia · Paris](https://musicbrainz.org/release/98da566e-d17c-4605-b1e0-46c0d7112b66)  
-Listen for the guitar around the singer before the Hot Club sides.
-
-**37. Jitter Bug** — Cab Calloway  
-1934-01-22 · [81090](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Catch the dance instructions in the rhythm of the words.
-
-**38. White Heat** — Jimmie Lunceford  
-1934-01-26 · [81324-1](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Try following the inner parts at speed.
-
-**39. Jazznocracy** — Jimmie Lunceford  
-1934-01-26 · [81325-1](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Hear how cleanly the band reenters after each break.
-
-**40. Georgia Jubilee** — Benny Goodman  
-1934-02-02 · [152701-3](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Trace the clarinet above the brass figures.
-
-**41. Junk Man** — Benny Goodman with Mildred Bailey  
-1934-02-02 · [152702](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Listen to Bailey soften the front edge of each note.
-
-**42. Midnight, the Stars and You** — Ray Noble with Al Bowlly  
-1934-02-16 · [OB-5900-2](https://www.albowlly.com/78s/midnight-the-stars-and-you.html)  
-A British dance-band contrast. Follow the slow lift into the vocal.
-
-**43. Hocus Pocus** — Fletcher Henderson  
-1934-03-06 · [81787](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Pick out the answering figures tucked behind the lead.
-
-**44. Madhouse** — Earl Hines  
-1934-03-26 · [B-15003-A](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Hear the abrupt accents that give the Chicago band its momentum.
-
-**45. Ebony Rhapsody** — Duke Ellington with Ivie Anderson  
-1934-04-12 · [79155-2](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Listen for the shift between concert flourish and swing.
-
-**46. The Very Thought of You** — Ray Noble with Al Bowlly  
-1934-04-21 · [OB-6874-1](https://www.albowlly.com/78s/the-very-thought-of-you-noble.html)  
-Hear how the words float across the bar line in Noble’s own setting.
-
-**47. Moonglow** — Benny Goodman  
-1934-05-14 · [152738-1](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Keep the early orchestral reading separate from the later quartet.
-
-**48. I Wish I Were Twins** — Fats Waller and His Rhythm  
-1934-05-16 · [82527](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Start a three-way comparison with Waller’s comic phrasing.
-
-**49. Stompin’ at the Savoy** — Chick Webb  
-1934-05-18 · [152740-2](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Listen for the lift into the bridge in Webb’s early recording.
-
-**50. Bugle Call Rag** — Benny Goodman  
-1934-08-16 · [CO-15644-1](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Compare the brass signal with the earlier small-band treatments.
-
-**51. Moon Glow** — Art Tatum  
-1934-08-22 · [Decca 38387-A](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Hear the harmony shift under the tune Goodman recorded in May.
-
-**52. Big John’s Special** — Fletcher Henderson  
-1934-09-11 · [38600-A](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Follow the repeated brass figure through the changing background.
-
-**53. Down South Camp Meetin’** — Fletcher Henderson  
-1934-09-12 · [38603-A](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Listen to the sections gather into a full-band response.
-
-**54. Wrappin’ It Up** — Fletcher Henderson  
-1934-09-12 · [38604-B](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Count four beats to the bar through the syncopated exchanges.
-
-**55. Saddest Tale** — Duke Ellington  
-1934-09-12 · [B-15911-A](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Compare the dark reed blend with Henderson’s brighter sound.
-
-**56. Hotter Than ’Ell** — Fletcher Henderson  
-1934-09-25 · [38725-A](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Hear the riff build into the final chorus.
-
-**57. You’re Not the Only Oyster in the Stew** — Fats Waller and His Rhythm  
-1934-09-28 · [84422-1](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Listen for the asides between sung phrases.
-
-**58. Rock and Roll** — Boswell Sisters  
-1934-10-04 · [LA-221-A](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Follow the close harmony through the nautical wordplay.
-
-**59. Liza** — Art Tatum  
-1934-10-09 · [38432-D](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Listen for the stride bass under the changing chords.
-
-**60. Dream of You** — Jimmie Lunceford  
-1934-10-29 · [38915-A](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Hear how lightly the sections articulate a slow melody.
-
-**61. On the Sunny Side of the Street, Part 1** — Louis Armstrong  
-1934-11-07 · [1481½wpp](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-The Paris performance gives the song two sides to unfold.
-
-**62. On the Sunny Side of the Street, Part 2** — Louis Armstrong  
-1934-11-07 · [1482½wpp](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Stay with the same pulse across the side break.
-
-**63. Honeysuckle Rose** — Fats Waller and His Rhythm  
-1934-11-07 · [84921-1](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Compare Waller’s vocal accents with McKinney’s Cotton Pickers in Volume 3.
-
-**64. Alligator Crawl** — Fats Waller  
-1934-11-16 · [86210-1](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Listen to the weight of the bass notes on solo piano.
-
-**65. Viper’s Drag** — Fats Waller  
-1934-11-16 · [86211-1](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Catch the change from the creeping opening to stride.
-
-**66. Don’t Be That Way** — Chick Webb  
-1934-11-19 · [39140-A](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Listen for Webb kicking the ensemble into its next phrase.
-
-**67. Blue Lou** — Chick Webb  
-1934-11-19 · [39142-A](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Compare the lighter melodic line with the preceding side.
-
-**68. The Object of My Affection** — Boswell Sisters  
-1934-12-10 · [LA-278-A](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-A popular melody shows how the sisters reshape a familiar refrain.
-
-**69. Rhythm Is Our Business** — Jimmie Lunceford  
-1934-12-18 · [39172](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Hear the band introduce its own rhythmic personality.
-
-**70. Dinah** — Quintette du Hot Club de France  
-1934-12-28 · [P-77161](https://catalogue.bnf.fr/ark%3A/12148/cb38343996w)  
-Listen for the rhythm guitars doing the work of a drummer.
-
-**71. Tiger Rag** — Quintette du Hot Club de France  
-1934-12-28 · [P-77162](https://catalogue.bnf.fr/ark%3A/12148/cb38343996w)  
-Compare the string attack with Tatum’s keyboard sprint.
-
-**72. I Saw Stars** — Quintette du Hot Club de France  
-1934-12-28 · [P-77164](https://catalogue.bnf.fr/ark%3A/12148/cb38343996w)  
-Follow the exchange between violin and guitar at a gentler pace.
-
-## 1935
-
-**73. I Wish I Were Twins** — Valaida Snow  
-1935-01-18 · [CE-6800-1 · London](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf#page=1719)  
-Compare Snow’s accents with Waller’s reading from May.
-
-**74. Taking Off** — Milton Brown and His Musical Brownies  
-1935-01-28 · [Decca · Chicago](https://musicbrainz.org/release/099238e7-5067-4264-9085-926e921f78be)  
-Listen for the sustained steel guitar against the Texas dance rhythm.
-
-**75. I Wish I Were Twins** — Coleman Hawkins with the Ramblers  
-1935-02-12 · [AM-151 · Hilversum](https://www.jazzarcheology.com/artists/coleman_hawkins_part_1.pdf#page=31)  
-Let the tenor carry the lyric. Distinguish the February 4 Hague performance.
-
-**76. The Isle of Capri** — Wingy Manone  
-1935-03-08 · [Vocalion · 17005-1](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf#page=1086)  
-A dance favorite recast by a New Orleans trumpeter.
-
-**77. Boogie Woogie** — Cleo Brown  
-1935-03-12 · [39399-A](https://www.document-records.com/show_article.asp?articleID=372)  
-Hear the repeating bass figure under the breaks. March placement provisional pending January session check.
-
-**78. Ultrafox** — Quintette du Hot Club de France  
-1935-04 · [P-77354](https://musicbrainz.org/release/0e344521-4a09-416e-aea0-7e6702427355)  
-Follow the guitar’s accents against the rhythm section. Day unknown.
-
-**79. In a Sentimental Mood** — Duke Ellington  
-1935-04-30 · [B-17406-1](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Trace the rising phrase against the moving harmony.
-
-**80. Lulu’s Back in Town** — Fats Waller and His Rhythm  
-1935-05-08 · [89760-1](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Listen for the way Waller turns a list into a rhythmic joke.
-
-**81. I’m Gonna Sit Right Down and Write Myself a Letter** — Fats Waller and His Rhythm  
-1935-05-08 · [89764-1](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Compare the bounce of the accompaniment with the lonely premise.
-
-**82. Runnin’ Wild** — Jimmie Lunceford  
-1935-05-29 · [39554-A](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Notice how the band keeps its bounce through the fast passages.
-
-**83. I’ll Chase the Blues Away** — Chick Webb with Ella Fitzgerald  
-1935-06-12 · [39614-A](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Listen for Fitzgerald’s light attack on her first session. Check against October.
-
-**84. Love and Kisses** — Chick Webb with Ella Fitzgerald  
-1935-06-12 · [39617-A](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Compare the young singer’s approach to a more sustained line.
-
-**85. Blue Skies** — Benny Goodman  
-1935-06-25 · [Victor 92522-2](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Hear the shift from song melody to sectional riffs.
-
-**86. Cheek to Cheek** — Fred Astaire with Leo Reisman  
-1935-06-26 · [Brunswick 7486 · B-17732](https://www.theshedd.org/divp/series.aspx?artwork=144&event=3558&rec=171&series=3552)  
-A film standard heard in its commercial recording. Check for later Astaire sessions.
-
-**87. Sometimes I’m Happy** — Benny Goodman  
-1935-07-01 · [Victor 25090 · 92546-1](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Follow the Henderson arrangement as each section takes the lead.
-
-**88. King Porter Stomp** — Benny Goodman  
-1935-07-01 · [Victor 25090 · 92547-1](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Compare the force of the brass with Henderson’s earlier treatment.
-
-**89. I Wished on the Moon** — Teddy Wilson with Billie Holiday  
-1935-07-02 · [B-17766-1](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Listen to Wilson set up Holiday’s entrance.
-
-**90. What a Little Moonlight Can Do** — Teddy Wilson with Billie Holiday  
-1935-07-02 · [B-17767-1](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Hear Holiday rush and suspend syllables against a fast beat.
-
-**91. Miss Brown to You** — Teddy Wilson with Billie Holiday  
-1935-07-02 · [B-17768-1](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Compare the lighter conversational delivery from the same session.
-
-**92. Nagasaki** — Cab Calloway  
-1935-07-02 · [C-1055-A](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Listen to the patter as a rhythmic feat alongside the Wilson sides.
-
-**93. Ride, Red, Ride** — Mills Blue Rhythm Band  
-1935-07-02 · [Columbia 3087-D · CO-17759-1](https://www.harlem-fuss.com/pdf/soloists/harlem_fuss_soloists_garland_joe.pdf#page=19)  
-Follow Red Allen over the band. Recheck the session day before locking.
-
-**94. After You’ve Gone** — Benny Goodman Trio  
-1935-07-13 · [Victor 92704-2](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-With Wilson and Krupa, listen for how the trio fills the space without bass.
-
-**95. Body and Soul** — Benny Goodman Trio  
-1935-07-13 · [Victor 92705-1](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Compare the trio’s ballad pacing with its faster side.
-
-**96. Truckin’** — Fats Waller and His Rhythm  
-1935-08-02 · [92915-1](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Start the dance comparison with the singer’s running commentary.
-
-**97. Truckin’** — Duke Ellington with Ivie Anderson  
-1935-08-19 · [B-17975-1](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Compare the weight of the full band behind Anderson.
-
-**98. Djangology** — Quintette du Hot Club de France  
-1935-09-02 · [P-77540](https://musicbrainz.org/release/0e344521-4a09-416e-aea0-7e6702427355)  
-Listen for guitar and violin accenting different parts of the beat.
-
-**99. Reminiscing in Tempo, Part 1** — Duke Ellington  
-1935-09-12 · [B-18072-1](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Hold on to the opening theme across all four sides.
-
-**100. Reminiscing in Tempo, Part 2** — Duke Ellington  
-1935-09-12 · [B-18073-1](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Track the changing reed colors through the transition.
-
-**101. Reminiscing in Tempo, Part 3** — Duke Ellington  
-1935-09-12 · [B-18074-2](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Follow the inner voices as the melody recedes.
-
-**102. Reminiscing in Tempo, Part 4** — Duke Ellington  
-1935-09-12 · [B-18075-1](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Listen for the return of familiar material at the close.
-
-**103. Osage Stomp** — Bob Wills and His Texas Playboys  
-1935-09-23 · [Vocalion 03096 · Dallas](https://www.bobwills.com/home-1-1)  
-The fiddle-led Texas and Oklahoma circuit brings a different stomp into the sequence.
-
-**104. Swanee River** — Jimmie Lunceford  
-1935-09-23 · [39997-A](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Hear how a familiar tune survives rhythmic displacement.
-
-**105. Good-Bye** — Benny Goodman  
-1935-09-27 · [Victor 97016-1](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Listen for the long clarinet line over the band’s closing theme.
-
-**106. I’m in the Mood for Love** — Louis Armstrong  
-1935-10-03 · [60021](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Hear how Armstrong delays the words of a film melody.
-
-**107. Rhythm and Romance** — Chick Webb with Ella Fitzgerald  
-1935-10-12 · [60054-A](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Compare Fitzgerald’s articulation with her June session.
-
-**108. If You Were Mine** — Teddy Wilson with Billie Holiday  
-1935-10-25 · [Brunswick 7554](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Listen to the spaces Holiday leaves for Wilson’s replies.
-
-**109. Old Man Mose** — Louis Armstrong  
-1935-11-21 · [60156](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Follow the group responses that turn the story into a performance.
-
-**110. Spreadin’ Rhythm Around** — Teddy Wilson with Billie Holiday  
-1935-12-03 · [B-18319-1](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Listen for Holiday’s rhythmic play on the word rhythm.
-
-**111. Solitude** — Louis Armstrong  
-1935-12-19 · [60251](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)  
-Return to Ellington’s opening 1934 ballad through Armstrong’s phrasing.
-
-**112. My Blue Heaven** — Jimmie Lunceford  
-1935-12-23 · [Decca 712 · 60274-A](https://archiv.usti.cz/files/fondy-pomucky/elektronicke-archivni-pomucky/sbirky/sbirka-zvukovych-dokumentu_12.pdf#page=45)  
-Compare Gene Austin in Volume 2. The old song now moves to Lunceford’s ensemble beat.
+112 recording choices · 111 Spotify tracks · 338 minutes on Spotify · 2026-12-14
+
+Dates and editions describe the historical target. Track links open the selected transfer. Each source link gives the basis for the choice. Spotify metadata alone cannot establish a take.
+
+Outside the Spotify sequence · 1934-05-14-moonglow. See the separate listening link in the table.
+
+| Guide order | Spotify | Date | Recording | Artist | Edition | Evidence | Listening notes |
+|---:|---:|---|---|---|---|---|---|
+| 1 | 1 | 1932-12-21 | [Delta Bound](https://open.spotify.com/track/60Z2NHaSFnx6GRF44vDOMh) | Duke Ellington with Ivie Anderson | B-12776-A | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Listen for the way Anderson stretches a line against the band’s short answers. |
+| 2 | 2 | 1932-12-29 | [Doin’ the New Low-Down](https://open.spotify.com/track/1RGSMvJJhk4HR3ArtnogeZ) | Don Redman with Bill Robinson | Brunswick 6520 · B-12810 | [Redman sessions](https://www.harlem-fuss.com/pdf/bands/harlem_fuss_bands_don_redman_and_his_orchestra.pdf#page=6) | Listen for Robinson’s taps as a percussion solo. Verify the guest by ear. |
+| 3 | 3 | 1932-12-29 | [Doin’ the New Low-Down](https://open.spotify.com/track/77mAZrzWF5hY41jO7GttFR) | Don Redman with Cab Calloway and the Mills Brothers | Brunswick 6517 · B-12811 | [Redman sessions](https://www.harlem-fuss.com/pdf/bands/harlem_fuss_bands_don_redman_and_his_orchestra.pdf#page=6) | Compare the vocal exchanges with the tap side. The reissue names the Mills Brothers, Calloway and Redman. |
+| 4 | 4 | 1933-01-26 | [I’ve Got the World on a String](https://open.spotify.com/track/5SQz2z2EzROLNLUUwmFxYk) | Louis Armstrong | Victor 74891-1 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Compare the placement of the title phrase with Calloway in Volume 3. |
+| 5 | 5 | 1933-01-26 | [I Gotta Right to Sing the Blues](https://open.spotify.com/track/1XLvLj7VqXmE84NWfHCgVE) | Louis Armstrong | Victor 74892-1 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Follow the blues inflections from voice to trumpet. |
+| 6 | 6 | 1933-01-31 | [Blue Prelude](https://open.spotify.com/track/6k9PdfBGOhUhZk1DyKhAjJ) | Glen Gray and the Casa Loma Orchestra | Brunswick 6513 · B-13000 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Hear how much tension a slow dance arrangement can hold. |
+| 7 | 7 | 1933-02-13 | [Rosetta](https://open.spotify.com/track/3AyVmRJJKn4tBagFnMq8Va) | Earl Hines | B-13060 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Follow the piano accents through the dance pulse. Exclude the 1934 remake. |
+| 8 | 8 | 1933-02-13 | [Cavernism](https://open.spotify.com/track/2bt0GfcXbgaxCEDsO06Fjv) | Earl Hines | B-13063 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Compare the band’s heavier attack on the same date. Check against September 1934. |
+| 9 | 9 | 1933-02-15 | [Sophisticated Lady](https://open.spotify.com/track/7reX5aqb4jlE3Ge9PreWwH) | Duke Ellington | 265050-2 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Listen to the descent under the melody. Check February against May. |
+| 10 | 10 | 1933-02-17 | [Drop Me Off in Harlem](https://open.spotify.com/track/086tsRGQfSOsAQS7TmrUsg) | Duke Ellington | B-13081-A | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Follow the tune through changes of orchestral color. |
+| 11 | 11 | 1933-03-21 | [Tea for Two](https://open.spotify.com/track/7l64QrgG1q8Wk1crAZje2K) | Art Tatum | B-13162-A | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Try to keep the original tune in your head through the substitutions. |
+| 12 | 12 | 1933-03-21 | [Tiger Rag](https://open.spotify.com/track/5yveDZdqKbPedXdyjYlM2W) | Art Tatum | B-13164-A | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Count the steady beats underneath the right-hand runs. |
+| 13 | 13 | 1933-03-21 | [Sophisticated Lady](https://open.spotify.com/track/0eFyLEU9buW2JQ9oGdcqY6) | Art Tatum | B-13165-A | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Hear how one pianist redistributes Ellington’s orchestral voices. |
+| 14 | 14 | 1933-04-08 | [Knockin’ on Wood](https://open.spotify.com/track/13aSc3PtpcPWPzZ60KhzRr) | Red Norvo | B-13205-A | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Listen for the short decay of the mallets in the ensemble. |
+| 15 | 15 | 1933-04-18 | [Nocturne](https://open.spotify.com/track/07AcNi0VviyCEbzHx8vBdT) | Spike Hughes | B-13257-A | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Trace the low voices in this British arranger’s American session. |
+| 16 | 16 | 1933-04-24 | [Laughin’ Louie](https://open.spotify.com/track/29lbfAXJ8LA5w9YBqa87TK) | Louis Armstrong | 75422 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Stay through the comedy for the exposed trumpet playing. |
+| 17 | 17 | 1933-05-03 | [Stormy Weather](https://open.spotify.com/track/6O89uMM5FDGGRJ6aYLG51B) | Ethel Waters | Brunswick 6564 · B-13292-A | [Waters discography](https://www.rodny.cz/?id=r8801396&lng=1) | Listen to how quietly Waters sets up the refrain. |
+| 18 | 18 | 1933-05-18 | [Arabesque](https://open.spotify.com/track/0ZdDCiQZkU9aa9ljh5DKWo) | Spike Hughes | B-13352-A | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Follow the interlocking lines. Spotify credits Benny Carter. The Hughes master remains tentative. |
+| 19 | 19 | 1933-08-15 | [Harlem Speaks](https://open.spotify.com/track/3bC0wvq2C2wQxry2VmpLTN) | Duke Ellington | B-13802-A | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Follow the riff from section to section. Exclude London’s July version. |
+| 20 | 20 | 1933-09-22 | [Queer Notions](https://open.spotify.com/track/0oM8zWUDk29IxpH347JVtF) | Fletcher Henderson | 265135-2 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Listen to the whole-tone colors. Distinguish the same-day Vocalion 13829-1. |
+| 21 | 21 | 1933-10-10 | [Heat Wave](https://open.spotify.com/track/3Fc83pvJzQ5VcRFSGlvMCO) | Ethel Waters | Columbia 2826-D · 152521-1 | [The Shedd, Heat Wave](https://www.theshedd.org/divp/series.aspx?artwork=349&event=5305&rec=166&series=0) | Compare her comic timing with the restraint of Stormy Weather. |
+| 22 | 22 | 1933-10-10 | [Krazy Kapers](https://open.spotify.com/track/6z77DlxBBq8m7VinmtbQ3Q) | Chocolate Dandies | 265159-2 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Listen for the handoffs between individual horn voices. |
+| 23 | 23 | 1933-10-16 | [Symphony in Riffs](https://open.spotify.com/track/3wkngeJXndxzeHTe9yzYZQ) | Benny Carter | Columbia 2898-D · 265162-2 | [Jazzency, Carter](https://jazzency.com/en/track/symphony-in-riffs-benny-carter/) | Hear how short phrases build a longer composition. |
+| 24 | 24 | 1933-10-22 | [Temptation](https://open.spotify.com/track/0EtHsmXJWFgp2E1iHBM0ii) | Bing Crosby | Brunswick 6695 | [Crosby diary](https://stevenlewis.info/crosby/1930s.htm) | A popular-song detour for the intimate microphone delivery. Check for a remake. |
+| 25 | 25 | 1933-11-02 | [Zaz Zuh Zaz](https://open.spotify.com/track/74ctxdhRGU3YPqoTaYFdPT) | Cab Calloway | 78505-1 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Listen to the band reply to nonsense syllables. |
+| 26 | 26 | 1933-11-17 | [The Eel](https://open.spotify.com/track/3eVKcoEnY3LucUDSBnnJDz) | Eddie Condon with Bud Freeman | Brunswick 6743 · B-14193-C | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Follow Freeman’s winding tenor line. Check take C against October takes. |
+| 27 | 27 | 1933-11-21 | [In a Mist](https://open.spotify.com/track/6hioGYLnrBCw0qFUJnQBeE) | Red Norvo | B-14361-A | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Compare the mallet attacks with Beiderbecke’s piano original. |
+| 28 | 28 | 1933-11-24 | [Gimme a Pigfoot](https://open.spotify.com/track/2f6127b2JQb92pbQGadlth) | Bessie Smith | 152578-2 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Listen to the punch lines and the spaces the horns leave open. |
+| 29 | 29 | 1933-11-24 | [I’m Down in the Dumps](https://open.spotify.com/track/0QNPRGsoA1qkpXwtAVmVon) | Bessie Smith | 152580-2 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | A second side from Smith’s final session makes the blues phrasing easier to compare. |
+| 30 | 30 | 1933-11-27 | [A Hundred Years from Today](https://open.spotify.com/track/2S8FHrrfQE7hTEHwrspF9n) | Ethel Waters with Benny Goodman’s orchestra (Jack Teagarden, trombone) | Columbia 2853-D · 152567 | [Waters sessions](https://harlem-fuss.com/pdf/singers/harlem_fuss_singers_waters_ethel.pdf#page=20) | Hear Ethel Waters phrase the title with Teagarden on trombone. His own vocal with Victor Young was recorded on November 11. |
+| 31 | 31 | 1933-11-27 | [Your Mother’s Son-In-Law](https://open.spotify.com/track/3CagY2CVUPn1gGAI9JC0jx) | Benny Goodman with Billie Holiday | 152568-3 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Listen for Holiday’s short vocal entrance on her recording debut. |
+| 32 | 32 | 1933-12-04 | [Daybreak Express](https://open.spotify.com/track/6PlTlR4SBwZg7s6oQeThdp) | Duke Ellington | 77201-1 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Trace the train from the first stirrings to full speed. |
+| 33 | 33 | 1933-12-18 | [Riffin’ the Scotch](https://open.spotify.com/track/2tH9dtGVVT0HEMXqQUym9k) | Benny Goodman with Billie Holiday | 152600-2 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Compare Holiday’s rhythmic freedom with the November side. |
+| 34 | 34 | 1934-01-10 | [Solitude](https://open.spotify.com/track/0Inl5BoAKj59tZNLPyyNJL) | Duke Ellington | 80149-1 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Listen for the long gaps between phrases. Check against September. |
+| 35 | 35 | 1934-01-15 | [If Dreams Come True](https://open.spotify.com/track/40u135m5ncwu1tMimYM4P4) | Chick Webb | 152686-3 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Hear the drums shape the ends of phrases. |
+| 36 | 36 | 1934-01-16 | [Le jour où je te vis](https://open.spotify.com/track/0YrciQhV93I5cje73QNxSC) | Jean Sablon with Django Reinhardt | Columbia · Paris | [Sablon sessions](https://musicbrainz.org/release/98da566e-d17c-4605-b1e0-46c0d7112b66) | Listen for the guitar around the singer before the Hot Club sides. |
+| 37 | 37 | 1934-01-22 | [Jitter Bug](https://open.spotify.com/track/2fo1LftTeLSeAzxzA1jS3V) | Cab Calloway | 81090 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Catch the dance instructions in the rhythm of the words. |
+| 38 | 38 | 1934-01-26 | [White Heat](https://open.spotify.com/track/2wP6K51hBStQNxcn6iUOQV) | Jimmie Lunceford | 81324-1 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Try following the inner parts at speed. |
+| 39 | 39 | 1934-01-26 | [Jazznocracy](https://open.spotify.com/track/48BVvqPXYbDF5vEyMICMXh) | Jimmie Lunceford | 81325-1 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Hear how cleanly the band reenters after each break. |
+| 40 | 40 | 1934-02-02 | [Georgia Jubilee](https://open.spotify.com/track/2JgD0TJjPvWW5OGjVyJVX7) | Benny Goodman | 152701-3 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Trace the clarinet above the brass figures. |
+| 41 | 41 | 1934-02-02 | [Junk Man](https://open.spotify.com/track/2Oehe6Lx6WJTRHZPKbd2QD) | Benny Goodman with Mildred Bailey | 152702 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Listen to Bailey soften the front edge of each note. |
+| 42 | 42 | 1934-02-16 | [Midnight, the Stars and You](https://open.spotify.com/track/2q8eL1atWmbAdC5HruWqaK) | Ray Noble with Al Bowlly | OB-5900-2 | [Bowlly, Midnight](https://www.albowlly.com/78s/midnight-the-stars-and-you.html) | A British dance-band contrast. Follow the slow lift into the vocal. |
+| 43 | 43 | 1934-03-06 | [Hocus Pocus](https://open.spotify.com/track/6Kb7STVoXTwSHruJ7wopKO) | Fletcher Henderson | 81787 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Pick out the answering figures tucked behind the lead. |
+| 44 | 44 | 1934-03-26 | [Madhouse](https://open.spotify.com/track/5HycyFQzD3tulwlmVUphUL) | Earl Hines | B-15003-A | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Hear the abrupt accents that give the Chicago band its momentum. |
+| 45 | 45 | 1934-04-12 | [Ebony Rhapsody](https://open.spotify.com/track/2Uc7PV6XpQagctE5K8caQh) | Duke Ellington with Ivie Anderson | 79155-2 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Listen for the shift between concert flourish and swing. |
+| 46 | 46 | 1934-04-21 | [The Very Thought of You](https://open.spotify.com/track/5nxWiYFaQiICv07s5jOWLP) | Ray Noble with Al Bowlly | OB-6874-1 | [Bowlly, Noble](https://www.albowlly.com/78s/the-very-thought-of-you-noble.html) | Hear how the words float across the bar line in Noble’s own setting. |
+| 47 | — | 1934-05-14 | Moonglow · [Listen separately](https://www.youtube.com/watch?v=UmNU_-0ZHmc) | Benny Goodman | 152738-1 | [Smithsonian, Moonglow](https://www.si.edu/object/why-couldnt-it-be-poor-little-me-moonglow%3Anmah_1057493) | The May 1934 orchestra performance remains outside Spotify. Listen separately between Ray Noble and Fats Waller, then compare Tatum at 51. |
+| 48 | 47 | 1934-05-16 | [I Wish I Were Twins](https://open.spotify.com/track/2MFnKsyzEtS4sgDiyN7Ynu) | Fats Waller and His Rhythm | 82527 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Start a three-way comparison with Waller’s comic phrasing. |
+| 49 | 48 | 1934-05-18 | [Stompin’ at the Savoy](https://open.spotify.com/track/4vZnR8rHeZVS64IfizT9Jw) | Chick Webb | 152740-2 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Listen for the lift into the bridge in Webb’s early recording. |
+| 50 | 49 | 1934-08-16 | [Bugle Call Rag](https://open.spotify.com/track/723CPES5uMIox6AaoS1u1T) | Benny Goodman | CO-15644-1 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Compare the brass signal with the earlier small-band treatments. |
+| 51 | 50 | 1934-08-22 | [Moon Glow](https://open.spotify.com/track/6uwKX8thkF2qafXV4GKvam) | Art Tatum | Decca 38387-A | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Hear the harmony shift under the tune Goodman recorded in May. |
+| 52 | 51 | 1934-09-11 | [Big John’s Special](https://open.spotify.com/track/066j0bpIu8ZKieBO06TrZF) | Fletcher Henderson | 38600-A | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Follow the repeated brass figure through the changing background. |
+| 53 | 52 | 1934-09-12 | [Down South Camp Meetin’](https://open.spotify.com/track/5fK5JKRTeNTrbfXyfltvyE) | Fletcher Henderson | 38603-A | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Listen to the sections gather into a full-band response. |
+| 54 | 53 | 1934-09-12 | [Wrappin’ It Up](https://open.spotify.com/track/3OcL8CppC8c4MkO9DDocgd) | Fletcher Henderson | 38604-B | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Count four beats to the bar through the syncopated exchanges. |
+| 55 | 54 | 1934-09-12 | [Saddest Tale](https://open.spotify.com/track/4gb5jPLDzsGAVCZ2KPem8g) | Duke Ellington | B-15911-A | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Compare the dark reed blend with Henderson’s brighter sound. |
+| 56 | 55 | 1934-09-25 | [Hotter Than ’Ell](https://open.spotify.com/track/6u3bycBdKZM7swbnSUq48i) | Fletcher Henderson | 38725-A | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Hear the riff build into the final chorus. |
+| 57 | 56 | 1934-09-28 | [You’re Not the Only Oyster in the Stew](https://open.spotify.com/track/2yIrBd4AeMcNORKz6ERZns) | Fats Waller and His Rhythm | 84422-1 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Listen for the asides between sung phrases. |
+| 58 | 57 | 1934-10-04 | [Rock and Roll](https://open.spotify.com/track/2MHwxIfCikO9Wp9BDr8MN1) | Boswell Sisters | LA-221-A | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Follow the close harmony through the nautical wordplay. |
+| 59 | 58 | 1934-10-09 | [Liza](https://open.spotify.com/track/2Y4sWerfByx1cceH24Yjd2) | Art Tatum | 38432-D | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Listen for the stride bass under the changing chords. |
+| 60 | 59 | 1934-10-29 | [Dream of You](https://open.spotify.com/track/51cHFH0KwuoejkZ4fpzLzG) | Jimmie Lunceford | 38915-A | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Hear how lightly the sections articulate a slow melody. |
+| 61 | 60 | 1934-11-07 | [On the Sunny Side of the Street, Part 1](https://open.spotify.com/track/33kMm4NE6ywem6ZorMVvaW) | Louis Armstrong | 1481½wpp | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | The Paris performance gives the song two sides to unfold. |
+| 62 | 61 | 1934-11-07 | [On the Sunny Side of the Street, Part 2](https://open.spotify.com/track/6iWb8i6MofGuwFP033R5lC) | Louis Armstrong | 1482½wpp | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Stay with the same pulse across the side break. |
+| 63 | 62 | 1934-11-07 | [Honeysuckle Rose](https://open.spotify.com/track/0f2y7XF2Aria4OsvkQHyol) | Fats Waller and His Rhythm | 84921-1 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Compare Waller’s vocal accents with McKinney’s Cotton Pickers in Volume 3. |
+| 64 | 63 | 1934-11-16 | [Alligator Crawl](https://open.spotify.com/track/48iW3AVrs9h6CsnDLsz3lc) | Fats Waller | 86210-1 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Listen to the weight of the bass notes on solo piano. |
+| 65 | 64 | 1934-11-16 | [Viper’s Drag](https://open.spotify.com/track/5aQh0MQkhss6n8oTald0w2) | Fats Waller | 86211-1 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Catch the change from the creeping opening to stride. |
+| 66 | 65 | 1934-11-19 | [Don’t Be That Way](https://open.spotify.com/track/0gZ9dVmAJLDKw2xVLwIHNk) | Chick Webb | 39140-A | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Listen for Webb kicking the ensemble into its next phrase. |
+| 67 | 66 | 1934-11-19 | [Blue Lou](https://open.spotify.com/track/1oN3Km1HvopEi3HYHCLARR) | Chick Webb | 39142-A | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Compare the lighter melodic line with the preceding side. |
+| 68 | 67 | 1934-12-10 | [The Object of My Affection](https://open.spotify.com/track/3K2YKJTB1ZqjbqcYq1xBBZ) | Boswell Sisters | LA-278-A | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | A popular melody shows how the sisters reshape a familiar refrain. |
+| 69 | 68 | 1934-12-18 | [Rhythm Is Our Business](https://open.spotify.com/track/7iaeGL51N4I4Aj9XCcx6gj) | Jimmie Lunceford | 39172 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Hear the band introduce its own rhythmic personality. |
+| 70 | 69 | 1934-12-28 | [Dinah](https://open.spotify.com/track/3SK9jffTHNafyUfttEQrnV) | Quintette du Hot Club de France | P-77161 | [BnF, I Saw Stars](https://catalogue.bnf.fr/ark%3A/12148/cb38343996w) | Listen for the rhythm guitars doing the work of a drummer. |
+| 71 | 70 | 1934-12-28 | [Tiger Rag](https://open.spotify.com/track/7h2W2404NGkImjI108DW3V) | Quintette du Hot Club de France | P-77162 | [BnF, I Saw Stars](https://catalogue.bnf.fr/ark%3A/12148/cb38343996w) | Compare the string attack with Tatum’s keyboard sprint. |
+| 72 | 71 | 1934-12-28 | [I Saw Stars](https://open.spotify.com/track/0XeRQuCpqJ2M0jgLHOFFUB) | Quintette du Hot Club de France | P-77164 | [BnF, I Saw Stars](https://catalogue.bnf.fr/ark%3A/12148/cb38343996w) | Follow the exchange between violin and guitar at a gentler pace. |
+| 73 | 72 | 1935-01-18 | [I Wish I Were Twins](https://open.spotify.com/track/4b1UMRa8UV8m8Tvjt1En8A) | Valaida Snow | CE-6800-1 · London | [Rust, Snow](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf#page=1719) | Compare Snow’s accents with Waller’s reading from May. |
+| 74 | 73 | 1935-01-28 | [Taking Off](https://open.spotify.com/track/7fG49mA8VqT6rlmkKkDqVt) | Milton Brown and His Musical Brownies | Decca · Chicago | [Brown sessions](https://musicbrainz.org/release/099238e7-5067-4264-9085-926e921f78be) | Listen for the sustained steel guitar against the Texas dance rhythm. |
+| 75 | 74 | 1935-02-04 | [I Wish I Were Twins](https://open.spotify.com/track/7eijOu1buU5LG0Wq0Wug0R) | Coleman Hawkins with the Ramblers | AM-151 · The Hague, studio | [Evensmo, Hawkins](https://www.jazzarcheology.com/artists/coleman_hawkins_part_1.pdf#page=31) | Listen for how the tenor reshapes the lyric. The studio master predates the February 12 Hilversum broadcast. Take uncertain. |
+| 76 | 75 | 1935-03-08 | [The Isle of Capri](https://open.spotify.com/track/5OUyqrGwkoBkVh1k1cbCH7) | Wingy Manone | Vocalion · 17005-1 | [Rust, Manone](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf#page=1086) | A dance favorite recast by a New Orleans trumpeter. |
+| 77 | 76 | 1935-03-12 | [Boogie Woogie](https://open.spotify.com/track/79u7RffCvv9IPeHDX1fITD) | Cleo Brown | 39399-A | [Document Records](https://www.document-records.com/show_article.asp?articleID=372) | Follow the recurring bass through the breaks. The March Decca recording is distinct from the January test. |
+| 78 | 77 | 1935-04 | [Ultrafox](https://open.spotify.com/track/71paOIieJAm4pCfTWipRyt) | Quintette du Hot Club de France | P-77354 | [Hot Club sessions](https://musicbrainz.org/release/0e344521-4a09-416e-aea0-7e6702427355) | Follow the guitar’s accents against the rhythm section. Day unknown. |
+| 79 | 78 | 1935-04-30 | [In a Sentimental Mood](https://open.spotify.com/track/1vvTSe35vRj0NAoiKosRht) | Duke Ellington | B-17406-1 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Trace the rising phrase against the moving harmony. |
+| 80 | 79 | 1935-05-08 | [Lulu’s Back in Town](https://open.spotify.com/track/1oTQbkD4lCbYHSTBnXWGJ2) | Fats Waller and His Rhythm | 89760-1 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Listen for the way Waller turns a list into a rhythmic joke. |
+| 81 | 80 | 1935-05-08 | [I’m Gonna Sit Right Down and Write Myself a Letter](https://open.spotify.com/track/4IK94lxXpM4wP6jSfme0iG) | Fats Waller and His Rhythm | 89764-1 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Compare the bounce of the accompaniment with the lonely premise. |
+| 82 | 81 | 1935-05-29 | [Runnin’ Wild](https://open.spotify.com/track/2kYvrwtyy8Axr92V1Yb25B) | Jimmie Lunceford | 39554-A | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Notice how the band keeps its bounce through the fast passages. |
+| 83 | 82 | 1935-06-12 | [I’ll Chase the Blues Away](https://open.spotify.com/track/5VkcdCweBA53UVSLawF7tK) | Chick Webb with Ella Fitzgerald | 39614-A | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Listen for Fitzgerald’s light attack on her first session. Check against October. |
+| 84 | 83 | 1935-06-12 | [Love and Kisses](https://open.spotify.com/track/4tAlkFd2LPmRmTfEzMuPu7) | Chick Webb with Ella Fitzgerald | 39617-A | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Compare the young singer’s approach to a more sustained line. |
+| 85 | 84 | 1935-06-25 | [Blue Skies](https://open.spotify.com/track/2gsBDWJAvnwqQYciXBJnmR) | Benny Goodman | Victor 92522-2 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Hear the shift from song melody to sectional riffs. |
+| 86 | 85 | 1935-06-26 | [Cheek to Cheek](https://open.spotify.com/track/1xR5t53OoTVj80IIyNRXBH) | Fred Astaire with Leo Reisman | Brunswick 7486 · B-17732 | [The Shedd, Astaire](https://www.theshedd.org/divp/series.aspx?artwork=144&event=3558&rec=171&series=3552) | A film standard heard in its commercial recording. Check for later Astaire sessions. |
+| 87 | 86 | 1935-07-01 | [Sometimes I’m Happy](https://open.spotify.com/track/2UFWyhKDbxCkGXj9ab0iOB) | Benny Goodman | Victor 25090 · 92546-1 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Follow the Henderson arrangement as each section takes the lead. |
+| 88 | 87 | 1935-07-01 | [King Porter Stomp](https://open.spotify.com/track/1SCGsCiqDCtS3yxE4kPycq) | Benny Goodman | Victor 25090 · 92547-1 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Compare the force of the brass with Henderson’s earlier treatment. |
+| 89 | 88 | 1935-07-02 | [I Wished on the Moon](https://open.spotify.com/track/26PFH806WxbKCd2jTuOijd) | Teddy Wilson with Billie Holiday | B-17766-1 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Listen to Wilson set up Holiday’s entrance. |
+| 90 | 89 | 1935-07-02 | [What a Little Moonlight Can Do](https://open.spotify.com/track/0uWaNJQHQty3YkfLtiJSpT) | Teddy Wilson with Billie Holiday | B-17767-1 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Hear Holiday rush and suspend syllables against a fast beat. |
+| 91 | 90 | 1935-07-02 | [Miss Brown to You](https://open.spotify.com/track/3xBbHATb8VAvFCptPfR1MT) | Teddy Wilson with Billie Holiday | B-17768-1 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Compare the lighter conversational delivery from the same session. |
+| 92 | 91 | 1935-07-02 | [Nagasaki](https://open.spotify.com/track/0CUHDgPP1KC16L2cXtvo2p) | Cab Calloway | C-1055-A | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Listen to the patter as a rhythmic feat alongside the Wilson sides. |
+| 93 | 92 | 1935-07-02 | [Ride, Red, Ride](https://open.spotify.com/track/7fGOouneO5HVSOMCShRStc) | Mills Blue Rhythm Band | Columbia 3087-D · CO-17759-1 | [Garland sessions](https://www.harlem-fuss.com/pdf/soloists/harlem_fuss_soloists_garland_joe.pdf#page=19) | Follow Red Allen over the band. Recheck the session day before locking. |
+| 94 | 93 | 1935-07-13 | [After You’ve Gone](https://open.spotify.com/track/5LCScm2VDGYWlAz7EpgQ1b) | Benny Goodman Trio | Victor 92704-2 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | With Wilson and Krupa, listen for how the trio fills the space without bass. |
+| 95 | 94 | 1935-07-13 | [Body and Soul](https://open.spotify.com/track/3KIuLwQuftSezSsQ2sS6u1) | Benny Goodman Trio | Victor 92705-1 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Compare the trio’s ballad pacing with its faster side. |
+| 96 | 95 | 1935-08-02 | [Truckin’](https://open.spotify.com/track/1dEac70XY9xR715MFD6jsD) | Fats Waller and His Rhythm | 92915-1 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Start the dance comparison with the singer’s running commentary. |
+| 97 | 96 | 1935-08-19 | [Truckin’](https://open.spotify.com/track/0hFBf3K448GLXiSu1aVcSD) | Duke Ellington with Ivie Anderson | B-17975-1 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Compare the weight of the full band behind Anderson. |
+| 98 | 97 | 1935-09-02 | [Djangology](https://open.spotify.com/track/4dlnnY7Q7HJzvjW6PqXuT5) | Quintette du Hot Club de France | P-77540 | [Hot Club sessions](https://musicbrainz.org/release/0e344521-4a09-416e-aea0-7e6702427355) | Listen for guitar and violin accenting different parts of the beat. |
+| 99 | 98 | 1935-09-12 | [Reminiscing in Tempo, Part 1](https://open.spotify.com/track/15edgCk3gS4tM4nkhgySAM) | Duke Ellington | B-18072-1 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Hold on to the opening theme across all four sides. |
+| 100 | 99 | 1935-09-12 | [Reminiscing in Tempo, Part 2](https://open.spotify.com/track/7kNtBLDkYGSE4O4mfdwHJn) | Duke Ellington | B-18073-1 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Track the changing reed colors through the transition. |
+| 101 | 100 | 1935-09-12 | [Reminiscing in Tempo, Part 3](https://open.spotify.com/track/3kEJMhUMkheB4Jtib311tZ) | Duke Ellington | B-18074-2 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Follow the inner voices as the melody recedes. |
+| 102 | 101 | 1935-09-12 | [Reminiscing in Tempo, Part 4](https://open.spotify.com/track/6PT7JAicIt9nLLpXSJIIT6) | Duke Ellington | B-18075-1 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Listen for the return of familiar material at the close. |
+| 103 | 102 | 1935-09-23 | [Osage Stomp](https://open.spotify.com/track/7Djd0rEqITxJYBSyU6gGtL) | Bob Wills and His Texas Playboys | Vocalion 03096 · Dallas | [Bob Wills](https://www.bobwills.com/home-1-1) | The fiddle-led Texas and Oklahoma circuit brings a different stomp into the sequence. |
+| 104 | 103 | 1935-09-23 | [Swanee River](https://open.spotify.com/track/5qBetXM1GEC6UhbyXLh8gF) | Jimmie Lunceford | 39997-A | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Hear how a familiar tune survives rhythmic displacement. |
+| 105 | 104 | 1935-09-27 | [Good-Bye](https://open.spotify.com/track/3sjDKgMRhAVjL1H5T6NtpH) | Benny Goodman | Victor 97016-1 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Listen for the long clarinet line over the band’s closing theme. |
+| 106 | 105 | 1935-10-03 | [I’m in the Mood for Love](https://open.spotify.com/track/2KrjWR9ZHTZhgp0i4Tcgza) | Louis Armstrong | 60021 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Hear how Armstrong delays the words of a film melody. |
+| 107 | 106 | 1935-10-12 | [Rhythm and Romance](https://open.spotify.com/track/4HJ8gxpmWSLrE9BtaBFYx4) | Chick Webb with Ella Fitzgerald | 60054-A | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Compare Fitzgerald’s articulation with her June session. |
+| 108 | 107 | 1935-10-25 | [If You Were Mine](https://open.spotify.com/track/24I4Tp825sk8dSSxj6NgBq) | Teddy Wilson with Billie Holiday | Brunswick 7554 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Listen to the spaces Holiday leaves for Wilson’s replies. |
+| 109 | 108 | 1935-11-21 | [Old Man Mose](https://open.spotify.com/track/1WVnPZGB34Ltl45KvBzyLm) | Louis Armstrong | 60156 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Follow the group responses that turn the story into a performance. |
+| 110 | 109 | 1935-12-03 | [Spreadin’ Rhythm Around](https://open.spotify.com/track/78oBchuD7PPPpXFfLaWXxG) | Teddy Wilson with Billie Holiday | B-18319-1 | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Listen for Holiday’s rhythmic play on the word rhythm. |
+| 111 | 110 | 1935-12-18 | [Solitude](https://open.spotify.com/track/11XV3nz9QQeZsNaRBO30ZX) | Louis Armstrong | Decca 666 · 60251-B | [Rust JRR](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) | Compare Armstrong’s pauses with Ellington’s. Mosaic dates the session December 18. The transfer identifies take B. |
+| 112 | 111 | 1935-12-23 | [My Blue Heaven](https://open.spotify.com/track/1uC8dT8j0znxm8ph7heaag) | Jimmie Lunceford | Decca 712 · 60274-A | [Ústí archive](https://archiv.usti.cz/files/fondy-pomucky/elektronicke-archivni-pomucky/sbirky/sbirka-zvukovych-dokumentu_12.pdf#page=45) | Compare Gene Austin in Volume 2. The old song now moves to Lunceford’s ensemble beat. |

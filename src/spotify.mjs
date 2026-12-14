@@ -1,4 +1,5 @@
 import { createHash } from 'node:crypto';
+import { CatalogCache } from './catalog-cache.mjs';
 
 const idPattern = /^[A-Za-z0-9]{22}$/;
 export function spotifyId(value) {
@@ -18,11 +19,24 @@ const trackSummary = track => ({ uri: track.uri, title: track.name, artists: tra
   url: track.external_urls?.spotify });
 
 export class Spotify {
-  constructor(auth, fetcher = fetch) { this.auth = auth; this.fetcher = fetcher; this.plans = new Map(); }
+  constructor(auth, fetcher = fetch, cacheFile) {
+    this.auth = auth;
+    this.fetcher = fetcher;
+    this.plans = new Map();
+    this.catalog = new CatalogCache(cacheFile);
+  }
   async request(path, { method = 'GET', body } = {}, refreshed = false) {
     const url = new URL(path, 'https://api.spotify.com/v1/');
     if (url.origin !== 'https://api.spotify.com' || !url.pathname.startsWith('/v1/')) throw new Error('Unexpected Spotify API URL.');
-    const token = await this.auth.token();
+    const retryAt = this.catalog.retryAt;
+    if (retryAt > Date.now()) {
+      throw new Error(`Spotify HTTP 429 cooldown; Retry-After: ${Math.ceil((retryAt - Date.now()) / 1000)} seconds. No request sent.`);
+    }
+    const { token, scope } = await this.auth.session();
+    // Availability depends on the session. Account checks and playlist snapshots always go to Spotify.
+    const catalogRead = method === 'GET' && (path.startsWith('search?') || path.startsWith('tracks/'));
+    const cached = catalogRead && this.catalog.get(scope, path);
+    if (cached) return cached;
     let response;
     try {
       response = await this.fetcher(url, { method, headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
@@ -35,8 +49,14 @@ export class Spotify {
       await this.auth.token(true);
       return this.request(path, { method, body }, true);
     }
+    if (response.status === 429) {
+      const seconds = Number(response.headers.get('retry-after'));
+      if (Number.isFinite(seconds) && seconds > 0) this.catalog.defer(seconds);
+    }
     if (!response.ok) throw new Error(`Spotify HTTP ${response.status}${response.status === 429 ? `; Retry-After: ${response.headers.get('retry-after') ?? 'not supplied'} seconds` : ''}. No write was retried.`);
-    return response.status === 204 ? null : response.json();
+    const result = response.status === 204 ? null : await response.json();
+    if (catalogRead) this.catalog.remember(scope, path, result);
+    return result;
   }
   async me() { const me = await this.request('me'); return { id: me.id, name: me.display_name, url: me.external_urls?.spotify }; }
   async search(query, limit = 10, offset = 0) {

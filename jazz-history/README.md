@@ -2,7 +2,7 @@
 
 [Research approach and copy-ready continuation prompt](RESEARCH.md)
 
-[Excel workbook](Jazz-History-01-03.xlsx) · [JSON catalog in listening order](Jazz-History-01-03.json) · 334 entries across three volumes
+[Excel workbook](Jazz-History-01-04.xlsx) · [JSON catalog in listening order](Jazz-History-01-04.json) · 446 guide entries across four volumes, including 443 Spotify tracks, two local-only recordings and one gap.
 
 ## Listen and compare
 
@@ -11,6 +11,9 @@
 | 01 · 1913–1925 | [Listen on Spotify](https://open.spotify.com/playlist/4dQeQZ05QG7hdznZLmCs0o) · [Full sequence](volume-01/listening.md) · [Local MP3s only](volume-01/local-recordings.m3u8) | 105 positions. The guide order matches the live playlist. The Spotify column counts only the 103 catalog tracks. |
 | 02 · 1925–1928 | [Listen on Spotify](https://open.spotify.com/playlist/7aQ28Fi1LovUoqXvvx9Ct4) · [Listening guide](volume-02/listening.md) · [Selected Spotify releases](volume-02/spotify-order.md) · [Comparison with the 163-track playlist](volume-02/candidates.md) | 107 tracks, about 5 h 30 min. November 18, 1925 through December 29, 1928. |
 | 03 · 1929–1932 | [Listen on Spotify](https://open.spotify.com/playlist/2CpsHSz1RNC6l5buO8Us52) · [Verified order](volume-03/spotify-order.md) · [Listening guide and session evidence](volume-03/listening.md) | 122 tracks, about 6 h 23 min. January 16, 1929 through December 13, 1932. |
+| 04 · 1932–1935 | [Listen on Spotify](https://open.spotify.com/playlist/3LjdRwvGZB8dTrObGZLaty) · [Verified order](volume-04/spotify-order.md) · [Listening guide](volume-04/listening.md) | 111 tracks, 5 h 37 min 59 s. December 21, 1932 through December 23, 1935. |
+
+Volume 4 includes Ethel Waters with Benny Goodman at 30. [Goodman’s 1934 Moonglow](https://www.youtube.com/watch?v=UmNU_-0ZHmc) remains at guide position 47 outside Spotify. From guide position 48 onward, subtract one for the Spotify position.
 
 Volume 3 starts with Ellington’s Saturday Night Function and closes with four sides from Bennie Moten’s December session. Compare the territory bands at 28–31, Mary Lou Williams alone and with Andy Kirk at 44–46, and two readings of The Peanut Vendor at 47 and 66. [Selection notes and open questions](volume-03/spotify-order.md#recording-review) explain the date and transfer choices.
 

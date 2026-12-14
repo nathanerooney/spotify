@@ -61,16 +61,22 @@ export class Auth {
     return { ...data, expires_at: Date.now() + data.expires_in * 1000, client_id: this.clientId };
   }
   async token(forceRefresh = false) {
+    return (await this.session(forceRefresh)).token;
+  }
+  async session(forceRefresh = false) {
     this.checkClient();
     if (this.refreshing) return this.refreshing;
     const tokens = await this.store.load();
     if (!tokens || tokens.client_id !== this.clientId) throw new Error('Spotify is not connected for this Client ID. Run begin_login.');
-    if (!forceRefresh && tokens.expires_at > Date.now() + 60000) return tokens.access_token;
+    // Preserve the login boundary even when Spotify rotates both tokens.
+    const scope = tokens.catalog_scope ?? createHash('sha256')
+      .update(JSON.stringify([this.clientId, tokens.refresh_token || tokens.access_token])).digest('hex');
+    if (!forceRefresh && tokens.expires_at > Date.now() + 60000) return { token: tokens.access_token, scope };
     if (!tokens.refresh_token) throw new Error('No refresh token; run begin_login again.');
     this.refreshing = (async () => {
       const next = await this.exchange({ grant_type: 'refresh_token', refresh_token: tokens.refresh_token });
-      await this.store.save({ ...tokens, ...next, refresh_token: next.refresh_token || tokens.refresh_token });
-      return next.access_token;
+      await this.store.save({ ...tokens, ...next, catalog_scope: scope, refresh_token: next.refresh_token || tokens.refresh_token });
+      return { token: next.access_token, scope };
     })();
     try { return await this.refreshing; } finally { this.refreshing = null; }
   }
@@ -101,7 +107,7 @@ export class Auth {
         if (callback.searchParams.has('error') || !callback.searchParams.get('code')) throw new Error('Authorization was denied or no code was supplied.');
         const tokens = await this.exchange({ grant_type: 'authorization_code', code: callback.searchParams.get('code'), redirect_uri: redirectUri, code_verifier: verifier });
         if (!scopes.every(scope => (tokens.scope ?? '').split(' ').includes(scope))) throw new Error('Spotify did not grant the required playlist scopes.');
-        await this.store.save(tokens);
+        await this.store.save({ ...tokens, catalog_scope: randomBytes(32).toString('hex') });
         this.loginStatus = 'authorized';
         response.end('Spotify connected. Return to Codex and ask it to check the connection.');
       } catch (error) {

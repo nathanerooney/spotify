@@ -1,141 +1,131 @@
 # Jazz History Vol. 04 — 1932–1935
 
-**For review** · December 21, 1932 – December 23, 1935 · 108 performances across 112 proposed positions · about 5 h 42 min
+Private · nathan_rooney · 111 playable tracks · 05:37:59 · December 14, 2026
 
-[Order](spotify-order.md) · [Listening guide](listening.md) · [Two-pass review](second-pass.md) · [Draft data](draft.json)
+Guide numbers follow the [listening guide](listening.md). All 111 positions matched the [private playlist](https://open.spotify.com/playlist/3LjdRwvGZB8dTrObGZLaty) on readback. Guide position 47 is outside the Spotify sequence. Links identify playable releases and do not establish every historical take. [Book notes](book-notes.md) · [Consolidated catalog](../Jazz-History-01-04.json)
 
-Keep 61–62 and 99–102 together. **+** marks a second-pass addition. Dates refer to recording sessions. The April 1935 position for Ultrafox is provisional.
+## Recording decisions
 
-**API** links to a candidate reported playable when queried. **Web** links to a public Spotify listing with availability unchecked. **Search** opens a query for an unresolved position. No audio comparison or final playlist preview has been performed.
+- **2–3** — The shorter Redman transfer is consistent with the [Robinson side](https://harlem-fuss.com/pdf/soloists/harlem_fuss_soloists_jones_claude.pdf#page=19). The second transfer credits Calloway, the Mills Brothers and Redman together. Confirm the tap feature by ear.
+- **18** — Spotify bills Arabesque to Benny Carter. The 3:05 transfer is a candidate for the [Hughes session](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf#page=861). The precise master is unconfirmed.
+- **30** — Preserve the [November 27 Columbia session](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf#page=1795) with Waters singing. The [Teagarden vocal](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf#page=1669) with Victor Young is a separate November 11 recording.
+- **47** — The [1934 Columbia orchestra recording](https://www.si.edu/object/why-couldnt-it-be-poor-little-me-moonglow%3Anmah_1057493) remains a gap. [Listen separately](https://www.youtube.com/watch?v=UmNU_-0ZHmc) after Ray Noble and before Fats Waller. Tatum’s August solo remains at guide 51.
+- **75** — Follow [the AM-151 studio matrix](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf#page=748) and the Timeless studio compilation. February 12 is a distinct broadcast. Exact take open.
+- **77 and 111** — Use the March Cleo Brown master as target and the Armstrong transfer explicitly marked take B. December 18 follows the Mosaic date cited in the book notes.
 
-## 1932 · 3 positions
+## Play order
 
-| # | Recorded | Artist | Title | Spotify | Pass |
-|---:|---|---|---|---|---|
-| 1 | 1932-12-21 | Duke Ellington with Ivie Anderson | Delta Bound | [API](https://open.spotify.com/track/60Z2NHaSFnx6GRF44vDOMh) | 1 |
-| 2 | 1932-12-29 | Don Redman with Bill Robinson | Doin’ the New Low-Down | [API](https://open.spotify.com/track/1RGSMvJJhk4HR3ArtnogeZ) | 1 |
-| 3 | 1932-12-29 | Don Redman with Cab Calloway and the Mills Brothers | Doin’ the New Low-Down | [Web](https://open.spotify.com/track/3Lr2hiWoHw8Y70KuoBc1Jr) | 1 |
-
-## 1933 · 30 positions
-
-| # | Recorded | Artist | Title | Spotify | Pass |
-|---:|---|---|---|---|---|
-| 4 | 1933-01-26 | Louis Armstrong | I’ve Got the World on a String | [API](https://open.spotify.com/track/5SQz2z2EzROLNLUUwmFxYk) | 1 |
-| 5 | 1933-01-26 | Louis Armstrong | I Gotta Right to Sing the Blues | [API](https://open.spotify.com/track/1XLvLj7VqXmE84NWfHCgVE) | 1 |
-| 6 | 1933-01-31 | Glen Gray and the Casa Loma Orchestra | Blue Prelude | [Search](https://open.spotify.com/search/Glen%20Gray%20and%20the%20Casa%20Loma%20Orchestra%20Blue%20Prelude) | + |
-| 7 | 1933-02-13 | Earl Hines | Rosetta | [Search](https://open.spotify.com/search/Earl%20Hines%20Rosetta) | 1 |
-| 8 | 1933-02-13 | Earl Hines | Cavernism | [Search](https://open.spotify.com/search/Earl%20Hines%20Cavernism) | 1 |
-| 9 | 1933-02-15 | Duke Ellington | Sophisticated Lady | [API](https://open.spotify.com/track/7reX5aqb4jlE3Ge9PreWwH) | 1 |
-| 10 | 1933-02-17 | Duke Ellington | Drop Me Off in Harlem | [API](https://open.spotify.com/track/086tsRGQfSOsAQS7TmrUsg) | 1 |
-| 11 | 1933-03-21 | Art Tatum | Tea for Two | [Web](https://open.spotify.com/track/7l64QrgG1q8Wk1crAZje2K) | 1 |
-| 12 | 1933-03-21 | Art Tatum | Tiger Rag | [Web](https://open.spotify.com/track/5yveDZdqKbPedXdyjYlM2W) | 1 |
-| 13 | 1933-03-21 | Art Tatum | Sophisticated Lady | [Web](https://open.spotify.com/track/0eFyLEU9buW2JQ9oGdcqY6) | + |
-| 14 | 1933-04-08 | Red Norvo | Knockin’ on Wood | [Search](https://open.spotify.com/search/Red%20Norvo%20Knockin%E2%80%99%20on%20Wood) | 1 |
-| 15 | 1933-04-18 | Spike Hughes | Nocturne | [Search](https://open.spotify.com/search/Spike%20Hughes%20Nocturne) | 1 |
-| 16 | 1933-04-24 | Louis Armstrong | Laughin’ Louie | [API](https://open.spotify.com/track/29lbfAXJ8LA5w9YBqa87TK) | 1 |
-| 17 | 1933-05-03 | Ethel Waters | Stormy Weather | [API](https://open.spotify.com/track/6O89uMM5FDGGRJ6aYLG51B) | 1 |
-| 18 | 1933-05-18 | Spike Hughes | Arabesque | [Search](https://open.spotify.com/search/Spike%20Hughes%20Arabesque) | + |
-| 19 | 1933-08-15 | Duke Ellington | Harlem Speaks | [API](https://open.spotify.com/track/3bC0wvq2C2wQxry2VmpLTN) | 1 |
-| 20 | 1933-09-22 | Fletcher Henderson | Queer Notions | [API](https://open.spotify.com/track/0oM8zWUDk29IxpH347JVtF) | 1 |
-| 21 | 1933-10-10 | Ethel Waters | Heat Wave | [API](https://open.spotify.com/track/3Fc83pvJzQ5VcRFSGlvMCO) | 1 |
-| 22 | 1933-10-10 | Chocolate Dandies | Krazy Kapers | [Search](https://open.spotify.com/search/Chocolate%20Dandies%20Krazy%20Kapers) | 1 |
-| 23 | 1933-10-16 | Benny Carter | Symphony in Riffs | [Search](https://open.spotify.com/search/Benny%20Carter%20Symphony%20in%20Riffs) | 1 |
-| 24 | 1933-10-22 | Bing Crosby | Temptation | [Web](https://open.spotify.com/track/2Xoz0cmPzM55PYB9lIftCR) | + |
-| 25 | 1933-11-02 | Cab Calloway | Zaz Zuh Zaz | [Web](https://open.spotify.com/track/74ctxdhRGU3YPqoTaYFdPT) | 1 |
-| 26 | 1933-11-17 | Eddie Condon with Bud Freeman | The Eel | [Web](https://open.spotify.com/track/3eVKcoEnY3LucUDSBnnJDz) | 1 |
-| 27 | 1933-11-21 | Red Norvo | In a Mist | [Search](https://open.spotify.com/search/Red%20Norvo%20In%20a%20Mist) | + |
-| 28 | 1933-11-24 | Bessie Smith | Gimme a Pigfoot | [API](https://open.spotify.com/track/2f6127b2JQb92pbQGadlth) | 1 |
-| 29 | 1933-11-24 | Bessie Smith | I’m Down in the Dumps | [API](https://open.spotify.com/track/0QNPRGsoA1qkpXwtAVmVon) | 1 |
-| 30 | 1933-11-27 | Jack Teagarden with Benny Goodman | A Hundred Years from Today | [Web](https://open.spotify.com/track/53FgoTWJSbfxLX8KLUpM8c) | + |
-| 31 | 1933-11-27 | Benny Goodman with Billie Holiday | Your Mother’s Son-In-Law | [API](https://open.spotify.com/track/3CagY2CVUPn1gGAI9JC0jx) | 1 |
-| 32 | 1933-12-04 | Duke Ellington | Daybreak Express | [API](https://open.spotify.com/track/6PlTlR4SBwZg7s6oQeThdp) | 1 |
-| 33 | 1933-12-18 | Benny Goodman with Billie Holiday | Riffin’ the Scotch | [API](https://open.spotify.com/track/2tH9dtGVVT0HEMXqQUym9k) | 1 |
-
-## 1934 · 39 positions
-
-| # | Recorded | Artist | Title | Spotify | Pass |
-|---:|---|---|---|---|---|
-| 34 | 1934-01-10 | Duke Ellington | Solitude | [API](https://open.spotify.com/track/0Inl5BoAKj59tZNLPyyNJL) | 1 |
-| 35 | 1934-01-15 | Chick Webb | If Dreams Come True | [API](https://open.spotify.com/track/40u135m5ncwu1tMimYM4P4) | 1 |
-| 36 | 1934-01-16 | Jean Sablon with Django Reinhardt | Le jour où je te vis | [Web](https://open.spotify.com/track/0YrciQhV93I5cje73QNxSC) | + |
-| 37 | 1934-01-22 | Cab Calloway | Jitter Bug | [Web](https://open.spotify.com/track/2fo1LftTeLSeAzxzA1jS3V) | 1 |
-| 38 | 1934-01-26 | Jimmie Lunceford | White Heat | [Search](https://open.spotify.com/search/Jimmie%20Lunceford%20White%20Heat) | 1 |
-| 39 | 1934-01-26 | Jimmie Lunceford | Jazznocracy | [Search](https://open.spotify.com/search/Jimmie%20Lunceford%20Jazznocracy) | 1 |
-| 40 | 1934-02-02 | Benny Goodman | Georgia Jubilee | [Search](https://open.spotify.com/search/Benny%20Goodman%20Georgia%20Jubilee) | 1 |
-| 41 | 1934-02-02 | Benny Goodman with Mildred Bailey | Junk Man | [Search](https://open.spotify.com/search/Benny%20Goodman%20with%20Mildred%20Bailey%20Junk%20Man) | + |
-| 42 | 1934-02-16 | Ray Noble with Al Bowlly | Midnight, the Stars and You | [Web](https://open.spotify.com/track/2q8eL1atWmbAdC5HruWqaK) | + |
-| 43 | 1934-03-06 | Fletcher Henderson | Hocus Pocus | [API](https://open.spotify.com/track/6Kb7STVoXTwSHruJ7wopKO) | 1 |
-| 44 | 1934-03-26 | Earl Hines | Madhouse | [Search](https://open.spotify.com/search/Earl%20Hines%20Madhouse) | 1 |
-| 45 | 1934-04-12 | Duke Ellington with Ivie Anderson | Ebony Rhapsody | [API](https://open.spotify.com/track/2Uc7PV6XpQagctE5K8caQh) | 1 |
-| 46 | 1934-04-21 | Ray Noble with Al Bowlly | The Very Thought of You | [Search](https://open.spotify.com/search/Ray%20Noble%20with%20Al%20Bowlly%20The%20Very%20Thought%20of%20You) | + |
-| 47 | 1934-05-14 | Benny Goodman | Moonglow | [Search](https://open.spotify.com/search/Benny%20Goodman%20Moonglow) | 1 |
-| 48 | 1934-05-16 | Fats Waller and His Rhythm | I Wish I Were Twins | [Search](https://open.spotify.com/search/Fats%20Waller%20and%20His%20Rhythm%20I%20Wish%20I%20Were%20Twins) | 1 |
-| 49 | 1934-05-18 | Chick Webb | Stompin’ at the Savoy | [API](https://open.spotify.com/track/4vZnR8rHeZVS64IfizT9Jw) | 1 |
-| 50 | 1934-08-16 | Benny Goodman | Bugle Call Rag | [Search](https://open.spotify.com/search/Benny%20Goodman%20Bugle%20Call%20Rag) | + |
-| 51 | 1934-08-22 | Art Tatum | Moon Glow | [Web](https://open.spotify.com/track/5hUlWsHfdrWUtjII5nNG4S) | 1 |
-| 52 | 1934-09-11 | Fletcher Henderson | Big John’s Special | [API](https://open.spotify.com/track/066j0bpIu8ZKieBO06TrZF) | 1 |
-| 53 | 1934-09-12 | Fletcher Henderson | Down South Camp Meetin’ | [API](https://open.spotify.com/track/5fK5JKRTeNTrbfXyfltvyE) | 1 |
-| 54 | 1934-09-12 | Fletcher Henderson | Wrappin’ It Up | [API](https://open.spotify.com/track/3OcL8CppC8c4MkO9DDocgd) | 1 |
-| 55 | 1934-09-12 | Duke Ellington | Saddest Tale | [API](https://open.spotify.com/track/4gb5jPLDzsGAVCZ2KPem8g) | 1 |
-| 56 | 1934-09-25 | Fletcher Henderson | Hotter Than ’Ell | [API](https://open.spotify.com/track/6u3bycBdKZM7swbnSUq48i) | 1 |
-| 57 | 1934-09-28 | Fats Waller and His Rhythm | You’re Not the Only Oyster in the Stew | [Web](https://open.spotify.com/track/2yIrBd4AeMcNORKz6ERZns) | 1 |
-| 58 | 1934-10-04 | Boswell Sisters | Rock and Roll | [Web](https://open.spotify.com/track/2MHwxIfCikO9Wp9BDr8MN1) | + |
-| 59 | 1934-10-09 | Art Tatum | Liza | [Web](https://open.spotify.com/track/2Y4sWerfByx1cceH24Yjd2) | 1 |
-| 60 | 1934-10-29 | Jimmie Lunceford | Dream of You | [Search](https://open.spotify.com/search/Jimmie%20Lunceford%20Dream%20of%20You) | 1 |
-| 61 | 1934-11-07 | Louis Armstrong | On the Sunny Side of the Street, Part 1 | [API](https://open.spotify.com/track/33kMm4NE6ywem6ZorMVvaW) | 1 |
-| 62 | 1934-11-07 | Louis Armstrong | On the Sunny Side of the Street, Part 2 | [API](https://open.spotify.com/track/6iWb8i6MofGuwFP033R5lC) | 1 |
-| 63 | 1934-11-07 | Fats Waller and His Rhythm | Honeysuckle Rose | [Web](https://open.spotify.com/track/0f2y7XF2Aria4OsvkQHyol) | 1 |
-| 64 | 1934-11-16 | Fats Waller | Alligator Crawl | [Web](https://open.spotify.com/track/48iW3AVrs9h6CsnDLsz3lc) | + |
-| 65 | 1934-11-16 | Fats Waller | Viper’s Drag | [Web](https://open.spotify.com/track/5aQh0MQkhss6n8oTald0w2) | 1 |
-| 66 | 1934-11-19 | Chick Webb | Don’t Be That Way | [API](https://open.spotify.com/track/0gZ9dVmAJLDKw2xVLwIHNk) | 1 |
-| 67 | 1934-11-19 | Chick Webb | Blue Lou | [API](https://open.spotify.com/track/1oN3Km1HvopEi3HYHCLARR) | 1 |
-| 68 | 1934-12-10 | Boswell Sisters | The Object of My Affection | [Web](https://open.spotify.com/track/3K2YKJTB1ZqjbqcYq1xBBZ) | + |
-| 69 | 1934-12-18 | Jimmie Lunceford | Rhythm Is Our Business | [Web](https://open.spotify.com/track/7iaeGL51N4I4Aj9XCcx6gj) | 1 |
-| 70 | 1934-12-28 | Quintette du Hot Club de France | Dinah | [Search](https://open.spotify.com/search/Quintette%20du%20Hot%20Club%20de%20France%20Dinah) | 1 |
-| 71 | 1934-12-28 | Quintette du Hot Club de France | Tiger Rag | [Web](https://open.spotify.com/track/7h2W2404NGkImjI108DW3V) | 1 |
-| 72 | 1934-12-28 | Quintette du Hot Club de France | I Saw Stars | [Web](https://open.spotify.com/track/0XeRQuCpqJ2M0jgLHOFFUB) | 1 |
-
-## 1935 · 40 positions
-
-| # | Recorded | Artist | Title | Spotify | Pass |
-|---:|---|---|---|---|---|
-| 73 | 1935-01-18 | Valaida Snow | I Wish I Were Twins | [Search](https://open.spotify.com/search/Valaida%20Snow%20I%20Wish%20I%20Were%20Twins) | + |
-| 74 | 1935-01-28 | Milton Brown and His Musical Brownies | Taking Off | [Search](https://open.spotify.com/search/Milton%20Brown%20and%20His%20Musical%20Brownies%20Taking%20Off) | + |
-| 75 | 1935-02-12 | Coleman Hawkins with the Ramblers | I Wish I Were Twins | [API](https://open.spotify.com/track/7eijOu1buU5LG0Wq0Wug0R) | 1 |
-| 76 | 1935-03-08 | Wingy Manone | The Isle of Capri | [Search](https://open.spotify.com/search/Wingy%20Manone%20The%20Isle%20of%20Capri) | + |
-| 77 | 1935-03-12 | Cleo Brown | Boogie Woogie | [Search](https://open.spotify.com/search/Cleo%20Brown%20Boogie%20Woogie) | + |
-| 78 | 1935-04 | Quintette du Hot Club de France | Ultrafox | [Web](https://open.spotify.com/track/71paOIieJAm4pCfTWipRyt) | 1 |
-| 79 | 1935-04-30 | Duke Ellington | In a Sentimental Mood | [API](https://open.spotify.com/track/1vvTSe35vRj0NAoiKosRht) | 1 |
-| 80 | 1935-05-08 | Fats Waller and His Rhythm | Lulu’s Back in Town | [Web](https://open.spotify.com/track/1oTQbkD4lCbYHSTBnXWGJ2) | 1 |
-| 81 | 1935-05-08 | Fats Waller and His Rhythm | I’m Gonna Sit Right Down and Write Myself a Letter | [Web](https://open.spotify.com/track/4IK94lxXpM4wP6jSfme0iG) | 1 |
-| 82 | 1935-05-29 | Jimmie Lunceford | Runnin’ Wild | [Search](https://open.spotify.com/search/Jimmie%20Lunceford%20Runnin%E2%80%99%20Wild) | 1 |
-| 83 | 1935-06-12 | Chick Webb with Ella Fitzgerald | I’ll Chase the Blues Away | [API](https://open.spotify.com/track/5VkcdCweBA53UVSLawF7tK) | 1 |
-| 84 | 1935-06-12 | Chick Webb with Ella Fitzgerald | Love and Kisses | [API](https://open.spotify.com/track/4tAlkFd2LPmRmTfEzMuPu7) | 1 |
-| 85 | 1935-06-25 | Benny Goodman | Blue Skies | [Search](https://open.spotify.com/search/Benny%20Goodman%20Blue%20Skies) | 1 |
-| 86 | 1935-06-26 | Fred Astaire with Leo Reisman | Cheek to Cheek | [Web](https://open.spotify.com/track/7LvogwZRmdzkyvqcUuSv3C) | + |
-| 87 | 1935-07-01 | Benny Goodman | Sometimes I’m Happy | [Search](https://open.spotify.com/search/Benny%20Goodman%20Sometimes%20I%E2%80%99m%20Happy) | 1 |
-| 88 | 1935-07-01 | Benny Goodman | King Porter Stomp | [Web](https://open.spotify.com/track/30hqArSbLRJYZDwKj84aGr) | 1 |
-| 89 | 1935-07-02 | Teddy Wilson with Billie Holiday | I Wished on the Moon | [API](https://open.spotify.com/track/26PFH806WxbKCd2jTuOijd) | 1 |
-| 90 | 1935-07-02 | Teddy Wilson with Billie Holiday | What a Little Moonlight Can Do | [API](https://open.spotify.com/track/0uWaNJQHQty3YkfLtiJSpT) | 1 |
-| 91 | 1935-07-02 | Teddy Wilson with Billie Holiday | Miss Brown to You | [API](https://open.spotify.com/track/3xBbHATb8VAvFCptPfR1MT) | 1 |
-| 92 | 1935-07-02 | Cab Calloway | Nagasaki | [Web](https://open.spotify.com/track/29qkLRdsSGYGDoNMWhMifk) | + |
-| 93 | 1935-07-02 | Mills Blue Rhythm Band | Ride, Red, Ride | [Search](https://open.spotify.com/search/Mills%20Blue%20Rhythm%20Band%20Ride%2C%20Red%2C%20Ride) | + |
-| 94 | 1935-07-13 | Benny Goodman Trio | After You’ve Gone | [Search](https://open.spotify.com/search/Benny%20Goodman%20Trio%20After%20You%E2%80%99ve%20Gone) | 1 |
-| 95 | 1935-07-13 | Benny Goodman Trio | Body and Soul | [Search](https://open.spotify.com/search/Benny%20Goodman%20Trio%20Body%20and%20Soul) | 1 |
-| 96 | 1935-08-02 | Fats Waller and His Rhythm | Truckin’ | [Search](https://open.spotify.com/search/Fats%20Waller%20and%20His%20Rhythm%20Truckin%E2%80%99) | + |
-| 97 | 1935-08-19 | Duke Ellington with Ivie Anderson | Truckin’ | [API](https://open.spotify.com/track/0hFBf3K448GLXiSu1aVcSD) | 1 |
-| 98 | 1935-09-02 | Quintette du Hot Club de France | Djangology | [Web](https://open.spotify.com/track/03Xg42CFXTLRuNxw7uaL2z) | 1 |
-| 99 | 1935-09-12 | Duke Ellington | Reminiscing in Tempo, Part 1 | [API](https://open.spotify.com/track/15edgCk3gS4tM4nkhgySAM) | 1 |
-| 100 | 1935-09-12 | Duke Ellington | Reminiscing in Tempo, Part 2 | [API](https://open.spotify.com/track/7kNtBLDkYGSE4O4mfdwHJn) | 1 |
-| 101 | 1935-09-12 | Duke Ellington | Reminiscing in Tempo, Part 3 | [API](https://open.spotify.com/track/3kEJMhUMkheB4Jtib311tZ) | 1 |
-| 102 | 1935-09-12 | Duke Ellington | Reminiscing in Tempo, Part 4 | [API](https://open.spotify.com/track/6PT7JAicIt9nLLpXSJIIT6) | 1 |
-| 103 | 1935-09-23 | Bob Wills and His Texas Playboys | Osage Stomp | [Search](https://open.spotify.com/search/Bob%20Wills%20and%20His%20Texas%20Playboys%20Osage%20Stomp) | + |
-| 104 | 1935-09-23 | Jimmie Lunceford | Swanee River | [Search](https://open.spotify.com/search/Jimmie%20Lunceford%20Swanee%20River) | 1 |
-| 105 | 1935-09-27 | Benny Goodman | Good-Bye | [Search](https://open.spotify.com/search/Benny%20Goodman%20Good-Bye) | 1 |
-| 106 | 1935-10-03 | Louis Armstrong | I’m in the Mood for Love | [API](https://open.spotify.com/track/2KrjWR9ZHTZhgp0i4Tcgza) | 1 |
-| 107 | 1935-10-12 | Chick Webb with Ella Fitzgerald | Rhythm and Romance | [API](https://open.spotify.com/track/4HJ8gxpmWSLrE9BtaBFYx4) | 1 |
-| 108 | 1935-10-25 | Teddy Wilson with Billie Holiday | If You Were Mine | [API](https://open.spotify.com/track/24I4Tp825sk8dSSxj6NgBq) | 1 |
-| 109 | 1935-11-21 | Louis Armstrong | Old Man Mose | [API](https://open.spotify.com/track/1WVnPZGB34Ltl45KvBzyLm) | 1 |
-| 110 | 1935-12-03 | Teddy Wilson with Billie Holiday | Spreadin’ Rhythm Around | [Web](https://open.spotify.com/track/0u23I2asHh8W8F7MU21rgt) | 1 |
-| 111 | 1935-12-19 | Louis Armstrong | Solitude | [Search](https://open.spotify.com/search/Louis%20Armstrong%20Solitude) | + |
-| 112 | 1935-12-23 | Jimmie Lunceford | My Blue Heaven | [Search](https://open.spotify.com/search/Jimmie%20Lunceford%20My%20Blue%20Heaven) | 1 |
+| Guide | Spotify | Session | Historical target | Spotify credit and transfer | Release | Length |
+|---:|---:|---|---|---|---|---:|
+| 1 | 1 | 1932-12-21 | Duke Ellington with Ivie Anderson — Delta Bound | [Duke Ellington, Ivie Anderson — Delta Bound (with Ivie Anderson) - Take A](https://open.spotify.com/track/60Z2NHaSFnx6GRF44vDOMh) | Ellington In Order, Volume 4 (1932) | 2:49 |
+| 2 | 2 | 1932-12-29 | Don Redman with Bill Robinson — Doin’ the New Low-Down | [Don Redman — Doin' the New Low Down](https://open.spotify.com/track/1RGSMvJJhk4HR3ArtnogeZ) | Shakin' the Africann | 2:33 |
+| 3 | 3 | 1932-12-29 | Don Redman with Cab Calloway and the Mills Brothers — Doin’ the New Low-Down | [The Mills Brothers, Cab Calloway, Don Redman and His Orchestra — Doin' the New Low Down (with Don Redman & His Orchestra)](https://open.spotify.com/track/77mAZrzWF5hY41jO7GttFR) | Chronological Calloway, Vol 1 (1932-33) | 3:11 |
+| 4 | 4 | 1933-01-26 | Louis Armstrong — I’ve Got the World on a String | [Louis Armstrong — I've Got the World on a String - Remastered - 1996](https://open.spotify.com/track/5SQz2z2EzROLNLUUwmFxYk) | The Complete RCA Victor Recordings | 3:17 |
+| 5 | 5 | 1933-01-26 | Louis Armstrong — I Gotta Right to Sing the Blues | [Louis Armstrong — I Gotta Right to Sing the Blues - Remastered - 2001](https://open.spotify.com/track/1XLvLj7VqXmE84NWfHCgVE) | The Complete RCA Victor Recordings | 3:01 |
+| 6 | 6 | 1933-01-31 | Glen Gray and the Casa Loma Orchestra — Blue Prelude | [Casa Loma Orchestra — Blue Prelude](https://open.spotify.com/track/6k9PdfBGOhUhZk1DyKhAjJ) | Stompin' Around | 3:16 |
+| 7 | 7 | 1933-02-13 | Earl Hines — Rosetta | [Earl Hines & His Orchestra — Rosetta - Instrumental Take](https://open.spotify.com/track/3AyVmRJJKn4tBagFnMq8Va) | Classic Earl Hines Sessions (1928-1945) - Vol. 1 & 2 | 3:01 |
+| 8 | 8 | 1933-02-13 | Earl Hines — Cavernism | [Earl Hines — Cavernism](https://open.spotify.com/track/2bt0GfcXbgaxCEDsO06Fjv) | Swingin' Down | 2:50 |
+| 9 | 9 | 1933-02-15 | Duke Ellington — Sophisticated Lady | [Duke Ellington — Sophisticated Lady - Take 2](https://open.spotify.com/track/7reX5aqb4jlE3Ge9PreWwH) | Ellington In Order, Volume 5 (1932-33) | 3:41 |
+| 10 | 10 | 1933-02-17 | Duke Ellington — Drop Me Off in Harlem | [Duke Ellington — Drop Me Off In Harlem - Take A](https://open.spotify.com/track/086tsRGQfSOsAQS7TmrUsg) | Ellington In Order, Volume 5 (1932-33) | 2:58 |
+| 11 | 11 | 1933-03-21 | Art Tatum — Tea for Two | [Art Tatum — Tea for Two](https://open.spotify.com/track/7l64QrgG1q8Wk1crAZje2K) | Jazz Journeys Presents High Speed Swing - Art Tatum | 2:40 |
+| 12 | 12 | 1933-03-21 | Art Tatum — Tiger Rag | [Art Tatum — Tiger Rag (03-21-33)](https://open.spotify.com/track/5yveDZdqKbPedXdyjYlM2W) | Complete Jazz Series 1932 - 1934 | 2:20 |
+| 13 | 13 | 1933-03-21 | Art Tatum — Sophisticated Lady | [Art Tatum — Sophisticated Lady](https://open.spotify.com/track/0eFyLEU9buW2JQ9oGdcqY6) | All the Complete Recordings | 3:10 |
+| 14 | 14 | 1933-04-08 | Red Norvo — Knockin’ on Wood | [Red Norvo — Knockin' On Wood](https://open.spotify.com/track/13aSc3PtpcPWPzZ60KhzRr) | Dance Of The Octopus | 2:55 |
+| 15 | 15 | 1933-04-18 | Spike Hughes — Nocturne | [Spike Hughes, Spike Hughes And His Negro Orchestra — Nocturne](https://open.spotify.com/track/07AcNi0VviyCEbzHx8vBdT) | Six or Seven Times (1929 - 1933) | 3:00 |
+| 16 | 16 | 1933-04-24 | Louis Armstrong — Laughin’ Louie | [Louis Armstrong — Laughin' Louie - Remastered - 2001](https://open.spotify.com/track/29lbfAXJ8LA5w9YBqa87TK) | Sings And Swings (Bluebird's Best Series) | 3:28 |
+| 17 | 17 | 1933-05-03 | Ethel Waters — Stormy Weather | [Ethel Waters — Stormy Weather (Keeps Rainin' All The Time) - 78rpm Version](https://open.spotify.com/track/6O89uMM5FDGGRJ6aYLG51B) | The Incomparable Ethel Waters | 3:06 |
+| 18 | 18 | 1933-05-18 | Spike Hughes — Arabesque | [Benny Carter — Arabesque](https://open.spotify.com/track/0ZdDCiQZkU9aa9ljh5DKWo) | Krazy Kapers | 3:05 |
+| 19 | 19 | 1933-08-15 | Duke Ellington — Harlem Speaks | [Duke Ellington — Harlem Speaks](https://open.spotify.com/track/3bC0wvq2C2wQxry2VmpLTN) | Ellington In Order, Volume 5 (1932-33) | 3:07 |
+| 20 | 20 | 1933-09-22 | Fletcher Henderson — Queer Notions | [Fletcher Henderson & His Orchestra — Queer Notions](https://open.spotify.com/track/0oM8zWUDk29IxpH347JVtF) | The Essential Coleman Hawkins | 2:47 |
+| 21 | 21 | 1933-10-10 | Ethel Waters — Heat Wave | [Ethel Waters — Heat Wave](https://open.spotify.com/track/3Fc83pvJzQ5VcRFSGlvMCO) | The Incomparable Ethel Waters | 3:01 |
+| 22 | 22 | 1933-10-10 | Chocolate Dandies — Krazy Kapers | [The Chocolate Dandies — Krazy Kapers - 78rpm Version](https://open.spotify.com/track/6z77DlxBBq8m7VinmtbQ3Q) | The Columbia And Victor Sessions, Vol. 1 | 3:29 |
+| 23 | 23 | 1933-10-16 | Benny Carter — Symphony in Riffs | [Benny Carter — Symphony In Riffs](https://open.spotify.com/track/3wkngeJXndxzeHTe9yzYZQ) | Skyline Drive and Towards | 3:07 |
+| 24 | 24 | 1933-10-22 | Bing Crosby — Temptation | [Bing Crosby, Lenny Hayton & His Orchestra — Temptation (with Lenny Hayton & His Orchestra)](https://open.spotify.com/track/0EtHsmXJWFgp2E1iHBM0ii) | The Essential Bing Crosby | 3:07 |
+| 25 | 25 | 1933-11-02 | Cab Calloway — Zaz Zuh Zaz | [Cab Calloway — Zaz Zuh Zaz](https://open.spotify.com/track/74ctxdhRGU3YPqoTaYFdPT) | This is Cab Calloway | 3:28 |
+| 26 | 26 | 1933-11-17 | Eddie Condon with Bud Freeman — The Eel | [Eddie Condon — The Eel](https://open.spotify.com/track/3eVKcoEnY3LucUDSBnnJDz) | Lotta Sax Appeal, A Saxophone Retrospective: From Jazz To Cool | 3:14 |
+| 27 | 27 | 1933-11-21 | Red Norvo — In a Mist | [Red Norvo — In a Mist](https://open.spotify.com/track/6hioGYLnrBCw0qFUJnQBeE) | The Jazz Modernists 1924-1933 | 3:20 |
+| 28 | 28 | 1933-11-24 | Bessie Smith — Gimme a Pigfoot | [Bessie Smith — Gimme a Pigfoot and a Bottle of Beer](https://open.spotify.com/track/2f6127b2JQb92pbQGadlth) | The Essential Bessie Smith | 3:31 |
+| 29 | 29 | 1933-11-24 | Bessie Smith — I’m Down in the Dumps | [Bessie Smith — I'm Down In the Dumps - 78rpm Version](https://open.spotify.com/track/0QNPRGsoA1qkpXwtAVmVon) | The Complete Recordings, Vol. 5: The Final Chapter | 3:12 |
+| 30 | 30 | 1933-11-27 | Ethel Waters with Benny Goodman’s orchestra (Jack Teagarden, trombone) — A Hundred Years from Today | [Ethel Waters — A Hundred Years from Today](https://open.spotify.com/track/2S8FHrrfQE7hTEHwrspF9n) | Ethel Waters 1929 - 1939 | 2:58 |
+| 31 | 31 | 1933-11-27 | Benny Goodman with Billie Holiday — Your Mother’s Son-In-Law | [Billie Holiday, Benny Goodman — Your Mother's Son-In-Law (with Benny Goodman & His Orchestra)](https://open.spotify.com/track/3CagY2CVUPn1gGAI9JC0jx) | Lady Day: The Complete Billie Holiday On Columbia (1933-1944) | 2:45 |
+| 32 | 32 | 1933-12-04 | Duke Ellington — Daybreak Express | [Duke Ellington — Daybreak Express - Take 1](https://open.spotify.com/track/6PlTlR4SBwZg7s6oQeThdp) | Ellington In Order, Volume 5 (1932-33) | 2:58 |
+| 33 | 33 | 1933-12-18 | Benny Goodman with Billie Holiday — Riffin’ the Scotch | [Billie Holiday, Benny Goodman — Riffin' the Scotch (with Benny Goodman & His Orchestra)](https://open.spotify.com/track/2tH9dtGVVT0HEMXqQUym9k) | Lady Day: The Complete Billie Holiday On Columbia (1933-1944) | 2:32 |
+| 34 | 34 | 1934-01-10 | Duke Ellington — Solitude | [Duke Ellington — Solitude](https://open.spotify.com/track/0Inl5BoAKj59tZNLPyyNJL) | Ellington In Order, Volume 6 (1934-36) | 3:33 |
+| 35 | 35 | 1934-01-15 | Chick Webb — If Dreams Come True | [Chick Webb — If Dreams Come True](https://open.spotify.com/track/40u135m5ncwu1tMimYM4P4) | Rhythm Man | 3:24 |
+| 36 | 36 | 1934-01-16 | Jean Sablon with Django Reinhardt — Le jour où je te vis | [Django Reinhardt, Jean Sablon — Le Jour Ou Je Te Vis](https://open.spotify.com/track/0YrciQhV93I5cje73QNxSC) | Django Reinhardt from A to Z, Vol. 5 | 3:12 |
+| 37 | 37 | 1934-01-22 | Cab Calloway — Jitter Bug | [Cab Calloway — Jitter Bug](https://open.spotify.com/track/2fo1LftTeLSeAzxzA1jS3V) | The Early Years 1930 - 1934 Disc D | 3:11 |
+| 38 | 38 | 1934-01-26 | Jimmie Lunceford — White Heat | [Jimmie Lunceford — White Heat](https://open.spotify.com/track/2wP6K51hBStQNxcn6iUOQV) | Lunceford Special | 2:20 |
+| 39 | 39 | 1934-01-26 | Jimmie Lunceford — Jazznocracy | [Jimmie Lunceford — Jazznocracy](https://open.spotify.com/track/48BVvqPXYbDF5vEyMICMXh) | The Big Bands • 4-disc set | 2:44 |
+| 40 | 40 | 1934-02-02 | Benny Goodman — Georgia Jubilee | [Benny Goodman — Georgia Jubilee](https://open.spotify.com/track/2JgD0TJjPvWW5OGjVyJVX7) | Selected Sessions (1931-1934) | 2:48 |
+| 41 | 41 | 1934-02-02 | Benny Goodman with Mildred Bailey — Junk Man | [Mildred Bailey — Junk Man](https://open.spotify.com/track/2Oehe6Lx6WJTRHZPKbd2QD) | Her Greatest Performances 1929-1946, Vol. 1 | 3:04 |
+| 42 | 42 | 1934-02-16 | Ray Noble with Al Bowlly — Midnight, the Stars and You | [Al Bowlly, Ray Noble — Midnight, The Stars And You (feat. Ray Noble)](https://open.spotify.com/track/2q8eL1atWmbAdC5HruWqaK) | Love Is The Sweetest Thing | 3:27 |
+| 43 | 43 | 1934-03-06 | Fletcher Henderson — Hocus Pocus | [Fletcher Henderson — Hocus Pocus](https://open.spotify.com/track/6Kb7STVoXTwSHruJ7wopKO) | Jazz Heroes - Fletcher Henderson | 3:20 |
+| 44 | 44 | 1934-03-26 | Earl Hines — Madhouse | [Earl Hines & His Orchestra — Madhouse](https://open.spotify.com/track/5HycyFQzD3tulwlmVUphUL) | Classic Earl Hines Sessions (1928-1945) - Vol. 3 & 4 | 2:44 |
+| 45 | 45 | 1934-04-12 | Duke Ellington with Ivie Anderson — Ebony Rhapsody | [Duke Ellington — Ebony Rhapsody](https://open.spotify.com/track/2Uc7PV6XpQagctE5K8caQh) | Ellington In Order, Volume 6 (1934-36) | 3:24 |
+| 46 | 46 | 1934-04-21 | Ray Noble with Al Bowlly — The Very Thought of You | [Al Bowlly, Ray Noble & His Orchestra — The Very Thought of You (with the Ray Noble Orchestra)](https://open.spotify.com/track/5nxWiYFaQiICv07s5jOWLP) | The Very Thought Of You | 3:34 |
+| 47 | Gap | 1934-05-14 | Benny Goodman — Moonglow | Outside Spotify | — | — |
+| 48 | 47 | 1934-05-16 | Fats Waller and His Rhythm — I Wish I Were Twins | [Fats Waller — I Wish I Were Twins](https://open.spotify.com/track/2MFnKsyzEtS4sgDiyN7Ynu) | The Complete Tomas Fats Waller and His Rhythm 1934 - 1943, Vol.1 | 2:45 |
+| 49 | 48 | 1934-05-18 | Chick Webb — Stompin’ at the Savoy | [Chick Webb — Stompin' at the Savoy](https://open.spotify.com/track/4vZnR8rHeZVS64IfizT9Jw) | Big Band instrumentals: 16 Most Requested Songs | 3:10 |
+| 50 | 49 | 1934-08-16 | Benny Goodman — Bugle Call Rag | [Benny Goodman and his Music Hall Orchestra — Bugle Call Rag](https://open.spotify.com/track/723CPES5uMIox6AaoS1u1T) | The Essential Benny Goodman | 2:57 |
+| 51 | 50 | 1934-08-22 | Art Tatum — Moon Glow | [Art Tatum — Moonglow](https://open.spotify.com/track/6uwKX8thkF2qafXV4GKvam) | Classic Early Solos (1934-1937) | 2:40 |
+| 52 | 51 | 1934-09-11 | Fletcher Henderson — Big John’s Special | [Fletcher Henderson — Big John's Special](https://open.spotify.com/track/066j0bpIu8ZKieBO06TrZF) | Jazz Heroes - Fletcher Henderson | 2:56 |
+| 53 | 52 | 1934-09-12 | Fletcher Henderson — Down South Camp Meetin’ | [Fletcher Henderson — Down South Camp Meeting](https://open.spotify.com/track/5fK5JKRTeNTrbfXyfltvyE) | Fletcher Henderson & His Orchestra - Live at the Grand Terrace, Chicago, 1938 | 3:10 |
+| 54 | 53 | 1934-09-12 | Fletcher Henderson — Wrappin’ It Up | [Fletcher Henderson — Wrappin' It Up](https://open.spotify.com/track/3OcL8CppC8c4MkO9DDocgd) | The Craft | 2:41 |
+| 55 | 54 | 1934-09-12 | Duke Ellington — Saddest Tale | [Duke Ellington, Billie Holiday — Saddest Tale](https://open.spotify.com/track/4gb5jPLDzsGAVCZ2KPem8g) | Ellington In Order, Volume 6 (1934-36) | 3:16 |
+| 56 | 55 | 1934-09-25 | Fletcher Henderson — Hotter Than ’Ell | [Fletcher Henderson — Hotter Than 'Ell](https://open.spotify.com/track/6u3bycBdKZM7swbnSUq48i) | Wild Party! | 2:52 |
+| 57 | 56 | 1934-09-28 | Fats Waller and His Rhythm — You’re Not the Only Oyster in the Stew | [Fats Waller — You're Not the Only Oyster in the Stew](https://open.spotify.com/track/2yIrBd4AeMcNORKz6ERZns) | The Ultimate Jazz Store, Vol. 16 | 3:13 |
+| 58 | 57 | 1934-10-04 | Boswell Sisters — Rock and Roll | [The Boswell Sisters, J. Grier Orchestra — Rock and roll](https://open.spotify.com/track/2MHwxIfCikO9Wp9BDr8MN1) | The Boswell Sisters, The Object of my Affection | 2:46 |
+| 59 | 58 | 1934-10-09 | Art Tatum — Liza | [George Gershwin, Art Tatum — Liza (Take 'D')](https://open.spotify.com/track/2Y4sWerfByx1cceH24Yjd2) | Hold That Tiger! (1933-1940) | 3:05 |
+| 60 | 59 | 1934-10-29 | Jimmie Lunceford — Dream of You | [Jimmie Lunceford & His Orchestra — Dream Of You](https://open.spotify.com/track/51cHFH0KwuoejkZ4fpzLzG) | Stomp It Off | 3:13 |
+| 61 | 60 | 1934-11-07 | Louis Armstrong — On the Sunny Side of the Street, Part 1 | [Louis Armstrong — On The Sunny Side Of The Street - Part 1](https://open.spotify.com/track/33kMm4NE6ywem6ZorMVvaW) | Jazz in Paris: Louis Armstrong and Friends | 2:57 |
+| 62 | 61 | 1934-11-07 | Louis Armstrong — On the Sunny Side of the Street, Part 2 | [Louis Armstrong — On The Sunny Side Of The Street - Part 2](https://open.spotify.com/track/6iWb8i6MofGuwFP033R5lC) | Jazz in Paris: Louis Armstrong and Friends | 3:08 |
+| 63 | 62 | 1934-11-07 | Fats Waller and His Rhythm — Honeysuckle Rose | [Fats Waller — Honeysuckle Rose](https://open.spotify.com/track/0f2y7XF2Aria4OsvkQHyol) | Jazz In The Charts Vol. 19 - When I Grow Too Old To Dream | 2:40 |
+| 64 | 63 | 1934-11-16 | Fats Waller — Alligator Crawl | [Fats Waller — Alligator Crawl](https://open.spotify.com/track/48iW3AVrs9h6CsnDLsz3lc) | Benjamin Button Memories | 2:44 |
+| 65 | 64 | 1934-11-16 | Fats Waller — Viper’s Drag | [Fats Waller — Vipers Drag (11-16-34)](https://open.spotify.com/track/5aQh0MQkhss6n8oTald0w2) | Complete Jazz Series 1934 - 1935 | 3:00 |
+| 66 | 65 | 1934-11-19 | Chick Webb — Don’t Be That Way | [Chick Webb — Don't Be That Way](https://open.spotify.com/track/0gZ9dVmAJLDKw2xVLwIHNk) | The Savoy King | 2:33 |
+| 67 | 66 | 1934-11-19 | Chick Webb — Blue Lou | [Chick Webb — Blue Lou](https://open.spotify.com/track/1oN3Km1HvopEi3HYHCLARR) | Spinnin' The Webb | 3:00 |
+| 68 | 67 | 1934-12-10 | Boswell Sisters — The Object of My Affection | [The Boswell Sisters — The Object Of My Affection](https://open.spotify.com/track/3K2YKJTB1ZqjbqcYq1xBBZ) | The Boswell Sisters Collection Vol. 5, 1933-36 | 3:23 |
+| 69 | 68 | 1934-12-18 | Jimmie Lunceford — Rhythm Is Our Business | [Jimmie Lunceford — Rhythm Is Our Business](https://open.spotify.com/track/7iaeGL51N4I4Aj9XCcx6gj) | Jazz Sound Lexicon 1934 Vol. 4 | 3:13 |
+| 70 | 69 | 1934-12-28 | Quintette du Hot Club de France — Dinah | [Django Reinhardt, Stéphane Grappelli — Dinah](https://open.spotify.com/track/3SK9jffTHNafyUfttEQrnV) | Quintette Du Hot Club De France | 2:34 |
+| 71 | 70 | 1934-12-28 | Quintette du Hot Club de France — Tiger Rag | [Django Reinhardt, Stéphane Grappelli, Quintette du Hot Club de France — Tiger Rag](https://open.spotify.com/track/7h2W2404NGkImjI108DW3V) | Django Reinhardt on Vogue (1934 - 1951) | 2:34 |
+| 72 | 71 | 1934-12-28 | Quintette du Hot Club de France — I Saw Stars | [Django Reinhardt — I Saw Stars](https://open.spotify.com/track/0XeRQuCpqJ2M0jgLHOFFUB) | Swing from Paris | 2:45 |
+| 73 | 72 | 1935-01-18 | Valaida Snow — I Wish I Were Twins | [Valaida Snow — I Wish I Were Twins](https://open.spotify.com/track/4b1UMRa8UV8m8Tvjt1En8A) | I Got Rhythm | 2:36 |
+| 74 | 73 | 1935-01-28 | Milton Brown and His Musical Brownies — Taking Off | [Milton Brown And His Brownies — Taking Off](https://open.spotify.com/track/7fG49mA8VqT6rlmkKkDqVt) | Brownie Points | 2:51 |
+| 75 | 74 | 1935-02-04 | Coleman Hawkins with the Ramblers — I Wish I Were Twins | [Coleman Hawkins, The Ramblers Dance Orchestra — I Wish I Were Twins](https://open.spotify.com/track/7eijOu1buU5LG0Wq0Wug0R) | Americans in Holland Vol. 2 - the Great 1930s Unissued Studio Recordings | 2:37 |
+| 76 | 75 | 1935-03-08 | Wingy Manone — The Isle of Capri | [Wingy Manone — The Isle of Capri](https://open.spotify.com/track/5OUyqrGwkoBkVh1k1cbCH7) | Swinging Mainstream Sides | 3:10 |
+| 77 | 76 | 1935-03-12 | Cleo Brown — Boogie Woogie | [Cleo Brown — Boogie Woogie](https://open.spotify.com/track/79u7RffCvv9IPeHDX1fITD) | Boogie Woogie | 2:27 |
+| 78 | 77 | 1935-04 | Quintette du Hot Club de France — Ultrafox | [Stéphane Grappelli, Django Reinhardt, France Hot Club Quintet — Ultrafox](https://open.spotify.com/track/71paOIieJAm4pCfTWipRyt) | European Swing Giants, Vol.6: Django Reinhardt –The Ultraphone Sessions (Paris 1934-1935) and Rhythme (Brussels 1942) | 3:19 |
+| 79 | 78 | 1935-04-30 | Duke Ellington — In a Sentimental Mood | [Duke Ellington — In a Sentimental Mood](https://open.spotify.com/track/1vvTSe35vRj0NAoiKosRht) | Ellington In Order, Volume 6 (1934-36) | 3:14 |
+| 80 | 79 | 1935-05-08 | Fats Waller and His Rhythm — Lulu’s Back in Town | [Fats Waller — Lulu's Back in Town](https://open.spotify.com/track/1oTQbkD4lCbYHSTBnXWGJ2) | Squeeze Me | 2:34 |
+| 81 | 80 | 1935-05-08 | Fats Waller and His Rhythm — I’m Gonna Sit Right Down and Write Myself a Letter | [Fats Waller — I'm Gonna Sit Right Down And Write Myself A Letter](https://open.spotify.com/track/4IK94lxXpM4wP6jSfme0iG) | 100 Vocal & Jazz Classics - Vol. 4 (1934-1936) | 3:31 |
+| 82 | 81 | 1935-05-29 | Jimmie Lunceford — Runnin’ Wild | [Jimmie Lunceford & His Orchestra — Runnin' Wild](https://open.spotify.com/track/2kYvrwtyy8Axr92V1Yb25B) | Swingsation: Jimmie Lunceford | 3:04 |
+| 83 | 82 | 1935-06-12 | Chick Webb with Ella Fitzgerald — I’ll Chase the Blues Away | [Ella Fitzgerald, Chick Webb — I'll Chase The Blues Away - Single Version / Matrix 39614](https://open.spotify.com/track/5VkcdCweBA53UVSLawF7tK) | The Early Years - Part 1 (1935-1938) | 2:33 |
+| 84 | 83 | 1935-06-12 | Chick Webb with Ella Fitzgerald — Love and Kisses | [Ella Fitzgerald, Chick Webb — Love And Kisses](https://open.spotify.com/track/4tAlkFd2LPmRmTfEzMuPu7) | The Early Years - Part 1 (1935-1938) | 3:18 |
+| 85 | 84 | 1935-06-25 | Benny Goodman — Blue Skies | [Benny Goodman — Blue Skies - Remastered 1991](https://open.spotify.com/track/2gsBDWJAvnwqQYciXBJnmR) | The Birth Of Swing | 3:36 |
+| 86 | 85 | 1935-06-26 | Fred Astaire with Leo Reisman — Cheek to Cheek | [Fred Astaire — Cheek to Cheek](https://open.spotify.com/track/1xR5t53OoTVj80IIyNRXBH) | The Early Years at RKO | 3:18 |
+| 87 | 86 | 1935-07-01 | Benny Goodman — Sometimes I’m Happy | [Benny Goodman — Sometimes I'm Happy - Remastered 1991](https://open.spotify.com/track/2UFWyhKDbxCkGXj9ab0iOB) | The Birth Of Swing | 3:46 |
+| 88 | 87 | 1935-07-01 | Benny Goodman — King Porter Stomp | [Benny Goodman — King Porter Stomp - Remastered 1991](https://open.spotify.com/track/1SCGsCiqDCtS3yxE4kPycq) | The Birth Of Swing | 3:11 |
+| 89 | 88 | 1935-07-02 | Teddy Wilson with Billie Holiday — I Wished on the Moon | [Billie Holiday, Teddy Wilson — I Wished On the Moon (with Teddy Wilson & His Orchestra)](https://open.spotify.com/track/26PFH806WxbKCd2jTuOijd) | Lady Day: The Complete Billie Holiday On Columbia - Vol. 1 | 3:01 |
+| 90 | 89 | 1935-07-02 | Teddy Wilson with Billie Holiday — What a Little Moonlight Can Do | [Billie Holiday, Teddy Wilson — What a Little Moonlight Can Do (with Teddy Wilson & His Orchestra)](https://open.spotify.com/track/0uWaNJQHQty3YkfLtiJSpT) | Lady Day: The Complete Billie Holiday On Columbia (1933-1944) | 2:56 |
+| 91 | 90 | 1935-07-02 | Teddy Wilson with Billie Holiday — Miss Brown to You | [Billie Holiday, Teddy Wilson — Miss Brown to You (with Teddy Wilson & His Orchestra)](https://open.spotify.com/track/3xBbHATb8VAvFCptPfR1MT) | Lady Day: The Complete Billie Holiday On Columbia - Vol. 1 | 2:58 |
+| 92 | 91 | 1935-07-02 | Cab Calloway — Nagasaki | [Cab Calloway — Nagasaki](https://open.spotify.com/track/0CUHDgPP1KC16L2cXtvo2p) | Hi De Ho Man | 2:57 |
+| 93 | 92 | 1935-07-02 | Mills Blue Rhythm Band — Ride, Red, Ride | [Mills Blue Rhythm Band — Ride Red Ride](https://open.spotify.com/track/7fGOouneO5HVSOMCShRStc) | Mills Blue Rhythm Band: 1933-1936 | 3:01 |
+| 94 | 93 | 1935-07-13 | Benny Goodman Trio — After You’ve Gone | [Benny Goodman Trio — After You've Gone - Take 2](https://open.spotify.com/track/5LCScm2VDGYWlAz7EpgQ1b) | After You've Gone:The Original Benny Goodman Trio And Quartet | 2:48 |
+| 95 | 94 | 1935-07-13 | Benny Goodman Trio — Body and Soul | [Benny Goodman Trio — Body and Soul - Take 1](https://open.spotify.com/track/3KIuLwQuftSezSsQ2sS6u1) | The Complete RCA Victor Small Group Recordings | 3:28 |
+| 96 | 95 | 1935-08-02 | Fats Waller and His Rhythm — Truckin’ | [Fats Waller — Truckin' - Remastered 2002](https://open.spotify.com/track/1dEac70XY9xR715MFD6jsD) | Swing: Bandstand Kings (Bluebird's Best Series) | 3:20 |
+| 97 | 96 | 1935-08-19 | Duke Ellington with Ivie Anderson — Truckin’ | [Duke Ellington — Truckin'](https://open.spotify.com/track/0hFBf3K448GLXiSu1aVcSD) | Ellington In Order, Volume 6 (1934-36) | 3:00 |
+| 98 | 97 | 1935-09-02 | Quintette du Hot Club de France — Djangology | [Stéphane Grappelli, Django Reinhardt, Hot Club de France Quintet — Djangology](https://open.spotify.com/track/4dlnnY7Q7HJzvjW6PqXuT5) | Reinhardt, Django: Djangology (1934-1935) | 2:57 |
+| 99 | 98 | 1935-09-12 | Duke Ellington — Reminiscing in Tempo, Part 1 | [Duke Ellington — Reminiscing In Tempo (Part 1)](https://open.spotify.com/track/15edgCk3gS4tM4nkhgySAM) | Ellington In Order, Volume 6 (1934-36) | 3:24 |
+| 100 | 99 | 1935-09-12 | Duke Ellington — Reminiscing in Tempo, Part 2 | [Duke Ellington — Reminiscing In Tempo (Part 2)](https://open.spotify.com/track/7kNtBLDkYGSE4O4mfdwHJn) | Ellington In Order, Volume 6 (1934-36) | 3:14 |
+| 101 | 100 | 1935-09-12 | Duke Ellington — Reminiscing in Tempo, Part 3 | [Duke Ellington — Reminiscing In Tempo (Part 3)](https://open.spotify.com/track/3kEJMhUMkheB4Jtib311tZ) | Ellington In Order, Volume 6 (1934-36) | 3:16 |
+| 102 | 101 | 1935-09-12 | Duke Ellington — Reminiscing in Tempo, Part 4 | [Duke Ellington — Reminiscing In Tempo (Part 4)](https://open.spotify.com/track/6PT7JAicIt9nLLpXSJIIT6) | Ellington In Order, Volume 6 (1934-36) | 3:14 |
+| 103 | 102 | 1935-09-23 | Bob Wills and His Texas Playboys — Osage Stomp | [Bob Wills & His Texas Playboys — Osage Stomp](https://open.spotify.com/track/7Djd0rEqITxJYBSyU6gGtL) | The Essential Bob Wills & His Texas Playboys | 3:01 |
+| 104 | 103 | 1935-09-23 | Jimmie Lunceford — Swanee River | [Jimmie Lunceford — Swanee River](https://open.spotify.com/track/5qBetXM1GEC6UhbyXLh8gF) | Jukebox Hits 1935-1947 | 2:50 |
+| 105 | 104 | 1935-09-27 | Benny Goodman — Good-Bye | [Benny Goodman — Good-Bye - 1991 Remastered](https://open.spotify.com/track/3sjDKgMRhAVjL1H5T6NtpH) | The Birth Of Swing | 3:29 |
+| 106 | 105 | 1935-10-03 | Louis Armstrong — I’m in the Mood for Love | [Louis Armstrong — I'm In The Mood For Love](https://open.spotify.com/track/2KrjWR9ZHTZhgp0i4Tcgza) | Satchmo: The Decca And Verve Years 1924-1967 | 3:08 |
+| 107 | 106 | 1935-10-12 | Chick Webb with Ella Fitzgerald — Rhythm and Romance | [Ella Fitzgerald, Chick Webb — Rhythm And Romance](https://open.spotify.com/track/4HJ8gxpmWSLrE9BtaBFYx4) | The Early Years - Part 1 (1935-1938) | 3:06 |
+| 108 | 107 | 1935-10-25 | Teddy Wilson with Billie Holiday — If You Were Mine | [Billie Holiday, Teddy Wilson — If You Were Mine (with Teddy Wilson & His Orchestra)](https://open.spotify.com/track/24I4Tp825sk8dSSxj6NgBq) | Lady Day: The Complete Billie Holiday On Columbia - Vol. 1 | 3:10 |
+| 109 | 108 | 1935-11-21 | Louis Armstrong — Old Man Mose | [Louis Armstrong — Old Man Mose](https://open.spotify.com/track/1WVnPZGB34Ltl45KvBzyLm) | The Decca Singles 1935-1946 | 2:28 |
+| 110 | 109 | 1935-12-03 | Teddy Wilson with Billie Holiday — Spreadin’ Rhythm Around | [Billie Holiday, Teddy Wilson — Spreadin' Rhythm Around (with Teddy Wilson & His Orchestra)](https://open.spotify.com/track/78oBchuD7PPPpXFfLaWXxG) | Lady Day: The Complete Billie Holiday On Columbia (1933-1944) | 2:54 |
+| 111 | 110 | 1935-12-18 | Louis Armstrong — Solitude | [Louis Armstrong — Solitude - Take B](https://open.spotify.com/track/11XV3nz9QQeZsNaRBO30ZX) | Volume 1: Rhythm Saved The World (1935-1936) | 3:01 |
+| 112 | 111 | 1935-12-23 | Jimmie Lunceford — My Blue Heaven | [Jimmie Lunceford & His Orchestra — My Blue Heaven](https://open.spotify.com/track/1uC8dT8j0znxm8ph7heaag) | The Decca Singles Vol. 2: 1935-1937 | 3:15 |

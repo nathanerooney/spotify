@@ -1,6 +1,6 @@
 # Jazz History Vol. 01 — 1913–1925 (Comparison)
 
-105 recording choices · 103 Spotify tracks · 312 minutes on Spotify · 2026-12-13
+105 recording choices · 103 Spotify tracks · 312 minutes on Spotify · 2026-12-14
 
 Dates and editions describe the historical target. Track links open the selected transfer. Each source link gives the basis for the choice. Spotify metadata alone cannot establish a take.
 

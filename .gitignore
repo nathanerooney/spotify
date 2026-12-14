@@ -1,0 +1,4 @@
+.local/
+.codex-artifacts/
+.env
+node_modules/

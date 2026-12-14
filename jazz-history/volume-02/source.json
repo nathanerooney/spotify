@@ -1,0 +1,1992 @@
+{
+  "id": "5pbk8T31BVDeRbf57VX6ST",
+  "name": "Jazz History 1925-1928",
+  "snapshot": "AAAAuBx7j/5xckpnz/pXi3Sy1IydDolR",
+  "tracks": [
+    {
+      "pos": 1,
+      "title": "Come Back, Sweet Papa",
+      "artists": [
+        "Louis Armstrong & His Hot Five"
+      ],
+      "uri": "spotify:track:7dXVSMwfH5X9y2ou0WtrzK",
+      "album": "The Complete Hot Five And Hot Seven Recordings Volume 1",
+      "durationMs": 146266,
+      "isrc": "USSM12600015",
+      "playable": true
+    },
+    {
+      "pos": 2,
+      "title": "Trouble In Mind (9510)",
+      "artists": [
+        "Bertha \"Chippie\" Hill"
+      ],
+      "uri": "spotify:track:3oUKkbX1oyjIKSDZBnADDT",
+      "album": "Bertha \"Chippie\" Hill 1925-1929",
+      "durationMs": 164624,
+      "isrc": "USA560564706",
+      "playable": true
+    },
+    {
+      "pos": 3,
+      "title": "Cornet Chop Suey",
+      "artists": [
+        "Louis Armstrong & His Hot Five"
+      ],
+      "uri": "spotify:track:7e1JFTRrpZIgr7lLE5XBKC",
+      "album": "The Complete Hot Five And Hot Seven Recordings Volume 1",
+      "durationMs": 175066,
+      "isrc": "USSM10003865",
+      "playable": true
+    },
+    {
+      "pos": 4,
+      "title": "Heebie Jeebies",
+      "artists": [
+        "Louis Armstrong & His Hot Five"
+      ],
+      "uri": "spotify:track:5CLkYMVMOfqW3VWcjKKr1n",
+      "album": "The Complete Hot Five And Hot Seven Recordings Volume 1",
+      "durationMs": 171800,
+      "isrc": "USSM19932777",
+      "playable": true
+    },
+    {
+      "pos": 5,
+      "title": "Muskrat Ramble",
+      "artists": [
+        "Louis Armstrong & His Hot Five"
+      ],
+      "uri": "spotify:track:2nOYxyusxAfqjZCUSxfNZ4",
+      "album": "The Complete Hot Five And Hot Seven Recordings Volume 1",
+      "durationMs": 150160,
+      "isrc": "USSM10003866",
+      "playable": true
+    },
+    {
+      "pos": 6,
+      "title": "Mr. Jelly Lord",
+      "artists": [
+        "Jelly Roll Morton's Incomparables"
+      ],
+      "uri": "spotify:track:4kzbdvqAEOTqQHOOXN7Azu",
+      "album": "New Orleans Joys : The Earliest Recordings, 1923-1926",
+      "durationMs": 168370,
+      "isrc": "USCBL2670032",
+      "playable": true
+    },
+    {
+      "pos": 7,
+      "title": "Snag It",
+      "artists": [
+        "King Oliver & His Dixie Syncopators"
+      ],
+      "uri": "spotify:track:4TDU4th1WRELObL9QIx862",
+      "album": "Showboat Shuffle (In Chronological Order 1926 - 1928)",
+      "durationMs": 187373,
+      "isrc": "DEBL61239220",
+      "playable": true
+    },
+    {
+      "pos": 8,
+      "title": "Lost Your Head Blues",
+      "artists": [
+        "Bessie Smith"
+      ],
+      "uri": "spotify:track:2TiIsuTxVqjlBiO0LvZZXR",
+      "album": "The Complete Recordings, Vol. 3",
+      "durationMs": 173626,
+      "isrc": "USSM10021506",
+      "playable": true
+    },
+    {
+      "pos": 9,
+      "title": "The Stampede",
+      "artists": [
+        "Fletcher Henderson"
+      ],
+      "uri": "spotify:track:0O3tsklnMKKHzk2cy3FEE3",
+      "album": "The Legend of Fletcher Henderson",
+      "durationMs": 197666,
+      "isrc": "ITQ131200166",
+      "playable": true
+    },
+    {
+      "pos": 10,
+      "title": "Black Snake Blues",
+      "artists": [
+        "Victoria Spivey"
+      ],
+      "uri": "spotify:track:3E2p5FYuGIUxlsJaWskxSX",
+      "album": "The Victoria Spivey Collection 1926-27",
+      "durationMs": 186426,
+      "isrc": "GBSUW1514720",
+      "playable": true
+    },
+    {
+      "pos": 11,
+      "title": "The Stampede",
+      "artists": [
+        "Fletcher Henderson & His Orchestra"
+      ],
+      "uri": "spotify:track:6oAanutlfQFeRXPVmLVAHa",
+      "album": "The Fletcher Henderson Story",
+      "durationMs": 194466,
+      "isrc": "USSM10024644",
+      "playable": true
+    },
+    {
+      "pos": 12,
+      "title": "Wa Wa Wa",
+      "artists": [
+        "King Oliver & His Dixie Syncopators"
+      ],
+      "uri": "spotify:track:5rdP0HWNL0bRySDFumBZEn",
+      "album": "Bye Bye Blackbird (The Original Charleston, 1926)",
+      "durationMs": 168786,
+      "isrc": "DEBL61264376",
+      "playable": true
+    },
+    {
+      "pos": 13,
+      "title": "Black Bottom Stomp",
+      "artists": [
+        "Jelly Roll Morton & His Red Hot Peppers"
+      ],
+      "uri": "spotify:track:5MXn4YVFQ4uebJ2zaIquKZ",
+      "album": "Black Bottom Stomp (The Complete Victor Recordings 1926)",
+      "durationMs": 192666,
+      "isrc": "FR10S1502485",
+      "playable": true
+    },
+    {
+      "pos": 14,
+      "title": "Smoke House Blues",
+      "artists": [
+        "Jelly Roll Morton & His Red Hot Peppers"
+      ],
+      "uri": "spotify:track:2uX7ps2ultVnuAtt31Pfqc",
+      "album": "Black Bottom Stomp (The Complete Victor Recordings 1926)",
+      "durationMs": 207653,
+      "isrc": "FR10S1502486",
+      "playable": true
+    },
+    {
+      "pos": 15,
+      "title": "The Chant (Take 1)",
+      "artists": [
+        "Jelly Roll Morton & His Red Hot Peppers"
+      ],
+      "uri": "spotify:track:0bms4SLBSydl7gHaluibNe",
+      "album": "Black Bottom Stomp (The Complete Victor Recordings 1926)",
+      "durationMs": 192000,
+      "isrc": "FR10S1502487",
+      "playable": true
+    },
+    {
+      "pos": 16,
+      "title": "Dead Man Blues",
+      "artists": [
+        "Jelly Roll Morton & His Red Hot Peppers"
+      ],
+      "uri": "spotify:track:79sCpl94Q0X9k3ISmKwJeD",
+      "album": "Black Bottom Stomp (The Complete Victor Recordings 1926)",
+      "durationMs": 193893,
+      "isrc": "FR10S1502491",
+      "playable": true
+    },
+    {
+      "pos": 17,
+      "title": "Sidewalk Blues (Take 2)",
+      "artists": [
+        "Jelly Roll Morton & His Red Hot Peppers"
+      ],
+      "uri": "spotify:track:1dewlDfUH3lv6iPq5FAro5",
+      "album": "Black Bottom Stomp (The Complete Victor Recordings 1926)",
+      "durationMs": 212933,
+      "isrc": "FR10S1502489",
+      "playable": true
+    },
+    {
+      "pos": 18,
+      "title": "Young Woman's Blues",
+      "artists": [
+        "Bessie Smith"
+      ],
+      "uri": "spotify:track:6sOKopKyVWwEJKh8zztYp5",
+      "album": "The Best of Bessie Smith",
+      "durationMs": 187960,
+      "isrc": "USSM10021508",
+      "playable": true
+    },
+    {
+      "pos": 19,
+      "title": "Henderson Stomp",
+      "artists": [
+        "Fletcher Henderson & His Orchestra"
+      ],
+      "uri": "spotify:track:1j3UjST4NqfzogC1KZZNOG",
+      "album": "The Fletcher Henderson Story",
+      "durationMs": 170626,
+      "isrc": "USSM10024364",
+      "playable": true
+    },
+    {
+      "pos": 20,
+      "title": "Stringing The Blues",
+      "artists": [
+        "Eddie Lang And Joe Venuti"
+      ],
+      "uri": "spotify:track:4RiJzlRWiW634s3Hx87kNv",
+      "album": "1920's And 1930's Sides Remastered",
+      "durationMs": 157507,
+      "isrc": "USA560696769",
+      "playable": true
+    },
+    {
+      "pos": 21,
+      "title": "Big Butter And Egg Man",
+      "artists": [
+        "Louis Armstrong & His Hot Five"
+      ],
+      "uri": "spotify:track:2eyH4O0azQOth7dH0MRr8E",
+      "album": "The Complete Hot Five And Hot Seven Recordings Volume 2",
+      "durationMs": 177226,
+      "isrc": "USSM10003878",
+      "playable": true
+    },
+    {
+      "pos": 22,
+      "title": "East St. Louis Toodle-Oo - Columbia session",
+      "artists": [
+        "Duke Ellington & His Washingtonians"
+      ],
+      "uri": "spotify:track:4309BwyFcXriINBW72QTvx",
+      "album": "The Duke: The Columbia Years (1927-1962)",
+      "durationMs": 183706,
+      "isrc": "USSM12700057",
+      "playable": true
+    },
+    {
+      "pos": 23,
+      "title": "Doctor Jazz-Stomp",
+      "artists": [
+        "Jelly Roll Morton & His Red Hot Peppers"
+      ],
+      "uri": "spotify:track:3RX7E7YMQ0CSTWTdJ5zKRu",
+      "album": "Ma Rainey's Black Bottom - The Original Recordings of the Mother of the Blues and Her Musical World (Remastered)",
+      "durationMs": 242263,
+      "isrc": "GBENE2610081",
+      "playable": true
+    },
+    {
+      "pos": 24,
+      "title": "Grandpa's Spells (Take 2)",
+      "artists": [
+        "Jelly Roll Morton & His Red Hot Peppers"
+      ],
+      "uri": "spotify:track:4GJ6Ry925ZEgNUKv6HKPPx",
+      "album": "Black Bottom Stomp (The Complete Victor Recordings 1926)",
+      "durationMs": 174066,
+      "isrc": "FR10S1502496",
+      "playable": true
+    },
+    {
+      "pos": 25,
+      "title": "Original Jelly-Roll Blues (Take 1)",
+      "artists": [
+        "Jelly Roll Morton & His Red Hot Peppers"
+      ],
+      "uri": "spotify:track:4gp2364NYWxXFNUyK8y6oQ",
+      "album": "Black Bottom Stomp (The Complete Victor Recordings 1926)",
+      "durationMs": 185333,
+      "isrc": "FR10S1502498",
+      "playable": true
+    },
+    {
+      "pos": 26,
+      "title": "Someday Sweetheart (Take 2)",
+      "artists": [
+        "Jelly Roll Morton & His Red Hot Peppers"
+      ],
+      "uri": "spotify:track:2qpIQDMTSXkxq7YhT3kQbG",
+      "album": "Black Bottom Stomp (The Complete Victor Recordings 1926)",
+      "durationMs": 209493,
+      "isrc": "FR10S1502494",
+      "playable": true
+    },
+    {
+      "pos": 27,
+      "title": "My Josephine",
+      "artists": [
+        "Celestin's Original Tuxedo Orchestra"
+      ],
+      "uri": "spotify:track:3WnA0ERMx5KF4i8QZ6xJxA",
+      "album": "New Orleans Jazz Of The 1920s",
+      "durationMs": 178506,
+      "isrc": "USA560870130",
+      "playable": true
+    },
+    {
+      "pos": 28,
+      "title": "Sweet Georgia Brown",
+      "artists": [
+        "Ethel Waters & Her Ebony Four"
+      ],
+      "uri": "spotify:track:1Y4TQR3yNbCBbsDmPpNM0J",
+      "album": "Sweet Georgia Brown (Original Recordings 1923 - 25)",
+      "durationMs": 192093,
+      "isrc": "DEBL61496638",
+      "playable": true
+    },
+    {
+      "pos": 29,
+      "title": "My Baby Knows How!",
+      "artists": [
+        "Original Indiana Five"
+      ],
+      "uri": "spotify:track:7LuBkmDKhigKLiM9WA6Vqs",
+      "album": "Dimestore 1920's Vol. 6",
+      "durationMs": 177413,
+      "isrc": "USCXG1300167",
+      "playable": true
+    },
+    {
+      "pos": 30,
+      "title": "Fireworks",
+      "artists": [
+        "Original Memphis Five"
+      ],
+      "uri": "spotify:track:3MDwQuSPSYkcWvPZOvlKgL",
+      "album": "The Ultimate Collection",
+      "durationMs": 151026,
+      "isrc": "QMFMF1358129",
+      "playable": true
+    },
+    {
+      "pos": 31,
+      "title": "Lazy Weather",
+      "artists": [
+        "The California Ramblers"
+      ],
+      "uri": "spotify:track:7jHX1YAIC2zGbfnczdCUQX",
+      "album": "The California Ramblers 1925-1928",
+      "durationMs": 195840,
+      "isrc": "NLA410810924",
+      "playable": true
+    },
+    {
+      "pos": 32,
+      "title": "Wild Cat",
+      "artists": [
+        "Joe Venuti",
+        "Eddie Lang"
+      ],
+      "uri": "spotify:track:2Qeb9vrjsRyZLXpKgfRQs7",
+      "album": "Joe Venuti and Eddie Lang Columbia and Okeh Sessions, Vol. 1",
+      "durationMs": 178586,
+      "isrc": "USSM11500936",
+      "playable": true
+    },
+    {
+      "pos": 33,
+      "title": "Singin' The Blues",
+      "artists": [
+        "Bix Beiderbecke"
+      ],
+      "uri": "spotify:track:1YLxMRyib15FfONoTod5TV",
+      "album": "Bix Beiderbecke, Volume I: Singin' The Blues",
+      "durationMs": 180026,
+      "isrc": "USSM10102211",
+      "playable": true
+    },
+    {
+      "pos": 34,
+      "title": "Clarinet Marmalade",
+      "artists": [
+        "Bix Beiderbecke"
+      ],
+      "uri": "spotify:track:5H4bQ14RjOVM4eKtaIpn3B",
+      "album": "Bix Beiderbecke, Volume I: Singin' The Blues",
+      "durationMs": 192773,
+      "isrc": "USSM10102210",
+      "playable": true
+    },
+    {
+      "pos": 35,
+      "title": "Backwater Blues",
+      "artists": [
+        "Bessie Smith"
+      ],
+      "uri": "spotify:track:37asESwonMj3sOUFLNs1Mg",
+      "album": "The Essential Bessie Smith",
+      "durationMs": 199251,
+      "isrc": "USSM12700022",
+      "playable": true
+    },
+    {
+      "pos": 36,
+      "title": "Alexander's Ragtime Band",
+      "artists": [
+        "Bessie Smith"
+      ],
+      "uri": "spotify:track:46IkqCpoR5hsRy5CxtV7z8",
+      "album": "The Essential Bessie Smith",
+      "durationMs": 180628,
+      "isrc": "USSM12700021",
+      "playable": true
+    },
+    {
+      "pos": 37,
+      "title": "East St. Louis Toodle-Oo - Columbia session",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "uri": "spotify:track:0ABTqcd9WpR4LRrW6DHBwa",
+      "album": "The Essential Duke Ellington",
+      "durationMs": 183560,
+      "isrc": "USSM12700057",
+      "playable": true
+    },
+    {
+      "pos": 38,
+      "title": "Doin' Things",
+      "artists": [
+        "Joe Venuti And Eddie Lang"
+      ],
+      "uri": "spotify:track:056vq6S4sG3DMvRUlxE37c",
+      "album": "The Ultimate Jazz Archive 18 - 1926 - 33 (1 Of 4)",
+      "durationMs": 171546,
+      "isrc": "US2Y30703935",
+      "playable": true
+    },
+    {
+      "pos": 39,
+      "title": "Wild Man Blues",
+      "artists": [
+        "Louis Armstrong & His Hot Seven"
+      ],
+      "uri": "spotify:track:5trUr8XzpbSzQo07ZnQnor",
+      "album": "The Complete Hot Five And Hot Seven Recordings Volume 2",
+      "durationMs": 188906,
+      "isrc": "USSM10003860",
+      "playable": true
+    },
+    {
+      "pos": 40,
+      "title": "Willie the Weeper",
+      "artists": [
+        "Louis Armstrong & His Hot Seven"
+      ],
+      "uri": "spotify:track:7fbE6FdotcSEyjnRwhVlfV",
+      "album": "The Complete Hot Five And Hot Seven Recordings Volume 2",
+      "durationMs": 186066,
+      "isrc": "USSM10003889",
+      "playable": true
+    },
+    {
+      "pos": 41,
+      "title": "Riverboat Shuffle (feat. Bix Beiderbecke)",
+      "artists": [
+        "Frankie Trumbauer And His Orchestra",
+        "Bix Beiderbecke"
+      ],
+      "uri": "spotify:track:2hwE9NtJfgcT5cbLbPj8IB",
+      "album": "Bix Beiderbecke, Volume I: Singin' The Blues",
+      "durationMs": 187093,
+      "isrc": "USSM10014540",
+      "playable": true
+    },
+    {
+      "pos": 42,
+      "title": "Potato Head Blues",
+      "artists": [
+        "Louis Armstrong & His Hot Seven"
+      ],
+      "uri": "spotify:track:6v27P8xpwlYSaaV56levKN",
+      "album": "The Complete Hot Five And Hot Seven Recordings Volume 2",
+      "durationMs": 175293,
+      "isrc": "USSM10003884",
+      "playable": true
+    },
+    {
+      "pos": 43,
+      "title": "Whiteman Stomp",
+      "artists": [
+        "Fletcher Henderson"
+      ],
+      "uri": "spotify:track:5HD16vntgTkytCHZD0gvuX",
+      "album": "Fletcher Henderson 1927",
+      "durationMs": 165613,
+      "isrc": "DEU241055314",
+      "playable": true
+    },
+    {
+      "pos": 44,
+      "title": "Variety Stomp",
+      "artists": [
+        "Fletcher Henderson & His Orchestra"
+      ],
+      "uri": "spotify:track:7Mg7tzg3dozfp3qU5HovTK",
+      "album": "The Fletcher Henderson Story",
+      "durationMs": 181626,
+      "isrc": "USSM10024370",
+      "playable": true
+    },
+    {
+      "pos": 45,
+      "title": "I'm Coming Virginia",
+      "artists": [
+        "Bix Beiderbecke"
+      ],
+      "uri": "spotify:track:2uax3uO82di90ZsSx8DnNi",
+      "album": "Bix Beiderbecke, Volume I: Singin' The Blues",
+      "durationMs": 189600,
+      "isrc": "USSM10102213",
+      "playable": true
+    },
+    {
+      "pos": 46,
+      "title": "S.O.L. Blues",
+      "artists": [
+        "Louis Armstrong & His Hot Seven"
+      ],
+      "uri": "spotify:track:5i7AGe2uVtgcUDXpxdv5ZZ",
+      "album": "The Hot Fives And Hot Sevens, Volume Iii",
+      "durationMs": 177933,
+      "isrc": "USSM10003894",
+      "playable": true
+    },
+    {
+      "pos": 47,
+      "title": "For No Reason at All In C",
+      "artists": [
+        "Frankie Trumbauer",
+        "Bix Beiderbecke",
+        "Eddie Lang"
+      ],
+      "uri": "spotify:track:42vy3n2n4BOA3VYhdTf6sF",
+      "album": "Bix Beiderbecke, Volume I: Singin' The Blues",
+      "durationMs": 182333,
+      "isrc": "USSM10102215",
+      "playable": true
+    },
+    {
+      "pos": 48,
+      "title": "Gully Low Blues",
+      "artists": [
+        "Louis Armstrong & His Hot Seven"
+      ],
+      "uri": "spotify:track:2JUvXxaNnHaCTjaeXfA5kc",
+      "album": "The Hot Fives And Hot Sevens, Volume Iii",
+      "durationMs": 201466,
+      "isrc": "USSM10003864",
+      "playable": true
+    },
+    {
+      "pos": 49,
+      "title": "The Pearls (Take 2)",
+      "artists": [
+        "Jelly Roll Morton & His Red Hot Peppers"
+      ],
+      "uri": "spotify:track:5DJPTw1yqJByUdq9dU2UlQ",
+      "album": "Dr Jazz (The Complete Victor Recordings 1926-1927)",
+      "durationMs": 202373,
+      "isrc": "FR10S1502465",
+      "playable": true
+    },
+    {
+      "pos": 50,
+      "title": "In a Mist",
+      "artists": [
+        "Bix Beiderbecke"
+      ],
+      "uri": "spotify:track:5Bk13n28rlG7GYCKDshsQM",
+      "album": "Bix Beiderbecke, Volume I: Singin' The Blues",
+      "durationMs": 163733,
+      "isrc": "USSM10102219",
+      "playable": true
+    },
+    {
+      "pos": 51,
+      "title": "Clementine (From New Orleans) - Remastered 1989",
+      "artists": [
+        "Jean Goldkette and his Orchestra",
+        "Bix Beiderbecke"
+      ],
+      "uri": "spotify:track:7otUCdCHZmbKknO9fVKSNx",
+      "album": "The Indispensable Bix Beiderbecke (1925-1930)",
+      "durationMs": 181173,
+      "isrc": "USRC19901647",
+      "playable": true
+    },
+    {
+      "pos": 52,
+      "title": "At the Jazz Band Ball",
+      "artists": [
+        "Bix Beiderbecke"
+      ],
+      "uri": "spotify:track:3YYDlIXMlPmalb7fNzAyBl",
+      "album": "Vol. II: At The Jazz Band Ball",
+      "durationMs": 169600,
+      "isrc": "USSM19931648",
+      "playable": true
+    },
+    {
+      "pos": 53,
+      "title": "Jazz Me Blues",
+      "artists": [
+        "Bix Beiderbecke and His Gang"
+      ],
+      "uri": "spotify:track:35jDoq4tuX3g4NhmD5KNLe",
+      "album": "Singin' The Blues",
+      "durationMs": 182500,
+      "isrc": "DETL61607322",
+      "playable": true
+    },
+    {
+      "pos": 54,
+      "title": "Boogalousa Strut",
+      "artists": [
+        "Sam Morgan's Jazz Band"
+      ],
+      "uri": "spotify:track:5e3RaakC8hb3ax46Co2bu1",
+      "album": "New Orleans Jazz Of The 1920s",
+      "durationMs": 180266,
+      "isrc": "USA560870127",
+      "playable": true
+    },
+    {
+      "pos": 55,
+      "title": "Creole Love Call",
+      "artists": [
+        "Duke Ellington",
+        "Adelaide Hall"
+      ],
+      "uri": "spotify:track:7EqZbd7xBnH19YaexUDQAZ",
+      "album": "Creole Love Call",
+      "durationMs": 194160,
+      "isrc": "FR6V81421755",
+      "playable": true
+    },
+    {
+      "pos": 56,
+      "title": "Stardust",
+      "artists": [
+        "Hoagy Carmichael"
+      ],
+      "uri": "spotify:track:7drImua50Y5h49nyO1Vdra",
+      "album": "L'Art Vocal Volume 18",
+      "durationMs": 172840,
+      "isrc": "GBVUT1042299",
+      "playable": true
+    },
+    {
+      "pos": 57,
+      "title": "Black and Tan Fantasy",
+      "artists": [
+        "Duke Ellington & His Washingtonians"
+      ],
+      "uri": "spotify:track:6KU9gQPeLU3kcZNPmpQZj7",
+      "album": "The Duke: The Columbia Years (1927-1962)",
+      "durationMs": 203426,
+      "isrc": "USSM12700058",
+      "playable": true
+    },
+    {
+      "pos": 58,
+      "title": "Everybody Loves My Baby",
+      "artists": [
+        "Clarence Williams' Blue Five"
+      ],
+      "uri": "spotify:track:0Vl2DO5U6FjgBpzCtBN3OA",
+      "album": "Louis Armstrong: Portrait Of The Artist As A Young Man 1923-1934",
+      "durationMs": 152506,
+      "isrc": "USSM19927759",
+      "playable": true
+    },
+    {
+      "pos": 59,
+      "title": "South",
+      "artists": [
+        "Bennie Moten's Kansas City Orchestra"
+      ],
+      "uri": "spotify:track:3qbvRuWNtQMn51khMS65Vv",
+      "album": "Jazz Mad Vol. 2: Hot Dance, Jazz and Instrumental Blues 1926-1930",
+      "durationMs": 155320,
+      "isrc": "USCXG0900521",
+      "playable": true
+    },
+    {
+      "pos": 60,
+      "title": "Cake Walking Babies (From Home)",
+      "artists": [
+        "Clarence Williams' Blue Five"
+      ],
+      "uri": "spotify:track:6jsaFvCw5Y4BXDy1FIYpu0",
+      "album": "The Essential Louis Armstrong",
+      "durationMs": 175773,
+      "isrc": "USSM19927764",
+      "playable": true
+    },
+    {
+      "pos": 61,
+      "title": "Gut Bucket Blues",
+      "artists": [
+        "Louis Armstrong & His Hot Five"
+      ],
+      "uri": "spotify:track:0rEP2CDOuvUm4zbhIPZAkK",
+      "album": "The Complete Hot Five And Hot Seven Recordings Volume 1",
+      "durationMs": 159933,
+      "isrc": "USSM10003354",
+      "playable": true
+    },
+    {
+      "pos": 62,
+      "title": "Sidewalk Blues",
+      "artists": [
+        "Jelly Roll Morton & His Red Hot Peppers"
+      ],
+      "uri": "spotify:track:2lFIanyQ1YeU5pIPbllXKR",
+      "album": "Jelly-Roll Morton: Original Recordings 1926-29",
+      "durationMs": 208276,
+      "isrc": "USCXG1500415",
+      "playable": true
+    },
+    {
+      "pos": 63,
+      "title": "Dead Man Blues",
+      "artists": [
+        "Jelly Roll Morton & His Red Hot Peppers"
+      ],
+      "uri": "spotify:track:2mzUVeatTfGfOPkHsb1IRq",
+      "album": "Jelly Roll Morton - Vol. I",
+      "durationMs": 197866,
+      "isrc": "USA370605336",
+      "playable": true
+    },
+    {
+      "pos": 64,
+      "title": "Hop Off",
+      "artists": [
+        "Fletcher Henderson"
+      ],
+      "uri": "spotify:track:6llcqDdiT5o1z0GaDybPwZ",
+      "album": "Fletcher Henderson 1927-1928",
+      "durationMs": 159493,
+      "isrc": "NLA410810498",
+      "playable": true
+    },
+    {
+      "pos": 65,
+      "title": "Changes",
+      "artists": [
+        "Paul Whiteman & His Orchestra",
+        "Bix Beiderbecke"
+      ],
+      "uri": "spotify:track:5l3GHotrnIYZcaxvDgHbst",
+      "album": "The Indispensable Bix Beiderbecke (1925-1930)",
+      "durationMs": 169866,
+      "isrc": "USBB10100060",
+      "playable": true
+    },
+    {
+      "pos": 66,
+      "title": "Honky Tonk Train Blues",
+      "artists": [
+        "Meade \"Lux\" Lewis"
+      ],
+      "uri": "spotify:track:7oTDuYHa8B8M6MpfR68oGy",
+      "album": "The Very Best Of Boogie Woogie",
+      "durationMs": 178000,
+      "isrc": "USA560649287",
+      "playable": true
+    },
+    {
+      "pos": 67,
+      "title": "China Boy",
+      "artists": [
+        "McKenzie and Condon's Chicagoans"
+      ],
+      "uri": "spotify:track:5F0LZSdUSC5bltQUBIIkeq",
+      "album": "Eddie Condon",
+      "durationMs": 166866,
+      "isrc": "ITN731006415",
+      "playable": true
+    },
+    {
+      "pos": 68,
+      "title": "Struttin' with Some Barbecue - 78 rpm Version",
+      "artists": [
+        "Louis Armstrong & His Hot Five"
+      ],
+      "uri": "spotify:track:43QRJNdGe4GaO0ucHHQnmS",
+      "album": "The Complete Hot Five And Hot Seven Recordings Volume 2",
+      "durationMs": 183960,
+      "isrc": "USSM10003893",
+      "playable": true
+    },
+    {
+      "pos": 69,
+      "title": "Nobody's Sweetheart",
+      "artists": [
+        "McKenzie and Condon's Chicagoans"
+      ],
+      "uri": "spotify:track:5TKEJCIm9BvpKUV4iCLxH7",
+      "album": "Eddie Condon",
+      "durationMs": 188000,
+      "isrc": "ITN731006414",
+      "playable": true
+    },
+    {
+      "pos": 70,
+      "title": "Empty Bed Blues, Pt. 1",
+      "artists": [
+        "Bessie Smith"
+      ],
+      "uri": "spotify:track:7805xqNqvpRO1LzranXpty",
+      "album": "The Complete Recordings, Vol. 4",
+      "durationMs": 180840,
+      "isrc": "USSM10020136",
+      "playable": true
+    },
+    {
+      "pos": 71,
+      "title": "Four or Five Times",
+      "artists": [
+        "Jimmie Noone"
+      ],
+      "uri": "spotify:track:7tJapO8jhTbgqAWlseqkXl",
+      "album": "The Best from the 1928-1940 Sessions",
+      "durationMs": 192866,
+      "isrc": "AUV401493449",
+      "playable": true
+    },
+    {
+      "pos": 72,
+      "title": "Shim-Me-Sha-Wabble",
+      "artists": [
+        "Miff Mole",
+        "Miff Mole's Molers"
+      ],
+      "uri": "spotify:track:65lBiihXJS6t6NWjZdIMnh",
+      "album": "Miff Mole (Doxy Collection)",
+      "durationMs": 183253,
+      "isrc": "FR10S1463759",
+      "playable": true
+    },
+    {
+      "pos": 73,
+      "title": "West End Blues",
+      "artists": [
+        "Louis Armstrong & His Hot Five"
+      ],
+      "uri": "spotify:track:1yvkKwvTiQmq0Saw1quM9l",
+      "album": "The Complete Hot Five And Hot Seven Recordings Volume 3",
+      "durationMs": 198733,
+      "isrc": "USSM12800001",
+      "playable": true
+    },
+    {
+      "pos": 74,
+      "title": "A Monday Date",
+      "artists": [
+        "Earl Hines"
+      ],
+      "uri": "spotify:track:5FivxGasBiSfcm5DC5Vgkm",
+      "album": "Classic Earl Hines Sessions (1928-1945) - Vol. 1 & 2",
+      "durationMs": 196533,
+      "isrc": "USSM11203852",
+      "playable": true
+    },
+    {
+      "pos": 75,
+      "title": "Weather Bird",
+      "artists": [
+        "Louis Armstrong",
+        "Earl Hines"
+      ],
+      "uri": "spotify:track:3xCM9RLOLPIze3YDbjDi17",
+      "album": "The Complete Hot Five And Hot Seven Recordings Volume 3",
+      "durationMs": 164973,
+      "isrc": "USSM19927800",
+      "playable": true
+    },
+    {
+      "pos": 76,
+      "title": "Pinetop's Boogie Woogie",
+      "artists": [
+        "Pinetop Smith"
+      ],
+      "uri": "spotify:track:5DFnRSvQP6qFRk037hpQRf",
+      "album": "Rough Guide to Barrelhouse Blues",
+      "durationMs": 190243,
+      "isrc": "GBDTM1837509",
+      "playable": true
+    },
+    {
+      "pos": 77,
+      "title": "I Can't Give You Anything But Love (Common Take)",
+      "artists": [
+        "Louis Armstrong & His Savoy Ballroom Five"
+      ],
+      "uri": "spotify:track:04u0BTFwWhVIeRWSUe7Jr3",
+      "album": "The Complete Hot Five & Hot Seven Recordings",
+      "durationMs": 202600,
+      "isrc": "USSM19922680",
+      "playable": true
+    },
+    {
+      "pos": 78,
+      "title": "Ain't Misbehavin'",
+      "artists": [
+        "Fats Waller"
+      ],
+      "uri": "spotify:track:1ziXFrJy3NXdQgJB7Joq7m",
+      "album": "The Essential Fats Waller",
+      "durationMs": 237146,
+      "isrc": "USBB10000355",
+      "playable": true
+    },
+    {
+      "pos": 79,
+      "title": "Nobody Knows You When You're Down and Out",
+      "artists": [
+        "Bessie Smith"
+      ],
+      "uri": "spotify:track:2wAfHM7Whz67VFbdanhZlk",
+      "album": "The Best of Bessie Smith",
+      "durationMs": 177133,
+      "isrc": "USSM10021386",
+      "playable": true
+    },
+    {
+      "pos": 80,
+      "title": "St. James Infirmary",
+      "artists": [
+        "Louis Armstrong & His Savoy Ballroom Five"
+      ],
+      "uri": "spotify:track:7fAa9rz4UmwuB4AGh50Gmp",
+      "album": "The Complete Hot Five And Hot Seven Recordings Volume 3",
+      "durationMs": 191866,
+      "isrc": "USSM19925574",
+      "playable": true
+    },
+    {
+      "pos": 81,
+      "title": "Dinah",
+      "artists": [
+        "Ethel Waters & Her Plantation Orchestra"
+      ],
+      "uri": "spotify:track:3u39K1RDMHP4U18zIFyiQI",
+      "album": "I've Found a New Baby (Original Recordings 1925 -1926)",
+      "durationMs": 196342,
+      "isrc": "DEBL61496760",
+      "playable": true
+    },
+    {
+      "pos": 82,
+      "title": "Am I Blue?",
+      "artists": [
+        "Ethel Waters & The Travellers"
+      ],
+      "uri": "spotify:track:6OkhGU6IOBRsPfve7Icd89",
+      "album": "Am I Blue? (Original Recodings from Her Movies 1928 - 1929)",
+      "durationMs": 196733,
+      "isrc": "DEBL61496748",
+      "playable": true
+    },
+    {
+      "pos": 83,
+      "title": "The Charleston",
+      "artists": [
+        "The Golden Gate Orchestra"
+      ],
+      "uri": "spotify:track:1G4gz8WruKFiejb2Ep3DgQ",
+      "album": "Tiger Rag (1925)",
+      "durationMs": 249386,
+      "isrc": "DEBL61218166",
+      "playable": true
+    },
+    {
+      "pos": 84,
+      "title": "Careless Love Blues (take 1)",
+      "artists": [
+        "Bessie Smith"
+      ],
+      "uri": "spotify:track:3vcUko1A8Hlcy58M6vbbZW",
+      "album": "The Essential Bessie Smith",
+      "durationMs": 206684,
+      "isrc": "USSM12500007",
+      "playable": true
+    },
+    {
+      "pos": 85,
+      "title": "Sweet Georgia Brown (Vocalion 15002) [Recorded 1925]",
+      "artists": [
+        "Ben Bernie and His Hotel Roosevelt Orchestra"
+      ],
+      "uri": "spotify:track:2sIRuLFWvxktIexVjm1hts",
+      "album": "Ben Bernie and His Hotel Roosevelt Orchestra (1920’s Dance Jazz Band) [Recorded 1925 - 1927] [Encore 1]",
+      "durationMs": 177737,
+      "isrc": "USDHM2012094",
+      "playable": true
+    },
+    {
+      "pos": 86,
+      "title": "Doin' Things",
+      "artists": [
+        "Joe Venuti",
+        "Eddie Lang"
+      ],
+      "uri": "spotify:track:7BY055UsVmdtk51j2DrP0n",
+      "album": "Joe Venuti and Eddie Lang Columbia and Okeh Sessions, Vol. 1",
+      "durationMs": 176893,
+      "isrc": "USSM11711010",
+      "playable": true
+    },
+    {
+      "pos": 87,
+      "title": "Hotter Than That",
+      "artists": [
+        "Louis Armstrong & His Hot Five"
+      ],
+      "uri": "spotify:track:7ui11djxhp7WL4NCHlET8O",
+      "album": "The Complete Hot Five And Hot Seven Recordings Volume 3",
+      "durationMs": 182600,
+      "isrc": "USSM10003868",
+      "playable": true
+    },
+    {
+      "pos": 88,
+      "title": "Muggles",
+      "artists": [
+        "Louis Armstrong & His Hot Seven"
+      ],
+      "uri": "spotify:track:7saUjNh5vYvqD1oe1ED5jF",
+      "album": "The Complete Hot Five And Hot Seven Recordings Volume 3",
+      "durationMs": 170000,
+      "isrc": "USSM10003905",
+      "playable": true
+    },
+    {
+      "pos": 89,
+      "title": "Basin Street Blues",
+      "artists": [
+        "Louis Armstrong & His Hot Five"
+      ],
+      "uri": "spotify:track:0bou6RS3Cy0p66cUX8bF68",
+      "album": "The Complete Hot Five And Hot Seven Recordings Volume 3",
+      "durationMs": 195160,
+      "isrc": "USSM10003901",
+      "playable": true
+    },
+    {
+      "pos": 90,
+      "title": "Tight Like This",
+      "artists": [
+        "Louis Armstrong & His Savoy Ballroom Five"
+      ],
+      "uri": "spotify:track:6RlqlqtYqQdFm72j9KhKL2",
+      "album": "The Complete Hot Five And Hot Seven Recordings Volume 3",
+      "durationMs": 192000,
+      "isrc": "USSM10003907",
+      "playable": true
+    },
+    {
+      "pos": 91,
+      "title": "Knockin' A Jug - 78 rpm Version",
+      "artists": [
+        "Louis Armstrong"
+      ],
+      "uri": "spotify:track:6azxqS9u7eO5DslqJCWMNd",
+      "album": "Louis Armstrong: Portrait Of The Artist As A Young Man 1923-1934",
+      "durationMs": 193760,
+      "isrc": "USSM19927804",
+      "playable": true
+    },
+    {
+      "pos": 92,
+      "title": "I Can't Give You Anything But Love (Common Take)",
+      "artists": [
+        "Louis Armstrong & His Savoy Ballroom Five"
+      ],
+      "uri": "spotify:track:4Ewzp7BFfvcXofZnvrYwFx",
+      "album": "Louis Armstrong: Portrait Of The Artist As A Young Man 1923-1934",
+      "durationMs": 213000,
+      "isrc": "USSM19922680",
+      "playable": true
+    },
+    {
+      "pos": 93,
+      "title": "Ain't Misbehavin'",
+      "artists": [
+        "Louis Armstrong"
+      ],
+      "uri": "spotify:track:7lRFR5GJCxK87ZbVMtQSeS",
+      "album": "Louis Armstrong: Portrait Of The Artist As A Young Man 1923-1934",
+      "durationMs": 192600,
+      "isrc": "USSM19927807",
+      "playable": true
+    },
+    {
+      "pos": 94,
+      "title": "(What Did I Do to Be So) Black and Blue",
+      "artists": [
+        "Louis Armstrong"
+      ],
+      "uri": "spotify:track:2DAK09fP0bobALaArOEeCI",
+      "album": "Louis Armstrong: Portrait Of The Artist As A Young Man 1923-1934",
+      "durationMs": 180306,
+      "isrc": "USSM19927808",
+      "playable": true
+    },
+    {
+      "pos": 95,
+      "title": "St. Louis Blues - Vocal",
+      "artists": [
+        "Louis Armstrong"
+      ],
+      "uri": "spotify:track:7fEMfZL143xqbWdm9A6jxG",
+      "album": "Vol. 6 St. Louis Blues",
+      "durationMs": 180600,
+      "isrc": "USSM10011608",
+      "playable": true
+    },
+    {
+      "pos": 96,
+      "title": "I'm a Mighty Tight Woman",
+      "artists": [
+        "Sippie Wallace"
+      ],
+      "uri": "spotify:track:5DFa43O7ulUb7m093PAQH9",
+      "album": "First Time I Met the Blues (When the Sun Goes Down series)",
+      "durationMs": 170173,
+      "isrc": "USBB10200478",
+      "playable": true
+    },
+    {
+      "pos": 97,
+      "title": "The Mooche - 1928 Okeh Version",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "uri": "spotify:track:5bfwuBhRQzvxtkBVftFl1B",
+      "album": "The Duke: The Columbia Years (1927-1962)",
+      "durationMs": 193466,
+      "isrc": "USSM12800082",
+      "playable": true
+    },
+    {
+      "pos": 98,
+      "title": "Black Beauty",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "uri": "spotify:track:3fOJvg6feQfiO2DQWb5Zjm",
+      "album": "The Duke: The Columbia Years (1927-1962)",
+      "durationMs": 180866,
+      "isrc": "USSM12800081",
+      "playable": true
+    },
+    {
+      "pos": 99,
+      "title": "Honky Tonk Train Blues",
+      "artists": [
+        "Meade \"Lux\" Lewis"
+      ],
+      "uri": "spotify:track:4dwwFJfTJQeYKtvr3yMMil",
+      "album": "Really the Blues?: A Blues History (1893-1959), Vol. 1 (1893-1929)",
+      "durationMs": 192400,
+      "isrc": "USA4A0901116",
+      "playable": false
+    },
+    {
+      "pos": 100,
+      "title": "Handful of Keys",
+      "artists": [
+        "Fats Waller"
+      ],
+      "uri": "spotify:track:0waPIgxlioI0HVVOpSTr1P",
+      "album": "The Very Best of Fats Waller",
+      "durationMs": 173666,
+      "isrc": "USBB10000357",
+      "playable": true
+    },
+    {
+      "pos": 101,
+      "title": "Kansas City Stomps",
+      "artists": [
+        "Jelly Roll Morton & His Red Hot Peppers"
+      ],
+      "uri": "spotify:track:6cTbiRuYIrK9H5jsW7KnF7",
+      "album": "Jazz The World Forgot Volume 1",
+      "durationMs": 174093,
+      "isrc": "USA560556980",
+      "playable": false
+    },
+    {
+      "pos": 102,
+      "title": "Love Me or Leave Me",
+      "artists": [
+        "Ruth Etting"
+      ],
+      "uri": "spotify:track:6QqFLI0XDPdtyL1RdfedZD",
+      "album": "You're the Cream in My Coffee (Original Recordings 1928 -1931)",
+      "durationMs": 200106,
+      "isrc": "DEBL60670144",
+      "playable": true
+    },
+    {
+      "pos": 103,
+      "title": "Basin Street Blues",
+      "artists": [
+        "Louisiana Rhythm Kings",
+        "Red Nichols",
+        "Jack Teagarden"
+      ],
+      "uri": "spotify:track:3ZExkPPH0EpZOwEYq2njpD",
+      "album": "Louisiana Rhythm Kings 1929-1930",
+      "durationMs": 198493,
+      "isrc": "GBBMR1982407",
+      "playable": true
+    },
+    {
+      "pos": 104,
+      "title": "Delirium",
+      "artists": [
+        "The Charleston Chasers"
+      ],
+      "uri": "spotify:track:6M4aS1K9ODmG2Tq8QFqQg1",
+      "album": "The Charleston Chasers Vol. 1 1925-1930",
+      "durationMs": 194333,
+      "isrc": "NLA410810944",
+      "playable": true
+    },
+    {
+      "pos": 105,
+      "title": "Someday Sweetheart",
+      "artists": [
+        "The Charleston Chasers"
+      ],
+      "uri": "spotify:track:0HDssJAuVtloM9mUq2rlNx",
+      "album": "The Charleston Chasers Vol. 1 1925-1930",
+      "durationMs": 198506,
+      "isrc": "NLA410810936",
+      "playable": true
+    },
+    {
+      "pos": 106,
+      "title": "Washboard Blues",
+      "artists": [
+        "Red Nichols",
+        "Red Nichols' Five Pennies"
+      ],
+      "uri": "spotify:track:1h9LKVug4O1p8Bj6tT0ExC",
+      "album": "Red Nichols 1926-1929",
+      "durationMs": 186800,
+      "isrc": "GBBMR2086201",
+      "playable": true
+    },
+    {
+      "pos": 107,
+      "title": "Indiana",
+      "artists": [
+        "Red Nichols",
+        "Red Nichols' Five Pennies"
+      ],
+      "uri": "spotify:track:3UPXeGcLdW6suxgujqKmuu",
+      "album": "Red Nichols 1929-1930",
+      "durationMs": 160880,
+      "isrc": "GBBMR2086308",
+      "playable": true
+    },
+    {
+      "pos": 108,
+      "title": "Beale Street Blues",
+      "artists": [
+        "Alberta Hunter"
+      ],
+      "uri": "spotify:track:0jqcv5QmZHJZJW08bTIhnr",
+      "album": "Alberta Hunter Vol. 4 (1927-c. 1946)",
+      "durationMs": 201587,
+      "isrc": "USA560569776",
+      "playable": true
+    },
+    {
+      "pos": 109,
+      "title": "Coquette",
+      "artists": [
+        "Tommy Dorsey",
+        "Jimmy Dorsey",
+        "The Dorsey Brothers Orchestra"
+      ],
+      "uri": "spotify:track:7KI8LKHeYyCOpWiUbKjeVw",
+      "album": "The Dorsey Brothers Vol. 1 - 1928",
+      "durationMs": 191200,
+      "isrc": "GBBMR2080403",
+      "playable": true
+    },
+    {
+      "pos": 110,
+      "title": "Sweet Sue-Just You",
+      "artists": [
+        "Ben Pollack",
+        "Ben Pollack's Californians"
+      ],
+      "uri": "spotify:track:2CdZnQcMBamhsoCgyRXfKl",
+      "album": "Ben Pollack Vol. 1, Chicago 1926-1929",
+      "durationMs": 221880,
+      "isrc": "GBBMR1981509",
+      "playable": true
+    },
+    {
+      "pos": 111,
+      "title": "Milenberg Joys",
+      "artists": [
+        "McKinney's Cotton Pickers"
+      ],
+      "uri": "spotify:track:2BeIXxgSEteBA3TCAccbCC",
+      "album": "Crying and Sighing",
+      "durationMs": 172826,
+      "isrc": "FR6V80032051",
+      "playable": true
+    },
+    {
+      "pos": 112,
+      "title": "Ain't Misbehavin'",
+      "artists": [
+        "Bill Robinson",
+        "Irving Mills & His Hotsy Totsy Gang"
+      ],
+      "uri": "spotify:track:1MTwcqRAHnOeLfwL8L0d4Q",
+      "album": "Early Ellington: The Complete Brunswick And Vocalion Recordings 1926-1931",
+      "durationMs": 201560,
+      "isrc": "USWWW0123798",
+      "playable": true
+    },
+    {
+      "pos": 113,
+      "title": "Blue Devil Blues",
+      "artists": [
+        "Walter Page's Blue Devils"
+      ],
+      "uri": "spotify:track:516UYIdXmu8OCXiBsOHUZJ",
+      "album": "What Kind of Rhythm Is That? - Territory Bands 1927-31",
+      "durationMs": 166333,
+      "isrc": "QMBZ91437381",
+      "playable": true
+    },
+    {
+      "pos": 114,
+      "title": "If I Could Be with You One Hour Tonight",
+      "artists": [
+        "Mound City Blue Blowers"
+      ],
+      "uri": "spotify:track:2M5FNYGpkAmc38Xe9iFH4u",
+      "album": "Selected Sessions (1922-1931)",
+      "durationMs": 210866,
+      "isrc": "USRC11101062",
+      "playable": true
+    },
+    {
+      "pos": 115,
+      "title": "China Boy",
+      "artists": [
+        "Various Artists",
+        "McKenzie & Condon's Chicagoans"
+      ],
+      "uri": "spotify:track:2PfwJ61QEYEW4T4GN2yKH3",
+      "album": "Jazz From The Windy City 1927 - 1930",
+      "durationMs": 171626,
+      "isrc": "NLA410815373",
+      "playable": true
+    },
+    {
+      "pos": 116,
+      "title": "Nobody's Sweetheart",
+      "artists": [
+        "Various Artists",
+        "McKenzie & Condon's Chicagoans"
+      ],
+      "uri": "spotify:track:32Ya4uL9oIXFnkmKL9uWjK",
+      "album": "Jazz From The Windy City 1927 - 1930",
+      "durationMs": 194533,
+      "isrc": "NLA410815374",
+      "playable": true
+    },
+    {
+      "pos": 117,
+      "title": "Shim-Me-Sha-Wabble",
+      "artists": [
+        "Miff Mole",
+        "Miff Mole's Molers"
+      ],
+      "uri": "spotify:track:1vBj0EMg1CCU7lWvZBpGqY",
+      "album": "Slippin' Around: Miff Mole, Vol. 1",
+      "durationMs": 183893,
+      "isrc": "QMBZ91327151",
+      "playable": true
+    },
+    {
+      "pos": 118,
+      "title": "Stock Yards Strut",
+      "artists": [
+        "Freddie Keppard"
+      ],
+      "uri": "spotify:track:5O7xHPPhdMtwEsOpn1cvu7",
+      "album": "The Complete Set - 1923-1926",
+      "durationMs": 153506,
+      "isrc": "NLB159900095",
+      "playable": true
+    },
+    {
+      "pos": 119,
+      "title": "Basin Street Blues",
+      "artists": [
+        "Jack Teagarden",
+        "Red Nichols",
+        "Pee Wee Russell",
+        "Bud Freeman",
+        "Joe Sullivan",
+        "Dave Tough"
+      ],
+      "uri": "spotify:track:5dTzCESakkK0GzRfnz8Ia8",
+      "album": "Red Nichols : Original 1929 Recordings",
+      "durationMs": 196973,
+      "isrc": "SE2IL9100809",
+      "playable": true
+    },
+    {
+      "pos": 120,
+      "title": "Charleston Baby O' Mine",
+      "artists": [
+        "The Georgians"
+      ],
+      "uri": "spotify:track:67inxuFoqPb8FBsQ6MTQgq",
+      "album": "The Charleston",
+      "durationMs": 176946,
+      "isrc": "USA560905938",
+      "playable": true
+    },
+    {
+      "pos": 121,
+      "title": "Charleston Ball",
+      "artists": [
+        "Georgia Melodians"
+      ],
+      "uri": "spotify:track:1Iyeyzujzy7LqPGF8HlCgW",
+      "album": "Georgia Melodians 1924-1926",
+      "durationMs": 218533,
+      "isrc": "NLA410810587",
+      "playable": true
+    },
+    {
+      "pos": 122,
+      "title": "Ev'rybody's Charleston Crazy",
+      "artists": [
+        "Georgia Melodians"
+      ],
+      "uri": "spotify:track:2o0Tmw9NXEbCbN1lTpcdzQ",
+      "album": "Georgia Melodians 1924-1926",
+      "durationMs": 245293,
+      "isrc": "NLA410810591",
+      "playable": true
+    },
+    {
+      "pos": 123,
+      "title": "Hangin' Around",
+      "artists": [
+        "Georgia Melodians"
+      ],
+      "uri": "spotify:track:2iQMtuAwxXNqjcga6hdlRI",
+      "album": "Georgia Melodians 1924-1926",
+      "durationMs": 222106,
+      "isrc": "NLA410810589",
+      "playable": true
+    },
+    {
+      "pos": 124,
+      "title": "I've Found a New Baby",
+      "artists": [
+        "Georgia Melodians"
+      ],
+      "uri": "spotify:track:04FSga8ZJa1SM2htxMfV5D",
+      "album": "Georgia Melodians 1924-1926",
+      "durationMs": 232093,
+      "isrc": "NLA410810588",
+      "playable": true
+    },
+    {
+      "pos": 125,
+      "title": "Rhythm of the Day",
+      "artists": [
+        "Georgia Melodians"
+      ],
+      "uri": "spotify:track:1MHHjF88xXGyx0G7lG3h9t",
+      "album": "Georgia Melodians 1924-1926",
+      "durationMs": 238293,
+      "isrc": "NLA410810590",
+      "playable": true
+    },
+    {
+      "pos": 126,
+      "title": "Spanish Shawl",
+      "artists": [
+        "Georgia Melodians"
+      ],
+      "uri": "spotify:track:7yXXksHyHywf9wj9OUKl3A",
+      "album": "Georgia Melodians 1924-1926",
+      "durationMs": 216973,
+      "isrc": "NLA410810586",
+      "playable": true
+    },
+    {
+      "pos": 127,
+      "title": "Savoy Blues",
+      "artists": [
+        "Louis Armstrong & His Hot Five"
+      ],
+      "uri": "spotify:track:0BiJQ3TJW5aeo258qHu6TP",
+      "album": "The Complete Hot Five And Hot Seven Recordings Volume 3",
+      "durationMs": 205200,
+      "isrc": "USSM10003876",
+      "playable": true
+    },
+    {
+      "pos": 128,
+      "title": "Wild Man Blues",
+      "artists": [
+        "Johnny Dodds’ Black Bottom Stompers"
+      ],
+      "uri": "spotify:track:40vBsaobrdGCJvfVd1IaNj",
+      "album": "Jazz Mad Vol. 2: Hot Dance, Jazz and Instrumental Blues 1926-1930",
+      "durationMs": 183266,
+      "isrc": "USCXG0900512",
+      "playable": true
+    },
+    {
+      "pos": 129,
+      "title": "From Monday On (with Bing Crosby & Bix Beiderbecke)",
+      "artists": [
+        "Paul Whiteman & His Orchestra",
+        "Bing Crosby",
+        "Bix Beiderbecke"
+      ],
+      "uri": "spotify:track:732ezMQRPBbsXDVyi7dYxb",
+      "album": "The Essential Bing Crosby",
+      "durationMs": 183173,
+      "isrc": "USBB10100064",
+      "playable": true
+    },
+    {
+      "pos": 130,
+      "title": "King Porter Stomp",
+      "artists": [
+        "Fletcher Henderson"
+      ],
+      "uri": "spotify:track:1jBSPQtuYcVALRVj8oYqMa",
+      "album": "The Fletcher Henderson Story",
+      "durationMs": 171200,
+      "isrc": "USSM10012659",
+      "playable": true
+    },
+    {
+      "pos": 131,
+      "title": "Empty Bed Blues (Parts 1 & 2)",
+      "artists": [
+        "Bessie Smith"
+      ],
+      "uri": "spotify:track:5Hp2ypokpuWrLFywAmcyQ8",
+      "album": "The Collection",
+      "durationMs": 382866,
+      "isrc": "USSM12800087",
+      "playable": true
+    },
+    {
+      "pos": 132,
+      "title": "Black Beauty - Victor session",
+      "artists": [
+        "Duke Ellington & His Cotton Club Orchestra"
+      ],
+      "uri": "spotify:track:5ziRbrwsLh2FeB8DMmsnbj",
+      "album": "Ellington In Order, Volume 1 (1927-28)",
+      "durationMs": 173583,
+      "isrc": "USBB19900030",
+      "playable": true
+    },
+    {
+      "pos": 133,
+      "title": "Shoe Shiner's Drag",
+      "artists": [
+        "Jelly Roll Morton & His Red Hot Peppers"
+      ],
+      "uri": "spotify:track:39gtjdFJyG6szPflNqcdLk",
+      "album": "Wolverine Blues (The Complete Victor Recordings 1927-1929)",
+      "durationMs": 200240,
+      "isrc": "FR10S1502472",
+      "playable": true
+    },
+    {
+      "pos": 134,
+      "title": "Fireworks",
+      "artists": [
+        "Louis Armstrong & His Hot Five"
+      ],
+      "uri": "spotify:track:0LeONG7kT78NKjMcx0Yn4C",
+      "album": "The Hot Fives And Hot Sevens, Volume Iii",
+      "durationMs": 182226,
+      "isrc": "USSM10003862",
+      "playable": true
+    },
+    {
+      "pos": 135,
+      "title": "Two Deuces",
+      "artists": [
+        "Louis Armstrong & His Hot Five"
+      ],
+      "uri": "spotify:track:3PVERDLZoUqWqGsVgY8FbO",
+      "album": "The Complete Hot Five And Hot Seven Recordings Volume 3",
+      "durationMs": 176360,
+      "isrc": "USSM19927796",
+      "playable": true
+    },
+    {
+      "pos": 136,
+      "title": "Apex Blues",
+      "artists": [
+        "Jimmie Noone"
+      ],
+      "uri": "spotify:track:2MpgrByYUMNIsJNJvXDJAO",
+      "album": "The Complete Jimmie Noone (1923-29), Vol. 1",
+      "durationMs": 195520,
+      "isrc": "AUXN22071214",
+      "playable": true
+    },
+    {
+      "pos": 137,
+      "title": "A Monday Date",
+      "artists": [
+        "Jimmie Noone"
+      ],
+      "uri": "spotify:track:0q1HEpIO66Nj2iQZxXNKdz",
+      "album": "The Complete Jimmie Noone (1923-29), Vol. 1",
+      "durationMs": 186933,
+      "isrc": "AUXN22071215",
+      "playable": true
+    },
+    {
+      "pos": 138,
+      "title": "Blues My Naughty Sweetie Gives to Me",
+      "artists": [
+        "Jimmie Noone"
+      ],
+      "uri": "spotify:track:1ZWeL6bJ1Skbv02Y5RwBOs",
+      "album": "The Complete Jimmie Noone (1923-29), Vol. 1",
+      "durationMs": 186920,
+      "isrc": "AUXN22071216",
+      "playable": true
+    },
+    {
+      "pos": 139,
+      "title": "Oh Sister! Ain't That Hot? (Version 2)",
+      "artists": [
+        "Jimmie Noone"
+      ],
+      "uri": "spotify:track:3LogTezQSKWz7Wxuto52gH",
+      "album": "The Complete Jimmie Noone (1923-29), Vol. 1",
+      "durationMs": 168506,
+      "isrc": "AUXN22071217",
+      "playable": true
+    },
+    {
+      "pos": 140,
+      "title": "King Joe",
+      "artists": [
+        "Jimmie Noone"
+      ],
+      "uri": "spotify:track:7yLGeivEtRigAamyD7LQJt",
+      "album": "The Complete Jimmie Noone (1923-29), Vol. 1",
+      "durationMs": 187586,
+      "isrc": "AUXN22071218",
+      "playable": true
+    },
+    {
+      "pos": 141,
+      "title": "Sweet Lorraine",
+      "artists": [
+        "Jimmie Noone"
+      ],
+      "uri": "spotify:track:3pqc0gxKGHSP8R2tc325DN",
+      "album": "The Complete Jimmie Noone (1923-29), Vol. 1",
+      "durationMs": 192053,
+      "isrc": "AUXN22071219",
+      "playable": true
+    },
+    {
+      "pos": 142,
+      "title": "Some Rainy Day",
+      "artists": [
+        "Jimmie Noone"
+      ],
+      "uri": "spotify:track:4JAz5ZhQoNzyTSeMvxIsTn",
+      "album": "The Complete Jimmie Noone (1923-29), Vol. 1",
+      "durationMs": 189893,
+      "isrc": "AUXN22071220",
+      "playable": true
+    },
+    {
+      "pos": 143,
+      "title": "I Can't Give You Anything but Love",
+      "artists": [
+        "Jimmie Noone"
+      ],
+      "uri": "spotify:track:6Ud5W9sNh18sEV6ah2EL7N",
+      "album": "The Complete Jimmie Noone (1923-29), Vol. 1",
+      "durationMs": 205186,
+      "isrc": "AUXN22071221",
+      "playable": true
+    },
+    {
+      "pos": 144,
+      "title": "Baby",
+      "artists": [
+        "Jimmie Noone"
+      ],
+      "uri": "spotify:track:3Rzo8CiKKA9gpD04dHPm25",
+      "album": "The Complete Jimmie Noone (1923-29), Vol. 1",
+      "durationMs": 173453,
+      "isrc": "AUXN22071222",
+      "playable": true
+    },
+    {
+      "pos": 145,
+      "title": "It's Tight Like That",
+      "artists": [
+        "Jimmie Noone"
+      ],
+      "uri": "spotify:track:4LvgZ4puOUApcuTmJF9co0",
+      "album": "The Complete Jimmie Noone (1923-29), Vol. 1",
+      "durationMs": 167706,
+      "isrc": "AUXN22071223",
+      "playable": true
+    },
+    {
+      "pos": 146,
+      "title": "Let's Sow a Wild Oat",
+      "artists": [
+        "Jimmie Noone"
+      ],
+      "uri": "spotify:track:4s3aGqCf5SSW4U0uXGpIVC",
+      "album": "The Complete Jimmie Noone (1923-29), Vol. 1",
+      "durationMs": 185053,
+      "isrc": "AUXN22071224",
+      "playable": true
+    },
+    {
+      "pos": 147,
+      "title": "She's Funny That Way",
+      "artists": [
+        "Jimmie Noone"
+      ],
+      "uri": "spotify:track:7qUwHaoxIvyzcd7qFmQOac",
+      "album": "The Complete Jimmie Noone (1923-29), Vol. 1",
+      "durationMs": 214360,
+      "isrc": "AUXN22071225",
+      "playable": true
+    },
+    {
+      "pos": 148,
+      "title": "St. Louis Blues",
+      "artists": [
+        "Jimmie Noone"
+      ],
+      "uri": "spotify:track:5jraESqbHkUYJFGqR2B5mP",
+      "album": "The Complete Jimmie Noone (1923-29), Vol. 1",
+      "durationMs": 216120,
+      "isrc": "AUXN22071226",
+      "playable": true
+    },
+    {
+      "pos": 149,
+      "title": "Play That Thing",
+      "artists": [
+        "Jimmie Noone"
+      ],
+      "uri": "spotify:track:7nhZ6QbtEgFCDW1G245tDI",
+      "album": "The Complete Jimmie Noone (1923-29), Vol. 1",
+      "durationMs": 205066,
+      "isrc": "AUXN22071227",
+      "playable": true
+    },
+    {
+      "pos": 150,
+      "title": "The One I Love Belongs to Somebody Else",
+      "artists": [
+        "Jimmie Noone"
+      ],
+      "uri": "spotify:track:3Dpudsrl97W0mkj7J3JbCT",
+      "album": "The Complete Jimmie Noone (1923-29), Vol. 1",
+      "durationMs": 149920,
+      "isrc": "AUXN22071228",
+      "playable": true
+    },
+    {
+      "pos": 151,
+      "title": "Lonesome and Sorry",
+      "artists": [
+        "Jimmie Noone"
+      ],
+      "uri": "spotify:track:21qbRnYRdh6rI9YOKcVTuc",
+      "album": "The Complete Jimmie Noone (1923-29), Vol. 1",
+      "durationMs": 155813,
+      "isrc": "AUXN22071229",
+      "playable": true
+    },
+    {
+      "pos": 152,
+      "title": "Messin' Around",
+      "artists": [
+        "Jimmie Noone"
+      ],
+      "uri": "spotify:track:4XPRFPGlal8OuzLVlEj0Bl",
+      "album": "The Complete Jimmie Noone (1923-29), Vol. 1",
+      "durationMs": 176066,
+      "isrc": "AUXN22071230",
+      "playable": true
+    },
+    {
+      "pos": 153,
+      "title": "I Know That You Know",
+      "artists": [
+        "Jimmie Noone"
+      ],
+      "uri": "spotify:track:30i8eQeOkmkuyXt73P1fNk",
+      "album": "The Complete Jimmie Noone (1923-29), Vol. 1",
+      "durationMs": 180893,
+      "isrc": "AUXN22071231",
+      "playable": true
+    },
+    {
+      "pos": 154,
+      "title": "Sweet Sue",
+      "artists": [
+        "Jimmie Noone"
+      ],
+      "uri": "spotify:track:3AC7m34XUG5omZPknJkcG3",
+      "album": "The Complete Jimmie Noone (1923-29), Vol. 1",
+      "durationMs": 196400,
+      "isrc": "AUXN22071232",
+      "playable": true
+    },
+    {
+      "pos": 155,
+      "title": "Four or Five Times",
+      "artists": [
+        "Jimmie Noone"
+      ],
+      "uri": "spotify:track:5YXXUp5ttDUSy5P9t7XUdD",
+      "album": "The Complete Jimmie Noone (1923-29), Vol. 1",
+      "durationMs": 198853,
+      "isrc": "AUXN22071233",
+      "playable": true
+    },
+    {
+      "pos": 156,
+      "title": "Every Evening",
+      "artists": [
+        "Jimmie Noone"
+      ],
+      "uri": "spotify:track:3KaCBVOYaHgDTWFaLFcJEy",
+      "album": "The Complete Jimmie Noone (1923-29), Vol. 1",
+      "durationMs": 189293,
+      "isrc": "AUXN22071234",
+      "playable": true
+    },
+    {
+      "pos": 157,
+      "title": "Ready for the River",
+      "artists": [
+        "Jimmie Noone"
+      ],
+      "uri": "spotify:track:2uGK6G61XmqFhHmewIwR7u",
+      "album": "The Complete Jimmie Noone (1923-29), Vol. 1",
+      "durationMs": 186653,
+      "isrc": "AUXN22071235",
+      "playable": true
+    },
+    {
+      "pos": 158,
+      "title": "Forevermore",
+      "artists": [
+        "Jimmie Noone"
+      ],
+      "uri": "spotify:track:4FYcl18zGq5azV8r86wnM9",
+      "album": "The Complete Jimmie Noone (1923-29), Vol. 1",
+      "durationMs": 178640,
+      "isrc": "AUXN22071236",
+      "playable": true
+    },
+    {
+      "pos": 159,
+      "title": "Too Busy",
+      "artists": [
+        "Jimmie Noone"
+      ],
+      "uri": "spotify:track:4FzmwlMF8CJd082qOiHuvA",
+      "album": "The Complete Jimmie Noone (1923-29), Vol. 1",
+      "durationMs": 175866,
+      "isrc": "AUXN22071237",
+      "playable": true
+    },
+    {
+      "pos": 160,
+      "title": "Oh Sister! Ain't That Hot? (Version 1)",
+      "artists": [
+        "Jimmie Noone"
+      ],
+      "uri": "spotify:track:3ACCbN3YZ3RF73CC38UDpO",
+      "album": "The Complete Jimmie Noone (1923-29), Vol. 1",
+      "durationMs": 163760,
+      "isrc": "AUXN22071238",
+      "playable": true
+    },
+    {
+      "pos": 161,
+      "title": "Poor Man's Blues",
+      "artists": [
+        "Bessie Smith"
+      ],
+      "uri": "spotify:track:2D6rJyRexHwANxZPJgLdde",
+      "album": "The Complete Recordings, Vol. 4",
+      "durationMs": 204333,
+      "isrc": "USSM10021394",
+      "playable": true
+    },
+    {
+      "pos": 162,
+      "title": "Chicago High Life",
+      "artists": [
+        "Earl Hines"
+      ],
+      "uri": "spotify:track:0yTJC0ej9HsZwh90bOoupl",
+      "album": "Fatha Roll",
+      "durationMs": 171666,
+      "isrc": "GB4FJ0903881",
+      "playable": true
+    },
+    {
+      "pos": 163,
+      "title": "I Know That You Know",
+      "artists": [
+        "Jimmie Noone"
+      ],
+      "uri": "spotify:track:6UiwNfxLoDfI3G2zI6Xmlb",
+      "album": "Essential Jazz Masters",
+      "durationMs": 178746,
+      "isrc": "USA371417868",
+      "playable": true
+    }
+  ],
+  "asOf": "2026-12-13"
+}

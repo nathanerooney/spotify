@@ -1,0 +1,2362 @@
+{
+  "name": "Jazz History Vol. 04 — 1932–1935",
+  "description": "From Delta Bound to My Blue Heaven. Stride piano, vocal jazz, the Hot Club of France, Western swing and the rise of the swing orchestra.",
+  "state": "Proposed. Transfers and audio unverified. No Spotify write.",
+  "sources": {
+    "rust": "https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf",
+    "bing": "https://stevenlewis.info/crosby/1930s.htm",
+    "hawk": "https://www.jazzarcheology.com/artists/coleman_hawkins_part_1.pdf#page=31",
+    "cleo": "https://www.document-records.com/show_article.asp?articleID=372",
+    "tr": "https://www.harlem-fuss.com/pdf/bands/harlem_fuss_bands_don_redman_and_his_orchestra.pdf#page=6",
+    "heat": "https://www.theshedd.org/divp/series.aspx?artwork=349&event=5305&rec=166&series=0",
+    "ca": "https://jazzency.com/en/track/symphony-in-riffs-benny-carter/",
+    "fr": "https://musicbrainz.org/release/98da566e-d17c-4605-b1e0-46c0d7112b66",
+    "radio": "https://www.albowlly.com/78s/midnight-the-stars-and-you.html",
+    "ray": "https://www.albowlly.com/78s/the-very-thought-of-you-noble.html",
+    "django5": "https://catalogue.bnf.fr/ark%3A/12148/cb38343996w",
+    "val": "https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf#page=1719",
+    "mil": "https://musicbrainz.org/release/099238e7-5067-4264-9085-926e921f78be",
+    "wings": "https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf#page=1086",
+    "cheek": "https://www.theshedd.org/divp/series.aspx?artwork=144&event=3558&rec=171&series=3552",
+    "ride": "https://www.harlem-fuss.com/pdf/soloists/harlem_fuss_soloists_garland_joe.pdf#page=19",
+    "bob": "https://www.bobwills.com/home-1-1",
+    "storm": "https://www.rodny.cz/?id=r8801396&lng=1",
+    "django": "https://musicbrainz.org/release/0e344521-4a09-416e-aea0-7e6702427355",
+    "piano": "https://boogie-online-us.hpage.com/boogie-woogie-cleo-brown-pdf.html",
+    "hit": "https://www.classicjazzstandards.com/songs/cheek-to-cheek/",
+    "popular": "https://www.pianomanslc.com/Hit%20Parade/Hits%20By%20Year%20-%201935.htm",
+    "end": "https://archiv.usti.cz/files/fondy-pomucky/elektronicke-archivni-pomucky/sbirky/sbirka-zvukovych-dokumentu_12.pdf#page=45",
+    "jack": "https://harlem-fuss.com/pdf/singers/harlem_fuss_singers_waters_ethel.pdf#page=20",
+    "kirk": "https://www.worldradiohistory.com/Archive-All-Music/Band-Leaders/Born-to-Swing-Wood-1996.pdf#page=80",
+    "paris": "https://musicbrainz.org/release/0de2c94c-7e31-4df6-9911-0ae4e4c6cb73"
+  },
+  "order": [
+    "1932-12-21-delta-bound",
+    "1932-12-29-doin-the-new-low-down-12810",
+    "1932-12-29-doin-the-new-low-down-12811",
+    "1933-01-26-ive-got-the-world-on-a-string",
+    "1933-01-26-i-gotta-right-to-sing-the-blues",
+    "1933-01-31-blue-prelude",
+    "1933-02-13-rosetta",
+    "1933-02-13-cavernism",
+    "1933-02-15-sophisticated-lady",
+    "1933-02-17-drop-me-off-in-harlem",
+    "1933-03-21-tea-for-two",
+    "1933-03-21-tiger-rag",
+    "1933-03-21-sophisticated-lady",
+    "1933-04-08-knockin-on-wood",
+    "1933-04-18-nocturne",
+    "1933-04-24-laughin-louie",
+    "1933-05-03-stormy-weather",
+    "1933-05-18-arabesque",
+    "1933-08-15-harlem-speaks",
+    "1933-09-22-queer-notions",
+    "1933-10-10-heat-wave",
+    "1933-10-10-krazy-kapers",
+    "1933-10-16-symphony-in-riffs",
+    "1933-10-22-temptation",
+    "1933-11-02-zaz-zuh-zaz",
+    "1933-11-17-the-eel",
+    "1933-11-21-in-a-mist",
+    "1933-11-24-gimme-a-pigfoot",
+    "1933-11-24-im-down-in-the-dumps",
+    "1933-11-27-a-hundred-years-from-today",
+    "1933-11-27-your-mothers-son-in-law",
+    "1933-12-04-daybreak-express",
+    "1933-12-18-riffin-the-scotch",
+    "1934-01-10-solitude",
+    "1934-01-15-if-dreams-come-true",
+    "1934-01-16-le-jour-o-je-te-vis",
+    "1934-01-22-jitter-bug",
+    "1934-01-26-white-heat",
+    "1934-01-26-jazznocracy",
+    "1934-02-02-georgia-jubilee",
+    "1934-02-02-junk-man",
+    "1934-02-16-midnight-the-stars-and-you",
+    "1934-03-06-hocus-pocus",
+    "1934-03-26-madhouse",
+    "1934-04-12-ebony-rhapsody",
+    "1934-04-21-the-very-thought-of-you",
+    "1934-05-14-moonglow",
+    "1934-05-16-i-wish-i-were-twins",
+    "1934-05-18-stompin-at-the-savoy",
+    "1934-08-16-bugle-call-rag",
+    "1934-08-22-moon-glow",
+    "1934-09-11-big-johns-special",
+    "1934-09-12-down-south-camp-meetin",
+    "1934-09-12-wrappin-it-up",
+    "1934-09-12-saddest-tale",
+    "1934-09-25-hotter-than-ell",
+    "1934-09-28-youre-not-the-only-oyster-in-the-stew",
+    "1934-10-04-rock-and-roll",
+    "1934-10-09-liza",
+    "1934-10-29-dream-of-you",
+    "1934-11-07-on-the-sunny-side-of-the-street-part-1",
+    "1934-11-07-on-the-sunny-side-of-the-street-part-2",
+    "1934-11-07-honeysuckle-rose",
+    "1934-11-16-alligator-crawl",
+    "1934-11-16-vipers-drag",
+    "1934-11-19-dont-be-that-way",
+    "1934-11-19-blue-lou",
+    "1934-12-10-the-object-of-my-affection",
+    "1934-12-18-rhythm-is-our-business",
+    "1934-12-28-dinah",
+    "1934-12-28-tiger-rag",
+    "1934-12-28-i-saw-stars",
+    "1935-01-18-i-wish-i-were-twins",
+    "1935-01-28-taking-off",
+    "1935-02-12-i-wish-i-were-twins",
+    "1935-03-08-the-isle-of-capri",
+    "1935-03-12-boogie-woogie",
+    "1935-04-ultrafox",
+    "1935-04-30-in-a-sentimental-mood",
+    "1935-05-08-lulus-back-in-town",
+    "1935-05-08-im-gonna-sit-right-down-and-write-myself-a-letter",
+    "1935-05-29-runnin-wild",
+    "1935-06-12-ill-chase-the-blues-away",
+    "1935-06-12-love-and-kisses",
+    "1935-06-25-blue-skies",
+    "1935-06-26-cheek-to-cheek",
+    "1935-07-01-sometimes-im-happy",
+    "1935-07-01-king-porter-stomp",
+    "1935-07-02-i-wished-on-the-moon",
+    "1935-07-02-what-a-little-moonlight-can-do",
+    "1935-07-02-miss-brown-to-you",
+    "1935-07-02-nagasaki",
+    "1935-07-02-ride-red-ride",
+    "1935-07-13-after-youve-gone",
+    "1935-07-13-body-and-soul",
+    "1935-08-02-truckin",
+    "1935-08-19-truckin",
+    "1935-09-02-djangology",
+    "1935-09-12-reminiscing-in-tempo-part-1",
+    "1935-09-12-reminiscing-in-tempo-part-2",
+    "1935-09-12-reminiscing-in-tempo-part-3",
+    "1935-09-12-reminiscing-in-tempo-part-4",
+    "1935-09-23-osage-stomp",
+    "1935-09-23-swanee-river",
+    "1935-09-27-good-bye",
+    "1935-10-03-im-in-the-mood-for-love",
+    "1935-10-12-rhythm-and-romance",
+    "1935-10-25-if-you-were-mine",
+    "1935-11-21-old-man-mose",
+    "1935-12-03-spreadin-rhythm-around",
+    "1935-12-19-solitude",
+    "1935-12-23-my-blue-heaven"
+  ],
+  "recordings": [
+    {
+      "id": "1932-12-21-delta-bound",
+      "date": "1932-12-21",
+      "title": "Delta Bound",
+      "artist": "Duke Ellington with Ivie Anderson",
+      "edition": "B-12776-A",
+      "ref": "rust",
+      "note": "Listen for the way Anderson stretches a line against the band’s short answers.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:60Z2NHaSFnx6GRF44vDOMh",
+        "title": "Delta Bound (with Ivie Anderson) - Take A",
+        "artists": [
+          "Duke Ellington",
+          "Ivie Anderson"
+        ],
+        "album": "Ellington In Order, Volume 4 (1932)",
+        "albumReleaseDate": "2023-09-15",
+        "durationMs": 169453,
+        "isrc": "USSM11005017",
+        "playable": true,
+        "url": "https://open.spotify.com/track/60Z2NHaSFnx6GRF44vDOMh"
+      }
+    },
+    {
+      "id": "1932-12-29-doin-the-new-low-down-12810",
+      "date": "1932-12-29",
+      "title": "Doin’ the New Low-Down",
+      "artist": "Don Redman with Bill Robinson",
+      "edition": "Brunswick 6520 · B-12810",
+      "ref": "tr",
+      "note": "Listen for Robinson’s taps as a percussion solo. Verify the guest by ear.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:1RGSMvJJhk4HR3ArtnogeZ",
+        "title": "Doin' the New Low Down",
+        "artists": [
+          "Don Redman"
+        ],
+        "album": "Shakin' the Africann",
+        "albumReleaseDate": "1984-02-01",
+        "durationMs": 152573,
+        "isrc": "QM4TW2364897",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1RGSMvJJhk4HR3ArtnogeZ"
+      }
+    },
+    {
+      "id": "1932-12-29-doin-the-new-low-down-12811",
+      "date": "1932-12-29",
+      "title": "Doin’ the New Low-Down",
+      "artist": "Don Redman with Cab Calloway and the Mills Brothers",
+      "edition": "Brunswick 6517 · B-12811",
+      "ref": "tr",
+      "note": "Compare the vocal exchanges with the tap side. Check for both guests.",
+      "pass": 1,
+      "status": "Web",
+      "spotify": {
+        "uri": "spotify:track:3Lr2hiWoHw8Y70KuoBc1Jr",
+        "url": "https://open.spotify.com/track/3Lr2hiWoHw8Y70KuoBc1Jr",
+        "title": "Doin' the New Low Down",
+        "listing": "Doin' the New Low Down - song and lyrics by The Mills Brothers",
+        "album": "The Mills Brothers At Their Best",
+        "durationMs": 184000,
+        "playable": null,
+        "isrc": null
+      }
+    },
+    {
+      "id": "1933-01-26-ive-got-the-world-on-a-string",
+      "date": "1933-01-26",
+      "title": "I’ve Got the World on a String",
+      "artist": "Louis Armstrong",
+      "edition": "Victor 74891-1",
+      "ref": "rust",
+      "note": "Compare the placement of the title phrase with Calloway in Volume 3.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:5SQz2z2EzROLNLUUwmFxYk",
+        "title": "I've Got the World on a String - Remastered - 1996",
+        "artists": [
+          "Louis Armstrong"
+        ],
+        "album": "The Complete RCA Victor Recordings",
+        "albumReleaseDate": "2001-09-25",
+        "durationMs": 197440,
+        "isrc": "USBB19601007",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5SQz2z2EzROLNLUUwmFxYk"
+      }
+    },
+    {
+      "id": "1933-01-26-i-gotta-right-to-sing-the-blues",
+      "date": "1933-01-26",
+      "title": "I Gotta Right to Sing the Blues",
+      "artist": "Louis Armstrong",
+      "edition": "Victor 74892-1",
+      "ref": "rust",
+      "note": "Follow the blues inflections from voice to trumpet.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:1XLvLj7VqXmE84NWfHCgVE",
+        "title": "I Gotta Right to Sing the Blues - Remastered - 2001",
+        "artists": [
+          "Louis Armstrong"
+        ],
+        "album": "The Complete RCA Victor Recordings",
+        "albumReleaseDate": "2001-09-25",
+        "durationMs": 180933,
+        "isrc": "USBB10100599",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1XLvLj7VqXmE84NWfHCgVE"
+      }
+    },
+    {
+      "id": "1933-01-31-blue-prelude",
+      "date": "1933-01-31",
+      "title": "Blue Prelude",
+      "artist": "Glen Gray and the Casa Loma Orchestra",
+      "edition": "Brunswick 6513 · B-13000",
+      "ref": "rust",
+      "note": "Hear how much tension a slow dance arrangement can hold.",
+      "pass": 2,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Glen%20Gray%20and%20the%20Casa%20Loma%20Orchestra%20Blue%20Prelude"
+    },
+    {
+      "id": "1933-02-13-rosetta",
+      "date": "1933-02-13",
+      "title": "Rosetta",
+      "artist": "Earl Hines",
+      "edition": "B-13060",
+      "ref": "rust",
+      "note": "Follow the piano accents through the dance pulse. Exclude the 1934 remake.",
+      "pass": 1,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Earl%20Hines%20Rosetta"
+    },
+    {
+      "id": "1933-02-13-cavernism",
+      "date": "1933-02-13",
+      "title": "Cavernism",
+      "artist": "Earl Hines",
+      "edition": "B-13063",
+      "ref": "rust",
+      "note": "Compare the band’s heavier attack on the same date. Check against September 1934.",
+      "pass": 1,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Earl%20Hines%20Cavernism"
+    },
+    {
+      "id": "1933-02-15-sophisticated-lady",
+      "date": "1933-02-15",
+      "title": "Sophisticated Lady",
+      "artist": "Duke Ellington",
+      "edition": "265050-2",
+      "ref": "rust",
+      "note": "Listen to the descent under the melody. Check February against May.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:7reX5aqb4jlE3Ge9PreWwH",
+        "title": "Sophisticated Lady - Take 2",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Ellington In Order, Volume 5 (1932-33)",
+        "albumReleaseDate": "2023-10-13",
+        "durationMs": 220932,
+        "isrc": "USSM10502225",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7reX5aqb4jlE3Ge9PreWwH"
+      }
+    },
+    {
+      "id": "1933-02-17-drop-me-off-in-harlem",
+      "date": "1933-02-17",
+      "title": "Drop Me Off in Harlem",
+      "artist": "Duke Ellington",
+      "edition": "B-13081-A",
+      "ref": "rust",
+      "note": "Follow the tune through changes of orchestral color.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:086tsRGQfSOsAQS7TmrUsg",
+        "title": "Drop Me Off In Harlem - Take A",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Ellington In Order, Volume 5 (1932-33)",
+        "albumReleaseDate": "2023-10-13",
+        "durationMs": 178367,
+        "isrc": "USSM10502226",
+        "playable": true,
+        "url": "https://open.spotify.com/track/086tsRGQfSOsAQS7TmrUsg"
+      }
+    },
+    {
+      "id": "1933-03-21-tea-for-two",
+      "date": "1933-03-21",
+      "title": "Tea for Two",
+      "artist": "Art Tatum",
+      "edition": "B-13162-A",
+      "ref": "rust",
+      "note": "Try to keep the original tune in your head through the substitutions.",
+      "pass": 1,
+      "status": "Web",
+      "spotify": {
+        "uri": "spotify:track:7l64QrgG1q8Wk1crAZje2K",
+        "url": "https://open.spotify.com/track/7l64QrgG1q8Wk1crAZje2K",
+        "title": "Tea for Two",
+        "listing": "Tea for Two - song and lyrics by Art Tatum",
+        "album": "Jazz Journeys Presents High Speed Swing - Art Tatum",
+        "durationMs": 159000,
+        "playable": null,
+        "isrc": null
+      }
+    },
+    {
+      "id": "1933-03-21-tiger-rag",
+      "date": "1933-03-21",
+      "title": "Tiger Rag",
+      "artist": "Art Tatum",
+      "edition": "B-13164-A",
+      "ref": "rust",
+      "note": "Count the steady beats underneath the right-hand runs.",
+      "pass": 1,
+      "status": "Web",
+      "spotify": {
+        "uri": "spotify:track:5yveDZdqKbPedXdyjYlM2W",
+        "url": "https://open.spotify.com/track/5yveDZdqKbPedXdyjYlM2W",
+        "title": "Tiger Rag (03-21-33)",
+        "listing": "Tiger Rag (03-21-33) - song and lyrics by Art Tatum",
+        "album": "Complete Jazz Series 1932 - 1934",
+        "durationMs": 139000,
+        "playable": null,
+        "isrc": null
+      }
+    },
+    {
+      "id": "1933-03-21-sophisticated-lady",
+      "date": "1933-03-21",
+      "title": "Sophisticated Lady",
+      "artist": "Art Tatum",
+      "edition": "B-13165-A",
+      "ref": "rust",
+      "note": "Hear how one pianist redistributes Ellington’s orchestral voices.",
+      "pass": 2,
+      "status": "Web",
+      "spotify": {
+        "uri": "spotify:track:0eFyLEU9buW2JQ9oGdcqY6",
+        "url": "https://open.spotify.com/track/0eFyLEU9buW2JQ9oGdcqY6",
+        "title": "Sophisticated Lady",
+        "listing": "Sophisticated Lady - titre et paroles par Art Tatum",
+        "album": "All the Complete Recordings",
+        "durationMs": 189000,
+        "playable": null,
+        "isrc": null
+      }
+    },
+    {
+      "id": "1933-04-08-knockin-on-wood",
+      "date": "1933-04-08",
+      "title": "Knockin’ on Wood",
+      "artist": "Red Norvo",
+      "edition": "B-13205-A",
+      "ref": "rust",
+      "note": "Listen for the short decay of the mallets in the ensemble.",
+      "pass": 1,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Red%20Norvo%20Knockin%E2%80%99%20on%20Wood"
+    },
+    {
+      "id": "1933-04-18-nocturne",
+      "date": "1933-04-18",
+      "title": "Nocturne",
+      "artist": "Spike Hughes",
+      "edition": "B-13257-A",
+      "ref": "rust",
+      "note": "Trace the low voices in this British arranger’s American session.",
+      "pass": 1,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Spike%20Hughes%20Nocturne"
+    },
+    {
+      "id": "1933-04-24-laughin-louie",
+      "date": "1933-04-24",
+      "title": "Laughin’ Louie",
+      "artist": "Louis Armstrong",
+      "edition": "75422",
+      "ref": "rust",
+      "note": "Stay through the comedy for the exposed trumpet playing.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:29lbfAXJ8LA5w9YBqa87TK",
+        "title": "Laughin' Louie - Remastered - 2001",
+        "artists": [
+          "Louis Armstrong"
+        ],
+        "album": "Sings And Swings (Bluebird's Best Series)",
+        "albumReleaseDate": "2002-08-04",
+        "durationMs": 208360,
+        "isrc": "USBB10100596",
+        "playable": true,
+        "url": "https://open.spotify.com/track/29lbfAXJ8LA5w9YBqa87TK"
+      }
+    },
+    {
+      "id": "1933-05-03-stormy-weather",
+      "date": "1933-05-03",
+      "title": "Stormy Weather",
+      "artist": "Ethel Waters",
+      "edition": "Brunswick 6564 · B-13292-A",
+      "ref": "storm",
+      "note": "Listen to how quietly Waters sets up the refrain.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:6O89uMM5FDGGRJ6aYLG51B",
+        "title": "Stormy Weather (Keeps Rainin' All The Time) - 78rpm Version",
+        "artists": [
+          "Ethel Waters"
+        ],
+        "album": "The Incomparable Ethel Waters",
+        "albumReleaseDate": "1925",
+        "durationMs": 185840,
+        "isrc": "USSM13300048",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6O89uMM5FDGGRJ6aYLG51B"
+      }
+    },
+    {
+      "id": "1933-05-18-arabesque",
+      "date": "1933-05-18",
+      "title": "Arabesque",
+      "artist": "Spike Hughes",
+      "edition": "B-13352-A",
+      "ref": "rust",
+      "note": "Compare the interlocking lines with the darker Nocturne.",
+      "pass": 2,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Spike%20Hughes%20Arabesque"
+    },
+    {
+      "id": "1933-08-15-harlem-speaks",
+      "date": "1933-08-15",
+      "title": "Harlem Speaks",
+      "artist": "Duke Ellington",
+      "edition": "B-13802-A",
+      "ref": "rust",
+      "note": "Follow the riff from section to section. Exclude London’s July version.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:3bC0wvq2C2wQxry2VmpLTN",
+        "title": "Harlem Speaks",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Ellington In Order, Volume 5 (1932-33)",
+        "albumReleaseDate": "2023-10-13",
+        "durationMs": 186919,
+        "isrc": "USSM10801487",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3bC0wvq2C2wQxry2VmpLTN"
+      }
+    },
+    {
+      "id": "1933-09-22-queer-notions",
+      "date": "1933-09-22",
+      "title": "Queer Notions",
+      "artist": "Fletcher Henderson",
+      "edition": "265135-2",
+      "ref": "rust",
+      "note": "Listen to the whole-tone colors. Distinguish the same-day Vocalion 13829-1.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:0oM8zWUDk29IxpH347JVtF",
+        "title": "Queer Notions",
+        "artists": [
+          "Fletcher Henderson & His Orchestra"
+        ],
+        "album": "The Essential Coleman Hawkins",
+        "albumReleaseDate": "2018-03-02",
+        "durationMs": 166746,
+        "isrc": "USSM11106316",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0oM8zWUDk29IxpH347JVtF"
+      }
+    },
+    {
+      "id": "1933-10-10-heat-wave",
+      "date": "1933-10-10",
+      "title": "Heat Wave",
+      "artist": "Ethel Waters",
+      "edition": "Columbia 2826-D · 152521-1",
+      "ref": "heat",
+      "note": "Compare her comic timing with the restraint of Stormy Weather.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:3Fc83pvJzQ5VcRFSGlvMCO",
+        "title": "Heat Wave",
+        "artists": [
+          "Ethel Waters"
+        ],
+        "album": "The Incomparable Ethel Waters",
+        "albumReleaseDate": "1925",
+        "durationMs": 181293,
+        "isrc": "USSM10304064",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3Fc83pvJzQ5VcRFSGlvMCO"
+      }
+    },
+    {
+      "id": "1933-10-10-krazy-kapers",
+      "date": "1933-10-10",
+      "title": "Krazy Kapers",
+      "artist": "Chocolate Dandies",
+      "edition": "265159-2",
+      "ref": "rust",
+      "note": "Listen for the handoffs between individual horn voices.",
+      "pass": 1,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Chocolate%20Dandies%20Krazy%20Kapers"
+    },
+    {
+      "id": "1933-10-16-symphony-in-riffs",
+      "date": "1933-10-16",
+      "title": "Symphony in Riffs",
+      "artist": "Benny Carter",
+      "edition": "Columbia 2898-D · 265162-2",
+      "ref": "ca",
+      "note": "Hear how short phrases build a longer composition.",
+      "pass": 1,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Benny%20Carter%20Symphony%20in%20Riffs"
+    },
+    {
+      "id": "1933-10-22-temptation",
+      "date": "1933-10-22",
+      "title": "Temptation",
+      "artist": "Bing Crosby",
+      "edition": "Brunswick 6695",
+      "ref": "bing",
+      "note": "A popular-song detour for the intimate microphone delivery. Check for a remake.",
+      "pass": 2,
+      "status": "Web",
+      "spotify": {
+        "uri": "spotify:track:2Xoz0cmPzM55PYB9lIftCR",
+        "url": "https://open.spotify.com/track/2Xoz0cmPzM55PYB9lIftCR",
+        "title": "Temptation",
+        "listing": "Temptation - song and lyrics by Bing Crosby",
+        "album": "Original Ballads of the 1920s & '30s Later Covered by Diana Krall",
+        "durationMs": 185000,
+        "playable": null,
+        "isrc": null
+      }
+    },
+    {
+      "id": "1933-11-02-zaz-zuh-zaz",
+      "date": "1933-11-02",
+      "title": "Zaz Zuh Zaz",
+      "artist": "Cab Calloway",
+      "edition": "78505-1",
+      "ref": "rust",
+      "note": "Listen to the band reply to nonsense syllables.",
+      "pass": 1,
+      "status": "Web",
+      "spotify": {
+        "uri": "spotify:track:74ctxdhRGU3YPqoTaYFdPT",
+        "url": "https://open.spotify.com/track/74ctxdhRGU3YPqoTaYFdPT",
+        "title": "Zaz Zuh Zaz",
+        "listing": "Zaz Zuh Zaz - song and lyrics by Cab Calloway",
+        "album": "This is Cab Calloway",
+        "durationMs": 208000,
+        "playable": null,
+        "isrc": null
+      }
+    },
+    {
+      "id": "1933-11-17-the-eel",
+      "date": "1933-11-17",
+      "title": "The Eel",
+      "artist": "Eddie Condon with Bud Freeman",
+      "edition": "Brunswick 6743 · B-14193-C",
+      "ref": "rust",
+      "note": "Follow Freeman’s winding tenor line. Check take C against October takes.",
+      "pass": 1,
+      "status": "Web",
+      "spotify": {
+        "uri": "spotify:track:3eVKcoEnY3LucUDSBnnJDz",
+        "url": "https://open.spotify.com/track/3eVKcoEnY3LucUDSBnnJDz",
+        "title": "The Eel",
+        "listing": "The Eel - song and lyrics by Eddie Condon",
+        "album": "Lotta Sax Appeal, A Saxophone Retrospective: From Jazz To Cool",
+        "durationMs": 193000,
+        "playable": null,
+        "isrc": null
+      }
+    },
+    {
+      "id": "1933-11-21-in-a-mist",
+      "date": "1933-11-21",
+      "title": "In a Mist",
+      "artist": "Red Norvo",
+      "edition": "B-14361-A",
+      "ref": "rust",
+      "note": "Compare the mallet attacks with Beiderbecke’s piano original.",
+      "pass": 2,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Red%20Norvo%20In%20a%20Mist"
+    },
+    {
+      "id": "1933-11-24-gimme-a-pigfoot",
+      "date": "1933-11-24",
+      "title": "Gimme a Pigfoot",
+      "artist": "Bessie Smith",
+      "edition": "152578-2",
+      "ref": "rust",
+      "note": "Listen to the punch lines and the spaces the horns leave open.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:2f6127b2JQb92pbQGadlth",
+        "title": "Gimme a Pigfoot and a Bottle of Beer",
+        "artists": [
+          "Bessie Smith"
+        ],
+        "album": "The Essential Bessie Smith",
+        "albumReleaseDate": "1997",
+        "durationMs": 210567,
+        "isrc": "USSM13300020",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2f6127b2JQb92pbQGadlth"
+      }
+    },
+    {
+      "id": "1933-11-24-im-down-in-the-dumps",
+      "date": "1933-11-24",
+      "title": "I’m Down in the Dumps",
+      "artist": "Bessie Smith",
+      "edition": "152580-2",
+      "ref": "rust",
+      "note": "A second side from Smith’s final session makes the blues phrasing easier to compare.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:0QNPRGsoA1qkpXwtAVmVon",
+        "title": "I'm Down In the Dumps - 78rpm Version",
+        "artists": [
+          "Bessie Smith"
+        ],
+        "album": "The Complete Recordings, Vol. 5: The Final Chapter",
+        "albumReleaseDate": "1996-02-06",
+        "durationMs": 192453,
+        "isrc": "USSM13300022",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0QNPRGsoA1qkpXwtAVmVon"
+      }
+    },
+    {
+      "id": "1933-11-27-a-hundred-years-from-today",
+      "date": "1933-11-27",
+      "title": "A Hundred Years from Today",
+      "artist": "Jack Teagarden with Benny Goodman",
+      "edition": "Columbia 2853-D · 152567",
+      "ref": "jack",
+      "note": "Hear the trombonist phrase as a singer. November 27 follows the session list. Check takes 1 and 2.",
+      "pass": 2,
+      "status": "Web",
+      "spotify": {
+        "uri": "spotify:track:53FgoTWJSbfxLX8KLUpM8c",
+        "url": "https://open.spotify.com/track/53FgoTWJSbfxLX8KLUpM8c",
+        "title": "A Hundred Years From Today",
+        "listing": "A Hundred Years From Today - song and lyrics by Jack Teagarden",
+        "album": "Jazz Figures / Jack Teagarden (1928-1934)",
+        "durationMs": 188000,
+        "playable": null,
+        "isrc": null
+      }
+    },
+    {
+      "id": "1933-11-27-your-mothers-son-in-law",
+      "date": "1933-11-27",
+      "title": "Your Mother’s Son-In-Law",
+      "artist": "Benny Goodman with Billie Holiday",
+      "edition": "152568-3",
+      "ref": "rust",
+      "note": "Listen for Holiday’s short vocal entrance on her recording debut.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:3CagY2CVUPn1gGAI9JC0jx",
+        "title": "Your Mother's Son-In-Law (with Benny Goodman & His Orchestra)",
+        "artists": [
+          "Billie Holiday",
+          "Benny Goodman"
+        ],
+        "album": "Lady Day: The Complete Billie Holiday On Columbia (1933-1944)",
+        "albumReleaseDate": "2001-10-01",
+        "durationMs": 165160,
+        "isrc": "USSM10103988",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3CagY2CVUPn1gGAI9JC0jx"
+      }
+    },
+    {
+      "id": "1933-12-04-daybreak-express",
+      "date": "1933-12-04",
+      "title": "Daybreak Express",
+      "artist": "Duke Ellington",
+      "edition": "77201-1",
+      "ref": "rust",
+      "note": "Trace the train from the first stirrings to full speed.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:6PlTlR4SBwZg7s6oQeThdp",
+        "title": "Daybreak Express - Take 1",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Ellington In Order, Volume 5 (1932-33)",
+        "albumReleaseDate": "2023-10-13",
+        "durationMs": 178433,
+        "isrc": "USBB19201164",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6PlTlR4SBwZg7s6oQeThdp"
+      }
+    },
+    {
+      "id": "1933-12-18-riffin-the-scotch",
+      "date": "1933-12-18",
+      "title": "Riffin’ the Scotch",
+      "artist": "Benny Goodman with Billie Holiday",
+      "edition": "152600-2",
+      "ref": "rust",
+      "note": "Compare Holiday’s rhythmic freedom with the November side.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:2tH9dtGVVT0HEMXqQUym9k",
+        "title": "Riffin' the Scotch (with Benny Goodman & His Orchestra)",
+        "artists": [
+          "Billie Holiday",
+          "Benny Goodman"
+        ],
+        "album": "Lady Day: The Complete Billie Holiday On Columbia (1933-1944)",
+        "albumReleaseDate": "2001-10-01",
+        "durationMs": 151506,
+        "isrc": "USSM10103989",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2tH9dtGVVT0HEMXqQUym9k"
+      }
+    },
+    {
+      "id": "1934-01-10-solitude",
+      "date": "1934-01-10",
+      "title": "Solitude",
+      "artist": "Duke Ellington",
+      "edition": "80149-1",
+      "ref": "rust",
+      "note": "Listen for the long gaps between phrases. Check against September.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:0Inl5BoAKj59tZNLPyyNJL",
+        "title": "Solitude",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Ellington In Order, Volume 6 (1934-36)",
+        "albumReleaseDate": "2023-11-17",
+        "durationMs": 212539,
+        "isrc": "USBB19900137",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0Inl5BoAKj59tZNLPyyNJL"
+      }
+    },
+    {
+      "id": "1934-01-15-if-dreams-come-true",
+      "date": "1934-01-15",
+      "title": "If Dreams Come True",
+      "artist": "Chick Webb",
+      "edition": "152686-3",
+      "ref": "rust",
+      "note": "Hear the drums shape the ends of phrases.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:40u135m5ncwu1tMimYM4P4",
+        "title": "If Dreams Come True",
+        "artists": [
+          "Chick Webb"
+        ],
+        "album": "Rhythm Man",
+        "albumReleaseDate": "1992-05-26",
+        "durationMs": 204000,
+        "isrc": "QM6P42371330",
+        "playable": true,
+        "url": "https://open.spotify.com/track/40u135m5ncwu1tMimYM4P4"
+      }
+    },
+    {
+      "id": "1934-01-16-le-jour-o-je-te-vis",
+      "date": "1934-01-16",
+      "title": "Le jour où je te vis",
+      "artist": "Jean Sablon with Django Reinhardt",
+      "edition": "Columbia · Paris",
+      "ref": "fr",
+      "note": "Listen for the guitar around the singer before the Hot Club sides.",
+      "pass": 2,
+      "status": "Web",
+      "spotify": {
+        "uri": "spotify:track:0YrciQhV93I5cje73QNxSC",
+        "url": "https://open.spotify.com/track/0YrciQhV93I5cje73QNxSC",
+        "title": "\"Le Jour Ou Je Te Vis\"",
+        "listing": "\"Le Jour Ou Je Te Vis\" - موسيقى وكلمات Django Reinhardt، Jean Sablon",
+        "album": "Django Reinhardt from A to Z, Vol. 5",
+        "durationMs": 191000,
+        "playable": null,
+        "isrc": null
+      }
+    },
+    {
+      "id": "1934-01-22-jitter-bug",
+      "date": "1934-01-22",
+      "title": "Jitter Bug",
+      "artist": "Cab Calloway",
+      "edition": "81090",
+      "ref": "rust",
+      "note": "Catch the dance instructions in the rhythm of the words.",
+      "pass": 1,
+      "status": "Web",
+      "spotify": {
+        "uri": "spotify:track:2fo1LftTeLSeAzxzA1jS3V",
+        "url": "https://open.spotify.com/track/2fo1LftTeLSeAzxzA1jS3V",
+        "title": "Jitter Bug",
+        "listing": "Jitter Bug - song and lyrics by Cab Calloway",
+        "album": "The Early Years 1930 - 1934 Disc D",
+        "durationMs": 190000,
+        "playable": null,
+        "isrc": null
+      }
+    },
+    {
+      "id": "1934-01-26-white-heat",
+      "date": "1934-01-26",
+      "title": "White Heat",
+      "artist": "Jimmie Lunceford",
+      "edition": "81324-1",
+      "ref": "rust",
+      "note": "Try following the inner parts at speed.",
+      "pass": 1,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Jimmie%20Lunceford%20White%20Heat"
+    },
+    {
+      "id": "1934-01-26-jazznocracy",
+      "date": "1934-01-26",
+      "title": "Jazznocracy",
+      "artist": "Jimmie Lunceford",
+      "edition": "81325-1",
+      "ref": "rust",
+      "note": "Hear how cleanly the band reenters after each break.",
+      "pass": 1,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Jimmie%20Lunceford%20Jazznocracy"
+    },
+    {
+      "id": "1934-02-02-georgia-jubilee",
+      "date": "1934-02-02",
+      "title": "Georgia Jubilee",
+      "artist": "Benny Goodman",
+      "edition": "152701-3",
+      "ref": "rust",
+      "note": "Trace the clarinet above the brass figures.",
+      "pass": 1,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Benny%20Goodman%20Georgia%20Jubilee"
+    },
+    {
+      "id": "1934-02-02-junk-man",
+      "date": "1934-02-02",
+      "title": "Junk Man",
+      "artist": "Benny Goodman with Mildred Bailey",
+      "edition": "152702",
+      "ref": "rust",
+      "note": "Listen to Bailey soften the front edge of each note.",
+      "pass": 2,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Benny%20Goodman%20with%20Mildred%20Bailey%20Junk%20Man"
+    },
+    {
+      "id": "1934-02-16-midnight-the-stars-and-you",
+      "date": "1934-02-16",
+      "title": "Midnight, the Stars and You",
+      "artist": "Ray Noble with Al Bowlly",
+      "edition": "OB-5900-2",
+      "ref": "radio",
+      "note": "A British dance-band contrast. Follow the slow lift into the vocal.",
+      "pass": 2,
+      "status": "Web",
+      "spotify": {
+        "uri": "spotify:track:2q8eL1atWmbAdC5HruWqaK",
+        "url": "https://open.spotify.com/track/2q8eL1atWmbAdC5HruWqaK",
+        "title": "Midnight, The Stars And You (feat. Ray Noble)",
+        "listing": "Midnight, The Stars And You (feat. Ray Noble) - song and lyrics by Al Bowlly, Ray Noble",
+        "album": "Love Is The Sweetest Thing",
+        "durationMs": 207000,
+        "playable": null,
+        "isrc": null
+      }
+    },
+    {
+      "id": "1934-03-06-hocus-pocus",
+      "date": "1934-03-06",
+      "title": "Hocus Pocus",
+      "artist": "Fletcher Henderson",
+      "edition": "81787",
+      "ref": "rust",
+      "note": "Pick out the answering figures tucked behind the lead.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:6Kb7STVoXTwSHruJ7wopKO",
+        "title": "Hocus Pocus",
+        "artists": [
+          "Fletcher Henderson"
+        ],
+        "album": "Jazz Heroes - Fletcher Henderson",
+        "albumReleaseDate": "2011-12-05",
+        "durationMs": 200097,
+        "isrc": "FR6V80346275",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6Kb7STVoXTwSHruJ7wopKO"
+      }
+    },
+    {
+      "id": "1934-03-26-madhouse",
+      "date": "1934-03-26",
+      "title": "Madhouse",
+      "artist": "Earl Hines",
+      "edition": "B-15003-A",
+      "ref": "rust",
+      "note": "Hear the abrupt accents that give the Chicago band its momentum.",
+      "pass": 1,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Earl%20Hines%20Madhouse"
+    },
+    {
+      "id": "1934-04-12-ebony-rhapsody",
+      "date": "1934-04-12",
+      "title": "Ebony Rhapsody",
+      "artist": "Duke Ellington with Ivie Anderson",
+      "edition": "79155-2",
+      "ref": "rust",
+      "note": "Listen for the shift between concert flourish and swing.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:2Uc7PV6XpQagctE5K8caQh",
+        "title": "Ebony Rhapsody",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Ellington In Order, Volume 6 (1934-36)",
+        "albumReleaseDate": "2023-11-17",
+        "durationMs": 203867,
+        "isrc": "USBB19900139",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2Uc7PV6XpQagctE5K8caQh"
+      }
+    },
+    {
+      "id": "1934-04-21-the-very-thought-of-you",
+      "date": "1934-04-21",
+      "title": "The Very Thought of You",
+      "artist": "Ray Noble with Al Bowlly",
+      "edition": "OB-6874-1",
+      "ref": "ray",
+      "note": "Hear how the words float across the bar line in Noble’s own setting.",
+      "pass": 2,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Ray%20Noble%20with%20Al%20Bowlly%20The%20Very%20Thought%20of%20You"
+    },
+    {
+      "id": "1934-05-14-moonglow",
+      "date": "1934-05-14",
+      "title": "Moonglow",
+      "artist": "Benny Goodman",
+      "edition": "152738-1",
+      "ref": "rust",
+      "note": "Keep the early orchestral reading separate from the later quartet.",
+      "pass": 1,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Benny%20Goodman%20Moonglow"
+    },
+    {
+      "id": "1934-05-16-i-wish-i-were-twins",
+      "date": "1934-05-16",
+      "title": "I Wish I Were Twins",
+      "artist": "Fats Waller and His Rhythm",
+      "edition": "82527",
+      "ref": "rust",
+      "note": "Start a three-way comparison with Waller’s comic phrasing.",
+      "pass": 1,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Fats%20Waller%20and%20His%20Rhythm%20I%20Wish%20I%20Were%20Twins"
+    },
+    {
+      "id": "1934-05-18-stompin-at-the-savoy",
+      "date": "1934-05-18",
+      "title": "Stompin’ at the Savoy",
+      "artist": "Chick Webb",
+      "edition": "152740-2",
+      "ref": "rust",
+      "note": "Listen for the lift into the bridge in Webb’s early recording.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:4vZnR8rHeZVS64IfizT9Jw",
+        "title": "Stompin' at the Savoy",
+        "artists": [
+          "Chick Webb"
+        ],
+        "album": "Big Band instrumentals: 16 Most Requested Songs",
+        "albumReleaseDate": "1992-10-13",
+        "durationMs": 190400,
+        "isrc": "USSM10028418",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4vZnR8rHeZVS64IfizT9Jw"
+      }
+    },
+    {
+      "id": "1934-08-16-bugle-call-rag",
+      "date": "1934-08-16",
+      "title": "Bugle Call Rag",
+      "artist": "Benny Goodman",
+      "edition": "CO-15644-1",
+      "ref": "rust",
+      "note": "Compare the brass signal with the earlier small-band treatments.",
+      "pass": 2,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Benny%20Goodman%20Bugle%20Call%20Rag"
+    },
+    {
+      "id": "1934-08-22-moon-glow",
+      "date": "1934-08-22",
+      "title": "Moon Glow",
+      "artist": "Art Tatum",
+      "edition": "Decca 38387-A",
+      "ref": "rust",
+      "note": "Hear the harmony shift under the tune Goodman recorded in May.",
+      "pass": 1,
+      "status": "Web",
+      "spotify": {
+        "uri": "spotify:track:5hUlWsHfdrWUtjII5nNG4S",
+        "url": "https://open.spotify.com/track/5hUlWsHfdrWUtjII5nNG4S",
+        "title": "Moonglow (08-22-34)",
+        "listing": "Moonglow (08-22-34) - song and lyrics by Art Tatum",
+        "album": "Complete Jazz Series 1932 - 1934",
+        "durationMs": 162000,
+        "playable": null,
+        "isrc": null
+      }
+    },
+    {
+      "id": "1934-09-11-big-johns-special",
+      "date": "1934-09-11",
+      "title": "Big John’s Special",
+      "artist": "Fletcher Henderson",
+      "edition": "38600-A",
+      "ref": "rust",
+      "note": "Follow the repeated brass figure through the changing background.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:066j0bpIu8ZKieBO06TrZF",
+        "title": "Big John's Special",
+        "artists": [
+          "Fletcher Henderson"
+        ],
+        "album": "Jazz Heroes - Fletcher Henderson",
+        "albumReleaseDate": "2011-12-05",
+        "durationMs": 176326,
+        "isrc": "FR6V80346280",
+        "playable": true,
+        "url": "https://open.spotify.com/track/066j0bpIu8ZKieBO06TrZF"
+      }
+    },
+    {
+      "id": "1934-09-12-down-south-camp-meetin",
+      "date": "1934-09-12",
+      "title": "Down South Camp Meetin’",
+      "artist": "Fletcher Henderson",
+      "edition": "38603-A",
+      "ref": "rust",
+      "note": "Listen to the sections gather into a full-band response.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:5fK5JKRTeNTrbfXyfltvyE",
+        "title": "Down South Camp Meeting",
+        "artists": [
+          "Fletcher Henderson"
+        ],
+        "album": "Fletcher Henderson & His Orchestra - Live at the Grand Terrace, Chicago, 1938",
+        "albumReleaseDate": "2008-02-05",
+        "durationMs": 190200,
+        "isrc": "US25T0891170",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5fK5JKRTeNTrbfXyfltvyE"
+      }
+    },
+    {
+      "id": "1934-09-12-wrappin-it-up",
+      "date": "1934-09-12",
+      "title": "Wrappin’ It Up",
+      "artist": "Fletcher Henderson",
+      "edition": "38604-B",
+      "ref": "rust",
+      "note": "Count four beats to the bar through the syncopated exchanges.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:3OcL8CppC8c4MkO9DDocgd",
+        "title": "Wrappin' It Up",
+        "artists": [
+          "Fletcher Henderson"
+        ],
+        "album": "The Craft",
+        "albumReleaseDate": "1921-01-08",
+        "durationMs": 161266,
+        "isrc": "DEUE12612741",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3OcL8CppC8c4MkO9DDocgd"
+      }
+    },
+    {
+      "id": "1934-09-12-saddest-tale",
+      "date": "1934-09-12",
+      "title": "Saddest Tale",
+      "artist": "Duke Ellington",
+      "edition": "B-15911-A",
+      "ref": "rust",
+      "note": "Compare the dark reed blend with Henderson’s brighter sound.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:4gb5jPLDzsGAVCZ2KPem8g",
+        "title": "Saddest Tale",
+        "artists": [
+          "Duke Ellington",
+          "Billie Holiday"
+        ],
+        "album": "Ellington In Order, Volume 6 (1934-36)",
+        "albumReleaseDate": "2023-11-17",
+        "durationMs": 196344,
+        "isrc": "USSM10104319",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4gb5jPLDzsGAVCZ2KPem8g"
+      }
+    },
+    {
+      "id": "1934-09-25-hotter-than-ell",
+      "date": "1934-09-25",
+      "title": "Hotter Than ’Ell",
+      "artist": "Fletcher Henderson",
+      "edition": "38725-A",
+      "ref": "rust",
+      "note": "Hear the riff build into the final chorus.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:6u3bycBdKZM7swbnSUq48i",
+        "title": "Hotter Than 'Ell",
+        "artists": [
+          "Fletcher Henderson"
+        ],
+        "album": "Wild Party!",
+        "albumReleaseDate": "1994-05-31",
+        "durationMs": 171640,
+        "isrc": "QM6P42382003",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6u3bycBdKZM7swbnSUq48i"
+      }
+    },
+    {
+      "id": "1934-09-28-youre-not-the-only-oyster-in-the-stew",
+      "date": "1934-09-28",
+      "title": "You’re Not the Only Oyster in the Stew",
+      "artist": "Fats Waller and His Rhythm",
+      "edition": "84422-1",
+      "ref": "rust",
+      "note": "Listen for the asides between sung phrases.",
+      "pass": 1,
+      "status": "Web",
+      "spotify": {
+        "uri": "spotify:track:2yIrBd4AeMcNORKz6ERZns",
+        "url": "https://open.spotify.com/track/2yIrBd4AeMcNORKz6ERZns",
+        "title": "You're Not the Only Oyster in the Stew",
+        "listing": "You're Not the Only Oyster in the Stew - song and lyrics by Fats Waller",
+        "album": "The Ultimate Jazz Store, Vol. 16",
+        "durationMs": 193000,
+        "playable": null,
+        "isrc": null
+      }
+    },
+    {
+      "id": "1934-10-04-rock-and-roll",
+      "date": "1934-10-04",
+      "title": "Rock and Roll",
+      "artist": "Boswell Sisters",
+      "edition": "LA-221-A",
+      "ref": "rust",
+      "note": "Follow the close harmony through the nautical wordplay.",
+      "pass": 2,
+      "status": "Web",
+      "spotify": {
+        "uri": "spotify:track:2MHwxIfCikO9Wp9BDr8MN1",
+        "url": "https://open.spotify.com/track/2MHwxIfCikO9Wp9BDr8MN1",
+        "title": "Rock and roll",
+        "listing": "Rock and roll – Musik und Lyrics von The Boswell Sisters, J. Grier Orchestra",
+        "album": "The Boswell Sisters, The Object of my Affection",
+        "durationMs": 165000,
+        "playable": null,
+        "isrc": null
+      }
+    },
+    {
+      "id": "1934-10-09-liza",
+      "date": "1934-10-09",
+      "title": "Liza",
+      "artist": "Art Tatum",
+      "edition": "38432-D",
+      "ref": "rust",
+      "note": "Listen for the stride bass under the changing chords.",
+      "pass": 1,
+      "status": "Web",
+      "spotify": {
+        "uri": "spotify:track:2Y4sWerfByx1cceH24Yjd2",
+        "url": "https://open.spotify.com/track/2Y4sWerfByx1cceH24Yjd2",
+        "title": "Liza (Take 'D')",
+        "listing": "Liza (Take 'D') - song and lyrics by George Gershwin, Art Tatum",
+        "album": "Hold That Tiger! (1933-1940)",
+        "durationMs": 184000,
+        "playable": null,
+        "isrc": null
+      }
+    },
+    {
+      "id": "1934-10-29-dream-of-you",
+      "date": "1934-10-29",
+      "title": "Dream of You",
+      "artist": "Jimmie Lunceford",
+      "edition": "38915-A",
+      "ref": "rust",
+      "note": "Hear how lightly the sections articulate a slow melody.",
+      "pass": 1,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Jimmie%20Lunceford%20Dream%20of%20You"
+    },
+    {
+      "id": "1934-11-07-on-the-sunny-side-of-the-street-part-1",
+      "date": "1934-11-07",
+      "title": "On the Sunny Side of the Street, Part 1",
+      "artist": "Louis Armstrong",
+      "edition": "1481½wpp",
+      "ref": "rust",
+      "note": "The Paris performance gives the song two sides to unfold.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:33kMm4NE6ywem6ZorMVvaW",
+        "title": "On The Sunny Side Of The Street - Part 1",
+        "artists": [
+          "Louis Armstrong"
+        ],
+        "album": "Jazz in Paris: Louis Armstrong and Friends",
+        "albumReleaseDate": "2001-01-01",
+        "durationMs": 176960,
+        "isrc": "FRZ023480040",
+        "playable": true,
+        "url": "https://open.spotify.com/track/33kMm4NE6ywem6ZorMVvaW"
+      }
+    },
+    {
+      "id": "1934-11-07-on-the-sunny-side-of-the-street-part-2",
+      "date": "1934-11-07",
+      "title": "On the Sunny Side of the Street, Part 2",
+      "artist": "Louis Armstrong",
+      "edition": "1482½wpp",
+      "ref": "rust",
+      "note": "Stay with the same pulse across the side break.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:6iWb8i6MofGuwFP033R5lC",
+        "title": "On The Sunny Side Of The Street - Part 2",
+        "artists": [
+          "Louis Armstrong"
+        ],
+        "album": "Jazz in Paris: Louis Armstrong and Friends",
+        "albumReleaseDate": "2001-01-01",
+        "durationMs": 187640,
+        "isrc": "FRZ023480050",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6iWb8i6MofGuwFP033R5lC"
+      }
+    },
+    {
+      "id": "1934-11-07-honeysuckle-rose",
+      "date": "1934-11-07",
+      "title": "Honeysuckle Rose",
+      "artist": "Fats Waller and His Rhythm",
+      "edition": "84921-1",
+      "ref": "rust",
+      "note": "Compare Waller’s vocal accents with McKinney’s Cotton Pickers in Volume 3.",
+      "pass": 1,
+      "status": "Web",
+      "spotify": {
+        "uri": "spotify:track:0f2y7XF2Aria4OsvkQHyol",
+        "url": "https://open.spotify.com/track/0f2y7XF2Aria4OsvkQHyol",
+        "title": "Honeysuckle Rose",
+        "listing": "Honeysuckle Rose - song and lyrics by Fats Waller",
+        "album": "Jazz In The Charts Vol. 19 - When I Grow Too Old To Dream",
+        "durationMs": 160000,
+        "playable": null,
+        "isrc": null
+      }
+    },
+    {
+      "id": "1934-11-16-alligator-crawl",
+      "date": "1934-11-16",
+      "title": "Alligator Crawl",
+      "artist": "Fats Waller",
+      "edition": "86210-1",
+      "ref": "rust",
+      "note": "Listen to the weight of the bass notes on solo piano.",
+      "pass": 2,
+      "status": "Web",
+      "spotify": {
+        "uri": "spotify:track:48iW3AVrs9h6CsnDLsz3lc",
+        "url": "https://open.spotify.com/track/48iW3AVrs9h6CsnDLsz3lc",
+        "title": "Alligator Crawl",
+        "listing": "Alligator Crawl - song and lyrics by Fats Waller",
+        "album": "Benjamin Button Memories",
+        "durationMs": 163000,
+        "playable": null,
+        "isrc": null
+      }
+    },
+    {
+      "id": "1934-11-16-vipers-drag",
+      "date": "1934-11-16",
+      "title": "Viper’s Drag",
+      "artist": "Fats Waller",
+      "edition": "86211-1",
+      "ref": "rust",
+      "note": "Catch the change from the creeping opening to stride.",
+      "pass": 1,
+      "status": "Web",
+      "spotify": {
+        "uri": "spotify:track:5aQh0MQkhss6n8oTald0w2",
+        "url": "https://open.spotify.com/track/5aQh0MQkhss6n8oTald0w2",
+        "title": "Vipers Drag (11-16-34)",
+        "listing": "Vipers Drag (11-16-34) - song and lyrics by Fats Waller",
+        "album": "Complete Jazz Series 1934 - 1935",
+        "durationMs": 179000,
+        "playable": null,
+        "isrc": null
+      }
+    },
+    {
+      "id": "1934-11-19-dont-be-that-way",
+      "date": "1934-11-19",
+      "title": "Don’t Be That Way",
+      "artist": "Chick Webb",
+      "edition": "39140-A",
+      "ref": "rust",
+      "note": "Listen for Webb kicking the ensemble into its next phrase.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:0gZ9dVmAJLDKw2xVLwIHNk",
+        "title": "Don't Be That Way",
+        "artists": [
+          "Chick Webb"
+        ],
+        "album": "The Savoy King",
+        "albumReleaseDate": "2024-08-16",
+        "durationMs": 153321,
+        "isrc": "PL71Z2445465",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0gZ9dVmAJLDKw2xVLwIHNk"
+      }
+    },
+    {
+      "id": "1934-11-19-blue-lou",
+      "date": "1934-11-19",
+      "title": "Blue Lou",
+      "artist": "Chick Webb",
+      "edition": "39142-A",
+      "ref": "rust",
+      "note": "Compare the lighter melodic line with the preceding side.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:1oN3Km1HvopEi3HYHCLARR",
+        "title": "Blue Lou",
+        "artists": [
+          "Chick Webb"
+        ],
+        "album": "Spinnin' The Webb",
+        "albumReleaseDate": "1994-01-01",
+        "durationMs": 179666,
+        "isrc": "USMC13439142",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1oN3Km1HvopEi3HYHCLARR"
+      }
+    },
+    {
+      "id": "1934-12-10-the-object-of-my-affection",
+      "date": "1934-12-10",
+      "title": "The Object of My Affection",
+      "artist": "Boswell Sisters",
+      "edition": "LA-278-A",
+      "ref": "rust",
+      "note": "A popular melody shows how the sisters reshape a familiar refrain.",
+      "pass": 2,
+      "status": "Web",
+      "spotify": {
+        "uri": "spotify:track:3K2YKJTB1ZqjbqcYq1xBBZ",
+        "url": "https://open.spotify.com/track/3K2YKJTB1ZqjbqcYq1xBBZ",
+        "title": "The Object Of My Affection",
+        "listing": "The Object Of My Affection - song and lyrics by The Boswell Sisters",
+        "album": "The Boswell Sisters Collection Vol. 5, 1933-36",
+        "durationMs": 202000,
+        "playable": null,
+        "isrc": null
+      }
+    },
+    {
+      "id": "1934-12-18-rhythm-is-our-business",
+      "date": "1934-12-18",
+      "title": "Rhythm Is Our Business",
+      "artist": "Jimmie Lunceford",
+      "edition": "39172",
+      "ref": "rust",
+      "note": "Hear the band introduce its own rhythmic personality.",
+      "pass": 1,
+      "status": "Web",
+      "spotify": {
+        "uri": "spotify:track:7iaeGL51N4I4Aj9XCcx6gj",
+        "url": "https://open.spotify.com/track/7iaeGL51N4I4Aj9XCcx6gj",
+        "title": "Rhythm Is Our Business",
+        "listing": "Rhythm Is Our Business - titre et paroles par Jimmie Lunceford",
+        "album": "Jazz Sound Lexicon 1934 Vol. 4",
+        "durationMs": 193000,
+        "playable": null,
+        "isrc": null
+      }
+    },
+    {
+      "id": "1934-12-28-dinah",
+      "date": "1934-12-28",
+      "title": "Dinah",
+      "artist": "Quintette du Hot Club de France",
+      "edition": "P-77161",
+      "ref": "django5",
+      "note": "Listen for the rhythm guitars doing the work of a drummer.",
+      "pass": 1,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Quintette%20du%20Hot%20Club%20de%20France%20Dinah"
+    },
+    {
+      "id": "1934-12-28-tiger-rag",
+      "date": "1934-12-28",
+      "title": "Tiger Rag",
+      "artist": "Quintette du Hot Club de France",
+      "edition": "P-77162",
+      "ref": "django5",
+      "note": "Compare the string attack with Tatum’s keyboard sprint.",
+      "pass": 1,
+      "status": "Web",
+      "spotify": {
+        "uri": "spotify:track:7h2W2404NGkImjI108DW3V",
+        "url": "https://open.spotify.com/track/7h2W2404NGkImjI108DW3V",
+        "title": "Tiger Rag",
+        "listing": "Tiger Rag - song and lyrics by Django Reinhardt, Stéphane Grappelli, Quintette du Hot Club de France",
+        "album": "Django Reinhardt on Vogue (1934 - 1951)",
+        "durationMs": 153000,
+        "playable": null,
+        "isrc": null
+      }
+    },
+    {
+      "id": "1934-12-28-i-saw-stars",
+      "date": "1934-12-28",
+      "title": "I Saw Stars",
+      "artist": "Quintette du Hot Club de France",
+      "edition": "P-77164",
+      "ref": "django5",
+      "note": "Follow the exchange between violin and guitar at a gentler pace.",
+      "pass": 1,
+      "status": "Web",
+      "spotify": {
+        "uri": "spotify:track:0XeRQuCpqJ2M0jgLHOFFUB",
+        "url": "https://open.spotify.com/track/0XeRQuCpqJ2M0jgLHOFFUB",
+        "title": "I Saw Stars",
+        "listing": "I Saw Stars - song and lyrics by Django Reinhardt",
+        "album": "Swing from Paris",
+        "durationMs": 164000,
+        "playable": null,
+        "isrc": null
+      }
+    },
+    {
+      "id": "1935-01-18-i-wish-i-were-twins",
+      "date": "1935-01-18",
+      "title": "I Wish I Were Twins",
+      "artist": "Valaida Snow",
+      "edition": "CE-6800-1 · London",
+      "ref": "val",
+      "note": "Compare Snow’s accents with Waller’s reading from May.",
+      "pass": 2,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Valaida%20Snow%20I%20Wish%20I%20Were%20Twins"
+    },
+    {
+      "id": "1935-01-28-taking-off",
+      "date": "1935-01-28",
+      "title": "Taking Off",
+      "artist": "Milton Brown and His Musical Brownies",
+      "edition": "Decca · Chicago",
+      "ref": "mil",
+      "note": "Listen for the sustained steel guitar against the Texas dance rhythm.",
+      "pass": 2,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Milton%20Brown%20and%20His%20Musical%20Brownies%20Taking%20Off"
+    },
+    {
+      "id": "1935-02-12-i-wish-i-were-twins",
+      "date": "1935-02-12",
+      "title": "I Wish I Were Twins",
+      "artist": "Coleman Hawkins with the Ramblers",
+      "edition": "AM-151 · Hilversum",
+      "ref": "hawk",
+      "note": "Let the tenor carry the lyric. Distinguish the February 4 Hague performance.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:7eijOu1buU5LG0Wq0Wug0R",
+        "title": "I Wish I Were Twins",
+        "artists": [
+          "Coleman Hawkins",
+          "The Ramblers Dance Orchestra"
+        ],
+        "album": "Americans in Holland Vol. 2 - the Great 1930s Unissued Studio Recordings",
+        "albumReleaseDate": "2011-01-07",
+        "durationMs": 157293,
+        "isrc": "NLA411100027",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7eijOu1buU5LG0Wq0Wug0R"
+      }
+    },
+    {
+      "id": "1935-03-08-the-isle-of-capri",
+      "date": "1935-03-08",
+      "title": "The Isle of Capri",
+      "artist": "Wingy Manone",
+      "edition": "Vocalion · 17005-1",
+      "ref": "wings",
+      "note": "A dance favorite recast by a New Orleans trumpeter.",
+      "pass": 2,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Wingy%20Manone%20The%20Isle%20of%20Capri"
+    },
+    {
+      "id": "1935-03-12-boogie-woogie",
+      "date": "1935-03-12",
+      "title": "Boogie Woogie",
+      "artist": "Cleo Brown",
+      "edition": "39399-A",
+      "ref": "cleo",
+      "note": "Hear the repeating bass figure under the breaks. March placement provisional pending January session check.",
+      "pass": 2,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Cleo%20Brown%20Boogie%20Woogie"
+    },
+    {
+      "id": "1935-04-ultrafox",
+      "date": "1935-04",
+      "title": "Ultrafox",
+      "artist": "Quintette du Hot Club de France",
+      "edition": "P-77354",
+      "ref": "django",
+      "note": "Follow the guitar’s accents against the rhythm section. Day unknown.",
+      "pass": 1,
+      "status": "Web",
+      "spotify": {
+        "uri": "spotify:track:71paOIieJAm4pCfTWipRyt",
+        "url": "https://open.spotify.com/track/71paOIieJAm4pCfTWipRyt",
+        "title": "Ultrafox",
+        "listing": "Ultrafox - song and lyrics by Stéphane Grappelli, Django Reinhardt, France Hot Club Quintet",
+        "album": "European Swing Giants, Vol.6: Django Reinhardt –The Ultraphone Sessions (Paris 1934-1935) and Rhythme (Brussels 1942)",
+        "durationMs": 199000,
+        "playable": null,
+        "isrc": null
+      }
+    },
+    {
+      "id": "1935-04-30-in-a-sentimental-mood",
+      "date": "1935-04-30",
+      "title": "In a Sentimental Mood",
+      "artist": "Duke Ellington",
+      "edition": "B-17406-1",
+      "ref": "rust",
+      "note": "Trace the rising phrase against the moving harmony.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:1vvTSe35vRj0NAoiKosRht",
+        "title": "In a Sentimental Mood",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Ellington In Order, Volume 6 (1934-36)",
+        "albumReleaseDate": "2023-11-17",
+        "durationMs": 193799,
+        "isrc": "USSM13500061",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1vvTSe35vRj0NAoiKosRht"
+      }
+    },
+    {
+      "id": "1935-05-08-lulus-back-in-town",
+      "date": "1935-05-08",
+      "title": "Lulu’s Back in Town",
+      "artist": "Fats Waller and His Rhythm",
+      "edition": "89760-1",
+      "ref": "rust",
+      "note": "Listen for the way Waller turns a list into a rhythmic joke.",
+      "pass": 1,
+      "status": "Web",
+      "spotify": {
+        "uri": "spotify:track:1oTQbkD4lCbYHSTBnXWGJ2",
+        "url": "https://open.spotify.com/track/1oTQbkD4lCbYHSTBnXWGJ2",
+        "title": "Lulu's Back in Town",
+        "listing": "Lulu's Back in Town - titre et paroles par Fats Waller",
+        "album": "Squeeze Me",
+        "durationMs": 154000,
+        "playable": null,
+        "isrc": null
+      }
+    },
+    {
+      "id": "1935-05-08-im-gonna-sit-right-down-and-write-myself-a-letter",
+      "date": "1935-05-08",
+      "title": "I’m Gonna Sit Right Down and Write Myself a Letter",
+      "artist": "Fats Waller and His Rhythm",
+      "edition": "89764-1",
+      "ref": "rust",
+      "note": "Compare the bounce of the accompaniment with the lonely premise.",
+      "pass": 1,
+      "status": "Web",
+      "spotify": {
+        "uri": "spotify:track:4IK94lxXpM4wP6jSfme0iG",
+        "url": "https://open.spotify.com/track/4IK94lxXpM4wP6jSfme0iG",
+        "title": "I'm Gonna Sit Right Down And Write Myself A Letter",
+        "listing": "I'm Gonna Sit Right Down And Write Myself A Letter - titre et paroles par Fats Waller",
+        "durationMs": null,
+        "playable": null,
+        "isrc": null
+      }
+    },
+    {
+      "id": "1935-05-29-runnin-wild",
+      "date": "1935-05-29",
+      "title": "Runnin’ Wild",
+      "artist": "Jimmie Lunceford",
+      "edition": "39554-A",
+      "ref": "rust",
+      "note": "Notice how the band keeps its bounce through the fast passages.",
+      "pass": 1,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Jimmie%20Lunceford%20Runnin%E2%80%99%20Wild"
+    },
+    {
+      "id": "1935-06-12-ill-chase-the-blues-away",
+      "date": "1935-06-12",
+      "title": "I’ll Chase the Blues Away",
+      "artist": "Chick Webb with Ella Fitzgerald",
+      "edition": "39614-A",
+      "ref": "rust",
+      "note": "Listen for Fitzgerald’s light attack on her first session. Check against October.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:5VkcdCweBA53UVSLawF7tK",
+        "title": "I'll Chase The Blues Away - Single Version / Matrix 39614",
+        "artists": [
+          "Ella Fitzgerald",
+          "Chick Webb"
+        ],
+        "album": "The Early Years - Part 1 (1935-1938)",
+        "albumReleaseDate": "1992-05-02",
+        "durationMs": 153226,
+        "isrc": "USMC13539614",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5VkcdCweBA53UVSLawF7tK"
+      }
+    },
+    {
+      "id": "1935-06-12-love-and-kisses",
+      "date": "1935-06-12",
+      "title": "Love and Kisses",
+      "artist": "Chick Webb with Ella Fitzgerald",
+      "edition": "39617-A",
+      "ref": "rust",
+      "note": "Compare the young singer’s approach to a more sustained line.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:4tAlkFd2LPmRmTfEzMuPu7",
+        "title": "Love And Kisses",
+        "artists": [
+          "Ella Fitzgerald",
+          "Chick Webb"
+        ],
+        "album": "The Early Years - Part 1 (1935-1938)",
+        "albumReleaseDate": "1992-05-02",
+        "durationMs": 198066,
+        "isrc": "USMC13539617",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4tAlkFd2LPmRmTfEzMuPu7"
+      }
+    },
+    {
+      "id": "1935-06-25-blue-skies",
+      "date": "1935-06-25",
+      "title": "Blue Skies",
+      "artist": "Benny Goodman",
+      "edition": "Victor 92522-2",
+      "ref": "rust",
+      "note": "Hear the shift from song melody to sectional riffs.",
+      "pass": 1,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Benny%20Goodman%20Blue%20Skies"
+    },
+    {
+      "id": "1935-06-26-cheek-to-cheek",
+      "date": "1935-06-26",
+      "title": "Cheek to Cheek",
+      "artist": "Fred Astaire with Leo Reisman",
+      "edition": "Brunswick 7486 · B-17732",
+      "ref": "cheek",
+      "note": "A film standard heard in its commercial recording. Check for later Astaire sessions.",
+      "pass": 2,
+      "status": "Web",
+      "spotify": {
+        "uri": "spotify:track:7LvogwZRmdzkyvqcUuSv3C",
+        "url": "https://open.spotify.com/track/7LvogwZRmdzkyvqcUuSv3C",
+        "title": "Cheek To Cheek - Top Hat USA 1935",
+        "listing": "Cheek To Cheek - Top Hat USA 1935 - song and lyrics by Fred Astaire",
+        "album": "Original Recordings - Let's Sing With Fred Astaire 1935-1938",
+        "durationMs": 208000,
+        "playable": null,
+        "isrc": null
+      }
+    },
+    {
+      "id": "1935-07-01-sometimes-im-happy",
+      "date": "1935-07-01",
+      "title": "Sometimes I’m Happy",
+      "artist": "Benny Goodman",
+      "edition": "Victor 25090 · 92546-1",
+      "ref": "rust",
+      "note": "Follow the Henderson arrangement as each section takes the lead.",
+      "pass": 1,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Benny%20Goodman%20Sometimes%20I%E2%80%99m%20Happy"
+    },
+    {
+      "id": "1935-07-01-king-porter-stomp",
+      "date": "1935-07-01",
+      "title": "King Porter Stomp",
+      "artist": "Benny Goodman",
+      "edition": "Victor 25090 · 92547-1",
+      "ref": "rust",
+      "note": "Compare the force of the brass with Henderson’s earlier treatment.",
+      "pass": 1,
+      "status": "Web",
+      "spotify": {
+        "uri": "spotify:track:30hqArSbLRJYZDwKj84aGr",
+        "url": "https://open.spotify.com/track/30hqArSbLRJYZDwKj84aGr",
+        "title": "King Porter Stomp",
+        "listing": "King Porter Stomp - song and lyrics by Benny Goodman",
+        "album": "Finest Tunes, 1929 - 1936",
+        "durationMs": 190000,
+        "playable": null,
+        "isrc": null
+      }
+    },
+    {
+      "id": "1935-07-02-i-wished-on-the-moon",
+      "date": "1935-07-02",
+      "title": "I Wished on the Moon",
+      "artist": "Teddy Wilson with Billie Holiday",
+      "edition": "B-17766-1",
+      "ref": "rust",
+      "note": "Listen to Wilson set up Holiday’s entrance.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:26PFH806WxbKCd2jTuOijd",
+        "title": "I Wished On the Moon (with Teddy Wilson & His Orchestra)",
+        "artists": [
+          "Billie Holiday",
+          "Teddy Wilson"
+        ],
+        "album": "Lady Day: The Complete Billie Holiday On Columbia - Vol. 1",
+        "albumReleaseDate": "2015-03-24",
+        "durationMs": 181240,
+        "isrc": "USSM10012032",
+        "playable": true,
+        "url": "https://open.spotify.com/track/26PFH806WxbKCd2jTuOijd"
+      }
+    },
+    {
+      "id": "1935-07-02-what-a-little-moonlight-can-do",
+      "date": "1935-07-02",
+      "title": "What a Little Moonlight Can Do",
+      "artist": "Teddy Wilson with Billie Holiday",
+      "edition": "B-17767-1",
+      "ref": "rust",
+      "note": "Hear Holiday rush and suspend syllables against a fast beat.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:0uWaNJQHQty3YkfLtiJSpT",
+        "title": "What a Little Moonlight Can Do (with Teddy Wilson & His Orchestra)",
+        "artists": [
+          "Billie Holiday",
+          "Teddy Wilson"
+        ],
+        "album": "Lady Day: The Complete Billie Holiday On Columbia (1933-1944)",
+        "albumReleaseDate": "2001-10-01",
+        "durationMs": 176026,
+        "isrc": "USSM13500035",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0uWaNJQHQty3YkfLtiJSpT"
+      }
+    },
+    {
+      "id": "1935-07-02-miss-brown-to-you",
+      "date": "1935-07-02",
+      "title": "Miss Brown to You",
+      "artist": "Teddy Wilson with Billie Holiday",
+      "edition": "B-17768-1",
+      "ref": "rust",
+      "note": "Compare the lighter conversational delivery from the same session.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:3xBbHATb8VAvFCptPfR1MT",
+        "title": "Miss Brown to You (with Teddy Wilson & His Orchestra)",
+        "artists": [
+          "Billie Holiday",
+          "Teddy Wilson"
+        ],
+        "album": "Lady Day: The Complete Billie Holiday On Columbia - Vol. 1",
+        "albumReleaseDate": "2015-03-24",
+        "durationMs": 178466,
+        "isrc": "USSM10012050",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3xBbHATb8VAvFCptPfR1MT"
+      }
+    },
+    {
+      "id": "1935-07-02-nagasaki",
+      "date": "1935-07-02",
+      "title": "Nagasaki",
+      "artist": "Cab Calloway",
+      "edition": "C-1055-A",
+      "ref": "rust",
+      "note": "Listen to the patter as a rhythmic feat alongside the Wilson sides.",
+      "pass": 2,
+      "status": "Web",
+      "spotify": {
+        "uri": "spotify:track:29qkLRdsSGYGDoNMWhMifk",
+        "url": "https://open.spotify.com/track/29qkLRdsSGYGDoNMWhMifk",
+        "title": "Nagasaki (07-02-35)",
+        "listing": "Nagasaki (07-02-35) - lagu dan lirik oleh Cab Calloway",
+        "album": "Complete Jazz Series 1934 - 1937",
+        "durationMs": 178000,
+        "playable": null,
+        "isrc": null
+      }
+    },
+    {
+      "id": "1935-07-02-ride-red-ride",
+      "date": "1935-07-02",
+      "title": "Ride, Red, Ride",
+      "artist": "Mills Blue Rhythm Band",
+      "edition": "Columbia 3087-D · CO-17759-1",
+      "ref": "ride",
+      "note": "Follow Red Allen over the band. Recheck the session day before locking.",
+      "pass": 2,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Mills%20Blue%20Rhythm%20Band%20Ride%2C%20Red%2C%20Ride"
+    },
+    {
+      "id": "1935-07-13-after-youve-gone",
+      "date": "1935-07-13",
+      "title": "After You’ve Gone",
+      "artist": "Benny Goodman Trio",
+      "edition": "Victor 92704-2",
+      "ref": "rust",
+      "note": "With Wilson and Krupa, listen for how the trio fills the space without bass.",
+      "pass": 1,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Benny%20Goodman%20Trio%20After%20You%E2%80%99ve%20Gone"
+    },
+    {
+      "id": "1935-07-13-body-and-soul",
+      "date": "1935-07-13",
+      "title": "Body and Soul",
+      "artist": "Benny Goodman Trio",
+      "edition": "Victor 92705-1",
+      "ref": "rust",
+      "note": "Compare the trio’s ballad pacing with its faster side.",
+      "pass": 1,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Benny%20Goodman%20Trio%20Body%20and%20Soul"
+    },
+    {
+      "id": "1935-08-02-truckin",
+      "date": "1935-08-02",
+      "title": "Truckin’",
+      "artist": "Fats Waller and His Rhythm",
+      "edition": "92915-1",
+      "ref": "rust",
+      "note": "Start the dance comparison with the singer’s running commentary.",
+      "pass": 2,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Fats%20Waller%20and%20His%20Rhythm%20Truckin%E2%80%99"
+    },
+    {
+      "id": "1935-08-19-truckin",
+      "date": "1935-08-19",
+      "title": "Truckin’",
+      "artist": "Duke Ellington with Ivie Anderson",
+      "edition": "B-17975-1",
+      "ref": "rust",
+      "note": "Compare the weight of the full band behind Anderson.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:0hFBf3K448GLXiSu1aVcSD",
+        "title": "Truckin'",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Ellington In Order, Volume 6 (1934-36)",
+        "albumReleaseDate": "2023-11-17",
+        "durationMs": 180017,
+        "isrc": "USSM11005116",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0hFBf3K448GLXiSu1aVcSD"
+      }
+    },
+    {
+      "id": "1935-09-02-djangology",
+      "date": "1935-09-02",
+      "title": "Djangology",
+      "artist": "Quintette du Hot Club de France",
+      "edition": "P-77540",
+      "ref": "django",
+      "note": "Listen for guitar and violin accenting different parts of the beat.",
+      "pass": 1,
+      "status": "Web",
+      "spotify": {
+        "uri": "spotify:track:03Xg42CFXTLRuNxw7uaL2z",
+        "url": "https://open.spotify.com/track/03Xg42CFXTLRuNxw7uaL2z",
+        "title": "Djangology",
+        "listing": "Djangology - titre et paroles par Quintette du Hot Club de France",
+        "album": "The Django Reinhardt Collection 1935-46",
+        "durationMs": 175000,
+        "playable": null,
+        "isrc": null
+      }
+    },
+    {
+      "id": "1935-09-12-reminiscing-in-tempo-part-1",
+      "date": "1935-09-12",
+      "title": "Reminiscing in Tempo, Part 1",
+      "artist": "Duke Ellington",
+      "edition": "B-18072-1",
+      "ref": "rust",
+      "note": "Hold on to the opening theme across all four sides.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:15edgCk3gS4tM4nkhgySAM",
+        "title": "Reminiscing In Tempo (Part 1)",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Ellington In Order, Volume 6 (1934-36)",
+        "albumReleaseDate": "2023-11-17",
+        "durationMs": 203602,
+        "isrc": "USSM11005118",
+        "playable": true,
+        "url": "https://open.spotify.com/track/15edgCk3gS4tM4nkhgySAM"
+      }
+    },
+    {
+      "id": "1935-09-12-reminiscing-in-tempo-part-2",
+      "date": "1935-09-12",
+      "title": "Reminiscing in Tempo, Part 2",
+      "artist": "Duke Ellington",
+      "edition": "B-18073-1",
+      "ref": "rust",
+      "note": "Track the changing reed colors through the transition.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:7kNtBLDkYGSE4O4mfdwHJn",
+        "title": "Reminiscing In Tempo (Part 2)",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Ellington In Order, Volume 6 (1934-36)",
+        "albumReleaseDate": "2023-11-17",
+        "durationMs": 194083,
+        "isrc": "USSM11005119",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7kNtBLDkYGSE4O4mfdwHJn"
+      }
+    },
+    {
+      "id": "1935-09-12-reminiscing-in-tempo-part-3",
+      "date": "1935-09-12",
+      "title": "Reminiscing in Tempo, Part 3",
+      "artist": "Duke Ellington",
+      "edition": "B-18074-2",
+      "ref": "rust",
+      "note": "Follow the inner voices as the melody recedes.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:3kEJMhUMkheB4Jtib311tZ",
+        "title": "Reminiscing In Tempo (Part 3)",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Ellington In Order, Volume 6 (1934-36)",
+        "albumReleaseDate": "2023-11-17",
+        "durationMs": 195584,
+        "isrc": "USSM11005120",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3kEJMhUMkheB4Jtib311tZ"
+      }
+    },
+    {
+      "id": "1935-09-12-reminiscing-in-tempo-part-4",
+      "date": "1935-09-12",
+      "title": "Reminiscing in Tempo, Part 4",
+      "artist": "Duke Ellington",
+      "edition": "B-18075-1",
+      "ref": "rust",
+      "note": "Listen for the return of familiar material at the close.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:6PT7JAicIt9nLLpXSJIIT6",
+        "title": "Reminiscing In Tempo (Part 4)",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Ellington In Order, Volume 6 (1934-36)",
+        "albumReleaseDate": "2023-11-17",
+        "durationMs": 193782,
+        "isrc": "USSM11005121",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6PT7JAicIt9nLLpXSJIIT6"
+      }
+    },
+    {
+      "id": "1935-09-23-osage-stomp",
+      "date": "1935-09-23",
+      "title": "Osage Stomp",
+      "artist": "Bob Wills and His Texas Playboys",
+      "edition": "Vocalion 03096 · Dallas",
+      "ref": "bob",
+      "note": "The fiddle-led Texas and Oklahoma circuit brings a different stomp into the sequence.",
+      "pass": 2,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Bob%20Wills%20and%20His%20Texas%20Playboys%20Osage%20Stomp"
+    },
+    {
+      "id": "1935-09-23-swanee-river",
+      "date": "1935-09-23",
+      "title": "Swanee River",
+      "artist": "Jimmie Lunceford",
+      "edition": "39997-A",
+      "ref": "rust",
+      "note": "Hear how a familiar tune survives rhythmic displacement.",
+      "pass": 1,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Jimmie%20Lunceford%20Swanee%20River"
+    },
+    {
+      "id": "1935-09-27-good-bye",
+      "date": "1935-09-27",
+      "title": "Good-Bye",
+      "artist": "Benny Goodman",
+      "edition": "Victor 97016-1",
+      "ref": "rust",
+      "note": "Listen for the long clarinet line over the band’s closing theme.",
+      "pass": 1,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Benny%20Goodman%20Good-Bye"
+    },
+    {
+      "id": "1935-10-03-im-in-the-mood-for-love",
+      "date": "1935-10-03",
+      "title": "I’m in the Mood for Love",
+      "artist": "Louis Armstrong",
+      "edition": "60021",
+      "ref": "rust",
+      "note": "Hear how Armstrong delays the words of a film melody.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:2KrjWR9ZHTZhgp0i4Tcgza",
+        "title": "I'm In The Mood For Love",
+        "artists": [
+          "Louis Armstrong"
+        ],
+        "album": "Satchmo: The Decca And Verve Years 1924-1967",
+        "albumReleaseDate": "2020-04-01",
+        "durationMs": 188026,
+        "isrc": "USMC13560021",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2KrjWR9ZHTZhgp0i4Tcgza"
+      }
+    },
+    {
+      "id": "1935-10-12-rhythm-and-romance",
+      "date": "1935-10-12",
+      "title": "Rhythm and Romance",
+      "artist": "Chick Webb with Ella Fitzgerald",
+      "edition": "60054-A",
+      "ref": "rust",
+      "note": "Compare Fitzgerald’s articulation with her June session.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:4HJ8gxpmWSLrE9BtaBFYx4",
+        "title": "Rhythm And Romance",
+        "artists": [
+          "Ella Fitzgerald",
+          "Chick Webb"
+        ],
+        "album": "The Early Years - Part 1 (1935-1938)",
+        "albumReleaseDate": "1992-05-02",
+        "durationMs": 185973,
+        "isrc": "USMC13660054",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4HJ8gxpmWSLrE9BtaBFYx4"
+      }
+    },
+    {
+      "id": "1935-10-25-if-you-were-mine",
+      "date": "1935-10-25",
+      "title": "If You Were Mine",
+      "artist": "Teddy Wilson with Billie Holiday",
+      "edition": "Brunswick 7554",
+      "ref": "rust",
+      "note": "Listen to the spaces Holiday leaves for Wilson’s replies.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:24I4Tp825sk8dSSxj6NgBq",
+        "title": "If You Were Mine (with Teddy Wilson & His Orchestra)",
+        "artists": [
+          "Billie Holiday",
+          "Teddy Wilson"
+        ],
+        "album": "Lady Day: The Complete Billie Holiday On Columbia - Vol. 1",
+        "albumReleaseDate": "2015-03-24",
+        "durationMs": 189866,
+        "isrc": "USSM10012024",
+        "playable": true,
+        "url": "https://open.spotify.com/track/24I4Tp825sk8dSSxj6NgBq"
+      }
+    },
+    {
+      "id": "1935-11-21-old-man-mose",
+      "date": "1935-11-21",
+      "title": "Old Man Mose",
+      "artist": "Louis Armstrong",
+      "edition": "60156",
+      "ref": "rust",
+      "note": "Follow the group responses that turn the story into a performance.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:1WVnPZGB34Ltl45KvBzyLm",
+        "title": "Old Man Mose",
+        "artists": [
+          "Louis Armstrong"
+        ],
+        "album": "The Decca Singles 1935-1946",
+        "albumReleaseDate": "2017-08-04",
+        "durationMs": 147979,
+        "isrc": "USUM71708527",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1WVnPZGB34Ltl45KvBzyLm"
+      }
+    },
+    {
+      "id": "1935-12-03-spreadin-rhythm-around",
+      "date": "1935-12-03",
+      "title": "Spreadin’ Rhythm Around",
+      "artist": "Teddy Wilson with Billie Holiday",
+      "edition": "B-18319-1",
+      "ref": "rust",
+      "note": "Listen for Holiday’s rhythmic play on the word rhythm.",
+      "pass": 1,
+      "status": "Web",
+      "spotify": {
+        "uri": "spotify:track:0u23I2asHh8W8F7MU21rgt",
+        "url": "https://open.spotify.com/track/0u23I2asHh8W8F7MU21rgt",
+        "title": "Spreading Rhythm Around",
+        "listing": "Spreading Rhythm Around - música y letra de Billie Holiday",
+        "album": "The Best of Billie Holiday",
+        "durationMs": 176000,
+        "playable": null,
+        "isrc": null
+      }
+    },
+    {
+      "id": "1935-12-19-solitude",
+      "date": "1935-12-19",
+      "title": "Solitude",
+      "artist": "Louis Armstrong",
+      "edition": "60251",
+      "ref": "rust",
+      "note": "Return to Ellington’s opening 1934 ballad through Armstrong’s phrasing.",
+      "pass": 2,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Louis%20Armstrong%20Solitude"
+    },
+    {
+      "id": "1935-12-23-my-blue-heaven",
+      "date": "1935-12-23",
+      "title": "My Blue Heaven",
+      "artist": "Jimmie Lunceford",
+      "edition": "Decca 712 · 60274-A",
+      "ref": "end",
+      "note": "Compare Gene Austin in Volume 2. The old song now moves to Lunceford’s ensemble beat.",
+      "pass": 1,
+      "status": "Search",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Jimmie%20Lunceford%20My%20Blue%20Heaven"
+    }
+  ]
+}

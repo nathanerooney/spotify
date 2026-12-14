@@ -1,0 +1,99 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { audit, catalog, poolReport, prepare, review, search, selectVolume, volumes } from './catalog.mjs';
+
+const read = name => readFileSync(new URL(name, import.meta.url), 'utf8').replaceAll('\r\n','\n');
+const pool = JSON.parse(read('volume-02/source.json'));
+const first = volumes['01'], second = volumes['02'];
+
+test('the Spotify order reproduces the verified comparison with local choices kept separate', () => {
+  const order = read('volume-01/comparison-order.md').split('## Review of all')[0];
+  const expected = [...order.matchAll(/^\| \d+ \| .*?open\.spotify\.com\/track\/(\w{22})/gm)].map(m => 'spotify:track:' + m[1]);
+  const {payload, omitted} = prepare(first);
+  assert.equal(expected.length, 103);
+  assert.deepEqual(payload.uris, expected);
+  assert.deepEqual(omitted, ['jh-060','jh-083']);
+  const rows = selectVolume(first);
+  assert.deepEqual(rows.filter(t => t.guide).map(t => t.guide),Array.from({length:100},(_,i) => i+1));
+  assert.deepEqual(rows.filter(t => t.local).map(t => t.guide), [60,75,83]);
+  const files = rows.flatMap(t => t.local ?? []).map(f => '../.local/audio/' + f.file);
+  assert.deepEqual(files,read('volume-01/local-recordings.m3u8').split('\n').filter(s => s.startsWith('../')));
+  assert.match(files[1], /Part I\.mp3$/);
+  assert.match(files[2], /Part II\.mp3$/);
+  assert.equal(rows.find(t => t.guide === 75).spotify.uri,expected[77]);
+});
+
+test('Volume 2 follows the cutoff, matches Spotify review and avoids repeated transfers', () => {
+  const rows = selectVolume(second);
+  assert.equal(rows.length,107);
+  assert.equal(rows[73].title,'Mississippi Mud');
+  assert.deepEqual(rows.slice(76,78).map(t => t.edition),['OKeh 8571, W400507','OKeh 8571, W400508']);
+  assert.equal(rows[81].title,'Thou Swell');
+  assert.equal(rows[0].date,'1925-11-18');
+  assert.equal(rows.at(-1).date,'1928-12-29');
+  const links = [...read('volume-02/spotify-order.md').matchAll(/open\.spotify\.com\/track\/(\w{22})/g)];
+  assert.deepEqual(prepare(second).payload.uris,links.map(m => 'spotify:track:' + m[1]));
+  assert.deepEqual(rows.filter(r => r.title === 'West End Blues').map(r => r.date),['1928-06-11','1928-06-28']);
+  const dates = rows.map(t => t.date);
+  assert.deepEqual(dates,dates.toSorted());
+  assert.deepEqual(rows.filter(t => t.date === '1926-02-26').map(t => t.title),
+    ['Georgia Grind','Heebie Jeebies','Cornet Chop Suey','Muskrat Ramble']);
+  assert.equal(rows[4].title,'Trouble in Mind');
+  const old = selectVolume(first).flatMap(t => t.spotify ? [t.spotify] : []);
+  assert.equal(rows.some(r => old.some(t => t.uri === r.spotify.uri || (t.isrc && t.isrc === r.spotify.isrc))),false);
+  assert.deepEqual(prepare(second).omitted,[]);
+});
+
+test('source audit distinguishes repeated transfers from new interpretations', () => {
+  const rows = audit(pool,second,[first]);
+  assert.equal(rows.length,163);
+  assert.match(rows[27].flags.join(),/Earlier URI/);
+  assert.match(rows[57].flags.join(),/Earlier ISRC/);
+  assert.match(rows[5].flags.join(),/Earlier title only/);
+  assert.match(rows[98].flags.join(),/Unavailable/);
+  assert.equal(rows.some(row => row.flags.some(f => f.startsWith('Selected #'))),true);
+  assert.equal(search('36241-3')[0].spotify.title,'The Chant (Take 3)');
+  assert.equal(search('Rhapsody in Blue')[0].local.length,2);
+  assert.equal(search('Wang Wang Blues')[0].evidence.includes('Whiteman'),true);
+});
+
+test('bad references, repeats and unavailable selections fail before export', () => {
+  const volume = {...second,order:second.order.slice(0,2)};
+  const data = {...catalog,recordings:structuredClone(selectVolume(volume))};
+  assert.throws(() => prepare({...volume,order:['missing']}),/Unknown recording/);
+  assert.throws(() => prepare({...volume,order:volume.order.concat(volume.order[0])}),/Repeated recording/);
+  data.recordings[1].spotify.uri = data.recordings[0].spotify.uri;
+  assert.throws(() => prepare(volume,data),/Repeated Spotify URI/);
+  data.recordings[1].spotify.playable = false;
+  assert.throws(() => prepare(volume,data),/Unverified availability/);
+});
+
+test('Volume 3 follows Volume 2 in date order and matches the verified Spotify sequence', () => {
+  const volume = volumes['03'];
+  const rows = selectVolume(volume);
+  assert.equal(rows.length,122);
+  assert.deepEqual(['1929','1930','1931','1932'].map(y => rows.filter(t => t.date.startsWith(y)).length),[35,32,28,27]);
+  assert.equal(rows[0].date,'1929-01-16');
+  assert.equal(rows.at(-1).date,'1932-12-13');
+  assert.ok(rows[0].date > selectVolume(second).at(-1).date);
+  const dates = rows.map(r => r.date);
+  assert.deepEqual(dates,[...dates].sort());
+  const earlier = [first,second].flatMap(v => selectVolume(v)).filter(r => r.spotify);
+  for (const field of ['uri','isrc']) {
+    const seen = new Set(earlier.map(r => r.spotify[field]).filter(Boolean));
+    for (const row of rows) {
+      const key = row.spotify[field];
+      assert.ok(key && !seen.has(key),row.id);
+      seen.add(key);
+    }
+  }
+  const links = [...read('volume-03/spotify-order.md').matchAll(/open\.spotify\.com\/track\/(\w{22})/g)];
+  assert.deepEqual(prepare(volume).payload.uris,links.map(m => 'spotify:track:' + m[1]));
+  assert.equal(read('volume-03/listening.md'),review('03'));
+});
+
+test('saved listening guides and source audit reflect current selections', () => {
+  for (const key of ['01','02']) assert.equal(read('volume-'+key+'/listening.md'),review(key));
+  assert.equal(read('volume-02/candidates.md'),poolReport('02'));
+});

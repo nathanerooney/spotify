@@ -1,0 +1,1155 @@
+{
+  "workbook": "Jazz_History_Volume_01_1913-1925_Revised.xlsx",
+  "sha256": "99a2b42c309dcdb7ea4ce837211c1ac14c1dc08594b382475a3bdf683eb972d7",
+  "sheet": "01 Listening sequence",
+  "asOf": "2026-12-13",
+  "playlistId": "0w2gQLPyYF37py8a6JwMbV",
+  "snapshot": "AAABOEnQTUgPmmIrh7x3fnwn0cCgTbz+",
+  "name": "Jazz History 1913-1925",
+  "tracks": [
+    { "position": 1, "title": "Down Home Rag", "artist": "Europe's Society Orchestra", "uri": "spotify:track:1HMf7OvrUa4vY01JHPFTie" },
+    { "position": 2, "title": "Too Much Mustard", "artist": "Europe's Society Orchestra", "uri": "spotify:track:7eBW3sNwIo4q4SQsdfB17j" },
+    { "position": 3, "title": "Castle House Rag", "artist": "James Europe's Society Orchestra", "uri": "spotify:track:3XOfikJBmAB0LbORzQsGAn" },
+    { "position": 4, "title": "Down Home Rag", "artist": "The Versatile Four", "uri": "spotify:track:3O2VVhGvEmacor0GVtxs5n" },
+    { "position": 5, "title": "Maple Leaf Rag", "artist": "Scott Joplin", "uri": "spotify:track:2pxjdd6dbTiNN0rWyWdMAN" },
+    { "position": 6, "title": "Down Home Rag", "artist": "Wilbur Sweatman", "uri": "spotify:track:4x0ZYy0N96EYkaAfuUKPV5" },
+    { "position": 7, "title": "Livery Stable Blues", "artist": "Original Dixieland Jazz Band", "uri": "spotify:track:3QEzHrVUsYs5ijbYcFi3oH" },
+    { "position": 8, "title": "Dixieland Jass Band One-Step (Intro. 'That Teasin' Rag') - 1992 Remastered", "artist": "Original Dixieland Jazz Band", "uri": "spotify:track:4V0JZOguDF7ixUNyoJsXha" },
+    { "position": 9, "title": "Darktown Strutters'ball", "artist": "Original Dixieland Jazz Band", "uri": "spotify:track:4z7yUqiz0XMxPw3jixdKZ9" },
+    { "position": 10, "title": "Indiana", "artist": "Original Dixieland Jass Band", "uri": "spotify:track:3gcWEUSKnGJvYTtUTYh40t" },
+    { "position": 11, "title": "Ole Miss Rag", "artist": "W.C. Handy", "uri": "spotify:track:5dBSGqP9cmKM6rZd0lb5OC" },
+    { "position": 12, "title": "At The Jazz Band Ball - Remastered 1992", "artist": "Original Dixieland Jazz Band, Nick LaRocca", "uri": "spotify:track:1Cj3i5Gt4qruQ5L0847i1b" },
+    { "position": 13, "title": "Tiger Rag - 1992 Remastered", "artist": "Original Dixieland Jazz Band, Nick LaRocca", "uri": "spotify:track:7kgKDLJ2e9UzHK5TQDJALp" },
+    { "position": 14, "title": "Sensation Rag - 1992 Remastered", "artist": "Original Dixieland Jazz Band, Nick LaRocca", "uri": "spotify:track:5bubP2FCpOG4aqZ9QvMpjx" },
+    { "position": 15, "title": "Clarinet Marmalade Blues - Remastered 1992", "artist": "Original Dixieland Jazz Band, Nick LaRocca", "uri": "spotify:track:716wPHeUZ8VDR6zLkIPCfu" },
+    { "position": 16, "title": "Ev'rybody's Crazy 'Bout the Doggone Blues, But I'm Happy", "artist": "Wilbur C. Sweatman's Original Jazz Band", "uri": "spotify:track:01RfbqT8SxPgWmfLMWwwXj" },
+    { "position": 17, "title": "That Moaning Trombone", "artist": "James Reese Europe's 369th U.S. Infantry \"Hell Fighters\" Band", "uri": "spotify:track:5e9PDUJKaQURV0VpDIe6GM" },
+    { "position": 18, "title": "Memphis Blues", "artist": "James Reese Europe's 369th U.S. Infantry \"Hell Fighters\" Band", "uri": "spotify:track:0vWINKVhHM7XuUq8kV8pAU" },
+    { "position": 19, "title": "Clarinet Marmalade", "artist": "James Reese Europe's 369th U.S. Infantry \"Hell Fighters\" Band", "uri": "spotify:track:3dDuYSRjden32Rxp3iBDrJ" },
+    { "position": 20, "title": "Wang Wang Blues", "artist": "Paul Whiteman & His Orchestra", "uri": "spotify:track:73eCW5EqzrKhZXNpzQOZsw" },
+    { "position": 21, "title": "Crazy Blues", "artist": "Mamie Smith", "uri": "spotify:track:5j6tQBJnNG4wLLdVISJ5g2" },
+    { "position": 22, "title": "Whispering", "artist": "Paul Whiteman And His Ambassador Orchestra", "uri": "spotify:track:1bbSoUUQwJ2KUv5IuQJAWl" },
+    { "position": 23, "title": "Down Home Blues", "artist": "Ethel Waters, Cordy Williams' Jazz Master", "uri": "spotify:track:2HfWpZacrljaYgvH678ON2" },
+    { "position": 24, "title": "Bandana Days", "artist": "Eubie Blake & His Shuffle Along Orchestra", "uri": "spotify:track:2BJjsQqeBoBIRkWDSE1AlL" },
+    { "position": 25, "title": "Carolina Shout", "artist": "James P. Johnson", "uri": "spotify:track:20MqMBvmdiPXDFEsmUkFN8" },
+    { "position": 26, "title": "Keep Off the Grass", "artist": "James P. Johnson", "uri": "spotify:track:3djsgDWuq2PP3mbMllrjJp" },
+    { "position": 27, "title": "St. Louis Blues", "artist": "Original Dixieland Jazz Band", "uri": "spotify:track:4C4tZK2DZUflgKb2QVw1GA" },
+    { "position": 28, "title": "St. Louis Blues", "artist": "W.C. Handy", "uri": "spotify:track:0p6NOOOm3SiEzgzO09z0lh" },
+    { "position": 29, "title": "Ory's Creole Trombone", "artist": "Ory's Sunshine Orchestra", "uri": "spotify:track:3LIALaEHEXJ1Es7yI9adpz" },
+    { "position": 30, "title": "Society Blues", "artist": "Kid Ory's Sunshine Band", "uri": "spotify:track:3rHcHKlPcBbOmSEHKJYyHj" },
+    { "position": 31, "title": "Panama", "artist": "New Orleans Rhythm Kings, Paul Mares and his Friars Society Orchestra", "uri": "spotify:track:5JgeHZMaQZWS8VVRnzTQYz" },
+    { "position": 32, "title": "My Man Rocks Me (With One Steady Roll)", "artist": "Trixie Smith and The Jazz Masters", "uri": "spotify:track:03RHptYW7t5R1A6maMfG6F" },
+    { "position": 33, "title": "Muscle Shoals Blues - Remastered 2026 in Super Stereo", "artist": "Fats Waller", "uri": "spotify:track:38NufSvKhZl2INjONsogPL" },
+    { "position": 34, "title": "I Wish I Could Shimmy Like My Sister Kate", "artist": "Original Memphis Five", "uri": "spotify:track:7jq2COa2aFmTji85q7msUa" },
+    { "position": 35, "title": "Downhearted Blues", "artist": "Bessie Smith", "uri": "spotify:track:5JUhjSyjxtO4uEguZfyf26" },
+    { "position": 36, "title": "Gulf Coast Blues", "artist": "Bessie Smith", "uri": "spotify:track:4iumy8o9WuL1S8es2F2ftY" },
+    { "position": 37, "title": "Tin Roof Blues", "artist": "New Orleans Rhythm Kings", "uri": "spotify:track:3vnROTEaxrv2HmL041XCsf" },
+    { "position": 38, "title": "That's A Plenty", "artist": "New Orleans Rhythm Kings", "uri": "spotify:track:4PLDrhviMjtfSN7axk8ukJ" },
+    { "position": 39, "title": "Maple Leaf Rag", "artist": "New Orleans Rhythm Kings", "uri": "spotify:track:3CJt8lRFFvoASOnULBR54B" },
+    { "position": 40, "title": "Just Gone", "artist": "King Oliver's Creole Jazz Band", "uri": "spotify:track:0bgFR7MzEDnO7zmnn0mP60" },
+    { "position": 41, "title": "Canal Street Blues", "artist": "King Oliver's Creole Jazz Band", "uri": "spotify:track:55K4wxzM7Lrp2wI4aYSoqA" },
+    { "position": 42, "title": "Chimes Blues", "artist": "King Oliver's Creole Jazz Band", "uri": "spotify:track:3rauXVLOOM5BlxWqUcDpkg" },
+    { "position": 43, "title": "Weather Bird Rag", "artist": "King Oliver's Creole Jazz Band", "uri": "spotify:track:23zcIUHxGpMeIun5tKXkGv" },
+    { "position": 44, "title": "Dipper Mouth Blues - 1", "artist": "King Oliver's Creole Jazz Band", "uri": "spotify:track:3k46kMK63PBO2zGJufJ6gk" },
+    { "position": 45, "title": "Froggie Moore", "artist": "King Oliver", "uri": "spotify:track:0BS6yfJTRvW6IFsmoy9Cj2" },
+    { "position": 46, "title": "'Tain't Nobody's Bizness If I Do", "artist": "Bessie Smith", "uri": "spotify:track:2il8ICaZ6X9eQ8GiobqqcJ" },
+    { "position": 47, "title": "Snake Rag", "artist": "King Oliver's Creole Jazz Band", "uri": "spotify:track:4kh3PjxDWbunzTH8dilPyv" },
+    { "position": 48, "title": "High Society Rag", "artist": "King Oliver's Creole Jazz Band", "uri": "spotify:track:1v6uMpwYCNa6FFYXFzsqRw" },
+    { "position": 49, "title": "King Porter Stomp", "artist": "Jelly Roll Morton", "uri": "spotify:track:0BSmm3x2fXczZuML8c8IlT" },
+    { "position": 50, "title": "Milenberg Joys", "artist": "New Orleans Rhythm Kings, Jelly Roll Morton", "uri": "spotify:track:6EWZtbZ5ZbtGcLMJB0wRR6" },
+    { "position": 51, "title": "Mr. Jelly Lord - #C", "artist": "New Orleans Rhythm Kings", "uri": "spotify:track:045GMUhnOOjNfmEn00A06Z" },
+    { "position": 52, "title": "New Orleans Blues (Joys)", "artist": "Jelly Roll Morton", "uri": "spotify:track:1e2wLGPZP72Qq1SxXFl10w" },
+    { "position": 53, "title": "London Blues", "artist": "Jelly Roll Morton", "uri": "spotify:track:7sVWqpiOlZ33w2nBciXDtU" },
+    { "position": 54, "title": "Grandpa's Spells", "artist": "Jelly Roll Morton", "uri": "spotify:track:4mKjzXzavsGXT6P9wtKomD" },
+    { "position": 55, "title": "The Pearls", "artist": "Jelly Roll Morton", "uri": "spotify:track:4rLWBZnPs16ePEbSPO7rMW" },
+    { "position": 56, "title": "Wolverine Blues", "artist": "Jelly Roll Morton", "uri": "spotify:track:6hF1PAuMW2ot0eSvOt9xse" },
+    { "position": 57, "title": "Kansas City Stomp", "artist": "Jelly Roll Morton", "uri": "spotify:track:1R4XZg4qCGRSlb6vd4LgLU" },
+    { "position": 58, "title": "Wild Cat Blues (feat. Sidney Bechet)", "artist": "Clarence Williams' Blue Five, Sidney Bechet", "uri": "spotify:track:1hXvtcuRbQPlFHJBx8dwhO" },
+    { "position": 59, "title": "Kansas City Man Blues", "artist": "Sidney Bechet (soprano saxophone, clarinet)", "uri": "spotify:track:5vqCgi9PT47boZJwB2BF55" },
+    { "position": 60, "title": "Land Of Cotton Blues", "artist": "The Georgians", "uri": "spotify:track:5OzIIjbX3QWUb1UGxC5Fv2" },
+    { "position": 61, "title": "Mean, Mean Mama", "artist": "Original Indiana Five", "uri": "spotify:track:1VR12u0lURc21sx9IZrYkV" },
+    { "position": 62, "title": "Working Man's Blues", "artist": "King Oliver's Creole Jazz Band", "uri": "spotify:track:3sbNN8WBxm0iqGQID8MFaJ" },
+    { "position": 63, "title": "Buddy's Habit", "artist": "King Oliver's Creole Jazz Band", "uri": "spotify:track:0YcfHlyDIX540GbPMf0LCF" },
+    { "position": 64, "title": "Tears", "artist": "King Oliver", "uri": "spotify:track:54RtcPC2xkQp3vvV8KDrwv" },
+    { "position": 65, "title": "Guitar Rag", "artist": "Sylvester Weaver", "uri": "spotify:track:5xwCQuoGnPdgqw2omrgmCq" },
+    { "position": 66, "title": "Old Fashioned Love - from \"Runnin' Wild\"", "artist": "The Georgians", "uri": "spotify:track:0bGhK6x1cOtaVFOTkEVrUr" },
+    { "position": 67, "title": "Bo-Weavil Blues", "artist": "Ma Rainey", "uri": "spotify:track:1SOYWCWhE9HKB9wYYgQwxn" },
+    { "position": 68, "title": "Aunt Hager's Children's Blues", "artist": "Ladd's Black Aces", "uri": "spotify:track:7nlYOCTqhOuejdCcOtSl80" },
+    { "position": 69, "title": "Charleston", "artist": "James P. Johnson", "uri": "spotify:track:0KVfpf977CueTQtor6kDEA" },
+    { "position": 70, "title": "Fade Away Blues", "artist": "Perry Bradford's Jazz Phools", "uri": "spotify:track:1lKyCobwnJBh8wv5RaH9nf" },
+    { "position": 71, "title": "St. Louis Gal", "artist": "Original Memphis Five", "uri": "spotify:track:7fmNlrXxW88wLB9xtUoh9L" },
+    { "position": 72, "title": "Who's Sorry Now?", "artist": "Original Memphis Five", "uri": "spotify:track:6u0T90VRp6tZFNfK11vbNM" },
+    { "position": 73, "title": "'Tain't Nobody's Bizness If I Do", "artist": "Bessie Smith", "uri": "spotify:track:2AZgaYZSwUosJD71J2N2Zo" },
+    { "position": 74, "title": "Fidgety Feet", "artist": "Wolverine Orchestra", "uri": "spotify:track:6wqbSPsKmH2nXy65CCne0w" },
+    { "position": 75, "title": "Jazz Me Blues", "artist": "Wolverine Orchestra", "uri": "spotify:track:3Ky743Uwe0M8YOhILu0ZPY" },
+    { "position": 76, "title": "Chicago Stomp", "artist": "Jimmy Blythe", "uri": "spotify:track:0BHWCqmyCWIQ73RmbPZV8n" },
+    { "position": 77, "title": "Riverboat Shuffle", "artist": "Wolverine Orchestra", "uri": "spotify:track:4jmZE0Q39MkW7L1myX7rqr" },
+    { "position": 78, "title": "Savannah", "artist": "The Georgians", "uri": "spotify:track:5lfZtkbNjrWISSYi4TOD2p" },
+    { "position": 79, "title": "San", "artist": "Georgia Melodians", "uri": "spotify:track:2zgXXnxmF2ddtKfNRTdxkZ" },
+    { "position": 80, "title": "Copenhagen", "artist": "Fletcher Henderson", "uri": "spotify:track:1Wn6akf6TLBaVJgMcbE8UM" },
+    { "position": 81, "title": "See See Rider Blues (Take 1)", "artist": "Ma Rainey", "uri": "spotify:track:0YZnvHqwtoev2MwObrNmed" },
+    { "position": 82, "title": "Everybody Loves My Baby", "artist": "Clarence Williams' Blue Five", "uri": "spotify:track:5YVgTFgm2MqxOdq9HiRQO8" },
+    { "position": 83, "title": "Shanghai Shuffle", "artist": "Louis Armstrong, Fletcher Henderson & His Orchestra", "uri": "spotify:track:1HaxEolW84BiYRB6sqok0b" },
+    { "position": 84, "title": "Cake Walking Babies From Home", "artist": "Red Onion Jazz Babies", "uri": "spotify:track:4u4XgMOzvBOcxPBFaRy3Un" },
+    { "position": 85, "title": "It Had to Be You", "artist": "Isham Jones", "uri": "spotify:track:5fADlXciU58EAuF7cTolSm" },
+    { "position": 86, "title": "Jelly Roll Blues", "artist": "Jelly Roll Morton", "uri": "spotify:track:20qCPF96wkeepK6KUYrSBO" },
+    { "position": 87, "title": "King Porter Stomp", "artist": "Jelly Roll Morton, King Oliver", "uri": "spotify:track:1ZImlyYxN1MQIUCtz3cY1y" },
+    { "position": 88, "title": "South", "artist": "Bennie Moten", "uri": "spotify:track:28NNI1VJzog1vJa7rwzN6F" },
+    { "position": 89, "title": "Cake Walking Babies", "artist": "Louis Armstrong, Clarence Williams, Sidney Bechet, Eva Taylor", "uri": "spotify:track:7kBUrHOYyLjMykUN1muHHL" },
+    { "position": 90, "title": "St. Louis Blues", "artist": "Bessie Smith, Louis Armstrong", "uri": "spotify:track:6T3ksjC4K8IPqw1hvH5SKJ" },
+    { "position": 91, "title": "Davenport Blues", "artist": "Bix Beiderbecke", "uri": "spotify:track:3j2OgaB1zNjCfNH2xnXZrW" },
+    { "position": 92, "title": "Careless Love", "artist": "Papa Celestin", "uri": "spotify:track:1Nv74oD4T9joNjznLJkPtB" },
+    { "position": 93, "title": "Careless Love Blues - Bessie Smith & Louis Armstrong - Remastered 2026 in Super Stereo by Good Gold Records", "artist": "Bessie Smith, Louis Armstrong, Fred Longshaw, Charlie Green", "uri": "spotify:track:5x6vlK7pZsnNFa00C3wEvx" },
+    { "position": 94, "title": "Sugar Foot Stomp", "artist": "Fletcher Henderson & His Orchestra", "uri": "spotify:track:0hVXLEvV5RQXVAGs9WipND" },
+    { "position": 95, "title": "I Ain't Gonna Play No Second Fiddle", "artist": "Perry Bradford's Jazz Phools", "uri": "spotify:track:430C7SJwQfF2ZzsD0B1WHq" },
+    { "position": 96, "title": "Mr Johnson's Blues", "artist": "Lonnie Johnson", "uri": "spotify:track:66yWOMKSBm9mvx8reIqFfH" },
+    { "position": 97, "title": "Gut Bucket Blues", "artist": "Louis Armstrong & His Hot Five", "uri": "spotify:track:0rEP2CDOuvUm4zbhIPZAkK" },
+    { "position": 98, "title": "My Heart", "artist": "Louis Armstrong & His Hot Five", "uri": "spotify:track:7y7gNlCv5WhDdBFXV1vGp2" },
+    { "position": 99, "title": "Yes! I'm in the Barrel", "artist": "Louis Armstrong & His Hot Five", "uri": "spotify:track:1qlX1t0ws9AyIksvKCzh83" },
+    { "position": 100, "title": "The Dicty Blues", "artist": "Fletcher Henderson & His Orchestra", "uri": "spotify:track:61tErLhlHebN3G51ssuyqH" },
+    { "position": 101, "title": "Elephant's Wobble", "artist": "Bennie Moten", "uri": "spotify:track:4hYSS859pVlo5GhoNqSgr0" },
+    { "position": 102, "title": "Mabel's Dream", "artist": "King Oliver's Creole Jazz Band", "uri": "spotify:track:2yoJ56mDANain33ZpdQ13r" },
+    { "position": 103, "title": "Riverside Blues", "artist": "King Oliver's Creole Jazz Band", "uri": "spotify:track:4o5q379TOt6WaQdZLk0q3o" },
+    { "position": 104, "title": "The Charleston", "artist": "The Golden Gate Orchestra", "uri": "spotify:track:7JuyqJWEjhF4Gr17jgb6h9" }
+  ],
+  "entries": [
+    {
+      "n": 1,
+      "date": "1913-12-29",
+      "artist": "Europe's Society Orchestra",
+      "title": "Down Home Rag",
+      "version": "Victor 35359-B",
+      "position": 1
+    },
+    {
+      "n": 2,
+      "date": "1913-12-29",
+      "artist": "Europe's Society Orchestra",
+      "title": "Too Much Mustard",
+      "version": "Victor 35359-A",
+      "position": 2
+    },
+    {
+      "n": 3,
+      "date": "1914-02-10",
+      "artist": "Europe's Society Orchestra",
+      "title": "Castle House Rag",
+      "version": "Victor 35372-B",
+      "position": 3
+    },
+    {
+      "n": 4,
+      "date": "1916-02-03",
+      "artist": "The Versatile Four",
+      "title": "Down Home Rag",
+      "version": "London session",
+      "position": 4
+    },
+    {
+      "n": 5,
+      "date": "1916-12",
+      "artist": "Wilbur Sweatman",
+      "title": "Down Home Rag",
+      "version": "Emerson recording",
+      "position": 6
+    },
+    {
+      "n": 6,
+      "date": "1917-02-26",
+      "artist": "Original Dixieland Jass Band",
+      "title": "Livery Stable Blues",
+      "version": "Victor 18255",
+      "position": 7
+    },
+    {
+      "n": 7,
+      "date": "1917-02-26",
+      "artist": "Original Dixieland Jass Band",
+      "title": "Dixieland Jass Band One-Step",
+      "version": "Victor 18255",
+      "position": 8
+    },
+    {
+      "n": 8,
+      "date": "1917-05-31",
+      "artist": "Original Dixieland Jass Band",
+      "title": "Darktown Strutters' Ball",
+      "version": "Columbia 264",
+      "position": 9
+    },
+    {
+      "n": 9,
+      "date": "1917-05-31",
+      "artist": "Original Dixieland Jass Band",
+      "title": "Indiana",
+      "version": "Columbia session",
+      "position": 10
+    },
+    {
+      "n": 10,
+      "date": "1917-09",
+      "artist": "Handy's Orchestra of Memphis",
+      "title": "Ole Miss Rag",
+      "version": "Columbia recording",
+      "position": 11
+    },
+    {
+      "n": 11,
+      "date": "1918-03-25",
+      "artist": "Original Dixieland Jazz Band",
+      "title": "At the Jazz Band Ball",
+      "version": "Victor session",
+      "position": 12
+    },
+    {
+      "n": 12,
+      "date": "1918-07-17",
+      "artist": "Original Dixieland Jazz Band",
+      "title": "Tiger Rag",
+      "version": "Victor 18553",
+      "position": 13
+    },
+    {
+      "n": 13,
+      "date": "1918-07-17",
+      "artist": "Original Dixieland Jazz Band",
+      "title": "Clarinet Marmalade",
+      "version": "Victor session",
+      "position": 15
+    },
+    {
+      "n": 14,
+      "date": "1918",
+      "artist": "Wilbur Sweatman's Jazz Orchestra",
+      "title": "Everybody's Crazy 'Bout the Doggone Blues (But I'm Happy)",
+      "version": "Columbia",
+      "position": 16
+    },
+    {
+      "n": 15,
+      "date": "1919-03",
+      "artist": "Jim Europe's 369th Infantry Hell Fighters Band",
+      "title": "That Moaning Trombone",
+      "version": "Pathé",
+      "position": 17
+    },
+    {
+      "n": 16,
+      "date": "1919-03",
+      "artist": "Jim Europe's 369th Infantry Hell Fighters Band",
+      "title": "Memphis Blues",
+      "version": "1919 Pathé recording; month approximate",
+      "position": 18
+    },
+    {
+      "n": 17,
+      "date": "1919-05",
+      "artist": "Jim Europe's 369th Infantry Hell Fighters Band",
+      "title": "Clarinet Marmalade",
+      "version": "Pathé",
+      "position": 19
+    },
+    {
+      "n": 18,
+      "date": "1920-08-09",
+      "artist": "Paul Whiteman and His Ambassador Orchestra",
+      "title": "Wang Wang Blues",
+      "version": "Victor 18694; B-24392-2",
+      "position": 20
+    },
+    {
+      "n": 19,
+      "date": "1920-08-10",
+      "artist": "Mamie Smith and Her Jazz Hounds",
+      "title": "Crazy Blues",
+      "version": "OKeh 4169",
+      "position": 21
+    },
+    {
+      "n": 20,
+      "date": "1920-08-23",
+      "artist": "Paul Whiteman and His Ambassador Orchestra",
+      "title": "Whispering",
+      "version": "Victor 18690-A",
+      "position": 22
+    },
+    {
+      "n": 21,
+      "date": "1921-05",
+      "artist": "Ethel Waters",
+      "title": "Down Home Blues",
+      "version": "Black Swan 2010",
+      "position": 23
+    },
+    {
+      "n": 22,
+      "date": "1921-07-15",
+      "artist": "Eubie Blake and His Shuffle Along Orchestra",
+      "title": "Bandana Days",
+      "version": "Victor; matrix B-25466",
+      "position": 24
+    },
+    {
+      "n": 23,
+      "date": "1921",
+      "artist": "James P. Johnson",
+      "title": "Carolina Shout",
+      "version": "OKeh",
+      "position": 25
+    },
+    {
+      "n": 24,
+      "date": "1921",
+      "artist": "James P. Johnson",
+      "title": "Keep Off the Grass",
+      "version": "1921 audio recording",
+      "position": 26
+    },
+    {
+      "n": 25,
+      "date": "1921",
+      "artist": "Original Dixieland Jazz Band with Al Bernard",
+      "title": "St. Louis Blues",
+      "version": "Victor",
+      "position": 27,
+      "note": "Check the vocal credit for Al Bernard."
+    },
+    {
+      "n": 26,
+      "date": "1922-06",
+      "artist": "Kid Ory's Sunshine Orchestra",
+      "title": "Ory's Creole Trombone",
+      "version": "Sunshine recording",
+      "position": 29
+    },
+    {
+      "n": 27,
+      "date": "1922-06",
+      "artist": "Kid Ory's Sunshine Orchestra",
+      "title": "Society Blues",
+      "version": "Sunshine recording",
+      "position": 30
+    },
+    {
+      "n": 28,
+      "date": "1922-08-29",
+      "artist": "Friars Society Orchestra (New Orleans Rhythm Kings)",
+      "title": "Bugle Call Rag",
+      "version": "Gennett 4967-B",
+      "position": null,
+      "candidate": {
+        "uri": "spotify:track:32KZxdQl6qnnOYKW4J8TGq",
+        "title": "Bugle Call Blues",
+        "artist": "New Orleans Rhythm Kings",
+        "album": "New Orleans Rhythm Kings: Complete Recordings 1922-1925"
+      },
+      "note": "Gennett 4967-B was issued as Bugle Call Blues. Look for that title."
+    },
+    {
+      "n": 29,
+      "date": "1922-08-29",
+      "artist": "Friars Society Orchestra (New Orleans Rhythm Kings)",
+      "title": "Farewell Blues",
+      "version": "Gennett",
+      "position": null,
+      "candidate": {
+        "uri": "spotify:track:7EsyYOe9EHHl3Y9nmFdpFp",
+        "title": "Farewell Blues",
+        "artist": "New Orleans Rhythm Kings",
+        "album": "New Orleans Rhythm Kings: Complete Recordings 1922-1925"
+      },
+      "note": "Use the same Rhythm Kings collection as Bugle Call Blues."
+    },
+    {
+      "n": 30,
+      "date": "1922-08-29",
+      "artist": "Friars Society Orchestra (New Orleans Rhythm Kings)",
+      "title": "Panama",
+      "version": "Gennett",
+      "position": 31
+    },
+    {
+      "n": 31,
+      "date": "1922-09",
+      "artist": "Trixie Smith with the Jazz Masters",
+      "title": "My Man Rocks Me (With One Steady Roll)",
+      "version": "1922 Black Swan original, not later rerecordings",
+      "position": 32
+    },
+    {
+      "n": 32,
+      "date": "1922-10",
+      "artist": "Fats Waller",
+      "title": "Muscle Shoals Blues",
+      "version": "OKeh",
+      "position": 33,
+      "note": "Super Stereo reissue. Check whether a mono transfer would be preferable."
+    },
+    {
+      "n": 33,
+      "date": "1922",
+      "artist": "Original Memphis Five",
+      "title": "I Wish I Could Shimmy Like My Sister Kate",
+      "version": "1922 recording",
+      "position": 34
+    },
+    {
+      "n": 34,
+      "date": "1923-02-16",
+      "artist": "Bessie Smith",
+      "title": "Downhearted Blues",
+      "version": "Columbia A3844",
+      "position": 35
+    },
+    {
+      "n": 35,
+      "date": "1923-02-16",
+      "artist": "Bessie Smith",
+      "title": "Gulf Coast Blues",
+      "version": "Columbia A3844",
+      "position": 36
+    },
+    {
+      "n": 36,
+      "date": "1923-03",
+      "artist": "New Orleans Rhythm Kings",
+      "title": "Tin Roof Blues",
+      "version": "Gennett",
+      "position": 37
+    },
+    {
+      "n": 37,
+      "date": "1923-03",
+      "artist": "New Orleans Rhythm Kings",
+      "title": "That's a Plenty",
+      "version": "Gennett",
+      "position": 38
+    },
+    {
+      "n": 38,
+      "date": "1923-04-05",
+      "artist": "King Oliver's Creole Jazz Band",
+      "title": "Just Gone",
+      "version": "Gennett 5133; 11383-B",
+      "position": 40
+    },
+    {
+      "n": 39,
+      "date": "1923-04-05",
+      "artist": "King Oliver's Creole Jazz Band",
+      "title": "Canal Street Blues",
+      "version": "Gennett 5133; 11384-B",
+      "position": 41
+    },
+    {
+      "n": 40,
+      "date": "1923-04-05",
+      "artist": "King Oliver's Creole Jazz Band",
+      "title": "Chimes Blues",
+      "version": "Gennett 5135; 11387-A; date also cited Apr 6",
+      "position": 42
+    },
+    {
+      "n": 41,
+      "date": "1923-04-06",
+      "artist": "King Oliver's Creole Jazz Band",
+      "title": "Weather Bird Rag",
+      "version": "Gennett 5132; 11388",
+      "position": 43
+    },
+    {
+      "n": 42,
+      "date": "1923-04-06",
+      "artist": "King Oliver's Creole Jazz Band",
+      "title": "Dipper Mouth Blues",
+      "version": "Gennett 5132; 11389-B",
+      "position": 44
+    },
+    {
+      "n": 43,
+      "date": "1923-04-06",
+      "artist": "King Oliver's Creole Jazz Band",
+      "title": "Froggie Moore",
+      "version": "Gennett 5135; 11390-B",
+      "position": 45
+    },
+    {
+      "n": 44,
+      "date": "1923-04-26",
+      "artist": "Bessie Smith",
+      "title": "'Tain't Nobody's Bizness If I Do",
+      "version": "Columbia A3898; issued performance (check take/date against reissue)",
+      "position": 46,
+      "note": "Two different Spotify IDs at 46 and 73. Keep 46 as the working match and compare the transfers."
+    },
+    {
+      "n": 45,
+      "date": "1923-06-22",
+      "artist": "King Oliver's Creole Jazz Band",
+      "title": "Snake Rag",
+      "version": "OKeh 8391-A",
+      "position": 47,
+      "note": "Check the June OKeh performance against the April Gennett side."
+    },
+    {
+      "n": 46,
+      "date": "1923-06-22",
+      "artist": "King Oliver's Creole Jazz Band",
+      "title": "High Society Rag",
+      "version": "OKeh 8393-B",
+      "position": 48
+    },
+    {
+      "n": 47,
+      "date": "1923-07-17",
+      "artist": "Jelly Roll Morton",
+      "title": "King Porter Stomp",
+      "version": "Gennett 5289; matrix 11537",
+      "position": 49
+    },
+    {
+      "n": 48,
+      "date": "1923-07-17",
+      "artist": "New Orleans Rhythm Kings with Jelly Roll Morton",
+      "title": "Milenberg Joys",
+      "version": "Gennett",
+      "position": 50
+    },
+    {
+      "n": 49,
+      "date": "1923-07-17",
+      "artist": "New Orleans Rhythm Kings with Jelly Roll Morton",
+      "title": "Mr. Jelly Lord",
+      "version": "Gennett; take C",
+      "position": 51
+    },
+    {
+      "n": 50,
+      "date": "1923-07-17",
+      "artist": "Jelly Roll Morton",
+      "title": "New Orleans Joys (New Orleans Blues)",
+      "version": "Gennett 5486; matrix 11538",
+      "position": 52
+    },
+    {
+      "n": 51,
+      "date": "1923-07-18",
+      "artist": "New Orleans Rhythm Kings with Jelly Roll Morton",
+      "title": "London Blues",
+      "version": "Gennett",
+      "position": 53,
+      "candidate": {
+        "uri": "spotify:track:13y7OhM1WB7o9JfU6VV98I",
+        "title": "London Blues",
+        "artist": "New Orleans Rhythm Kings, Jelly Roll Morton",
+        "album": "New Orleans Rhythm Kings: Complete Recordings 1922-1925"
+      },
+      "note": "The current credit lists Morton alone. The suggested transfer credits both the Rhythm Kings and Morton."
+    },
+    {
+      "n": 52,
+      "date": "1923-07-18",
+      "artist": "Jelly Roll Morton",
+      "title": "Grandpa's Spells",
+      "version": "Gennett 1923 piano solo",
+      "position": 54
+    },
+    {
+      "n": 53,
+      "date": "1923-07-18",
+      "artist": "Jelly Roll Morton",
+      "title": "The Pearls",
+      "version": "Gennett 1923 piano solo",
+      "position": 55
+    },
+    {
+      "n": 54,
+      "date": "1923-07-18",
+      "artist": "Jelly Roll Morton",
+      "title": "Wolverine Blues",
+      "version": "Gennett 1923 piano solo",
+      "position": 56
+    },
+    {
+      "n": 55,
+      "date": "1923-07-18",
+      "artist": "Jelly Roll Morton",
+      "title": "Kansas City Stomp",
+      "version": "Gennett 1923 piano solo",
+      "position": 57
+    },
+    {
+      "n": 56,
+      "date": "1923-07",
+      "artist": "Clarence Williams' Blue Five",
+      "title": "Wild Cat Blues",
+      "version": "OKeh",
+      "position": 58
+    },
+    {
+      "n": 57,
+      "date": "1923-07",
+      "artist": "Clarence Williams' Blue Five",
+      "title": "Kansas City Man Blues",
+      "version": "OKeh",
+      "position": 59,
+      "note": "Sidney Bechet is the only credited artist on this transfer. Confirm the Blue Five session."
+    },
+    {
+      "n": 58,
+      "date": "1923-08",
+      "artist": "Fletcher Henderson and His Orchestra",
+      "title": "The Dicty Blues",
+      "version": "Vocalion; select 1923 version on A Study in Frustration; Aug 7/9 disputed",
+      "position": 100,
+      "note": "The current album is The Fletcher Henderson Story. Confirm the 1923 Vocalion side."
+    },
+    {
+      "n": 59,
+      "date": "1923-09",
+      "artist": "Bennie Moten's Kansas City Orchestra",
+      "title": "Elephant's Wobble",
+      "version": "OKeh",
+      "position": 101
+    },
+    {
+      "n": 60,
+      "date": "1923-10-10",
+      "artist": "Arthur Gibbs and His Gang",
+      "title": "Charleston",
+      "version": "Victor 19165-B; 28729-2; not a piano-roll reconstruction",
+      "position": null,
+      "note": "No matching Gibbs result in the searches. James P. Johnson and Golden Gate are different performances."
+    },
+    {
+      "n": 61,
+      "date": "1923-10",
+      "artist": "King Oliver's Creole Jazz Band",
+      "title": "Mabel's Dream",
+      "version": "OKeh 8235; 8487-A; not Paramount version",
+      "position": 102,
+      "note": "Check OKeh 8487-A against the Paramount takes."
+    },
+    {
+      "n": 62,
+      "date": "1923-10",
+      "artist": "King Oliver's Creole Jazz Band",
+      "title": "Riverside Blues",
+      "version": "OKeh 40034; 8484-A; not Paramount version",
+      "position": 103,
+      "note": "Check OKeh 8484-A against Paramount 1624-2."
+    },
+    {
+      "n": 63,
+      "date": "1923-10",
+      "artist": "King Oliver's Creole Jazz Band",
+      "title": "Tears",
+      "version": "OKeh 40000; matrix 8476; prefer issued take",
+      "position": 64,
+      "note": "Already in Spotify at 64. The workbook puts it immediately after Riverside Blues."
+    },
+    {
+      "n": 64,
+      "date": "1923-12-11",
+      "artist": "Armand Piron's New Orleans Orchestra",
+      "title": "New Orleans Wiggle",
+      "version": "Victor 1923",
+      "position": null,
+      "candidate": {
+        "uri": "spotify:track:0Hzw9kDfO0tzJ1BepTBLit",
+        "title": "New Orleans Wiggle",
+        "artist": "Piron's New Orleans Orchestra",
+        "album": "Piron's New Orleans Orchestra"
+      },
+      "note": "Piron is listed under his orchestra name."
+    },
+    {
+      "n": 65,
+      "date": "1923-12",
+      "artist": "Ma Rainey",
+      "title": "Bo-Weavil Blues",
+      "version": "Paramount",
+      "position": 67
+    },
+    {
+      "n": 66,
+      "date": "1924-02-18",
+      "artist": "The Wolverines",
+      "title": "Fidgety Feet",
+      "version": "Gennett",
+      "position": 74
+    },
+    {
+      "n": 67,
+      "date": "1924-02-18",
+      "artist": "The Wolverines",
+      "title": "Jazz Me Blues",
+      "version": "Gennett; not 1927 Bix and His Gang",
+      "position": 75
+    },
+    {
+      "n": 68,
+      "date": "1924-02-23",
+      "artist": "Mound City Blue Blowers",
+      "title": "Arkansas Blues",
+      "version": "Brunswick",
+      "position": null,
+      "candidate": {
+        "uri": "spotify:track:74eAqbZa5MM5pF5t7ATN9v",
+        "title": "Arkansas Blues",
+        "artist": "McKenzie's Candy Kids, Mound City Blue Blowers",
+        "album": "Red McKenzie Volume 1 (1924 - 1927)"
+      },
+      "note": "The reissue credits McKenzie’s Candy Kids and the Mound City Blue Blowers."
+    },
+    {
+      "n": 69,
+      "date": "1924-03-16",
+      "artist": "Fate Marable's Society Orchestra",
+      "title": "Frankie and Johnny",
+      "version": "OKeh",
+      "position": null,
+      "candidate": {
+        "uri": "spotify:track:3T4h2XyNBU61ZJ76EBQr3R",
+        "title": "Frankie and Johnny",
+        "artist": "Fate Marable's Society Syncopators",
+        "album": "New Orleans in the '20s 1924-1925"
+      },
+      "note": "Spotify credits the Society Syncopators. Check the OKeh session."
+    },
+    {
+      "n": 70,
+      "date": "1924-03",
+      "artist": "Johnny De Droit's New Orleans Jazz Orchestra",
+      "title": "Number Two Blues",
+      "version": "OKeh",
+      "position": null,
+      "candidate": {
+        "uri": "spotify:track:1zYgL8fMJG9UrtuDNDy2zX",
+        "title": "Number Two Blues",
+        "artist": "Johnny De Droit And His New Orleans Orchestra",
+        "album": "New Orleans in the '20s 1924-1925"
+      }
+    },
+    {
+      "n": 71,
+      "date": "1924-04-24",
+      "artist": "Isham Jones and His Orchestra",
+      "title": "It Had to Be You",
+      "version": "Brunswick 2614; instrumental fox-trot",
+      "position": 85
+    },
+    {
+      "n": 72,
+      "date": "1924-05-06",
+      "artist": "The Wolverines",
+      "title": "Riverboat Shuffle",
+      "version": "Gennett",
+      "position": 77
+    },
+    {
+      "n": 73,
+      "date": "1924-05-06",
+      "artist": "The Wolverines",
+      "title": "Copenhagen",
+      "version": "Gennett",
+      "position": null,
+      "candidate": {
+        "uri": "spotify:track:3TPGi7rkTs9syrmYIyEytO",
+        "title": "Copenhagen",
+        "artist": "The Wolverine Orchestra",
+        "album": "The Song Hits of 1924"
+      },
+      "note": "Use the Wolverines here. Henderson’s version belongs at 78."
+    },
+    {
+      "n": 74,
+      "date": "1924-06-09",
+      "artist": "Jelly Roll Morton",
+      "title": "Jelly Roll Blues",
+      "version": "Gennett 5552; 11911",
+      "position": 86
+    },
+    {
+      "n": 75,
+      "date": "1924-06-10",
+      "artist": "George Gershwin with Paul Whiteman's Concert Orchestra",
+      "title": "Rhapsody in Blue",
+      "version": "Victor 55225; not 1927 electrical version",
+      "position": null,
+      "candidate": {
+        "uri": "spotify:track:282cdI4DK8zmlRx6metzFp",
+        "title": "Rhapsody In Blue",
+        "artist": "George Gershwin, Paul Whiteman Concert Orchestra, Paul Whiteman",
+        "album": "GERSHWIN, George: Gershwin Plays Gershwin (1919-1931)"
+      },
+      "note": "The Naxos reissue is a strong lead for the 1924 acoustic performance. Check against Victor 55225."
+    },
+    {
+      "n": 76,
+      "date": "1924-09",
+      "artist": "The Wolverines",
+      "title": "Big Boy",
+      "version": "Gennett",
+      "position": null,
+      "candidate": {
+        "uri": "spotify:track:3efriZv5vQYd6kHXRcnZBn",
+        "title": "Big Boy",
+        "artist": "Bix Beiderbecke, The Wolverine Orchestra",
+        "album": "All Time Jazz: Bix Beiderbecke"
+      },
+      "note": "Confirm the session on this Beiderbecke reissue."
+    },
+    {
+      "n": 77,
+      "date": "1924-10-17",
+      "artist": "Clarence Williams' Blue Five",
+      "title": "Texas Moaner Blues",
+      "version": "OKeh 8171",
+      "position": null,
+      "candidate": {
+        "uri": "spotify:track:6bHLRSv45A6WViScF5ADhU",
+        "title": "Texas Moaner Blues - 78rpm Version",
+        "artist": "Clarence Williams' Blue Five",
+        "album": "The Essential Sidney Bechet"
+      }
+    },
+    {
+      "n": 78,
+      "date": "1924-10-30",
+      "artist": "Fletcher Henderson and His Orchestra",
+      "title": "Copenhagen",
+      "version": "Vocalion 14926",
+      "position": 80
+    },
+    {
+      "n": 79,
+      "date": "1924-10",
+      "artist": "Ma Rainey with her Georgia Jazz Band",
+      "title": "See See Rider Blues",
+      "version": "Paramount 12252",
+      "position": 81
+    },
+    {
+      "n": 80,
+      "date": "1924-11-06",
+      "artist": "Clarence Williams' Blue Five",
+      "title": "Everybody Loves My Baby",
+      "version": "OKeh 8181",
+      "position": 82
+    },
+    {
+      "n": 81,
+      "date": "1924-11-07",
+      "artist": "Fletcher Henderson and His Orchestra",
+      "title": "Shanghai Shuffle",
+      "version": "Vocalion 14935",
+      "position": 83
+    },
+    {
+      "n": 82,
+      "date": "1924-11-29",
+      "artist": "Bennie Moten's Kansas City Orchestra",
+      "title": "South",
+      "version": "OKeh",
+      "position": 88
+    },
+    {
+      "n": 83,
+      "date": "1924-11",
+      "artist": "The Washingtonians (Duke Ellington)",
+      "title": "Choo Choo (Gotta Hurry Home)",
+      "version": "Blu-Disc T1002; archive fallback",
+      "position": null,
+      "note": "No Washingtonians match found. Other bands recorded the same composition."
+    },
+    {
+      "n": 84,
+      "date": "1924-12-22",
+      "artist": "Red Onion Jazz Babies",
+      "title": "Cake Walking Babies from Home",
+      "version": "Gennett 5627; 9248-A",
+      "position": 84
+    },
+    {
+      "n": 85,
+      "date": "1925-01-08",
+      "artist": "Clarence Williams' Blue Five",
+      "title": "Cake Walking Babies from Home",
+      "version": "OKeh 40321; 73083-A",
+      "position": 89,
+      "note": "The shorter title and individual musician credits need a session check."
+    },
+    {
+      "n": 86,
+      "date": "1925-01-14",
+      "artist": "Bessie Smith with Louis Armstrong",
+      "title": "St. Louis Blues",
+      "version": "Columbia 14064-D",
+      "position": 90
+    },
+    {
+      "n": 87,
+      "date": "1925-01-23",
+      "artist": "Original Tuxedo Jazz Orchestra (Papa Celestin)",
+      "title": "Careless Love",
+      "version": "OKeh 8198; Jazz Oracle reissue",
+      "position": 92
+    },
+    {
+      "n": 88,
+      "date": "1925-01-26",
+      "artist": "Bix Beiderbecke and His Rhythm Jugglers",
+      "title": "Davenport Blues",
+      "version": "Gennett",
+      "position": 91
+    },
+    {
+      "n": 89,
+      "date": "1925-03-19",
+      "artist": "Ben Bernie and His Hotel Roosevelt Orchestra",
+      "title": "Sweet Georgia Brown",
+      "version": "Vocalion 15002",
+      "position": null,
+      "candidate": {
+        "uri": "spotify:track:0nXvFqPB3xKRrPgfH31fKb",
+        "title": "Sweet Georgia Brown",
+        "artist": "Ben Bernie and His Hotel Roosevelt Orchestra",
+        "album": "Ukulele Lady (The Original Charleston 1923 - 1926)"
+      }
+    },
+    {
+      "n": 90,
+      "date": "1925-05-06",
+      "artist": "Bessie Smith and Her Blue Boys",
+      "title": "The Yellow Dog Blues",
+      "version": "Columbia 14075-D; Henderson's Hot Six",
+      "position": null,
+      "candidate": {
+        "uri": "spotify:track:30h2AYxqgcKV3DXtrOKuK1",
+        "title": "The Yellow Dog Blues",
+        "artist": "Bessie Smith",
+        "album": "The Complete Recordings, Vol. 2"
+      }
+    },
+    {
+      "n": 91,
+      "date": "1925-05-13",
+      "artist": "Ethel Waters and Her Ebony Four",
+      "title": "Sweet Georgia Brown",
+      "version": "1925 recording",
+      "position": null,
+      "candidate": {
+        "uri": "spotify:track:1Y4TQR3yNbCBbsDmPpNM0J",
+        "title": "Sweet Georgia Brown",
+        "artist": "Ethel Waters & Her Ebony Four",
+        "album": "Sweet Georgia Brown (Original Recordings 1923 - 25)"
+      }
+    },
+    {
+      "n": 92,
+      "date": "1925-05-26",
+      "artist": "Bessie Smith with Louis Armstrong",
+      "title": "Careless Love Blues",
+      "version": "Columbia",
+      "position": 93,
+      "note": "Super Stereo reissue. Check the source transfer."
+    },
+    {
+      "n": 93,
+      "date": "1925-05-27",
+      "artist": "Bessie Smith with Louis Armstrong",
+      "title": "I Ain't Gonna Play No Second Fiddle",
+      "version": "Columbia 14083-D; W-140630-1",
+      "position": null,
+      "candidate": {
+        "uri": "spotify:track:3QFaaWIv6hwBawxEGatHnI",
+        "title": "I Ain't Got to Play No Second Fiddle",
+        "artist": "Bessie Smith",
+        "album": "Smith, Bessie: St. Louis Blues (1924-25)"
+      },
+      "note": "The current Perry Bradford performance is a different recording. Check the Bessie Smith candidate."
+    },
+    {
+      "n": 94,
+      "date": "1925-05-29",
+      "artist": "Fletcher Henderson and His Orchestra",
+      "title": "Sugar Foot Stomp",
+      "version": "Columbia",
+      "position": 94
+    },
+    {
+      "n": 95,
+      "date": "1925-10-21",
+      "artist": "Fletcher Henderson and His Orchestra",
+      "title": "T.N.T.",
+      "version": "Columbia 509-D",
+      "position": null,
+      "candidate": {
+        "uri": "spotify:track:3us2AD81xIIeugZfWcjHNz",
+        "title": "T.N.T.",
+        "artist": "Fletcher Henderson & His Orchestra",
+        "album": "The Fletcher Henderson Story"
+      }
+    },
+    {
+      "n": 96,
+      "date": "1925-10",
+      "artist": "Ethel Waters and Her Plantation Orchestra",
+      "title": "Dinah",
+      "version": "Columbia 487-D; verify day",
+      "position": null,
+      "candidate": {
+        "uri": "spotify:track:2xZdj4yLeORqEYsZjQTqJK",
+        "title": "Dinah",
+        "artist": "Ethel Waters",
+        "album": "Brown Baby: Ethel's Early Twenties Recordings"
+      },
+      "note": "Confirm the 1925 performance. Different transfers and later versions circulate."
+    },
+    {
+      "n": 97,
+      "date": "1925-11-04",
+      "artist": "Lonnie Johnson",
+      "title": "Mr. Johnson's Blues",
+      "version": "First OKeh session under his name",
+      "position": 96
+    },
+    {
+      "n": 98,
+      "date": "1925-11-12",
+      "artist": "Louis Armstrong and His Hot Five",
+      "title": "My Heart",
+      "version": "OKeh 8320; 9484-A",
+      "position": 98
+    },
+    {
+      "n": 99,
+      "date": "1925-11-12",
+      "artist": "Louis Armstrong and His Hot Five",
+      "title": "Yes! I'm in the Barrel",
+      "version": "OKeh",
+      "position": 99
+    },
+    {
+      "n": 100,
+      "date": "1925-11-12",
+      "artist": "Louis Armstrong and His Hot Five",
+      "title": "Gut Bucket Blues",
+      "version": "OKeh",
+      "position": 97
+    }
+  ],
+  "extra": [
+    {
+      "position": 5,
+      "after": 4,
+      "note": "Joplin piano roll. Proposed addition from the earlier discussion."
+    },
+    {
+      "position": 14,
+      "after": null,
+      "note": "Early addition. The revision sheet omits a London remake. Check the session before deciding."
+    },
+    {
+      "position": 28,
+      "after": 25,
+      "note": "Handy’s own interpretation. Proposed addition from the earlier discussion."
+    },
+    {
+      "position": 39,
+      "after": 37,
+      "note": "Ensemble contrast to Joplin. Proposed addition from the earlier discussion."
+    },
+    {
+      "position": 60,
+      "after": null,
+      "note": "Outside the revised sequence. Retained for review."
+    },
+    {
+      "position": 61,
+      "after": null,
+      "note": "Outside the revised sequence. Retained for review."
+    },
+    {
+      "position": 62,
+      "after": null,
+      "note": "Outside the revised sequence. Retained for review."
+    },
+    {
+      "position": 63,
+      "after": null,
+      "note": "Outside the revised sequence. Retained for review."
+    },
+    {
+      "position": 65,
+      "after": null,
+      "note": "Outside the revised sequence. Retained for review."
+    },
+    {
+      "position": 66,
+      "after": null,
+      "note": "Outside the revised sequence. Retained for review."
+    },
+    {
+      "position": 68,
+      "after": null,
+      "note": "Outside the revised sequence. Retained for review."
+    },
+    {
+      "position": 69,
+      "after": null,
+      "note": "James P. Johnson performance. Does not fill the Arthur Gibbs slot."
+    },
+    {
+      "position": 70,
+      "after": null,
+      "note": "Outside the revised sequence. Retained for review."
+    },
+    {
+      "position": 71,
+      "after": null,
+      "note": "Outside the revised sequence. Retained for review."
+    },
+    {
+      "position": 72,
+      "after": null,
+      "note": "Outside the revised sequence. Retained for review."
+    },
+    {
+      "position": 73,
+      "after": null,
+      "note": "Second Bessie Smith transfer. Compare with Spotify 46 before retaining both."
+    },
+    {
+      "position": 76,
+      "after": null,
+      "note": "Outside the revised sequence. Retained for review."
+    },
+    {
+      "position": 78,
+      "after": null,
+      "note": "Outside the revised sequence. Retained for review."
+    },
+    {
+      "position": 79,
+      "after": null,
+      "note": "Outside the revised sequence. Retained for review."
+    },
+    {
+      "position": 87,
+      "after": null,
+      "note": "Morton and Oliver duet. The workbook selects Morton solo at 47."
+    },
+    {
+      "position": 95,
+      "after": null,
+      "note": "Perry Bradford’s version is separate from Bessie Smith’s at 93."
+    },
+    {
+      "position": 104,
+      "after": 89,
+      "note": "Proposed additional performance from the earlier discussion. Placement after Ben Bernie is provisional."
+    }
+  ]
+}

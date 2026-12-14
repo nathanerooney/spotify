@@ -1,0 +1,56 @@
+# Jazz History Vol. 03 · Second listening pass
+
+[Current Spotify playlist](https://open.spotify.com/playlist/2CpsHSz1RNC6l5buO8Us52) · [Updated guide](listening.md) · [Verified order](spotify-order.md)
+
+**Applied on December 13, 2026.** All 105 original selections remain in order. The 17 additions bring the running time to 6 hours 22 minutes 34 seconds. The cutoff remains Bennie Moten’s December 13, 1932 session. Position references below use the original 105-track sequence except for the New column.
+
+| Year | Current | Add | Proposed |
+|---|---:|---:|---:|
+| 1929 | 34 | 1 | 35 |
+| 1930 | 27 | 5 | 32 |
+| 1931 | 23 | 5 | 28 |
+| 1932 | 21 | 6 | 27 |
+
+## Where to start
+
+- **Standards in the making.** Play Isham Jones between Carmichael’s 1927 Stardust and Armstrong’s 1931 Star Dust. Compare the first chorus in each. In November 1932, Calloway and Astaire introduce two more standards within a fortnight of each other.
+- **The rhythm section.** Hear Williams play Night Life and Drag ’Em together, then listen for how the Washboard Rhythm Kings drive Tiger Rag without a conventional dance-band sound.
+- **A new generation.** Listen behind Adelaide Hall for an early encounter with Art Tatum. Compare the [Tatum session discography](https://www.wolke-verlag.de/wp-content/uploads/2023/12/Art-Tatum_Discography.pdf#page=5) and [Brian Rust’s Hall entry](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf#page=708). The sources differ on some supporting personnel.
+- **Outside the US.** The Paris duet and London recording extend the dance-band story. Geographic coverage here refers to the actual recording sessions. It does not indicate the share of jazz played in each region.
+
+## Proposed insertions
+
+“After” uses the current 105-track order. “New” is the position after all insertions. Where two additions share an anchor, keep them in the order shown. Click a title to hear the proposed Spotify transfer or an edition to check its source.
+
+| New | After | Session | Performance | Edition | Why include it |
+|---:|---:|---|---|---|---|
+| 21 | 20 · Black and Blue | 1929-08-02 | [Ain’t Misbehavin’](https://open.spotify.com/track/2HH3z5ybm6iIizHSl83dH9) · Fats Waller | [Victor 49492-3](https://www.naxos.com/CatalogueDetail/?id=8.120760) | The composer’s piano solo answers Armstrong’s July vocal. Focus on how the left hand keeps the melody moving. |
+| 39 | 37 · If I Could Be with You One Hour Tonight | 1930-02-03 | [Honeysuckle Rose](https://open.spotify.com/track/1HwJcwGWwDLP1X5pwW4HQs) · McKinney’s Cotton Pickers | [Victor 58546](https://www.classicjazzstandards.com/songs/honey-suckle-rose/) | A missing Waller standard. This early Detroit band version lets you hear it before the better-known swing treatments. The take is uncertain. |
+| 45 | 42 · Night Life | 1930-04-24 | [Drag ’Em](https://open.spotify.com/track/7jPM0ZcL4ZWuqS82cvr1Nb) · Mary Lou Williams | [C-5725-C](https://www.ratical.org/ratville/MaryLouWilliams/MMiview1954.html) | Pair this blues with Night Life at 42. Same early solo session, very different use of the bass register. Date approximate. |
+| 48 | 44 · El Manisero (The Peanut Vendor) | 1930-05-14 | [Stardust](https://open.spotify.com/track/7o4wSoFd5HiLWwGy8mhZLu) · Isham Jones and His Orchestra | [Brunswick 4856](https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Stardust.pdf#page=3) | Victor Young’s ballad arrangement is the missing link between Carmichael in Volume 2 and Armstrong at 80. The first instrumental hit makes the change of tempo especially revealing. |
+| 51 | 46 · Jungle Nights in Harlem | 1930-06-09 | [On Revival Day](https://open.spotify.com/track/4HgobT7kGVi947JO80vTU2) · Bessie Smith with the Bessemer Singers | [Columbia 14538-D](https://americanhistory.si.edu/collections/object/nmah_1059898) | Put the call and response of this spiritual alongside the solitary storytelling at 15. A different side of Smith and of the blues audience. |
+| 61 | 55 · Memories of You | 1930-10-22 | [J’ai deux amours](https://open.spotify.com/track/3NSyUoti3GFFmIe6gojChJ) · Joséphine Baker and Adrien Lamy | [Paris, October 22–23](https://www.fremeaux.com/fr/533-josephine-baker-3700368474082-fa156.html) | The Casino de Paris orchestra brings French revue into the story. The reissue names both singers and the ensemble. Use the first day of the documented window for sorting. |
+| 78 | 71 · Shout, Sister, Shout | 1931-04-28 | [I’ll Be Glad When You’re Dead, You Rascal You](https://open.spotify.com/track/1tUgdll0zp0QGFKd1OCSHi) · Louis Armstrong | [OKeh 41504, 404871-A](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf#page=52) | The comic answer to When It’s Sleepy Time Down South. Both appeared on OKeh 41504. Choose this Chicago side over the later Louis Jordan duet. |
+| 79 | 71 · Shout, Sister, Shout | 1931-05-04 | [Just One More Chance](https://open.spotify.com/track/1TmJIO8XZkItg9p1p9gFoZ) · Bing Crosby | [Brunswick 6120](https://stevenlewis.info/crosby/1930s.htm) | An early solo hit that shows what Crosby could do with a microphone before the Mills Brothers duet at 83. The transfer explicitly identifies the 1931 single. |
+| 81 | 72 · Echoes of the Jungle | 1931-06-17 | [The Mystery Song](https://open.spotify.com/track/5JXGccGHsm7lOP8Wc2EYxP) · Duke Ellington | [Victor 22800, 68240-1](https://musicbase.net/the-duke-ellington-centennial-edition-the-complete-rca-victo) | Follow Echoes of the Jungle with this spare muted-brass opening. The selected reissue identifies take 1. |
+| 83 | 73 · It’s the Girl | 1931-07-17 | [Radio Rhythm](https://open.spotify.com/track/4Pv1PX4NEGzSQx5byiFlek) · Fletcher Henderson | [E-36927-A](https://harlem-fuss.com/pdf/soloists/harlem_fuss_soloists_procope_russell.pdf#page=9) | Nat Leslie’s arrangement puts the interplay of brass and reeds between Henderson’s two stomps at 66 and 101. |
+| 93 | 82 · Growlin’ Dan | 1931-11-20 | [Need a Little Sugar in My Bowl](https://open.spotify.com/track/7jomwvbePTvYexAieiITEk) · Bessie Smith | [Columbia 151883-1](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf#page=1571) | A compact example of double-entendre blues, with Clarence Williams at the piano. Compare the space in this performance with the chorus on On Revival Day. |
+| 99 | 87 · Bugle Call Rag | 1932-05-12 | [Rhythm Spasm](https://open.spotify.com/track/5bo04w4ssg8LSylBYwuFFE) · Baron Lee and the Mills Blue Rhythm Band | [Melotone M-12418](https://harlem-fuss.com/pdf/soloists/harlem_fuss_soloists_anderson_ed.pdf#page=18) | A third Harlem orchestra alongside Ellington and Calloway. The discographies disagree on the matrix digits, so use the issue and date. |
+| 104 | 91 · Deep Forest | 1932-07-06 | [Tiger Rag](https://open.spotify.com/track/7fKHzmiGJgWoFrvQBko4px) · Washboard Rhythm Kings | [Victor 24059, 72694-1](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf#page=1786) | A familiar tune rebuilt around washboard, group vocals and a driving beat. A separate interpretation from the Mills Brothers recording. |
+| 106 | 92 · The Clouds Will Soon Roll By | 1932-08-05 | [I’ll Never Be the Same](https://open.spotify.com/track/5em8I7U7Ug0sXCwFG47Fwc) · Adelaide Hall with Art Tatum and Francis J. Carter | [Brunswick 6362, B-12149-A](https://www.wolke-verlag.de/wp-content/uploads/2023/12/Art-Tatum_Discography.pdf#page=5) | Tatum’s first studio session with Hall gives us an introduction to his playing before his 1933 solo sides. Rust credits two pianists, so avoid assigning every run to Tatum. |
+| 108 | 93 · Rockin’ Chair | 1932-09-08 | [Love Is the Sweetest Thing](https://open.spotify.com/track/52mbkWFdDv27OTFNeUQTa3) · Ray Noble with Al Bowlly | [HMV B-6245, OB-3196-2](https://www.albowlly.com/78s/love-is-the-sweetest-thing.html) | A London dance-band hit to compare with Crosby’s intimate delivery and the Ambrose side at 92. Its American success came the following year. |
+| 115 | 99 · Brother, Can You Spare a Dime? | 1932-11-09 | [I’ve Got the World on a String](https://open.spotify.com/track/53tIai8UMxJbAFdaklZJyw) · Cab Calloway | [Brunswick 6424, 12543-A](https://www.jazzcrazy.org/ive-got-the-world-on-a-string-cab-calloway-and-his-orchestra-1932/) | Hear Calloway introduce the Arlen and Koehler standard in the Cotton Club period, before Armstrong’s January 1933 recording. |
+| 116 | 99 · Brother, Can You Spare a Dime? | 1932-11-22 | [Night and Day](https://open.spotify.com/track/1qG6DKMmMrXMIC75dXy5r0) · Fred Astaire with Leo Reisman’s orchestra | [Victor 24193](https://www.jazzstandards.com/compositions-0/nightandday.htm) | The hit performance of Cole Porter’s standard from Gay Divorce. Use the 1932 recording date even though it reached listeners on record in 1933. |
+
+## What I would hold back
+
+- **Harry Richman, Puttin’ on the Ritz.** [The Library of Congress](https://www.loc.gov/programs/national-recording-preservation-board/recording-registry/descriptions-and-essays/?loclr=blogloc) gives 1929. [Rust](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) places LAE-672-A in January 1930. The Spotify entry with full orchestra credits lasts only 46 seconds. Check the complete transfer and session date before placing it.
+- **Ben Selvin, Happy Days Are Here Again.** [Columbia 2611-D](https://songbook1.wordpress.com/fx/1929-standards/happy-days-are-here-again/) is a strong period-pop alternative. I would prioritize the other dance-band recordings for their closer connection to the later jazz repertory.
+- **The Mills Brothers, Tiger Rag.** The 1931 Brunswick side is historically important, but the anthology candidate shares an ISRC with a later Decca compilation. The Washboard Rhythm Kings are included on their own merits. The Mills Brothers are already represented on Dinah.
+- **Don Redman, Doin’ the New Low-Down.** Two [December 29, 1932 performances](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) fall after this volume’s last session. Start Volume 4 research there, including the distinction between B-12810 and B-12811.
+
+## Evidence and limits
+
+Spotify rate-limited the initial preview. After access resumed, the live playlist matched all 122 positions after the insertions. The 17 additions were checked against the catalog for duplicate Spotify IDs and ISRCs. The date and edition describe the intended performance. Reissue credits, compilation context and duration support the choices, but the audio has not been compared to original discs. Popularity refers to documented period success or an enduring standard.
+
+The main session reference is Brian Rust, [Jazz and Ragtime Records, 1897–1942, sixth edition (2002), Mainspring Press](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf). Search by leader and the matrix or issue above. Additional references include [Waller’s Victor solo](https://musicbrainz.org/work/56457469-73b4-3564-9e42-8aeaf21256fb), [the Jones recording date](https://en.wikipedia.org/wiki/Stardust_%281927_song%29), [Armstrong’s 1931 session](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf#page=52) and [the Astaire reissue credits](https://musicbrainz.org/release/4bf91763-f336-4402-a787-65631770fc7e).

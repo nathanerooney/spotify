@@ -1,0 +1,1 @@
+{"name":"spotify-playlist-mcp","version":"0.1.0","private":true,"type":"module","engines":{"node":">=24"},"scripts":{"start":"node src/server.mjs","test":"node --test","smoke":"node scripts/smoke-test.mjs","check":"node --check src/auth.mjs && node --check src/spotify.mjs && node --check src/server.mjs"}}

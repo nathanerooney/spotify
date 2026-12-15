@@ -2,9 +2,11 @@
 
 [Research approach and copy-ready continuation prompt](RESEARCH.md)
 
-[Excel workbook](Jazz-History-01-08.xlsx) · [JSON catalog in listening order](Jazz-History-01-08.json) · 885 guide entries across eight volumes, including 865 Spotify tracks, one additional side sharing a track, two local-only recordings and 17 gaps.
+[Excel workbook](Jazz-History-01-09.xlsx) · [JSON catalog in listening order](Jazz-History-01-09.json) · 988 guide entries across nine volumes, including 960 Spotify tracks, two local-only recordings and 26 gaps. Volume 8 shares one track across two sides. Volume 9 splits one V-Disc across two tracks.
 
 ## Listen and compare
+
+[Volume 9 workbook](volume-09/Volume-09.xlsx) · [Volume 9 research JSON](volume-09/draft.json)
 
 [Volume 8 workbook](volume-08/Volume-08.xlsx) · [Volume 8 research JSON](volume-08/draft.json)
 
@@ -20,6 +22,7 @@
 | 06 · 1938–1939 | [Listen on Spotify](https://open.spotify.com/playlist/5qHCDKO5rdpBQkunv26Z5R) · [Verified order](volume-06/spotify-order.md) · [Listening guide](volume-06/listening.md) · [Book notes](volume-06/book-notes.md) | 111 tracks, 5 h 31 min 13 s. January 17, 1938 through October 11, 1939. |
 | 07 · 1939–1941 | [Listen on Spotify](https://open.spotify.com/playlist/4rcHUFmAT3XKHcQqWmmXvD) · [Verified order](volume-07/spotify-order.md) · [Listening guide](volume-07/listening.md) · [Book notes](volume-07/book-notes.md) | 120 tracks, 6 h 13 min 41 s. October 14, 1939 through December 2, 1941. Guide 1 and 7 remain open. |
 | 08 · 1941–1942 | [Listen on Spotify](https://open.spotify.com/playlist/1u0rM7kImxFRxQYnUy9Sk7) · [Verified order](volume-08/spotify-order.md) · [Listening guide](volume-08/listening.md) · [Book notes](volume-08/book-notes.md) | 84 tracks, 4 h 19 min 28 s. December 3, 1941 through July 31, 1942. Sides 10–11 share track 8. Nine sides remain open. |
+| 09 · 1942–1944 | [Listen on Spotify](https://open.spotify.com/playlist/5J4Zfr2pKP8vKo4KeQ4Qh7) · [Verified order](volume-09/spotify-order.md) · [Listening guide](volume-09/listening.md) · [Book notes](volume-09/book-notes.md) | 95 tracks, 6 h 37 min 56 s. August 29, 1942 through December 20, 1944. Playback begins October 11, 1942. Nine entries remain open. |
 
 Volume 6 keeps four recordings in the guide without a Spotify match. They are Jeep’s Blues (19), the Johnny Hodges vocal version of Prelude to a Kiss with Mary McHugh (37), Yacht Club Swing (48) and Boy Meets Horn (62).
 

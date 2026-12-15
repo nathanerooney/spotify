@@ -1,10 +1,10 @@
 # Volume 9 book notes · Who was listening?
 
-[Proposed order](proposed-order.md) · [Research workbook](Volume-09.xlsx) · [Review](second-pass.md) · [Session data](draft.json)
+[Verified order](spotify-order.md) · [Research workbook](Volume-09.xlsx) · [Review](second-pass.md) · [Session data](draft.json)
 
 August 29, 1942 – December 20, 1944 · 103 listening entries
 
-Numbers follow the proposed listening order. The edition references identify the historical performances. The [95-track preview](proposed-order.md#playback-order) covers 94 of the 103 guide entries. See [open recordings and edition checks](second-pass.md#account-preview).
+Numbers follow the historical listening order. The edition references identify the historical performances. The [95-track playlist](https://open.spotify.com/playlist/5J4Zfr2pKP8vKo4KeQ4Qh7) covers 94 of the 103 guide entries. See [open recordings and edition checks](second-pass.md#account-preview).
 
 ## Where would you have heard it?
 

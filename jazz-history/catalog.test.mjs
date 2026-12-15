@@ -200,6 +200,36 @@ test('Volume 8 preserves both Lunceford sides at one verified Spotify position',
   assert.equal(read('volume-08/listening.md'),review('08'));
 });
 
+test('Volume 9 expands the Waller V-Disc into two consecutive verified tracks', () => {
+  const volume = volumes['09'], rows = selectVolume(volume);
+  const {payload, omitted} = prepare(volume);
+  const preview = JSON.parse(read('volume-09/spotify-preview.json'));
+  const exported = JSON.parse(read('Jazz-History-01-09.json'));
+  const ninth = exported.volumes[8];
+  assert.deepEqual(exported.volumes.slice(0,8), JSON.parse(read('Jazz-History-01-08.json')).volumes);
+  assert.deepEqual([exported.entryCount, exported.spotifyCount, exported.localOnlyCount,
+    exported.gapCount, exported.sharedSideCount, exported.additionalTrackCount], [988,960,2,26,1,1]);
+  assert.equal(rows.length,103);
+  assert.equal(payload.uris.length,95);
+  assert.deepEqual(payload.uris,preview.tracks.map(t=>t.uri));
+  assert.deepEqual(omitted,[1,2,3,40,41,57,61,100,101].map(n=>rows[n-1].id));
+  assert.equal(volume.snapshotId,preview.verification.snapshotId);
+  assert.equal(ninth.playlistUrl,preview.verification.playlistUrl);
+  assert.deepEqual(ninth.entries.map(r=>r.id),volume.order);
+  assert.deepEqual(ninth.entries.flatMap(r=>r.spotify?[r.spotify,...(r.additionalSpotify??[])]:[])
+    .map(t=>t.uri),payload.uris);
+  assert.deepEqual(ninth.entries[16].spotifyPositions,[14,15]);
+  assert.equal(ninth.entries[16].durationMs,333077);
+  assert.equal(ninth.entries[17].spotifyPosition,16);
+  assert.equal(search(payload.uris[14])[0].id,rows[16].id);
+  assert.equal(ninth.entries.reduce((sum,r)=>sum+(r.durationMs??0),0),23876274);
+  assert.equal(ninth.durationMs,preview.durationMs);
+  assert.equal(read('volume-09/listening.md'),review('09'));
+  const data = {...catalog,recordings:structuredClone(rows)};
+  data.recordings[16].additionalSpotify[0].playable = false;
+  assert.throws(()=>prepare(volume,data),/Unverified availability/);
+});
+
 test('saved listening guides and source audit reflect current selections', () => {
   for (const key of ['01','02']) assert.equal(read('volume-'+key+'/listening.md'),review(key));
   assert.equal(read('volume-02/candidates.md'),poolReport('02'));

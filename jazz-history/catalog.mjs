@@ -6,6 +6,7 @@ import { validateDraft } from '../src/spotify.mjs';
 const read = name => JSON.parse(readFileSync(new URL(name, import.meta.url), 'utf8'));
 export const catalog = read('catalog.json');
 export const volumes = read('volumes.json');
+const tracks = r => r.spotify ? [r.spotify, ...(r.additionalSpotify ?? [])] : [];
 const normalized = s => s.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]/g, '');
 const titleKey = title => normalized(title.replace(/\s+(?:- |\(|\[).+$/, ''));
 const link = (text, uri) => '[' + text.replaceAll('|', '&#124;') + '](https://open.spotify.com/track/' + uri.split(':').at(-1) + ')';
@@ -35,10 +36,10 @@ export function prepare(volume, data = catalog) {
       throw Error('Invalid combined side ' + r.id);
     return false;
   }).map(r => r.id);
-  const uris = rows.filter(r => r.spotify).map(r => {
-    if (r.spotify.playable !== true) throw Error('Unverified availability for ' + r.id);
-    return r.spotify.uri;
-  });
+  const uris = rows.flatMap(r => tracks(r).map(t => {
+    if (t.playable !== true) throw Error('Unverified availability for ' + r.id);
+    return t.uri;
+  }));
   if (new Set(uris).size !== uris.length) throw Error('Repeated Spotify URI');
   const {name, description} = volume;
   validateDraft({name, description, uris});
@@ -48,8 +49,8 @@ export function prepare(volume, data = catalog) {
 export function search(query) {
   const key = normalized(query);
   if (!key) throw Error('Supply a title, artist, URI, code, date or matrix');
-  return catalog.recordings.filter(r => [r.id,r.title,r.artist,r.date,r.edition,r.spotify?.title,
-    r.spotify?.album,r.spotify?.uri,r.spotify?.isrc,r.unavailable,...(r.spotify?.artists ?? [])]
+  return catalog.recordings.filter(r => [r.id,r.title,r.artist,r.date,r.edition,r.unavailable,
+    ...tracks(r).flatMap(t => [t.title,t.album,t.uri,t.isrc,...(t.artists ?? [])])]
     .some(value => value && normalized(value).includes(key)))
     .map(r => ({...r, source: catalog.sources[r.ref], evidence: catalog.research[r.research],
       volumes: Object.keys(volumes).filter(v => volumes[v].order.includes(r.id))}));
@@ -70,7 +71,7 @@ export function audit(pool, current, previous) {
   const prior = previous.flatMap(v => selectVolume(v));
   return pool.tracks.map(t => {
     const flags = [];
-    const chosen = selected.find(r => r.spotify?.uri === t.uri);
+    const chosen = selected.find(r => tracks(r).some(x => x.uri === t.uri));
     if (chosen) flags.push('Selected #' + (selected.indexOf(chosen) + 1));
     const replacement = current.replaces?.[t.pos];
     if (replacement) {
@@ -79,10 +80,10 @@ export function audit(pool, current, previous) {
       flags.push('Different transfer at #' + (i + 1));
     }
     if (t.playable === false) flags.push('Unavailable');
-    const same = prior.find(r => r.spotify?.uri === t.uri);
-    const code = t.isrc && prior.find(r => r.spotify?.isrc === t.isrc);
+    const same = prior.find(r => tracks(r).some(x => x.uri === t.uri));
+    const code = t.isrc && prior.find(r => tracks(r).some(x => x.isrc === t.isrc));
     const titles = prior.filter(r => titleKey(r.title) === titleKey(t.title) ||
-      (r.spotify && titleKey(r.spotify.title) === titleKey(t.title)));
+      tracks(r).some(x => titleKey(x.title) === titleKey(t.title)));
     if (same) flags.push('Earlier URI ' + same.id);
     else if (code) flags.push('Earlier ISRC ' + code.id);
     else if (titles.length) flags.push('Earlier title only · ' + titles.map(r => r.id).join(', '));
@@ -97,7 +98,7 @@ export function review(key) {
   const volume = volumes[key];
   const rows = selectVolume(volume);
   const {payload, omitted} = prepare(volume);
-  const minutes = Math.round(rows.reduce((sum,r) => sum + (r.spotify?.durationMs ?? 0),0) / 60000);
+  const minutes = Math.round(rows.flatMap(tracks).reduce((sum,t) => sum + t.durationMs,0) / 60000);
   const lines = ['# ' + volume.name,'',
     rows.length + ' recording choices · ' + payload.uris.length + ' Spotify tracks · ' + minutes + ' minutes on Spotify · ' + catalog.asOf,'',
     'Dates and editions describe the historical target. Track links open the selected transfer. Each source link gives the basis for the choice. Spotify metadata alone cannot establish a take.',''];
@@ -113,9 +114,11 @@ export function review(key) {
     const files = (r.local ?? []).map((f,n) => '[Local' + (r.local.length > 1 ? ' part ' + (n+1) : '') +
       '](../.local/audio/' + encodeURIComponent(f.file) + ')');
     if (r.listeningUrl) files.push('[Listen separately](' + r.listeningUrl + ')');
-    const track = r.combinedWith ? rows[i-1].spotify : r.spotify;
-    const title = [track ? link(r.title,track.uri) : r.title, ...files].join(' · ');
-    lines.push('| ' + [i+1,r.spotify ? ++play : r.combinedWith ? play + ' (shared)' : '—',r.date,title,r.artist,r.edition,source,
+    const parts = tracks(r.combinedWith ? rows[i-1] : r);
+    const names = parts.map(t => link(parts.length > 1 ? t.title : r.title,t.uri));
+    const title = [names.join(' / ') || r.title, ...files].join(' · ');
+    const position = r.combinedWith ? play + ' (shared)' : parts.map(() => ++play).join(' + ') || '—';
+    lines.push('| ' + [i+1,position,r.date,title,r.artist,r.edition,source,
       r.note ?? catalog.research[r.research] ?? ''].join(' | ') + ' |');
   }
   return lines.join('\n') + '\n';

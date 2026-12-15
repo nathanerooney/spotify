@@ -42,9 +42,11 @@ End on [Sidney Bechet’s December 20 session](https://www.jazzdisco.org/blue-no
 
 ## Account preview
 
-**95 tracks · 6 h 37 min 56 s** · Spotify verified availability and order for **nathan_rooney** on December 15, 2026. Proposed private playlist, awaiting approval. The 103 guide entries include 94 represented performances and nine open slots. Fats Waller’s V-Disc at guide 17 spans tracks 14–15. Exact takes and edits still require listening checks.
+[Open the private Spotify playlist](https://open.spotify.com/playlist/5J4Zfr2pKP8vKo4KeQ4Qh7) · **nathan_rooney** · All 95 positions matched the approved order on December 15, 2026.
 
-The [proposed order](proposed-order.md#playback-order) begins on October 11, 1942. Each of the 95 returned URIs matched its selection in order. No URI or ISRC repeats an earlier catalog entry. The verified playlist catalog remains at Volume 8.
+**6 h 37 min 56 s** · 103 guide entries · 94 represented · 9 open. Guide 17 spans tracks 14–15. Exact takes and edits remain subject to listening checks.
+
+The [playlist](spotify-order.md) begins on October 11, 1942. Each of the 95 returned URIs matched its selection in order. No URI or ISRC repeats an earlier catalog entry. Volume 9 is included in the consolidated catalog.
 
 ### Open guide entries
 

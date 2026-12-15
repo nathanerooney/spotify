@@ -1,7 +1,7 @@
 {
   "name": "Jazz History Vol. 09 — 1942–1944",
   "description": "From the King Cole Trio and Ellington’s 1943 Carnegie Hall concert through the wartime turn to bebop, Jazz at the Philharmonic and Sidney Bechet’s Blue Horizon.",
-  "state": "Spotify preview for review. No playlist created. Exact takes unconfirmed.",
+  "state": "Approved and verified on Spotify. Exact takes and edits remain subject to listening checks.",
   "sources": {
     "ell": "https://ellingtonia.com/discography/1940-1949/",
     "cole": "https://www.jazzdisco.org/nat-king-cole/discography/",
@@ -50,11 +50,11 @@
       "pass": 2,
       "spotify": null,
       "note": "NBC’s Cleveland broadcast puts a working dance band on the air four weeks into the strike. Listen for what the microphone favors.",
-      "status": "pending",
+      "status": "gap",
       "search": "https://open.spotify.com/search/Duke%20Ellington%20Who%20Wouldn%E2%80%99t%20Love%20You%3F",
-      "previewPositions": [],
-      "candidate": null,
-      "review": "No Ellington Cleveland aircheck identified. The Johnny Long recording is a different band."
+      "review": "No Ellington Cleveland aircheck identified. The Johnny Long recording is a different band.",
+      "spotifyPositions": [],
+      "spotifyPosition": null
     },
     {
       "id": "1942-09-28-things-aint-what-they-used-to-be",
@@ -66,11 +66,11 @@
       "pass": 1,
       "spotify": null,
       "note": "Think of a camera crew waiting for the beat. This performance belongs to an MGM soundtrack.",
-      "status": "pending",
+      "status": "gap",
       "search": "https://open.spotify.com/search/Duke%20Ellington%20Things%20Ain%E2%80%99t%20What%20They%20Used%20to%20Be",
-      "previewPositions": [],
-      "candidate": null,
-      "review": "The December 1944 Carnegie Hall and Treasury Show results do not match DE4227a."
+      "review": "The December 1944 Carnegie Hall and Treasury Show results do not match DE4227a.",
+      "spotifyPositions": [],
+      "spotifyPosition": null
     },
     {
       "id": "1942-09-28-going-up",
@@ -82,11 +82,11 @@
       "pass": 2,
       "spotify": null,
       "note": "Keep the film date fixed and follow the change of pace. Look for the short soundtrack performance.",
-      "status": "pending",
+      "status": "gap",
       "search": "https://open.spotify.com/search/Duke%20Ellington%20Going%20Up",
-      "previewPositions": [],
-      "candidate": null,
-      "review": "Reject the January 1943 Carnegie Hall performance and the later Side by Side recording. Seek DE4227b."
+      "review": "Reject the January 1943 Carnegie Hall performance and the later Side by Side recording. Seek DE4227b.",
+      "spotifyPositions": [],
+      "spotifyPosition": null
     },
     {
       "id": "1942-10-11-vom-vim-veedle",
@@ -96,14 +96,7 @@
       "artist": "King Cole Trio",
       "title": "Vom, Vim, Veedle",
       "pass": 2,
-      "spotify": null,
-      "note": "The words seem invented for the accents. Follow a syllable from the vocal into the instrumental response.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/King%20Cole%20Trio%20Vom%2C%20Vim%2C%20Veedle",
-      "previewPositions": [
-        1
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:3NaeOVDjAR8KwC2Mm06Fcb",
         "title": "Vom, Vim, Veedle",
         "artists": [
@@ -115,7 +108,14 @@
         "isrc": "USCA29300598",
         "playable": true,
         "url": "https://open.spotify.com/track/3NaeOVDjAR8KwC2Mm06Fcb"
-      }
+      },
+      "note": "The words seem invented for the accents. Follow a syllable from the vocal into the instrumental response.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/King%20Cole%20Trio%20Vom%2C%20Vim%2C%20Veedle",
+      "spotifyPositions": [
+        1
+      ],
+      "spotifyPosition": 1
     },
     {
       "id": "1942-10-11-all-for-you",
@@ -125,14 +125,7 @@
       "artist": "King Cole Trio",
       "title": "All for You",
       "pass": 1,
-      "spotify": null,
-      "note": "Hear how far the trio gets with just piano, guitar and bass. The Excelsior side resurfaces on Capitol 139.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/King%20Cole%20Trio%20All%20for%20You",
-      "previewPositions": [
-        2
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:6M1g4I09rGvlyMrmV05bSj",
         "title": "All For You",
         "artists": [
@@ -144,7 +137,14 @@
         "isrc": "USCA29300481",
         "playable": true,
         "url": "https://open.spotify.com/track/6M1g4I09rGvlyMrmV05bSj"
-      }
+      },
+      "note": "Hear how far the trio gets with just piano, guitar and bass. The Excelsior side resurfaces on Capitol 139.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/King%20Cole%20Trio%20All%20for%20You",
+      "spotifyPositions": [
+        2
+      ],
+      "spotifyPosition": 2
     },
     {
       "id": "1943-01-23-black-and-tan-fantasy",
@@ -154,14 +154,7 @@
       "artist": "Duke Ellington",
       "title": "Black and Tan Fantasy",
       "pass": 2,
-      "spotify": null,
-      "note": "Use a familiar piece to get the dimensions of Carnegie Hall. Compare its first entrance with the earlier studio record.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Duke%20Ellington%20Black%20and%20Tan%20Fantasy",
-      "previewPositions": [
-        3
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:5UQVPqvSxO0DjzaCuIlnHz",
         "title": "Black And Tan Fantasy - Live At Carnegie Hall, New York, NY / January 23, 1943",
         "artists": [
@@ -173,7 +166,14 @@
         "isrc": "USFI87700340",
         "playable": true,
         "url": "https://open.spotify.com/track/5UQVPqvSxO0DjzaCuIlnHz"
-      }
+      },
+      "note": "Use a familiar piece to get the dimensions of Carnegie Hall. Compare its first entrance with the earlier studio record.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Duke%20Ellington%20Black%20and%20Tan%20Fantasy",
+      "spotifyPositions": [
+        3
+      ],
+      "spotifyPosition": 3
     },
     {
       "id": "1943-01-23-black-brown-and-beige-part-i-black",
@@ -183,14 +183,7 @@
       "artist": "Duke Ellington",
       "title": "Black, Brown and Beige, Part I · Black",
       "pass": 1,
-      "spotify": null,
-      "note": "Follow Work Song into Come Sunday and Light. Look for a complete concert movement and check for cuts.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Duke%20Ellington%20Black%2C%20Brown%20and%20Beige%2C%20Part%20I%20%C2%B7%20Black",
-      "previewPositions": [
-        4
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:6MsHIO8prpyn7dk5lzvSLa",
         "title": "Black (First Movement) - Live At Carnegie Hall, New York, NY / January 23, 1943",
         "artists": [
@@ -202,7 +195,14 @@
         "isrc": "USFI87700351",
         "playable": true,
         "url": "https://open.spotify.com/track/6MsHIO8prpyn7dk5lzvSLa"
-      }
+      },
+      "note": "Follow Work Song into Come Sunday and Light. Look for a complete concert movement and check for cuts.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Duke%20Ellington%20Black%2C%20Brown%20and%20Beige%2C%20Part%20I%20%C2%B7%20Black",
+      "spotifyPositions": [
+        4
+      ],
+      "spotifyPosition": 4
     },
     {
       "id": "1943-01-23-black-brown-and-beige-part-ii-brown",
@@ -212,14 +212,7 @@
       "artist": "Duke Ellington",
       "title": "Black, Brown and Beige, Part II · Brown",
       "pass": 1,
-      "spotify": null,
-      "note": "Listen for the point where Betty Roché’s singing changes the scale of the story.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Duke%20Ellington%20Black%2C%20Brown%20and%20Beige%2C%20Part%20II%20%C2%B7%20Brown",
-      "previewPositions": [
-        5
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:217mt7Cxda7d4ohT4kARkY",
         "title": "Brown (Second Movement) - Live At Carnegie Hall, New York, NY / January 23, 1943",
         "artists": [
@@ -231,7 +224,14 @@
         "isrc": "USFI87700352",
         "playable": true,
         "url": "https://open.spotify.com/track/217mt7Cxda7d4ohT4kARkY"
-      }
+      },
+      "note": "Listen for the point where Betty Roché’s singing changes the scale of the story.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Duke%20Ellington%20Black%2C%20Brown%20and%20Beige%2C%20Part%20II%20%C2%B7%20Brown",
+      "spotifyPositions": [
+        5
+      ],
+      "spotifyPosition": 5
     },
     {
       "id": "1943-01-23-black-brown-and-beige-part-iii-beige",
@@ -241,14 +241,7 @@
       "artist": "Duke Ellington",
       "title": "Black, Brown and Beige, Part III · Beige",
       "pass": 1,
-      "spotify": null,
-      "note": "Keep the waltz pulse in mind as the last movement winds toward Sugar Hill Penthouse and the finale.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Duke%20Ellington%20Black%2C%20Brown%20and%20Beige%2C%20Part%20III%20%C2%B7%20Beige",
-      "previewPositions": [
-        6
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:0tju0oS7QFlcnkZu17iMcH",
         "title": "Beige (Third Movement) - Live At Carnegie Hall, New York, NY / January 23, 1943",
         "artists": [
@@ -260,7 +253,14 @@
         "isrc": "USFI87700353",
         "playable": true,
         "url": "https://open.spotify.com/track/0tju0oS7QFlcnkZu17iMcH"
-      }
+      },
+      "note": "Keep the waltz pulse in mind as the last movement winds toward Sugar Hill Penthouse and the finale.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Duke%20Ellington%20Black%2C%20Brown%20and%20Beige%2C%20Part%20III%20%C2%B7%20Beige",
+      "spotifyPositions": [
+        6
+      ],
+      "spotifyPosition": 6
     },
     {
       "id": "1943-01-23-cotton-tail",
@@ -270,14 +270,7 @@
       "artist": "Duke Ellington",
       "title": "Cotton Tail",
       "pass": 2,
-      "spotify": null,
-      "note": "Back to a compact form. How long does it take the band to get the room moving again?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Duke%20Ellington%20Cotton%20Tail",
-      "previewPositions": [
-        7
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:0Q6pEUF61hnS4tY83QEib3",
         "title": "Cotton Tail - Live At Carnegie Hall, New York, NY / January 23, 1943",
         "artists": [
@@ -289,7 +282,14 @@
         "isrc": "USFI87700357",
         "playable": true,
         "url": "https://open.spotify.com/track/0Q6pEUF61hnS4tY83QEib3"
-      }
+      },
+      "note": "Back to a compact form. How long does it take the band to get the room moving again?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Duke%20Ellington%20Cotton%20Tail",
+      "spotifyPositions": [
+        7
+      ],
+      "spotifyPosition": 7
     },
     {
       "id": "1943-02-15-sweet-georgia-brown",
@@ -299,14 +299,7 @@
       "artist": "Charlie Parker with Dizzy Gillespie and Oscar Pettiford",
       "title": "Sweet Georgia Brown",
       "pass": 1,
-      "spotify": null,
-      "note": "A private acetate puts the listener almost on top of the musicians. Parker plays tenor. Follow the bass when the recording gets rough.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Charlie%20Parker%20with%20Dizzy%20Gillespie%20and%20Oscar%20Pettiford%20Sweet%20Georgia%20Brown",
-      "previewPositions": [
-        8
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:0y62m4eqDOQZFrgGOjhSd8",
         "title": "SWEET GEORGIA BROWN - Live ver.",
         "artists": [
@@ -319,7 +312,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/0y62m4eqDOQZFrgGOjhSd8"
       },
-      "review": "Provisional. The Parker performance runs 7:23 against the documented 7:30. Confirm tenor, room and completeness by ear."
+      "note": "A private acetate puts the listener almost on top of the musicians. Parker plays tenor. Follow the bass when the recording gets rough.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Charlie%20Parker%20with%20Dizzy%20Gillespie%20and%20Oscar%20Pettiford%20Sweet%20Georgia%20Brown",
+      "review": "Provisional. The Parker performance runs 7:23 against the documented 7:30. Confirm tenor, room and completeness by ear.",
+      "spotifyPositions": [
+        8
+      ],
+      "spotifyPosition": 8
     },
     {
       "id": "1943-02-17-douce-ambiance",
@@ -329,14 +329,7 @@
       "artist": "Django Reinhardt",
       "title": "Douce Ambiance",
       "pass": 1,
-      "spotify": null,
-      "note": "Move from the hotel room to Paris and listen for how quickly the guitar can turn a short pickup into a long line.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Django%20Reinhardt%20Douce%20Ambiance",
-      "previewPositions": [
-        9
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:6FjTKZayzI8Uw4APoADjPS",
         "title": "Douce ambiance",
         "artists": [
@@ -349,7 +342,14 @@
         "isrc": "FRZ110902569",
         "playable": true,
         "url": "https://open.spotify.com/track/6FjTKZayzI8Uw4APoADjPS"
-      }
+      },
+      "note": "Move from the hotel room to Paris and listen for how quickly the guitar can turn a short pickup into a long line.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Django%20Reinhardt%20Douce%20Ambiance",
+      "spotifyPositions": [
+        9
+      ],
+      "spotifyPosition": 9
     },
     {
       "id": "1943-02-17-manoir-de-mes-r-ves",
@@ -359,14 +359,7 @@
       "artist": "Django Reinhardt",
       "title": "Manoir de mes rêves",
       "pass": 1,
-      "spotify": null,
-      "note": "Let the melody hang in the air. Check for the 1943 performance, since a later one has circulated with the early matrix.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Django%20Reinhardt%20Manoir%20de%20mes%20r%C3%AAves",
-      "previewPositions": [
-        10
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:4IXAg7HZ35xbWYc5cZ4WmO",
         "title": "Manoir de mes rêves",
         "artists": [
@@ -379,7 +372,14 @@
         "isrc": "FRZ114304912",
         "playable": true,
         "url": "https://open.spotify.com/track/4IXAg7HZ35xbWYc5cZ4WmO"
-      }
+      },
+      "note": "Let the melody hang in the air. Check for the 1943 performance, since a later one has circulated with the early matrix.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Django%20Reinhardt%20Manoir%20de%20mes%20r%C3%AAves",
+      "spotifyPositions": [
+        10
+      ],
+      "spotifyPosition": 10
     },
     {
       "id": "1943-03-01-im-lost",
@@ -389,14 +389,7 @@
       "artist": "King Cole Trio",
       "title": "I’m Lost",
       "pass": 2,
-      "spotify": null,
-      "note": "Try singing the bass part under Cole’s line. How often does the voice land with it?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/King%20Cole%20Trio%20I%E2%80%99m%20Lost",
-      "previewPositions": [
-        11
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:5QVJYxk2kkHxdFOkGge941",
         "title": "I'm Lost",
         "artists": [
@@ -408,7 +401,14 @@
         "isrc": "USCA29300484",
         "playable": true,
         "url": "https://open.spotify.com/track/5QVJYxk2kkHxdFOkGge941"
-      }
+      },
+      "note": "Try singing the bass part under Cole’s line. How often does the voice land with it?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/King%20Cole%20Trio%20I%E2%80%99m%20Lost",
+      "spotifyPositions": [
+        11
+      ],
+      "spotifyPosition": 11
     },
     {
       "id": "1943-06-07-close-to-you",
@@ -418,14 +418,7 @@
       "artist": "Frank Sinatra with the Bobby Tucker Singers",
       "title": "Close to You",
       "pass": 2,
-      "spotify": null,
-      "note": "Listen behind Sinatra. Alec Wilder has voices sustain the harmony where an orchestra might have held long notes.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Frank%20Sinatra%20with%20the%20Bobby%20Tucker%20Singers%20Close%20to%20You",
-      "previewPositions": [
-        12
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:4d9prnoa7zLEkarK55kJtV",
         "title": "Close To You (with The Bobby Tucker Singers)",
         "artists": [
@@ -438,7 +431,14 @@
         "isrc": "USSM19918516",
         "playable": true,
         "url": "https://open.spotify.com/track/4d9prnoa7zLEkarK55kJtV"
-      }
+      },
+      "note": "Listen behind Sinatra. Alec Wilder has voices sustain the harmony where an orchestra might have held long notes.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Frank%20Sinatra%20with%20the%20Bobby%20Tucker%20Singers%20Close%20to%20You",
+      "spotifyPositions": [
+        12
+      ],
+      "spotifyPosition": 12
     },
     {
       "id": "1943-06-07-youll-never-know",
@@ -448,14 +448,7 @@
       "artist": "Frank Sinatra with the Bobby Tucker Singers",
       "title": "You’ll Never Know",
       "pass": 1,
-      "spotify": null,
-      "note": "The same singers answer another question. How does Sinatra make a soft entrance distinct from the choir?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Frank%20Sinatra%20with%20the%20Bobby%20Tucker%20Singers%20You%E2%80%99ll%20Never%20Know",
-      "previewPositions": [
-        13
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:6Bo7wsaLokvMXcD4ySZp4e",
         "title": "You'll Never Know (with The Bobby Tucker Singers) - 78rpm Version",
         "artists": [
@@ -468,7 +461,14 @@
         "isrc": "USSM19918518",
         "playable": true,
         "url": "https://open.spotify.com/track/6Bo7wsaLokvMXcD4ySZp4e"
-      }
+      },
+      "note": "The same singers answer another question. How does Sinatra make a soft entrance distinct from the choir?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Frank%20Sinatra%20with%20the%20Bobby%20Tucker%20Singers%20You%E2%80%99ll%20Never%20Know",
+      "spotifyPositions": [
+        13
+      ],
+      "spotifyPosition": 13
     },
     {
       "id": "1943-09-16-aint-misbehavin-two-sleepy-people",
@@ -478,15 +478,7 @@
       "artist": "Fats Waller",
       "title": "Ain’t Misbehavin’ / Two Sleepy People",
       "pass": 2,
-      "spotify": null,
-      "note": "Keep the spoken introductions. Who does Waller imagine is listening, and how close to the piano does he put them?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Fats%20Waller%20Ain%E2%80%99t%20Misbehavin%E2%80%99%20%2F%20Two%20Sleepy%20People",
-      "previewPositions": [
-        14,
-        15
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:03jxCneUhmeNnfOl5hN7C0",
         "title": "Ain't Misbehavin'",
         "artists": [
@@ -499,7 +491,11 @@
         "playable": true,
         "url": "https://open.spotify.com/track/03jxCneUhmeNnfOl5hN7C0"
       },
-      "additionalCandidates": [
+      "note": "Keep the spoken introductions. Who does Waller imagine is listening, and how close to the piano does he put them?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Fats%20Waller%20Ain%E2%80%99t%20Misbehavin%E2%80%99%20%2F%20Two%20Sleepy%20People",
+      "review": "Two tracks from Last Testament. Check the spoken introductions and continuity against V-Disc 32-A.",
+      "additionalSpotify": [
         {
           "uri": "spotify:track:1z6x9MOWyLI6UWCprC6bup",
           "title": "Two Sleepy People",
@@ -514,7 +510,11 @@
           "url": "https://open.spotify.com/track/1z6x9MOWyLI6UWCprC6bup"
         }
       ],
-      "review": "Two tracks from Last Testament. Check the spoken introductions and continuity against V-Disc 32-A."
+      "spotifyPositions": [
+        14,
+        15
+      ],
+      "spotifyPosition": 14
     },
     {
       "id": "1943-09-27-pistol-packin-mama",
@@ -524,14 +524,7 @@
       "artist": "Bing Crosby and the Andrews Sisters",
       "title": "Pistol Packin’ Mama",
       "pass": 2,
-      "spotify": null,
-      "note": "The instrumental backing is back on a Decca session. Hear how the trio and the solo singer divide a very short refrain.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Bing%20Crosby%20and%20the%20Andrews%20Sisters%20Pistol%20Packin%E2%80%99%20Mama",
-      "previewPositions": [
-        16
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:2Pn1HP6ZTVpBaew1jHcs87",
         "title": "Pistol Packin' Mama - Single Version",
         "artists": [
@@ -545,7 +538,14 @@
         "isrc": "USMC14303197",
         "playable": true,
         "url": "https://open.spotify.com/track/2Pn1HP6ZTVpBaew1jHcs87"
-      }
+      },
+      "note": "The instrumental backing is back on a Decca session. Hear how the trio and the solo singer divide a very short refrain.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Bing%20Crosby%20and%20the%20Andrews%20Sisters%20Pistol%20Packin%E2%80%99%20Mama",
+      "spotifyPositions": [
+        16
+      ],
+      "spotifyPosition": 16
     },
     {
       "id": "1943-10-04-ration-blues",
@@ -555,14 +555,7 @@
       "artist": "Louis Jordan and His Tympany Five",
       "title": "Ration Blues",
       "pass": 1,
-      "spotify": null,
-      "note": "A wartime shopping list becomes a blues. Hear how much time Jordan allows the listener to get each reference.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Louis%20Jordan%20and%20His%20Tympany%20Five%20Ration%20Blues",
-      "previewPositions": [
-        17
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:2JLJVkFTM671POpP4PRkuK",
         "title": "Ration Blues",
         "artists": [
@@ -574,7 +567,14 @@
         "isrc": "USMC14303204",
         "playable": true,
         "url": "https://open.spotify.com/track/2JLJVkFTM671POpP4PRkuK"
-      }
+      },
+      "note": "A wartime shopping list becomes a blues. Hear how much time Jordan allows the listener to get each reference.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Louis%20Jordan%20and%20His%20Tympany%20Five%20Ration%20Blues",
+      "spotifyPositions": [
+        17
+      ],
+      "spotifyPosition": 17
     },
     {
       "id": "1943-10-04-is-you-is-or-is-you-aint-my-baby",
@@ -584,14 +584,7 @@
       "artist": "Louis Jordan and His Tympany Five",
       "title": "Is You Is or Is You Ain’t My Baby",
       "pass": 1,
-      "spotify": null,
-      "note": "The voice asks a question that the bass seems to have answered already. Find the recurring figure beneath it.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Louis%20Jordan%20and%20His%20Tympany%20Five%20Is%20You%20Is%20or%20Is%20You%20Ain%E2%80%99t%20My%20Baby",
-      "previewPositions": [
-        18
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:7r22xZnk8mnQuGe1nv6zQL",
         "title": "Is You Is Or Is You Ain't (My Baby)",
         "artists": [
@@ -603,7 +596,14 @@
         "isrc": "USMC14303205",
         "playable": true,
         "url": "https://open.spotify.com/track/7r22xZnk8mnQuGe1nv6zQL"
-      }
+      },
+      "note": "The voice asks a question that the bass seems to have answered already. Find the recurring figure beneath it.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Louis%20Jordan%20and%20His%20Tympany%20Five%20Is%20You%20Is%20or%20Is%20You%20Ain%E2%80%99t%20My%20Baby",
+      "spotifyPositions": [
+        18
+      ],
+      "spotifyPosition": 18
     },
     {
       "id": "1943-10-04-deacon-jones",
@@ -613,14 +613,7 @@
       "artist": "Louis Jordan and His Tympany Five",
       "title": "Deacon Jones",
       "pass": 2,
-      "spotify": null,
-      "note": "Hold the band constant and change the character telling the story. Which words draw a response from the players?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Louis%20Jordan%20and%20His%20Tympany%20Five%20Deacon%20Jones",
-      "previewPositions": [
-        19
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:3psdhwxxsSJ9kH3VCB58tq",
         "title": "Deacon Jones",
         "artists": [
@@ -632,7 +625,14 @@
         "isrc": "USMC14303206",
         "playable": true,
         "url": "https://open.spotify.com/track/3psdhwxxsSJ9kH3VCB58tq"
-      }
+      },
+      "note": "Hold the band constant and change the character telling the story. Which words draw a response from the players?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Louis%20Jordan%20and%20His%20Tympany%20Five%20Deacon%20Jones",
+      "spotifyPositions": [
+        19
+      ],
+      "spotifyPosition": 19
     },
     {
       "id": "1943-10-15-g-i-jive",
@@ -642,14 +642,7 @@
       "artist": "Johnny Mercer with Paul Weston",
       "title": "G.I. Jive",
       "pass": 2,
-      "spotify": null,
-      "note": "Learn the patter here. In March Louis Jordan will give the same words a different rhythmic address.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Johnny%20Mercer%20with%20Paul%20Weston%20G.I.%20Jive",
-      "previewPositions": [
-        20
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:6pVVgJa4svQtXqxuHzDJ4w",
         "title": "G.I. Jive",
         "artists": [
@@ -662,7 +655,14 @@
         "isrc": "USCA28900941",
         "playable": true,
         "url": "https://open.spotify.com/track/6pVVgJa4svQtXqxuHzDJ4w"
-      }
+      },
+      "note": "Learn the patter here. In March Louis Jordan will give the same words a different rhythmic address.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Johnny%20Mercer%20with%20Paul%20Weston%20G.I.%20Jive",
+      "spotifyPositions": [
+        20
+      ],
+      "spotifyPosition": 20
     },
     {
       "id": "1943-11-03-cow-cow-boogie",
@@ -672,14 +672,7 @@
       "artist": "Ella Fitzgerald and the Ink Spots",
       "title": "Cow Cow Boogie",
       "pass": 2,
-      "spotify": null,
-      "note": "Return to Morse and Slack in Volume 8. Listen to the space a vocal group can occupy around the soloist.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Ella%20Fitzgerald%20and%20the%20Ink%20Spots%20Cow%20Cow%20Boogie",
-      "previewPositions": [
-        21
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:5Fe75PqSHn0Qb4D0uxNomb",
         "title": "Cow Cow Boogie",
         "artists": [
@@ -692,7 +685,14 @@
         "isrc": "USMC14371482",
         "playable": true,
         "url": "https://open.spotify.com/track/5Fe75PqSHn0Qb4D0uxNomb"
-      }
+      },
+      "note": "Return to Morse and Slack in Volume 8. Listen to the space a vocal group can occupy around the soloist.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Ella%20Fitzgerald%20and%20the%20Ink%20Spots%20Cow%20Cow%20Boogie",
+      "spotifyPositions": [
+        21
+      ],
+      "spotifyPosition": 21
     },
     {
       "id": "1943-11-19-eager-beaver",
@@ -702,14 +702,7 @@
       "artist": "Stan Kenton",
       "title": "Eager Beaver",
       "pass": 2,
-      "spotify": null,
-      "note": "Track the low figure beneath the reeds. How much of the band’s identity can you hear in its first few seconds?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Stan%20Kenton%20Eager%20Beaver",
-      "previewPositions": [
-        22
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:2Yta9WtksFNeVPTC1QedgU",
         "title": "Eager Beaver",
         "artists": [
@@ -721,7 +714,14 @@
         "isrc": "USCA28900237",
         "playable": true,
         "url": "https://open.spotify.com/track/2Yta9WtksFNeVPTC1QedgU"
-      }
+      },
+      "note": "Track the low figure beneath the reeds. How much of the band’s identity can you hear in its first few seconds?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Stan%20Kenton%20Eager%20Beaver",
+      "spotifyPositions": [
+        22
+      ],
+      "spotifyPosition": 22
     },
     {
       "id": "1943-11-19-artistry-in-rhythm",
@@ -731,14 +731,7 @@
       "artist": "Stan Kenton",
       "title": "Artistry in Rhythm",
       "pass": 2,
-      "spotify": null,
-      "note": "The flip stretches a theme into a production. Try identifying the passage that would work as a brief radio signature.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Stan%20Kenton%20Artistry%20in%20Rhythm",
-      "previewPositions": [
-        23
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:3if5F5flKZERjfshphs85L",
         "title": "Artistry In Rhythm",
         "artists": [
@@ -750,7 +743,14 @@
         "isrc": "USCA28800847",
         "playable": true,
         "url": "https://open.spotify.com/track/3if5F5flKZERjfshphs85L"
-      }
+      },
+      "note": "The flip stretches a theme into a production. Try identifying the passage that would work as a brief radio signature.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Stan%20Kenton%20Artistry%20in%20Rhythm",
+      "spotifyPositions": [
+        23
+      ],
+      "spotifyPosition": 23
     },
     {
       "id": "1943-11-30-straighten-up-and-fly-right",
@@ -760,14 +760,7 @@
       "artist": "King Cole Trio",
       "title": "Straighten Up and Fly Right",
       "pass": 1,
-      "spotify": null,
-      "note": "Mark every return of the title and listen for changes in the guitar underneath it.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/King%20Cole%20Trio%20Straighten%20Up%20and%20Fly%20Right",
-      "previewPositions": [
-        24
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:0NeSfkU8LFzgd3ICfSektq",
         "title": "Straighten Up And Fly Right",
         "artists": [
@@ -779,7 +772,14 @@
         "isrc": "USCA28900244",
         "playable": true,
         "url": "https://open.spotify.com/track/0NeSfkU8LFzgd3ICfSektq"
-      }
+      },
+      "note": "Mark every return of the title and listen for changes in the guitar underneath it.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/King%20Cole%20Trio%20Straighten%20Up%20and%20Fly%20Right",
+      "spotifyPositions": [
+        24
+      ],
+      "spotifyPosition": 24
     },
     {
       "id": "1943-11-30-gee-baby-aint-i-good-to-you",
@@ -789,14 +789,7 @@
       "artist": "King Cole Trio",
       "title": "Gee Baby, Ain’t I Good to You",
       "pass": 1,
-      "spotify": null,
-      "note": "Hear how the conversational voice of the last song handles a much slower negotiation.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/King%20Cole%20Trio%20Gee%20Baby%2C%20Ain%E2%80%99t%20I%20Good%20to%20You",
-      "previewPositions": [
-        25
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:6yjGyykPTIyfSjHW4uCUw7",
         "title": "Gee Baby, Ain't I Good To You? - Remastered",
         "artists": [
@@ -808,7 +801,14 @@
         "isrc": "USCA29500354",
         "playable": true,
         "url": "https://open.spotify.com/track/6yjGyykPTIyfSjHW4uCUw7"
-      }
+      },
+      "note": "Hear how the conversational voice of the last song handles a much slower negotiation.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/King%20Cole%20Trio%20Gee%20Baby%2C%20Ain%E2%80%99t%20I%20Good%20to%20You",
+      "spotifyPositions": [
+        25
+      ],
+      "spotifyPosition": 25
     },
     {
       "id": "1943-11-30-jumpin-at-capitol",
@@ -818,14 +818,7 @@
       "artist": "King Cole Trio",
       "title": "Jumpin’ at Capitol",
       "pass": 2,
-      "spotify": null,
-      "note": "Let the instrumental side settle the question of who carries the rhythm when Cole stops singing.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/King%20Cole%20Trio%20Jumpin%E2%80%99%20at%20Capitol",
-      "previewPositions": [
-        26
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:6R8fgYcD98GYOqzlYdl7tg",
         "title": "Jumpin' At Capitol",
         "artists": [
@@ -837,7 +830,14 @@
         "isrc": "USCA29100329",
         "playable": true,
         "url": "https://open.spotify.com/track/6R8fgYcD98GYOqzlYdl7tg"
-      }
+      },
+      "note": "Let the instrumental side settle the question of who carries the rhythm when Cole stops singing.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/King%20Cole%20Trio%20Jumpin%E2%80%99%20at%20Capitol",
+      "spotifyPositions": [
+        26
+      ],
+      "spotifyPosition": 26
     },
     {
       "id": "1943-12-15-sweet-lorraine",
@@ -847,14 +847,7 @@
       "artist": "King Cole Trio",
       "title": "Sweet Lorraine",
       "pass": 1,
-      "spotify": null,
-      "note": "Compare the December Capitol recording with Cole’s earlier treatment. What sounds familiar before the vocal even begins?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/King%20Cole%20Trio%20Sweet%20Lorraine",
-      "previewPositions": [
-        27
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:5S5DrBNFk54Yj7P8lKLgUX",
         "title": "Sweet Lorraine",
         "artists": [
@@ -866,7 +859,14 @@
         "isrc": "USCA29200121",
         "playable": true,
         "url": "https://open.spotify.com/track/5S5DrBNFk54Yj7P8lKLgUX"
-      }
+      },
+      "note": "Compare the December Capitol recording with Cole’s earlier treatment. What sounds familiar before the vocal even begins?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/King%20Cole%20Trio%20Sweet%20Lorraine",
+      "spotifyPositions": [
+        27
+      ],
+      "spotifyPosition": 27
     },
     {
       "id": "1943-12-15-its-only-a-paper-moon",
@@ -876,14 +876,7 @@
       "artist": "King Cole Trio",
       "title": "It’s Only a Paper Moon",
       "pass": 2,
-      "spotify": null,
-      "note": "The way Cole lands on the title gives the guitar a place to answer. Try catching the answer twice.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/King%20Cole%20Trio%20It%E2%80%99s%20Only%20a%20Paper%20Moon",
-      "previewPositions": [
-        28
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:0kEbKzcYjngeyEJRifK2TZ",
         "title": "It's Only A Paper Moon",
         "artists": [
@@ -895,7 +888,14 @@
         "isrc": "USCA29200269",
         "playable": true,
         "url": "https://open.spotify.com/track/0kEbKzcYjngeyEJRifK2TZ"
-      }
+      },
+      "note": "The way Cole lands on the title gives the guitar a place to answer. Try catching the answer twice.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/King%20Cole%20Trio%20It%E2%80%99s%20Only%20a%20Paper%20Moon",
+      "spotifyPositions": [
+        28
+      ],
+      "spotifyPosition": 28
     },
     {
       "id": "1943-12-15-mule-walk-stomp",
@@ -905,14 +905,7 @@
       "artist": "James P. Johnson",
       "title": "Mule Walk-Stomp",
       "pass": 1,
-      "spotify": null,
-      "note": "Take the trio away. How does a single pianist keep the bass moving and still find room for a separate melody?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/James%20P.%20Johnson%20Mule%20Walk-Stomp",
-      "previewPositions": [
-        29
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:2Jx2x95Vmfi7SXIxvPtAXT",
         "title": "Mule Walk (Stomp)",
         "artists": [
@@ -924,7 +917,14 @@
         "isrc": "USBN29200071",
         "playable": true,
         "url": "https://open.spotify.com/track/2Jx2x95Vmfi7SXIxvPtAXT"
-      }
+      },
+      "note": "Take the trio away. How does a single pianist keep the bass moving and still find room for a separate melody?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/James%20P.%20Johnson%20Mule%20Walk-Stomp",
+      "spotifyPositions": [
+        29
+      ],
+      "spotifyPosition": 29
     },
     {
       "id": "1943-12-15-improvisation-on-pine-tops-boogie-woogie",
@@ -934,14 +934,7 @@
       "artist": "James P. Johnson",
       "title": "Improvisation on Pine Top’s Boogie Woogie",
       "pass": 2,
-      "spotify": null,
-      "note": "Bring back the earlier Pine Top record in memory. How long does Johnson stay close to the model?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/James%20P.%20Johnson%20Improvisation%20on%20Pine%20Top%E2%80%99s%20Boogie%20Woogie",
-      "previewPositions": [
-        30
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:3sykcej7QwZyybnlp6ECx3",
         "title": "Improvisations On Pinetop's Boogie Woogie",
         "artists": [
@@ -953,7 +946,14 @@
         "isrc": "USUM72602006",
         "playable": true,
         "url": "https://open.spotify.com/track/3sykcej7QwZyybnlp6ECx3"
-      }
+      },
+      "note": "Bring back the earlier Pine Top record in memory. How long does Johnson stay close to the model?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/James%20P.%20Johnson%20Improvisation%20on%20Pine%20Top%E2%80%99s%20Boogie%20Woogie",
+      "spotifyPositions": [
+        30
+      ],
+      "spotifyPosition": 30
     },
     {
       "id": "1943-12-18-blues-changes",
@@ -963,14 +963,7 @@
       "artist": "Coleman Hawkins",
       "title": "Blues Changes",
       "pass": 1,
-      "spotify": null,
-      "note": "Keep an ear on the drums behind Hawkins. Max Roach is present in this December group and back with him in February.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Coleman%20Hawkins%20Blues%20Changes",
-      "previewPositions": [
-        31
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:50dFyVqqucHEz8Dtd0mdVO",
         "title": "BLUES CHANGES",
         "artists": [
@@ -982,7 +975,14 @@
         "isrc": "USSM14300051",
         "playable": true,
         "url": "https://open.spotify.com/track/50dFyVqqucHEz8Dtd0mdVO"
-      }
+      },
+      "note": "Keep an ear on the drums behind Hawkins. Max Roach is present in this December group and back with him in February.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Coleman%20Hawkins%20Blues%20Changes",
+      "spotifyPositions": [
+        31
+      ],
+      "spotifyPosition": 31
     },
     {
       "id": "1943-12-28-just-you-just-me",
@@ -992,14 +992,7 @@
       "artist": "Lester Young Quartet",
       "title": "Just You, Just Me",
       "pass": 1,
-      "spotify": null,
-      "note": "Listen to the interval between the bass attack and the tenor’s entrance. The gap is part of the pleasure.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Lester%20Young%20Quartet%20Just%20You%2C%20Just%20Me",
-      "previewPositions": [
-        32
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:71ydWrBEBXYmx4SrliTsNX",
         "title": "Just You Just Me",
         "artists": [
@@ -1012,7 +1005,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/71ydWrBEBXYmx4SrliTsNX"
       },
-      "review": "Check HL1-2 against the alternate takes from the Keynote session."
+      "note": "Listen to the interval between the bass attack and the tenor’s entrance. The gap is part of the pleasure.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Lester%20Young%20Quartet%20Just%20You%2C%20Just%20Me",
+      "review": "Check HL1-2 against the alternate takes from the Keynote session.",
+      "spotifyPositions": [
+        32
+      ],
+      "spotifyPosition": 32
     },
     {
       "id": "1943-12-28-i-never-knew",
@@ -1022,14 +1022,7 @@
       "artist": "Lester Young Quartet",
       "title": "I Never Knew",
       "pass": 2,
-      "spotify": null,
-      "note": "Hold on to the rhythm section as Young changes tunes. How much does his attack tell you before you have the melody?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Lester%20Young%20Quartet%20I%20Never%20Knew",
-      "previewPositions": [
-        33
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:5Ls6h4yViG9KuCtSl8kbmZ",
         "title": "I Never Knew",
         "artists": [
@@ -1041,7 +1034,14 @@
         "isrc": "USPR34300003",
         "playable": true,
         "url": "https://open.spotify.com/track/5Ls6h4yViG9KuCtSl8kbmZ"
-      }
+      },
+      "note": "Hold on to the rhythm section as Young changes tunes. How much does his attack tell you before you have the melody?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Lester%20Young%20Quartet%20I%20Never%20Knew",
+      "spotifyPositions": [
+        33
+      ],
+      "spotifyPosition": 33
     },
     {
       "id": "1943-12-28-afternoon-of-a-basie-ite",
@@ -1051,14 +1051,7 @@
       "artist": "Lester Young Quartet",
       "title": "Afternoon of a Basie-ite",
       "pass": 1,
-      "spotify": null,
-      "note": "Hear how much of a big band four players can suggest with a little riff and a lot of room.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Lester%20Young%20Quartet%20Afternoon%20of%20a%20Basie-ite",
-      "previewPositions": [
-        34
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:6hA0Gd54Cm34gRQddGS6u4",
         "title": "Afternoon Of Basie Ite",
         "artists": [
@@ -1071,7 +1064,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/6hA0Gd54Cm34gRQddGS6u4"
       },
-      "review": "The unnumbered Keynote transfer needs comparison with HL3-2."
+      "note": "Hear how much of a big band four players can suggest with a little riff and a lot of room.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Lester%20Young%20Quartet%20Afternoon%20of%20a%20Basie-ite",
+      "review": "The unnumbered Keynote transfer needs comparison with HL3-2.",
+      "spotifyPositions": [
+        34
+      ],
+      "spotifyPosition": 34
     },
     {
       "id": "1943-12-28-sometimes-im-happy",
@@ -1081,14 +1081,7 @@
       "artist": "Lester Young Quartet",
       "title": "Sometimes I’m Happy",
       "pass": 1,
-      "spotify": null,
-      "note": "Try predicting when Young will finish a phrase. Check the prediction against the next one.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Lester%20Young%20Quartet%20Sometimes%20I%E2%80%99m%20Happy",
-      "previewPositions": [
-        35
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:4nHReNznsLUn1IXWH8KbPY",
         "title": "Sometimes I'm Happy",
         "artists": [
@@ -1100,7 +1093,14 @@
         "isrc": "USWWW0201297",
         "playable": true,
         "url": "https://open.spotify.com/track/4nHReNznsLUn1IXWH8KbPY"
-      }
+      },
+      "note": "Try predicting when Young will finish a phrase. Check the prediction against the next one.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Lester%20Young%20Quartet%20Sometimes%20I%E2%80%99m%20Happy",
+      "spotifyPositions": [
+        35
+      ],
+      "spotifyPosition": 35
     },
     {
       "id": "1943-12-29-evil-gal-blues",
@@ -1110,14 +1110,7 @@
       "artist": "Dinah Washington with Lionel Hampton",
       "title": "Evil Gal Blues",
       "pass": 1,
-      "spotify": null,
-      "note": "Listen to Washington’s consonants against the ringing notes of Hampton’s vibes.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Dinah%20Washington%20with%20Lionel%20Hampton%20Evil%20Gal%20Blues",
-      "previewPositions": [
-        36
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:7LAKQZxUcIyvDpxWLsznqk",
         "title": "Evil Gal Blues",
         "artists": [
@@ -1129,7 +1122,14 @@
         "isrc": "USPR34300008",
         "playable": true,
         "url": "https://open.spotify.com/track/7LAKQZxUcIyvDpxWLsznqk"
-      }
+      },
+      "note": "Listen to Washington’s consonants against the ringing notes of Hampton’s vibes.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Dinah%20Washington%20with%20Lionel%20Hampton%20Evil%20Gal%20Blues",
+      "spotifyPositions": [
+        36
+      ],
+      "spotifyPosition": 36
     },
     {
       "id": "1943-12-29-salty-papa-blues",
@@ -1139,14 +1139,7 @@
       "artist": "Dinah Washington with Lionel Hampton",
       "title": "Salty Papa Blues",
       "pass": 2,
-      "spotify": null,
-      "note": "Follow the space after the punch line. Who gets to comment first?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Dinah%20Washington%20with%20Lionel%20Hampton%20Salty%20Papa%20Blues",
-      "previewPositions": [
-        37
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:5RixATny1tMyHtR9KbDfMD",
         "title": "Salty Papa Blues",
         "artists": [
@@ -1158,7 +1151,14 @@
         "isrc": "USPR34300010",
         "playable": true,
         "url": "https://open.spotify.com/track/5RixATny1tMyHtR9KbDfMD"
-      }
+      },
+      "note": "Follow the space after the punch line. Who gets to comment first?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Dinah%20Washington%20with%20Lionel%20Hampton%20Salty%20Papa%20Blues",
+      "spotifyPositions": [
+        37
+      ],
+      "spotifyPosition": 37
     },
     {
       "id": "1944-01-18-esquire-blues",
@@ -1170,11 +1170,11 @@
       "pass": 1,
       "spotify": null,
       "note": "A poll has put these players together. Listen for how quickly a succession of stars can settle on a common pulse.",
-      "status": "pending",
+      "status": "gap",
       "search": "https://open.spotify.com/search/Esquire%20All-American%20Jazz%20Band%20Esquire%20Blues",
-      "previewPositions": [],
-      "candidate": null,
-      "review": "The 3:18 Tenor Giants selection falls well short of the 6:11 Metropolitan Opera House performance."
+      "review": "The 3:18 Tenor Giants selection falls well short of the 6:11 Metropolitan Opera House performance.",
+      "spotifyPositions": [],
+      "spotifyPosition": null
     },
     {
       "id": "1944-01-18-mop-mop",
@@ -1186,11 +1186,11 @@
       "pass": 2,
       "spotify": null,
       "note": "Follow the drum accents through the exchanges and test whether they help you anticipate the next soloist.",
-      "status": "pending",
+      "status": "gap",
       "search": "https://open.spotify.com/search/Esquire%20All-American%20Jazz%20Band%20Mop%20Mop",
-      "previewPositions": [],
-      "candidate": null,
-      "review": "Other broadcasts and Armstrong concerts do not establish the 4:40 Esquire performance."
+      "review": "Other broadcasts and Armstrong concerts do not establish the 4:40 Esquire performance.",
+      "spotifyPositions": [],
+      "spotifyPosition": null
     },
     {
       "id": "1944-01-24-fiesta-in-brass",
@@ -1200,14 +1200,7 @@
       "artist": "Roy Eldridge and His Trumpet Ensemble",
       "title": "Fiesta in Brass",
       "pass": 1,
-      "spotify": null,
-      "note": "How many distinct attacks can you separate inside the mass of trumpets?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Roy%20Eldridge%20and%20His%20Trumpet%20Ensemble%20Fiesta%20in%20Brass",
-      "previewPositions": [
-        38
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:3zj9nv0qMBAMLM5Dt6Td6I",
         "title": "Fiesta In Brass",
         "artists": [
@@ -1219,7 +1212,14 @@
         "isrc": "USUM72316478",
         "playable": true,
         "url": "https://open.spotify.com/track/3zj9nv0qMBAMLM5Dt6Td6I"
-      }
+      },
+      "note": "How many distinct attacks can you separate inside the mass of trumpets?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Roy%20Eldridge%20and%20His%20Trumpet%20Ensemble%20Fiesta%20in%20Brass",
+      "spotifyPositions": [
+        38
+      ],
+      "spotifyPosition": 38
     },
     {
       "id": "1944-01-24-st-louis-blues",
@@ -1229,14 +1229,7 @@
       "artist": "Roy Eldridge and His Trumpet Ensemble",
       "title": "St. Louis Blues",
       "pass": 2,
-      "spotify": null,
-      "note": "Use a familiar blues to hear the difference between an individual statement and a section answer.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Roy%20Eldridge%20and%20His%20Trumpet%20Ensemble%20St.%20Louis%20Blues",
-      "previewPositions": [
-        39
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:56vppVpXCy0RPPWIyYVbOE",
         "title": "St Louis Blues",
         "artists": [
@@ -1249,7 +1242,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/56vppVpXCy0RPPWIyYVbOE"
       },
-      "review": "Keynote set. Check HL8-2 against the alternate St. Louis Blues."
+      "note": "Use a familiar blues to hear the difference between an individual statement and a section answer.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Roy%20Eldridge%20and%20His%20Trumpet%20Ensemble%20St.%20Louis%20Blues",
+      "review": "Keynote set. Check HL8-2 against the alternate St. Louis Blues.",
+      "spotifyPositions": [
+        39
+      ],
+      "spotifyPosition": 39
     },
     {
       "id": "1944-01-25-rompin-in-44",
@@ -1259,14 +1259,7 @@
       "artist": "Edmond Hall and His All Star Quintet",
       "title": "Rompin’ in ’44",
       "pass": 1,
-      "spotify": null,
-      "note": "Track the rough edge of Hall’s clarinet against Red Norvo’s ringing notes.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Edmond%20Hall%20and%20His%20All%20Star%20Quintet%20Rompin%E2%80%99%20in%20%E2%80%9944",
-      "previewPositions": [
-        40
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:1Y8M4W3WC9chVBqp1r5ZwG",
         "title": "Rompin' in 44",
         "artists": [
@@ -1279,7 +1272,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/1Y8M4W3WC9chVBqp1r5ZwG"
       },
-      "review": "Check the four-minute transfer against BN908-2. Exclude the short N-2901 take."
+      "note": "Track the rough edge of Hall’s clarinet against Red Norvo’s ringing notes.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Edmond%20Hall%20and%20His%20All%20Star%20Quintet%20Rompin%E2%80%99%20in%20%E2%80%9944",
+      "review": "Check the four-minute transfer against BN908-2. Exclude the short N-2901 take.",
+      "spotifyPositions": [
+        40
+      ],
+      "spotifyPosition": 40
     },
     {
       "id": "1944-01-25-blue-interval",
@@ -1289,14 +1289,7 @@
       "artist": "Edmond Hall and His All Star Quintet",
       "title": "Blue Interval",
       "pass": 2,
-      "spotify": null,
-      "note": "Keep Norvo in your ear and listen for the point where Teddy Wilson carries a line forward.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Edmond%20Hall%20and%20His%20All%20Star%20Quintet%20Blue%20Interval",
-      "previewPositions": [
-        41
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:2AHJ0R2uggwUFrMSUFLinp",
         "title": "Blue Interval",
         "artists": [
@@ -1308,7 +1301,14 @@
         "isrc": "AUXN22505031",
         "playable": true,
         "url": "https://open.spotify.com/track/2AHJ0R2uggwUFrMSUFLinp"
-      }
+      },
+      "note": "Keep Norvo in your ear and listen for the point where Teddy Wilson carries a line forward.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Edmond%20Hall%20and%20His%20All%20Star%20Quintet%20Blue%20Interval",
+      "spotifyPositions": [
+        41
+      ],
+      "spotifyPosition": 41
     },
     {
       "id": "1944-01-31-i-only-have-eyes-for-you",
@@ -1318,14 +1318,7 @@
       "artist": "Coleman Hawkins Quintet",
       "title": "I Only Have Eyes for You",
       "pass": 2,
-      "spotify": null,
-      "note": "Follow the melody as far as you can before the tenor seems to be playing the chords underneath it.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Coleman%20Hawkins%20Quintet%20I%20Only%20Have%20Eyes%20for%20You",
-      "previewPositions": [
-        42
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:0bhQmwDsuDMGOY6Dx2shS0",
         "title": "I Only Have Eyes For You",
         "artists": [
@@ -1338,7 +1331,14 @@
         "isrc": "USPR34400001",
         "playable": true,
         "url": "https://open.spotify.com/track/0bhQmwDsuDMGOY6Dx2shS0"
-      }
+      },
+      "note": "Follow the melody as far as you can before the tenor seems to be playing the chords underneath it.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Coleman%20Hawkins%20Quintet%20I%20Only%20Have%20Eyes%20for%20You",
+      "spotifyPositions": [
+        42
+      ],
+      "spotifyPosition": 42
     },
     {
       "id": "1944-01-31-bean-at-the-met",
@@ -1348,14 +1348,7 @@
       "artist": "Coleman Hawkins Quintet",
       "title": "Bean at the Met",
       "pass": 1,
-      "spotify": null,
-      "note": "Two weeks after the opera house concert, hear how quickly a small group can summon the bustle of a stage full of guests.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Coleman%20Hawkins%20Quintet%20Bean%20at%20the%20Met",
-      "previewPositions": [
-        43
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:0G7OeIFfg5iHivl2UiYDRx",
         "title": "Bean At The Met",
         "artists": [
@@ -1368,7 +1361,14 @@
         "isrc": "USWWW0201137",
         "playable": true,
         "url": "https://open.spotify.com/track/0G7OeIFfg5iHivl2UiYDRx"
-      }
+      },
+      "note": "Two weeks after the opera house concert, hear how quickly a small group can summon the bustle of a stage full of guests.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Coleman%20Hawkins%20Quintet%20Bean%20at%20the%20Met",
+      "spotifyPositions": [
+        43
+      ],
+      "spotifyPosition": 43
     },
     {
       "id": "1944-02-16-woodyn-you",
@@ -1378,14 +1378,7 @@
       "artist": "Coleman Hawkins and His Orchestra",
       "title": "Woody’n You",
       "pass": 1,
-      "spotify": null,
-      "note": "Listen below the horns for Oscar Pettiford and Max Roach. Where does the rhythmic emphasis shift while the bass walks?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Coleman%20Hawkins%20and%20His%20Orchestra%20Woody%E2%80%99n%20You",
-      "previewPositions": [
-        44
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:56I41KUnP2svYaI6ikzUiL",
         "title": "Woody 'n' You",
         "artists": [
@@ -1397,7 +1390,14 @@
         "isrc": "DEEF22211649",
         "playable": true,
         "url": "https://open.spotify.com/track/56I41KUnP2svYaI6ikzUiL"
-      }
+      },
+      "note": "Listen below the horns for Oscar Pettiford and Max Roach. Where does the rhythmic emphasis shift while the bass walks?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Coleman%20Hawkins%20and%20His%20Orchestra%20Woody%E2%80%99n%20You",
+      "spotifyPositions": [
+        44
+      ],
+      "spotifyPosition": 44
     },
     {
       "id": "1944-02-16-bu-dee-daht",
@@ -1407,14 +1407,7 @@
       "artist": "Coleman Hawkins and His Orchestra",
       "title": "Bu-Dee-Daht",
       "pass": 1,
-      "spotify": null,
-      "note": "Sing the title as a rhythm. Then hear how short figures connect a much longer instrumental line.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Coleman%20Hawkins%20and%20His%20Orchestra%20Bu-Dee-Daht",
-      "previewPositions": [
-        45
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:00DuTKTj8lacGvVN8Hu7Vw",
         "title": "Bu-Dee-Daht",
         "artists": [
@@ -1428,7 +1421,14 @@
         "isrc": "HKI190331408",
         "playable": true,
         "url": "https://open.spotify.com/track/00DuTKTj8lacGvVN8Hu7Vw"
-      }
+      },
+      "note": "Sing the title as a rhythm. Then hear how short figures connect a much longer instrumental line.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Coleman%20Hawkins%20and%20His%20Orchestra%20Bu-Dee-Daht",
+      "spotifyPositions": [
+        45
+      ],
+      "spotifyPosition": 45
     },
     {
       "id": "1944-02-16-yesterdays",
@@ -1438,14 +1438,7 @@
       "artist": "Coleman Hawkins and His Orchestra",
       "title": "Yesterdays",
       "pass": 2,
-      "spotify": null,
-      "note": "A familiar melody makes it easier to hear the harmonic turns the band took so quickly on the previous sides.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Coleman%20Hawkins%20and%20His%20Orchestra%20Yesterdays",
-      "previewPositions": [
-        46
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:3tpEq2pOq9cu6zwd25qkIF",
         "title": "Yesterdays",
         "artists": [
@@ -1458,7 +1451,14 @@
         "isrc": "HKI190331409",
         "playable": true,
         "url": "https://open.spotify.com/track/3tpEq2pOq9cu6zwd25qkIF"
-      }
+      },
+      "note": "A familiar melody makes it easier to hear the harmonic turns the band took so quickly on the previous sides.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Coleman%20Hawkins%20and%20His%20Orchestra%20Yesterdays",
+      "spotifyPositions": [
+        46
+      ],
+      "spotifyPosition": 46
     },
     {
       "id": "1944-02-22-disorder-at-the-border",
@@ -1468,14 +1468,7 @@
       "artist": "Coleman Hawkins and His Orchestra",
       "title": "Disorder at the Border",
       "pass": 1,
-      "spotify": null,
-      "note": "Give the ensemble entrances as much attention as the solos. What keeps them from sounding square?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Coleman%20Hawkins%20and%20His%20Orchestra%20Disorder%20at%20the%20Border",
-      "previewPositions": [
-        47
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:4bnTo7O7uCHoaq21zjWh3V",
         "title": "Disorder At the Border",
         "artists": [
@@ -1487,7 +1480,14 @@
         "isrc": "HKI190331410",
         "playable": true,
         "url": "https://open.spotify.com/track/4bnTo7O7uCHoaq21zjWh3V"
-      }
+      },
+      "note": "Give the ensemble entrances as much attention as the solos. What keeps them from sounding square?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Coleman%20Hawkins%20and%20His%20Orchestra%20Disorder%20at%20the%20Border",
+      "spotifyPositions": [
+        47
+      ],
+      "spotifyPosition": 47
     },
     {
       "id": "1944-02-22-rainbow-mist",
@@ -1497,14 +1497,7 @@
       "artist": "Coleman Hawkins and His Orchestra",
       "title": "Rainbow Mist",
       "pass": 1,
-      "spotify": null,
-      "note": "Try humming Body and Soul beneath the tenor. Revisit Hawkins’s 1939 recording after this one.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Coleman%20Hawkins%20and%20His%20Orchestra%20Rainbow%20Mist",
-      "previewPositions": [
-        48
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:5d3BCUhORYBQa8z13vKs90",
         "title": "Rainbow Mist",
         "artists": [
@@ -1516,7 +1509,14 @@
         "isrc": "DEEF22211647",
         "playable": true,
         "url": "https://open.spotify.com/track/5d3BCUhORYBQa8z13vKs90"
-      }
+      },
+      "note": "Try humming Body and Soul beneath the tenor. Revisit Hawkins’s 1939 recording after this one.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Coleman%20Hawkins%20and%20His%20Orchestra%20Rainbow%20Mist",
+      "spotifyPositions": [
+        48
+      ],
+      "spotifyPosition": 48
     },
     {
       "id": "1944-02-22-father-co-operates",
@@ -1526,14 +1526,7 @@
       "artist": "Cozy Cole All Stars",
       "title": "Father Co-Operates",
       "pass": 2,
-      "spotify": null,
-      "note": "Follow the drummer while other players have the floor. What changes when the drums move out front?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Cozy%20Cole%20All%20Stars%20Father%20Co-Operates",
-      "previewPositions": [
-        49
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:0xu2DDytgvYVYU4KS2H0Fj",
         "title": "Father Co-Operates",
         "artists": [
@@ -1545,7 +1538,14 @@
         "isrc": "USUM72316059",
         "playable": true,
         "url": "https://open.spotify.com/track/0xu2DDytgvYVYU4KS2H0Fj"
-      }
+      },
+      "note": "Follow the drummer while other players have the floor. What changes when the drums move out front?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Cozy%20Cole%20All%20Stars%20Father%20Co-Operates",
+      "spotifyPositions": [
+        49
+      ],
+      "spotifyPosition": 49
     },
     {
       "id": "1944-02-27-till-then",
@@ -1555,14 +1555,7 @@
       "artist": "Mills Brothers",
       "title": "Till Then",
       "pass": 2,
-      "spotify": null,
-      "note": "Listen at the bottom of the chord. How much of the sense of movement depends on the lowest singer?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Mills%20Brothers%20Till%20Then",
-      "previewPositions": [
-        50
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:2DbgjRaPNxNNrBDdb2kkDU",
         "title": "Till Then",
         "artists": [
@@ -1574,7 +1567,14 @@
         "isrc": "USMC14471811",
         "playable": true,
         "url": "https://open.spotify.com/track/2DbgjRaPNxNNrBDdb2kkDU"
-      }
+      },
+      "note": "Listen at the bottom of the chord. How much of the sense of movement depends on the lowest singer?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Mills%20Brothers%20Till%20Then",
+      "spotifyPositions": [
+        50
+      ],
+      "spotifyPosition": 50
     },
     {
       "id": "1944-03-02-hamps-boogie-woogie",
@@ -1584,14 +1584,7 @@
       "artist": "Lionel Hampton",
       "title": "Hamp’s Boogie Woogie",
       "pass": 1,
-      "spotify": null,
-      "note": "Count the bass pattern while the band piles accents on top. When does the repetition begin to feel like acceleration?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Lionel%20Hampton%20Hamp%E2%80%99s%20Boogie%20Woogie",
-      "previewPositions": [
-        51
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:5JEYy1b2Is89xhKhGjqCWp",
         "title": "Hamp's Boogie Woogie",
         "artists": [
@@ -1604,7 +1597,14 @@
         "isrc": "USMC14471828",
         "playable": true,
         "url": "https://open.spotify.com/track/5JEYy1b2Is89xhKhGjqCWp"
-      }
+      },
+      "note": "Count the bass pattern while the band piles accents on top. When does the repetition begin to feel like acceleration?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Lionel%20Hampton%20Hamp%E2%80%99s%20Boogie%20Woogie",
+      "spotifyPositions": [
+        51
+      ],
+      "spotifyPosition": 51
     },
     {
       "id": "1944-03-04-victory-stride",
@@ -1614,14 +1614,7 @@
       "artist": "James P. Johnson’s Blue Note Jazz Men",
       "title": "Victory Stride",
       "pass": 1,
-      "spotify": null,
-      "note": "Listen for how a piano stride figure gets distributed between piano and horns.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/James%20P.%20Johnson%E2%80%99s%20Blue%20Note%20Jazz%20Men%20Victory%20Stride",
-      "previewPositions": [
-        52
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:3jvQlbO80iYcp5UYZrDzlR",
         "title": "Victory Stride",
         "artists": [
@@ -1633,7 +1626,14 @@
         "isrc": "USBN29800540",
         "playable": true,
         "url": "https://open.spotify.com/track/3jvQlbO80iYcp5UYZrDzlR"
-      }
+      },
+      "note": "Listen for how a piano stride figure gets distributed between piano and horns.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/James%20P.%20Johnson%E2%80%99s%20Blue%20Note%20Jazz%20Men%20Victory%20Stride",
+      "spotifyPositions": [
+        52
+      ],
+      "spotifyPosition": 52
     },
     {
       "id": "1944-03-08-uncle-sam-blues",
@@ -1645,11 +1645,11 @@
       "pass": 1,
       "spotify": null,
       "note": "Who is Page addressing? Picture the record arriving in a serviceman’s mail rather than a neighborhood shop.",
-      "status": "pending",
+      "status": "gap",
       "search": "https://open.spotify.com/search/Hot%20Lips%20Page%20with%20Eddie%20Condon%E2%80%99s%20Jazz%20Band%20Uncle%20Sam%20Blues",
-      "previewPositions": [],
-      "candidate": null,
-      "review": "The March 11 Town Hall recording and Savoy results do not establish the March 8 V-Disc master VP-542."
+      "review": "The March 11 Town Hall recording and Savoy results do not establish the March 8 V-Disc master VP-542.",
+      "spotifyPositions": [],
+      "spotifyPosition": null
     },
     {
       "id": "1944-03-12-lullaby-of-the-leaves",
@@ -1659,14 +1659,7 @@
       "artist": "Mary Lou Williams",
       "title": "Lullaby of the Leaves",
       "pass": 2,
-      "spotify": null,
-      "note": "Listen for Frankie Newton’s trumpet beside Edmond Hall’s clarinet. How does the piano keep them in conversation?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Mary%20Lou%20Williams%20Lullaby%20of%20the%20Leaves",
-      "previewPositions": [
-        53
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:4cP3FjLr7j0tCLGNFasM9p",
         "title": "Lullaby of the Leaves",
         "artists": [
@@ -1678,7 +1671,14 @@
         "isrc": "USSF17796601",
         "playable": true,
         "url": "https://open.spotify.com/track/4cP3FjLr7j0tCLGNFasM9p"
-      }
+      },
+      "note": "Listen for Frankie Newton’s trumpet beside Edmond Hall’s clarinet. How does the piano keep them in conversation?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Mary%20Lou%20Williams%20Lullaby%20of%20the%20Leaves",
+      "spotifyPositions": [
+        53
+      ],
+      "spotifyPosition": 53
     },
     {
       "id": "1944-03-12-roll-em",
@@ -1688,14 +1688,7 @@
       "artist": "Mary Lou Williams",
       "title": "Roll ’Em",
       "pass": 1,
-      "spotify": null,
-      "note": "Hear Williams direct her own piece from the piano. Listen for the moment the repeating bass gives a horn room to break loose.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Mary%20Lou%20Williams%20Roll%20%E2%80%99Em",
-      "previewPositions": [
-        54
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:4JSnLAAFpiBabeBkdwxsd0",
         "title": "Roll Em",
         "artists": [
@@ -1707,7 +1700,14 @@
         "isrc": "USSF17796602",
         "playable": true,
         "url": "https://open.spotify.com/track/4JSnLAAFpiBabeBkdwxsd0"
-      }
+      },
+      "note": "Hear Williams direct her own piece from the piano. Listen for the moment the repeating bass gives a horn room to break loose.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Mary%20Lou%20Williams%20Roll%20%E2%80%99Em",
+      "spotifyPositions": [
+        54
+      ],
+      "spotifyPosition": 54
     },
     {
       "id": "1944-03-15-g-i-jive",
@@ -1717,14 +1717,7 @@
       "artist": "Louis Jordan and His Tympany Five",
       "title": "G.I. Jive",
       "pass": 1,
-      "spotify": null,
-      "note": "Compare Mercer’s October record. Which military expressions become percussion in Jordan’s mouth?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Louis%20Jordan%20and%20His%20Tympany%20Five%20G.I.%20Jive",
-      "previewPositions": [
-        55
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:3cEk7HDQyt8UFT9JUNDINy",
         "title": "G.I. Jive",
         "artists": [
@@ -1736,7 +1729,14 @@
         "isrc": "USMC14471872",
         "playable": true,
         "url": "https://open.spotify.com/track/3cEk7HDQyt8UFT9JUNDINy"
-      }
+      },
+      "note": "Compare Mercer’s October record. Which military expressions become percussion in Jordan’s mouth?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Louis%20Jordan%20and%20His%20Tympany%20Five%20G.I.%20Jive",
+      "spotifyPositions": [
+        55
+      ],
+      "spotifyPosition": 55
     },
     {
       "id": "1944-03-18-maple-leaf-rag",
@@ -1748,11 +1748,11 @@
       "pass": 2,
       "spotify": null,
       "note": "Compare the San Francisco record from Volume 8. Keep track of the returning strains as the ensemble thickens.",
-      "status": "pending",
+      "status": "gap",
       "search": "https://open.spotify.com/search/Art%20Hodes%20and%20His%20Chicagoans%20Maple%20Leaf%20Rag",
-      "previewPositions": [],
-      "candidate": null,
-      "review": "No BN960-0 transfer identified. Panama Rag is a different title."
+      "review": "No BN960-0 transfer identified. Panama Rag is a different title.",
+      "spotifyPositions": [],
+      "spotifyPosition": null
     },
     {
       "id": "1944-03-22-after-theatre-jump",
@@ -1762,14 +1762,7 @@
       "artist": "Count Basie and His Kansas City Seven",
       "title": "After Theatre Jump",
       "pass": 1,
-      "spotify": null,
-      "note": "Listen for the handoff from the piano to the horns and back. How little does Basie have to play?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Count%20Basie%20and%20His%20Kansas%20City%20Seven%20After%20Theatre%20Jump",
-      "previewPositions": [
-        56
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:2uFlUUgepHY4zkRvP6AemE",
         "title": "After Theatre Jump",
         "artists": [
@@ -1781,7 +1774,14 @@
         "isrc": "USUM71214483",
         "playable": true,
         "url": "https://open.spotify.com/track/2uFlUUgepHY4zkRvP6AemE"
-      }
+      },
+      "note": "Listen for the handoff from the piano to the horns and back. How little does Basie have to play?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Count%20Basie%20and%20His%20Kansas%20City%20Seven%20After%20Theatre%20Jump",
+      "spotifyPositions": [
+        56
+      ],
+      "spotifyPosition": 56
     },
     {
       "id": "1944-03-22-six-cats-and-a-prince",
@@ -1791,14 +1791,7 @@
       "artist": "Count Basie and His Kansas City Seven",
       "title": "Six Cats and a Prince",
       "pass": 2,
-      "spotify": null,
-      "note": "Separate the horn voices by the way they start a note. The space between entries does some of the arranging.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Count%20Basie%20and%20His%20Kansas%20City%20Seven%20Six%20Cats%20and%20a%20Prince",
-      "previewPositions": [
-        57
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:1rE5kqjlFFwKIzqrUgVVdi",
         "title": "Six Cats And A Prince - Version 3",
         "artists": [
@@ -1811,7 +1804,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/1rE5kqjlFFwKIzqrUgVVdi"
       },
-      "review": "Version 3 is a candidate for HL22-3. Streaming version numbers alone cannot prove a matrix."
+      "note": "Separate the horn voices by the way they start a note. The space between entries does some of the arranging.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Count%20Basie%20and%20His%20Kansas%20City%20Seven%20Six%20Cats%20and%20a%20Prince",
+      "review": "Version 3 is a candidate for HL22-3. Streaming version numbers alone cannot prove a matrix.",
+      "spotifyPositions": [
+        57
+      ],
+      "spotifyPosition": 57
     },
     {
       "id": "1944-03-22-lester-leaps-again",
@@ -1821,14 +1821,7 @@
       "artist": "Count Basie and His Kansas City Seven",
       "title": "Lester Leaps Again",
       "pass": 1,
-      "spotify": null,
-      "note": "Follow Lester Young through the change of scale. Compare December’s quartet to this setting with Basie.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Count%20Basie%20and%20His%20Kansas%20City%20Seven%20Lester%20Leaps%20Again",
-      "previewPositions": [
-        58
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:5xho3an6mBPAxCjw1J13pF",
         "title": "Lester Leaps Again",
         "artists": [
@@ -1840,7 +1833,14 @@
         "isrc": "USUM71214494",
         "playable": true,
         "url": "https://open.spotify.com/track/5xho3an6mBPAxCjw1J13pF"
-      }
+      },
+      "note": "Follow Lester Young through the change of scale. Compare December’s quartet to this setting with Basie.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Count%20Basie%20and%20His%20Kansas%20City%20Seven%20Lester%20Leaps%20Again",
+      "spotifyPositions": [
+        58
+      ],
+      "spotifyPosition": 58
     },
     {
       "id": "1944-03-25-i-cover-the-waterfront",
@@ -1850,14 +1850,7 @@
       "artist": "Billie Holiday",
       "title": "I Cover the Waterfront",
       "pass": 1,
-      "spotify": null,
-      "note": "Mark the delay between the line you expect and the line Holiday sings.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Billie%20Holiday%20I%20Cover%20the%20Waterfront",
-      "previewPositions": [
-        59
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:4aFOkik2R0tjmQ0Enhmswm",
         "title": "I Cover The Waterfront",
         "artists": [
@@ -1869,7 +1862,14 @@
         "isrc": "USMC14401469",
         "playable": true,
         "url": "https://open.spotify.com/track/4aFOkik2R0tjmQ0Enhmswm"
-      }
+      },
+      "note": "Mark the delay between the line you expect and the line Holiday sings.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Billie%20Holiday%20I%20Cover%20the%20Waterfront",
+      "spotifyPositions": [
+        59
+      ],
+      "spotifyPosition": 59
     },
     {
       "id": "1944-04-01-ill-be-seeing-you",
@@ -1879,14 +1879,7 @@
       "artist": "Billie Holiday",
       "title": "I’ll Be Seeing You",
       "pass": 1,
-      "spotify": null,
-      "note": "Listen to the everyday places in the lyric. Which one receives the longest pause?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Billie%20Holiday%20I%E2%80%99ll%20Be%20Seeing%20You",
-      "previewPositions": [
-        60
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:3zPP0ZWE7y1K8ZxhduUh6I",
         "title": "I'll Be Seeing You",
         "artists": [
@@ -1898,7 +1891,14 @@
         "isrc": "USMC14448351",
         "playable": true,
         "url": "https://open.spotify.com/track/3zPP0ZWE7y1K8ZxhduUh6I"
-      }
+      },
+      "note": "Listen to the everyday places in the lyric. Which one receives the longest pause?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Billie%20Holiday%20I%E2%80%99ll%20Be%20Seeing%20You",
+      "spotifyPositions": [
+        60
+      ],
+      "spotifyPosition": 60
     },
     {
       "id": "1944-04-01-as-time-goes-by",
@@ -1908,14 +1908,7 @@
       "artist": "Billie Holiday",
       "title": "As Time Goes By",
       "pass": 2,
-      "spotify": null,
-      "note": "How much of a film song can Holiday remake simply by changing the length of a syllable?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Billie%20Holiday%20As%20Time%20Goes%20By",
-      "previewPositions": [
-        61
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:3lO4Z6BSp773vcovgYurHg",
         "title": "As Time Goes By",
         "artists": [
@@ -1927,7 +1920,14 @@
         "isrc": "USMC14448359",
         "playable": true,
         "url": "https://open.spotify.com/track/3lO4Z6BSp773vcovgYurHg"
-      }
+      },
+      "note": "How much of a film song can Holiday remake simply by changing the length of a syllable?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Billie%20Holiday%20As%20Time%20Goes%20By",
+      "spotifyPositions": [
+        61
+      ],
+      "spotifyPosition": 61
     },
     {
       "id": "1944-04-08-i-love-my-man-billies-blues",
@@ -1937,14 +1937,7 @@
       "artist": "Billie Holiday",
       "title": "I Love My Man (Billie’s Blues)",
       "pass": 1,
-      "spotify": null,
-      "note": "Set this Commodore performance beside the earlier record. Track the voice across the blues choruses.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Billie%20Holiday%20I%20Love%20My%20Man%20(Billie%E2%80%99s%20Blues)",
-      "previewPositions": [
-        62
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:0YkhoMZM75KJ2Zvy5PAj5F",
         "title": "Billie's Blues",
         "artists": [
@@ -1956,7 +1949,14 @@
         "isrc": "USMC14448369",
         "playable": true,
         "url": "https://open.spotify.com/track/0YkhoMZM75KJ2Zvy5PAj5F"
-      }
+      },
+      "note": "Set this Commodore performance beside the earlier record. Track the voice across the blues choruses.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Billie%20Holiday%20I%20Love%20My%20Man%20(Billie%E2%80%99s%20Blues)",
+      "spotifyPositions": [
+        62
+      ],
+      "spotifyPosition": 62
     },
     {
       "id": "1944-04-19-drag-em",
@@ -1966,14 +1966,7 @@
       "artist": "Mary Lou Williams",
       "title": "Drag ’Em",
       "pass": 1,
-      "spotify": null,
-      "note": "Take away the March horns. Try assigning each left-hand figure to an instrument from that session.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Mary%20Lou%20Williams%20Drag%20%E2%80%99Em",
-      "previewPositions": [
-        63
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:1xAUFhCmhCF6NUD3JaB1nW",
         "title": "Drag Em",
         "artists": [
@@ -1985,7 +1978,14 @@
         "isrc": "USSF17796606",
         "playable": true,
         "url": "https://open.spotify.com/track/1xAUFhCmhCF6NUD3JaB1nW"
-      }
+      },
+      "note": "Take away the March horns. Try assigning each left-hand figure to an instrument from that session.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Mary%20Lou%20Williams%20Drag%20%E2%80%99Em",
+      "spotifyPositions": [
+        63
+      ],
+      "spotifyPosition": 63
     },
     {
       "id": "1944-04-19-marys-boogie",
@@ -1995,14 +1995,7 @@
       "artist": "Mary Lou Williams",
       "title": "Mary’s Boogie",
       "pass": 2,
-      "spotify": null,
-      "note": "Keep the bass beat and see how far the right hand strays before returning to it.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Mary%20Lou%20Williams%20Mary%E2%80%99s%20Boogie",
-      "previewPositions": [
-        64
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:0Co9ymZZ8suiNbAVVMXntH",
         "title": "Mary's Boogie",
         "artists": [
@@ -2014,7 +2007,14 @@
         "isrc": "USSF17796607",
         "playable": true,
         "url": "https://open.spotify.com/track/0Co9ymZZ8suiNbAVVMXntH"
-      }
+      },
+      "note": "Keep the bass beat and see how far the right hand strays before returning to it.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Mary%20Lou%20Williams%20Mary%E2%80%99s%20Boogie",
+      "spotifyPositions": [
+        64
+      ],
+      "spotifyPosition": 64
     },
     {
       "id": "1944-04-22-stardust",
@@ -2024,14 +2024,7 @@
       "artist": "Charlie Shavers Quintet with Earl Hines",
       "title": "Stardust",
       "pass": 2,
-      "spotify": null,
-      "note": "Listen for Hines answering the trumpet. Which instrument makes the melody sound more like speech?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Charlie%20Shavers%20Quintet%20with%20Earl%20Hines%20Stardust",
-      "previewPositions": [
-        65
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:1RO91bzBEPNW2Fs1yEPyhf",
         "title": "Stardust",
         "artists": [
@@ -2044,7 +2037,14 @@
         "isrc": "USUM72316509",
         "playable": true,
         "url": "https://open.spotify.com/track/1RO91bzBEPNW2Fs1yEPyhf"
-      }
+      },
+      "note": "Listen for Hines answering the trumpet. Which instrument makes the melody sound more like speech?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Charlie%20Shavers%20Quintet%20with%20Earl%20Hines%20Stardust",
+      "spotifyPositions": [
+        65
+      ],
+      "spotifyPosition": 65
     },
     {
       "id": "1944-05-20-and-her-tears-flowed-like-wine",
@@ -2054,14 +2054,7 @@
       "artist": "Stan Kenton with Anita O’Day",
       "title": "And Her Tears Flowed Like Wine",
       "pass": 2,
-      "spotify": null,
-      "note": "Listen to how O’Day slips a conversational line between hard orchestral accents. Compare her work with Krupa.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Stan%20Kenton%20with%20Anita%20O%E2%80%99Day%20And%20Her%20Tears%20Flowed%20Like%20Wine",
-      "previewPositions": [
-        66
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:0OexT0UpgXUg2gP3qdGkww",
         "title": "And Her Tears Flowed Like Wine",
         "artists": [
@@ -2074,7 +2067,14 @@
         "isrc": "USCA20000202",
         "playable": true,
         "url": "https://open.spotify.com/track/0OexT0UpgXUg2gP3qdGkww"
-      }
+      },
+      "note": "Listen to how O’Day slips a conversational line between hard orchestral accents. Compare her work with Krupa.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Stan%20Kenton%20with%20Anita%20O%E2%80%99Day%20And%20Her%20Tears%20Flowed%20Like%20Wine",
+      "spotifyPositions": [
+        66
+      ],
+      "spotifyPosition": 66
     },
     {
       "id": "1944-05-24-three-little-words",
@@ -2084,14 +2084,7 @@
       "artist": "Coleman Hawkins and His Sax Ensemble",
       "title": "Three Little Words",
       "pass": 1,
-      "spotify": null,
-      "note": "Follow Harry Carney’s low line while the upper reeds share the tune.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Coleman%20Hawkins%20and%20His%20Sax%20Ensemble%20Three%20Little%20Words",
-      "previewPositions": [
-        67
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:0ppmG8zvCoJ8aMBpUYLsoa",
         "title": "Three Little Words",
         "artists": [
@@ -2103,7 +2096,14 @@
         "isrc": "USUM72316113",
         "playable": true,
         "url": "https://open.spotify.com/track/0ppmG8zvCoJ8aMBpUYLsoa"
-      }
+      },
+      "note": "Follow Harry Carney’s low line while the upper reeds share the tune.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Coleman%20Hawkins%20and%20His%20Sax%20Ensemble%20Three%20Little%20Words",
+      "spotifyPositions": [
+        67
+      ],
+      "spotifyPosition": 67
     },
     {
       "id": "1944-05-24-battle-of-the-saxes",
@@ -2113,14 +2113,7 @@
       "artist": "Coleman Hawkins and His Sax Ensemble",
       "title": "Battle of the Saxes",
       "pass": 1,
-      "spotify": null,
-      "note": "Compare the attacks of Don Byas and Coleman Hawkins. The tune gives both tenors a common starting line.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Coleman%20Hawkins%20and%20His%20Sax%20Ensemble%20Battle%20of%20the%20Saxes",
-      "previewPositions": [
-        68
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:1wkTTMiTbR4ZxCFZ0uEDtt",
         "title": "Battle Of The Saxes",
         "artists": [
@@ -2132,7 +2125,14 @@
         "isrc": "USUM72316114",
         "playable": true,
         "url": "https://open.spotify.com/track/1wkTTMiTbR4ZxCFZ0uEDtt"
-      }
+      },
+      "note": "Compare the attacks of Don Byas and Coleman Hawkins. The tune gives both tenors a common starting line.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Coleman%20Hawkins%20and%20His%20Sax%20Ensemble%20Battle%20of%20the%20Saxes",
+      "spotifyPositions": [
+        68
+      ],
+      "spotifyPosition": 68
     },
     {
       "id": "1944-05-29-just-one-of-those-things",
@@ -2142,14 +2142,7 @@
       "artist": "Coleman Hawkins’ All American Four",
       "title": "Just One of Those Things",
       "pass": 2,
-      "spotify": null,
-      "note": "Listen for Teddy Wilson taking the place of the other saxophones as Hawkins’s answering voice.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Coleman%20Hawkins%E2%80%99%20All%20American%20Four%20Just%20One%20of%20Those%20Things",
-      "previewPositions": [
-        69
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:4gNasZGq5WMG48nixInl0a",
         "title": "Just One Of Those Things",
         "artists": [
@@ -2161,7 +2154,14 @@
         "isrc": "USPR34400034",
         "playable": true,
         "url": "https://open.spotify.com/track/4gNasZGq5WMG48nixInl0a"
-      }
+      },
+      "note": "Listen for Teddy Wilson taking the place of the other saxophones as Hawkins’s answering voice.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Coleman%20Hawkins%E2%80%99%20All%20American%20Four%20Just%20One%20of%20Those%20Things",
+      "spotifyPositions": [
+        69
+      ],
+      "spotifyPosition": 69
     },
     {
       "id": "1944-05-30-where-or-when",
@@ -2171,14 +2171,7 @@
       "artist": "Benny Morton Trombone Choir",
       "title": "Where or When",
       "pass": 2,
-      "spotify": null,
-      "note": "Remember Peggy Lee singing the question in Volume 8. How does a section of trombones shape the same words without singing them?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Benny%20Morton%20Trombone%20Choir%20Where%20or%20When",
-      "previewPositions": [
-        70
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:3iBYsPGoUZA8YzoLgCiOEC",
         "title": "Where or When",
         "artists": [
@@ -2190,7 +2183,14 @@
         "isrc": "NLHR52274299",
         "playable": true,
         "url": "https://open.spotify.com/track/3iBYsPGoUZA8YzoLgCiOEC"
-      }
+      },
+      "note": "Remember Peggy Lee singing the question in Volume 8. How does a section of trombones shape the same words without singing them?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Benny%20Morton%20Trombone%20Choir%20Where%20or%20When",
+      "spotifyPositions": [
+        70
+      ],
+      "spotifyPosition": 70
     },
     {
       "id": "1944-06-05-zaza",
@@ -2200,14 +2200,7 @@
       "artist": "Rex Stewart’s Big Eight",
       "title": "Zaza",
       "pass": 1,
-      "spotify": null,
-      "note": "Listen for the cornet’s attack. Does the sound suggest a particular word before the phrase becomes a tune?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Rex%20Stewart%E2%80%99s%20Big%20Eight%20Zaza",
-      "previewPositions": [
-        71
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:5XIDWbOyuBJqaAw1qN5tmG",
         "title": "Zaza",
         "artists": [
@@ -2219,7 +2212,14 @@
         "isrc": "DEUE12653009",
         "playable": true,
         "url": "https://open.spotify.com/track/5XIDWbOyuBJqaAw1qN5tmG"
-      }
+      },
+      "note": "Listen for the cornet’s attack. Does the sound suggest a particular word before the phrase becomes a tune?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Rex%20Stewart%E2%80%99s%20Big%20Eight%20Zaza",
+      "spotifyPositions": [
+        71
+      ],
+      "spotifyPosition": 71
     },
     {
       "id": "1944-06-21-the-call-of-the-blues",
@@ -2229,14 +2229,7 @@
       "artist": "Sidney DeParis’ Blue Note Jazz Men",
       "title": "The Call of the Blues",
       "pass": 2,
-      "spotify": null,
-      "note": "Listen for a phrase that stays audible under another player’s answer. How does the band keep the lines distinct?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Sidney%20DeParis%E2%80%99%20Blue%20Note%20Jazz%20Men%20The%20Call%20of%20the%20Blues",
-      "previewPositions": [
-        72
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:5CVjLC9dcLtATC2Pe7WYvB",
         "title": "The Call Of The Blues",
         "artists": [
@@ -2248,7 +2241,14 @@
         "isrc": "USBN24400027",
         "playable": true,
         "url": "https://open.spotify.com/track/5CVjLC9dcLtATC2Pe7WYvB"
-      }
+      },
+      "note": "Listen for a phrase that stays audible under another player’s answer. How does the band keep the lines distinct?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Sidney%20DeParis%E2%80%99%20Blue%20Note%20Jazz%20Men%20The%20Call%20of%20the%20Blues",
+      "spotifyPositions": [
+        72
+      ],
+      "spotifyPosition": 72
     },
     {
       "id": "1944-07-02-lester-leaps-in",
@@ -2258,14 +2258,7 @@
       "artist": "Jazz at the Philharmonic",
       "title": "Lester Leaps In",
       "pass": 1,
-      "spotify": null,
-      "note": "Listen for a concert room reacting to a tune named for a player absent from this group. Seek the full Los Angeles performance.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Jazz%20at%20the%20Philharmonic%20Lester%20Leaps%20In",
-      "previewPositions": [
-        73
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:4QvoiDo3rz3uM4kDUKXfFs",
         "title": "Lester Leaps In - Live at Philharmonic Hall, Los Angeles, 1944",
         "artists": [
@@ -2277,7 +2270,14 @@
         "isrc": "USPR34400080",
         "playable": true,
         "url": "https://open.spotify.com/track/4QvoiDo3rz3uM4kDUKXfFs"
-      }
+      },
+      "note": "Listen for a concert room reacting to a tune named for a player absent from this group. Seek the full Los Angeles performance.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Jazz%20at%20the%20Philharmonic%20Lester%20Leaps%20In",
+      "spotifyPositions": [
+        73
+      ],
+      "spotifyPosition": 73
     },
     {
       "id": "1944-07-02-tea-for-two",
@@ -2287,14 +2287,7 @@
       "artist": "Jazz at the Philharmonic",
       "title": "Tea for Two",
       "pass": 1,
-      "spotify": null,
-      "note": "Pick out Nat Cole and Les Paul in the exchanges. When does a musical answer start sounding like an interruption?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Jazz%20at%20the%20Philharmonic%20Tea%20for%20Two",
-      "previewPositions": [
-        74
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:4QczZHSCgyZbRKoHhVgQii",
         "title": "Tea For Two - Live at Philharmonic Hall, Los Angeles, 1944",
         "artists": [
@@ -2306,7 +2299,14 @@
         "isrc": "USPR34400081",
         "playable": true,
         "url": "https://open.spotify.com/track/4QczZHSCgyZbRKoHhVgQii"
-      }
+      },
+      "note": "Pick out Nat Cole and Les Paul in the exchanges. When does a musical answer start sounding like an interruption?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Jazz%20at%20the%20Philharmonic%20Tea%20for%20Two",
+      "spotifyPositions": [
+        74
+      ],
+      "spotifyPosition": 74
     },
     {
       "id": "1944-07-02-blues",
@@ -2316,14 +2316,7 @@
       "artist": "Jazz at the Philharmonic",
       "title": "Blues",
       "pass": 1,
-      "spotify": null,
-      "note": "Illinois Jacquet has more space here than on the Hampton side. Listen for how the audience helps set the length of a gesture.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Jazz%20at%20the%20Philharmonic%20Blues",
-      "previewPositions": [
-        75
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:20qgPZBX8KPEmi0ls5iz1Z",
         "title": "Blues - Live at Philharmonic Hall, Los Angeles, 1944",
         "artists": [
@@ -2335,7 +2328,14 @@
         "isrc": "USPR34400082",
         "playable": true,
         "url": "https://open.spotify.com/track/20qgPZBX8KPEmi0ls5iz1Z"
-      }
+      },
+      "note": "Illinois Jacquet has more space here than on the Hampton side. Listen for how the audience helps set the length of a gesture.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Jazz%20at%20the%20Philharmonic%20Blues",
+      "spotifyPositions": [
+        75
+      ],
+      "spotifyPosition": 75
     },
     {
       "id": "1944-07-02-body-and-soul",
@@ -2345,14 +2345,7 @@
       "artist": "Jazz at the Philharmonic",
       "title": "Body and Soul",
       "pass": 2,
-      "spotify": null,
-      "note": "Follow the tune across all four issued parts. Compare the concert pacing to Hawkins on a single studio side.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Jazz%20at%20the%20Philharmonic%20Body%20and%20Soul",
-      "previewPositions": [
-        76
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:5aymoLNA4VcygxNZWo2asV",
         "title": "Body And Soul - Live at Philharmonic Hall, Los Angeles, 1944",
         "artists": [
@@ -2364,7 +2357,14 @@
         "isrc": "USPR34400083",
         "playable": true,
         "url": "https://open.spotify.com/track/5aymoLNA4VcygxNZWo2asV"
-      }
+      },
+      "note": "Follow the tune across all four issued parts. Compare the concert pacing to Hawkins on a single studio side.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Jazz%20at%20the%20Philharmonic%20Body%20and%20Soul",
+      "spotifyPositions": [
+        76
+      ],
+      "spotifyPosition": 76
     },
     {
       "id": "1944-07-18-tinys-exercise",
@@ -2374,14 +2374,7 @@
       "artist": "Ike Quebec Quintet",
       "title": "Tiny’s Exercise",
       "pass": 2,
-      "spotify": null,
-      "note": "Try to hear the guitar line independently of the tenor. Which one gives the performance its spring?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Ike%20Quebec%20Quintet%20Tiny%E2%80%99s%20Exercise",
-      "previewPositions": [
-        77
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:0uMV2GknQwzXPKd11NirQB",
         "title": "Tiny's Exercise",
         "artists": [
@@ -2393,7 +2386,14 @@
         "isrc": "USUM72602106",
         "playable": true,
         "url": "https://open.spotify.com/track/0uMV2GknQwzXPKd11NirQB"
-      }
+      },
+      "note": "Try to hear the guitar line independently of the tenor. Which one gives the performance its spring?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Ike%20Quebec%20Quintet%20Tiny%E2%80%99s%20Exercise",
+      "spotifyPositions": [
+        77
+      ],
+      "spotifyPosition": 77
     },
     {
       "id": "1944-07-18-blue-harlem",
@@ -2403,14 +2403,7 @@
       "artist": "Ike Quebec Quintet",
       "title": "Blue Harlem",
       "pass": 1,
-      "spotify": null,
-      "note": "Compare Quebec’s low notes with the top of his range. Where does the tone begin to fray?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Ike%20Quebec%20Quintet%20Blue%20Harlem",
-      "previewPositions": [
-        78
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:2tXprJHgCrRN9rbIZjY132",
         "title": "Blue Harlem",
         "artists": [
@@ -2422,7 +2415,14 @@
         "isrc": "USBN28900037",
         "playable": true,
         "url": "https://open.spotify.com/track/2tXprJHgCrRN9rbIZjY132"
-      }
+      },
+      "note": "Compare Quebec’s low notes with the top of his range. Where does the tone begin to fray?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Ike%20Quebec%20Quintet%20Blue%20Harlem",
+      "spotifyPositions": [
+        78
+      ],
+      "spotifyPosition": 78
     },
     {
       "id": "1944-08-22-chicago-flyer",
@@ -2432,14 +2432,7 @@
       "artist": "Meade Lux Lewis",
       "title": "Chicago Flyer",
       "pass": 2,
-      "spotify": null,
-      "note": "Trace the train rhythm back to the three treatments of Blues in the Night in Volume 8.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Meade%20Lux%20Lewis%20Chicago%20Flyer",
-      "previewPositions": [
-        79
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:3rA1eqVZ4I7ytzHgg5b6zs",
         "title": "Chicago Flyer",
         "artists": [
@@ -2452,7 +2445,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/3rA1eqVZ4I7ytzHgg5b6zs"
       },
-      "review": "Confirm the 4:01 performance against Blue Note BN1202."
+      "note": "Trace the train rhythm back to the three treatments of Blues in the Night in Volume 8.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Meade%20Lux%20Lewis%20Chicago%20Flyer",
+      "review": "Confirm the 4:01 performance against Blue Note BN1202.",
+      "spotifyPositions": [
+        79
+      ],
+      "spotifyPosition": 79
     },
     {
       "id": "1944-08-22-round-midnight",
@@ -2462,14 +2462,7 @@
       "artist": "Cootie Williams and His Orchestra",
       "title": "’Round Midnight",
       "pass": 1,
-      "spotify": null,
-      "note": "Listen for the shape of Monk’s melody inside the orchestra. Keep Bud Powell’s piano role separate from the composer’s.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Cootie%20Williams%20and%20His%20Orchestra%20%E2%80%99Round%20Midnight",
-      "previewPositions": [
-        80
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:6Lg6MG2LDsNFN2aoOOeKvf",
         "title": "'Round Midnight",
         "artists": [
@@ -2482,7 +2475,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/6Lg6MG2LDsNFN2aoOOeKvf"
       },
-      "review": "Check the compilation transfer against Hit 7119, T450."
+      "note": "Listen for the shape of Monk’s melody inside the orchestra. Keep Bud Powell’s piano role separate from the composer’s.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Cootie%20Williams%20and%20His%20Orchestra%20%E2%80%99Round%20Midnight",
+      "review": "Check the compilation transfer against Hit 7119, T450.",
+      "spotifyPositions": [
+        80
+      ],
+      "spotifyPosition": 80
     },
     {
       "id": "1944-08-30-into-each-life-some-rain-must-fall",
@@ -2492,14 +2492,7 @@
       "artist": "Ella Fitzgerald and the Ink Spots",
       "title": "Into Each Life Some Rain Must Fall",
       "pass": 1,
-      "spotify": null,
-      "note": "Listen to Fitzgerald entering a sound already defined by the vocal group. How does she make a little room?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Ella%20Fitzgerald%20and%20the%20Ink%20Spots%20Into%20Each%20Life%20Some%20Rain%20Must%20Fall",
-      "previewPositions": [
-        81
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:58IBN56vQec6cHcAhFvz1d",
         "title": "Into Each Life Some Rain Must Fall",
         "artists": [
@@ -2512,7 +2505,14 @@
         "isrc": "USMC14472370",
         "playable": true,
         "url": "https://open.spotify.com/track/58IBN56vQec6cHcAhFvz1d"
-      }
+      },
+      "note": "Listen to Fitzgerald entering a sound already defined by the vocal group. How does she make a little room?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Ella%20Fitzgerald%20and%20the%20Ink%20Spots%20Into%20Each%20Life%20Some%20Rain%20Must%20Fall",
+      "spotifyPositions": [
+        81
+      ],
+      "spotifyPosition": 81
     },
     {
       "id": "1944-08-30-im-making-believe",
@@ -2522,14 +2522,7 @@
       "artist": "Ella Fitzgerald and the Ink Spots",
       "title": "I’m Making Believe",
       "pass": 2,
-      "spotify": null,
-      "note": "On the companion side, count which words the singers choose to share.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Ella%20Fitzgerald%20and%20the%20Ink%20Spots%20I%E2%80%99m%20Making%20Believe",
-      "previewPositions": [
-        82
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:1O4c81IF1iNEwr0Gjhrbh5",
         "title": "I'm Making Believe",
         "artists": [
@@ -2542,7 +2535,14 @@
         "isrc": "USMC14472371",
         "playable": true,
         "url": "https://open.spotify.com/track/1O4c81IF1iNEwr0Gjhrbh5"
-      }
+      },
+      "note": "On the companion side, count which words the singers choose to share.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Ella%20Fitzgerald%20and%20the%20Ink%20Spots%20I%E2%80%99m%20Making%20Believe",
+      "spotifyPositions": [
+        82
+      ],
+      "spotifyPosition": 82
     },
     {
       "id": "1944-09-15-tinys-tempo",
@@ -2552,14 +2552,7 @@
       "artist": "Tiny Grimes Quintette",
       "title": "Tiny’s Tempo",
       "pass": 1,
-      "spotify": null,
-      "note": "Listen to Grimes establish a figure and to Charlie Parker taking a line past its apparent ending.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Tiny%20Grimes%20Quintette%20Tiny%E2%80%99s%20Tempo",
-      "previewPositions": [
-        83
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:1lBLTy51KYv4Xq0dTCqInf",
         "title": "Tiny's Tempo",
         "artists": [
@@ -2571,7 +2564,14 @@
         "isrc": "USSJ10000929",
         "playable": true,
         "url": "https://open.spotify.com/track/1lBLTy51KYv4Xq0dTCqInf"
-      }
+      },
+      "note": "Listen to Grimes establish a figure and to Charlie Parker taking a line past its apparent ending.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Tiny%20Grimes%20Quintette%20Tiny%E2%80%99s%20Tempo",
+      "spotifyPositions": [
+        83
+      ],
+      "spotifyPosition": 83
     },
     {
       "id": "1944-09-15-romance-without-finance",
@@ -2581,14 +2581,7 @@
       "artist": "Tiny Grimes Quintette",
       "title": "Romance Without Finance",
       "pass": 2,
-      "spotify": null,
-      "note": "Hear how much space a singer’s punch line leaves for a quick instrumental comment.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Tiny%20Grimes%20Quintette%20Romance%20Without%20Finance",
-      "previewPositions": [
-        84
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:6ZPM8Dv2LYBaKOP18oQwF9",
         "title": "Romance Without Finance",
         "artists": [
@@ -2600,7 +2593,14 @@
         "isrc": "USSJ10000931",
         "playable": true,
         "url": "https://open.spotify.com/track/6ZPM8Dv2LYBaKOP18oQwF9"
-      }
+      },
+      "note": "Hear how much space a singer’s punch line leaves for a quick instrumental comment.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Tiny%20Grimes%20Quintette%20Romance%20Without%20Finance",
+      "spotifyPositions": [
+        84
+      ],
+      "spotifyPosition": 84
     },
     {
       "id": "1944-09-15-red-cross",
@@ -2610,14 +2610,7 @@
       "artist": "Tiny Grimes Quintette",
       "title": "Red Cross",
       "pass": 1,
-      "spotify": null,
-      "note": "Set Parker’s alto beside the McShann sides from 1942. Listen for where the phrases turn across the bar.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Tiny%20Grimes%20Quintette%20Red%20Cross",
-      "previewPositions": [
-        85
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:4RfLP7qMP3TsJtszowlvdi",
         "title": "Red Cross",
         "artists": [
@@ -2629,7 +2622,14 @@
         "isrc": "USSJ10000932",
         "playable": true,
         "url": "https://open.spotify.com/track/4RfLP7qMP3TsJtszowlvdi"
-      }
+      },
+      "note": "Set Parker’s alto beside the McShann sides from 1942. Listen for where the phrases turn across the bar.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Tiny%20Grimes%20Quintette%20Red%20Cross",
+      "spotifyPositions": [
+        85
+      ],
+      "spotifyPosition": 85
     },
     {
       "id": "1944-09-22-strange-things-happening-every-day",
@@ -2639,14 +2639,7 @@
       "artist": "Sister Rosetta Tharpe with the Sam Price Trio",
       "title": "Strange Things Happening Every Day",
       "pass": 1,
-      "spotify": null,
-      "note": "Follow the exchange of accents between guitar and piano. Which one answers the voice most directly?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Sister%20Rosetta%20Tharpe%20with%20the%20Sam%20Price%20Trio%20Strange%20Things%20Happening%20Every%20Day",
-      "previewPositions": [
-        86
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:2Sy8FfMerMhuCLxvA0MRMU",
         "title": "Strange Things Happening Every Day",
         "artists": [
@@ -2658,7 +2651,14 @@
         "isrc": "USMC10111757",
         "playable": true,
         "url": "https://open.spotify.com/track/2Sy8FfMerMhuCLxvA0MRMU"
-      }
+      },
+      "note": "Follow the exchange of accents between guitar and piano. Which one answers the voice most directly?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Sister%20Rosetta%20Tharpe%20with%20the%20Sam%20Price%20Trio%20Strange%20Things%20Happening%20Every%20Day",
+      "spotifyPositions": [
+        86
+      ],
+      "spotifyPosition": 86
     },
     {
       "id": "1944-09-25-hard-tack",
@@ -2668,14 +2668,7 @@
       "artist": "Ike Quebec’s Swingtet",
       "title": "Hard Tack",
       "pass": 2,
-      "spotify": null,
-      "note": "How much of the July tenor sound survives when the arrangement grows around it?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Ike%20Quebec%E2%80%99s%20Swingtet%20Hard%20Tack",
-      "previewPositions": [
-        87
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:45YhzTBF20sOFqrfz1Suw2",
         "title": "Hard Tack",
         "artists": [
@@ -2687,7 +2680,14 @@
         "isrc": "USUM72310843",
         "playable": true,
         "url": "https://open.spotify.com/track/45YhzTBF20sOFqrfz1Suw2"
-      }
+      },
+      "note": "How much of the July tenor sound survives when the arrangement grows around it?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Ike%20Quebec%E2%80%99s%20Swingtet%20Hard%20Tack",
+      "spotifyPositions": [
+        87
+      ],
+      "spotifyPosition": 87
     },
     {
       "id": "1944-10-04-lover-man",
@@ -2697,14 +2697,7 @@
       "artist": "Billie Holiday",
       "title": "Lover Man",
       "pass": 1,
-      "spotify": null,
-      "note": "After the small Commodore sessions, listen to how Holiday places her first words against the larger backing.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Billie%20Holiday%20Lover%20Man",
-      "previewPositions": [
-        88
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:3j5KpHITNuqW1ANihKuiqF",
         "title": "Lover Man",
         "artists": [
@@ -2716,7 +2709,14 @@
         "isrc": "USMC14450716",
         "playable": true,
         "url": "https://open.spotify.com/track/3j5KpHITNuqW1ANihKuiqF"
-      }
+      },
+      "note": "After the small Commodore sessions, listen to how Holiday places her first words against the larger backing.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Billie%20Holiday%20Lover%20Man",
+      "spotifyPositions": [
+        88
+      ],
+      "spotifyPosition": 88
     },
     {
       "id": "1944-11-08-that-ole-devil-called-love",
@@ -2726,14 +2726,7 @@
       "artist": "Billie Holiday",
       "title": "That Ole Devil Called Love",
       "pass": 1,
-      "spotify": null,
-      "note": "Listen for the wry turn at the end of the title. How much of it comes from the timing?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Billie%20Holiday%20That%20Ole%20Devil%20Called%20Love",
-      "previewPositions": [
-        89
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:2DlTMMorfU15OGD9OdHVXA",
         "title": "That Ole Devil Called Love",
         "artists": [
@@ -2745,7 +2738,14 @@
         "isrc": "USMC14472497",
         "playable": true,
         "url": "https://open.spotify.com/track/2DlTMMorfU15OGD9OdHVXA"
-      }
+      },
+      "note": "Listen for the wry turn at the end of the title. How much of it comes from the timing?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Billie%20Holiday%20That%20Ole%20Devil%20Called%20Love",
+      "spotifyPositions": [
+        89
+      ],
+      "spotifyPosition": 89
     },
     {
       "id": "1944-11-08-dont-explain-first-version",
@@ -2755,14 +2755,7 @@
       "artist": "Billie Holiday",
       "title": "Don’t Explain (first version)",
       "pass": 2,
-      "spotify": null,
-      "note": "Check the session carefully. This November performance precedes the familiar later master.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Billie%20Holiday%20Don%E2%80%99t%20Explain%20(first%20version)",
-      "previewPositions": [
-        90
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:5b94oZgg0pvh06eKGlPiwM",
         "title": "Don't Explain",
         "artists": [
@@ -2775,7 +2768,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/5b94oZgg0pvh06eKGlPiwM"
       },
-      "review": "2:57 on The Complete Decca Recordings, ISRC USMC14472498. Check against the 1945 remake."
+      "note": "Check the session carefully. This November performance precedes the familiar later master.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Billie%20Holiday%20Don%E2%80%99t%20Explain%20(first%20version)",
+      "review": "2:57 on The Complete Decca Recordings, ISRC USMC14472498. Check against the 1945 remake.",
+      "spotifyPositions": [
+        90
+      ],
+      "spotifyPosition": 90
     },
     {
       "id": "1944-11-16-evry-time-we-say-goodbye",
@@ -2785,14 +2785,7 @@
       "artist": "Benny Goodman with Peggy Mann",
       "title": "Ev’ry Time We Say Goodbye",
       "pass": 1,
-      "spotify": null,
-      "note": "Listen to the shift in the harmony behind the singer. Where does the color change most plainly?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Benny%20Goodman%20with%20Peggy%20Mann%20Ev%E2%80%99ry%20Time%20We%20Say%20Goodbye",
-      "previewPositions": [
-        91
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:1Q0ODbX0O5dWO0s7ktfRr4",
         "title": "Ev'ry Time We Say Goodbye",
         "artists": [
@@ -2805,7 +2798,14 @@
         "isrc": "USSM10024199",
         "playable": true,
         "url": "https://open.spotify.com/track/1Q0ODbX0O5dWO0s7ktfRr4"
-      }
+      },
+      "note": "Listen to the shift in the harmony behind the singer. Where does the color change most plainly?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Benny%20Goodman%20with%20Peggy%20Mann%20Ev%E2%80%99ry%20Time%20We%20Say%20Goodbye",
+      "spotifyPositions": [
+        91
+      ],
+      "spotifyPosition": 91
     },
     {
       "id": "1944-11-24-im-beginning-to-see-the-light",
@@ -2815,14 +2815,7 @@
       "artist": "Harry James with Kitty Kallen",
       "title": "I’m Beginning to See the Light",
       "pass": 2,
-      "spotify": null,
-      "note": "Remember the way Kallen sings the title. In a week another band will give us a different way into the tune.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Harry%20James%20with%20Kitty%20Kallen%20I%E2%80%99m%20Beginning%20to%20See%20the%20Light",
-      "previewPositions": [
-        92
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:5dOtYsMh69DugVISa2bpoy",
         "title": "I'm Beginning to See The Light",
         "artists": [
@@ -2835,7 +2828,14 @@
         "isrc": "USSM14400055",
         "playable": true,
         "url": "https://open.spotify.com/track/5dOtYsMh69DugVISa2bpoy"
-      }
+      },
+      "note": "Remember the way Kallen sings the title. In a week another band will give us a different way into the tune.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Harry%20James%20with%20Kitty%20Kallen%20I%E2%80%99m%20Beginning%20to%20See%20the%20Light",
+      "spotifyPositions": [
+        92
+      ],
+      "spotifyPosition": 92
     },
     {
       "id": "1944-12-01-im-beginning-to-see-the-light",
@@ -2845,14 +2845,7 @@
       "artist": "Duke Ellington",
       "title": "I’m Beginning to See the Light",
       "pass": 1,
-      "spotify": null,
-      "note": "Find the repeated riff and follow it beneath Joya Sherrill. How much of the tune belongs to the backing?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Duke%20Ellington%20I%E2%80%99m%20Beginning%20to%20See%20the%20Light",
-      "previewPositions": [
-        93
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:055AGi8HIYSCiMO95k7yrz",
         "title": "I'm Beginning to See the Light",
         "artists": [
@@ -2865,7 +2858,14 @@
         "isrc": "USBC19605215",
         "playable": true,
         "url": "https://open.spotify.com/track/055AGi8HIYSCiMO95k7yrz"
-      }
+      },
+      "note": "Find the repeated riff and follow it beneath Joya Sherrill. How much of the tune belongs to the backing?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Duke%20Ellington%20I%E2%80%99m%20Beginning%20to%20See%20the%20Light",
+      "spotifyPositions": [
+        93
+      ],
+      "spotifyPosition": 93
     },
     {
       "id": "1944-12-01-i-didnt-know-about-you",
@@ -2877,11 +2877,11 @@
       "pass": 1,
       "spotify": null,
       "note": "Go back to Sentimental Lady in Volume 8. How does a lyric change the apparent length of the tune?",
-      "status": "pending",
+      "status": "gap",
       "search": "https://open.spotify.com/search/Duke%20Ellington%20I%20Didn%E2%80%99t%20Know%20About%20You",
-      "previewPositions": [],
-      "candidate": null,
-      "review": "The 2:39 Summer Jazz transfer lacks evidence for Victor D4VB456-4. Exclude the piano and Fitzgerald versions."
+      "review": "The 2:39 Summer Jazz transfer lacks evidence for Victor D4VB456-4. Exclude the piano and Fitzgerald versions.",
+      "spotifyPositions": [],
+      "spotifyPosition": null
     },
     {
       "id": "1944-12-19-little-benny-king-kong",
@@ -2893,11 +2893,11 @@
       "pass": 2,
       "spotify": null,
       "note": "Find Benny Harris’s trumpet above the guitar and piano. Follow Oscar Pettiford into the next chapter.",
-      "status": "pending",
+      "status": "gap",
       "search": "https://open.spotify.com/search/Clyde%20Hart%E2%80%99s%20All%20Stars%20Little%20Benny%20(King%20Kong)",
-      "previewPositions": [],
-      "candidate": null,
-      "review": "Neither Little Benny nor King Kong yielded a defensible match to the Clyde Hart Savoy session."
+      "review": "Neither Little Benny nor King Kong yielded a defensible match to the Clyde Hart Savoy session.",
+      "spotifyPositions": [],
+      "spotifyPosition": null
     },
     {
       "id": "1944-12-20-st-louis-blues",
@@ -2907,14 +2907,7 @@
       "artist": "Sidney Bechet’s Blue Note Jazz Men",
       "title": "St. Louis Blues",
       "pass": 2,
-      "spotify": null,
-      "note": "Compare January’s trumpet performance. Which notes does Bechet stretch far enough to sound like a human voice?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Sidney%20Bechet%E2%80%99s%20Blue%20Note%20Jazz%20Men%20St.%20Louis%20Blues",
-      "previewPositions": [
-        94
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:4d9FB6iGGBLkZ9jIYl23Zd",
         "title": "St. Louis Blues",
         "artists": [
@@ -2926,7 +2919,14 @@
         "isrc": "USBN29400373",
         "playable": true,
         "url": "https://open.spotify.com/track/4d9FB6iGGBLkZ9jIYl23Zd"
-      }
+      },
+      "note": "Compare January’s trumpet performance. Which notes does Bechet stretch far enough to sound like a human voice?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Sidney%20Bechet%E2%80%99s%20Blue%20Note%20Jazz%20Men%20St.%20Louis%20Blues",
+      "spotifyPositions": [
+        94
+      ],
+      "spotifyPosition": 94
     },
     {
       "id": "1944-12-20-blue-horizon",
@@ -2936,14 +2936,7 @@
       "artist": "Sidney Bechet’s Blue Note Jazz Men",
       "title": "Blue Horizon",
       "pass": 1,
-      "spotify": null,
-      "note": "Keep the slow pulse as the clarinet climbs. Listen for the point where a pitch becomes a cry.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Sidney%20Bechet%E2%80%99s%20Blue%20Note%20Jazz%20Men%20Blue%20Horizon",
-      "previewPositions": [
-        95
-      ],
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:4WVssZ0EAu8cWM97jcZbui",
         "title": "Blue Horizon",
         "artists": [
@@ -2955,7 +2948,14 @@
         "isrc": "USBN29400137",
         "playable": true,
         "url": "https://open.spotify.com/track/4WVssZ0EAu8cWM97jcZbui"
-      }
+      },
+      "note": "Keep the slow pulse as the clarinet climbs. Listen for the point where a pitch becomes a cry.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Sidney%20Bechet%E2%80%99s%20Blue%20Note%20Jazz%20Men%20Blue%20Horizon",
+      "spotifyPositions": [
+        95
+      ],
+      "spotifyPosition": 95
     }
   ],
   "order": [
@@ -3062,5 +3062,12 @@
     "1944-12-19-little-benny-king-kong",
     "1944-12-20-st-louis-blues",
     "1944-12-20-blue-horizon"
-  ]
+  ],
+  "verification": {
+    "verifiedOn": "2026-12-15",
+    "playlistId": "5J4Zfr2pKP8vKo4KeQ4Qh7",
+    "playlistUrl": "https://open.spotify.com/playlist/5J4Zfr2pKP8vKo4KeQ4Qh7",
+    "snapshotId": "AAAAAea9KWpxwXz66vOo8jL15sGSfFTK",
+    "matchedPositions": 95
+  }
 }

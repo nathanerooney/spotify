@@ -2,7 +2,7 @@
 
 [Research workbook](Volume-09.xlsx) · [Session data](draft.json) · [Book notes](book-notes.md) · [Second pass](second-pass.md)
 
-**95 tracks · 6 h 37 min 56 s** · Spotify verified availability and order for **nathan_rooney** on December 15, 2026. Proposed private playlist, awaiting approval. The 103 guide entries include 94 represented performances and nine open slots. Fats Waller’s V-Disc at guide 17 spans tracks 14–15. Exact takes and edits still require listening checks.
+**95 tracks · 6 h 37 min 56 s** · Spotify verified availability and order for **nathan_rooney** on December 15, 2026. [Private playlist created and verified](spotify-order.md). The 103 guide entries include 94 represented performances and nine open slots. Fats Waller’s V-Disc at guide 17 spans tracks 14–15. Exact takes and edits still require listening checks.
 
 [Playback order](#playback-order) · [Open slots and edition checks](second-pass.md#account-preview) · [Account preview JSON](spotify-preview.json)
 
@@ -116,7 +116,7 @@ No. | Session | Artist | Title | Edition or session | Pass | Spotify
 
 ## Playback order
 
-The links below follow the exact Spotify preview. Artist credits retain the historical leader. An asterisk indicates a specific edition check in the research notes.
+The links below follow the verified playlist order. Artist credits retain the historical leader. An asterisk indicates a specific edition check in the research notes.
 
 | Track | Guide | Session | Performer | Recording | Length |
 |---:|---:|---|---|---|---:|

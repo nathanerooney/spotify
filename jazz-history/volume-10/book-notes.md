@@ -4,7 +4,7 @@
 
 December 31, 1944 – November 26, 1945 · 99 proposed entries
 
-These listening prompts follow the proposed order. Each edition links to the evidence for the intended performance. Spotify verification is pending. See the [date and version notes](second-pass.md#date-and-version-notes) for the disputed dates of “Apple Honey” and “The Honeydripper.” Entry 63 is the incomplete concert recording of “Hot House.”
+These listening prompts follow the proposed order. Each edition links to the evidence for the intended performance. The [Spotify sequence](spotify-order.md) covers 89 guide entries provisionally. See [edition checks and omissions](second-pass.md#account-preview). See the [date and version notes](second-pass.md#date-and-version-notes) for the disputed dates of “Apple Honey” and “The Honeydripper.” Entry 63 is the incomplete concert recording of “Hot House.”
 
 ## Start by singing it
 

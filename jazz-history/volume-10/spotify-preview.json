@@ -1,0 +1,1520 @@
+{
+  "state": "Spotify preview for review. No playlist created. Exact takes unconfirmed.",
+  "asOf": "2026-12-15",
+  "account": "nathan_rooney",
+  "name": "Jazz History Vol. 10 — 1944–1945",
+  "description": "From Sarah Vaughan’s Interlude to Charlie Parker’s Ko-Ko. Hear bebop take shape alongside big bands, piano portraits and jump blues.",
+  "public": false,
+  "count": 88,
+  "durationMs": 16315772,
+  "tracks": [
+    {
+      "position": 1,
+      "guides": [
+        1
+      ],
+      "uri": "spotify:track:65FN1yd79bAK3jLyfhd9Kq",
+      "title": "Signing Off",
+      "artists": [
+        "Sarah Vaughan"
+      ],
+      "album": "Sweet, Sultry and Swinging",
+      "albumReleaseDate": "2026-09-25",
+      "durationMs": 160831,
+      "isrc": "US6PD2506386",
+      "playable": true,
+      "url": "https://open.spotify.com/track/65FN1yd79bAK3jLyfhd9Kq"
+    },
+    {
+      "position": 2,
+      "guides": [
+        2
+      ],
+      "uri": "spotify:track:4ZsFKo7neaE3HkojRFR3rh",
+      "title": "Interlude (A Night In Tunisia)",
+      "artists": [
+        "Sarah Vaughan"
+      ],
+      "album": "The Divine One",
+      "albumReleaseDate": "2024-07-05",
+      "durationMs": 153826,
+      "isrc": "GBAJU2400232",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4ZsFKo7neaE3HkojRFR3rh"
+    },
+    {
+      "position": 3,
+      "guides": [
+        3
+      ],
+      "uri": "spotify:track:4UpBqserqlNr0kFGeEkKcR",
+      "title": "East Of The Sun",
+      "artists": [
+        "Sarah Vaughan"
+      ],
+      "album": "Sweet, Sultry and Swinging",
+      "albumReleaseDate": "2026-09-25",
+      "durationMs": 171560,
+      "isrc": "US6PD2506379",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4UpBqserqlNr0kFGeEkKcR"
+    },
+    {
+      "position": 4,
+      "guides": [
+        4
+      ],
+      "uri": "spotify:track:5fBoW6r6Lslw1AW3LNLRO1",
+      "title": "Midriff",
+      "artists": [
+        "Duke Ellington Orchestra"
+      ],
+      "album": "Duke Ellington & His Orchestra",
+      "albumReleaseDate": "1928",
+      "durationMs": 201466,
+      "isrc": "DEEF22010115",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5fBoW6r6Lslw1AW3LNLRO1"
+    },
+    {
+      "position": 5,
+      "guides": [
+        6
+      ],
+      "uri": "spotify:track:0LW51Gv8IFaf6VKy7oZ59w",
+      "title": "I Can't Get Started",
+      "artists": [
+        "Dizzy Gillespie Sextet"
+      ],
+      "album": "Ken Burns Jazz: The Definitive Dizzy Gillespie",
+      "albumReleaseDate": "2000-11-07",
+      "durationMs": 187333,
+      "isrc": "USWWW0137538",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0LW51Gv8IFaf6VKy7oZ59w"
+    },
+    {
+      "position": 6,
+      "guides": [
+        7
+      ],
+      "uri": "spotify:track:68KK7JIfg2oI7xgpyiD2cb",
+      "title": "Good Bait",
+      "artists": [
+        "Count Basie",
+        "Tadd Dameron",
+        "Dizzy Gillespie",
+        "Dizzy Gillespie All-Star Quintet"
+      ],
+      "album": "Gillespie, Dizzy: Groovin' High (1942-1949)",
+      "albumReleaseDate": "2001-09-12",
+      "durationMs": 182520,
+      "isrc": "HKI190123004",
+      "playable": true,
+      "url": "https://open.spotify.com/track/68KK7JIfg2oI7xgpyiD2cb"
+    },
+    {
+      "position": 7,
+      "guides": [
+        8
+      ],
+      "uri": "spotify:track:2SQwVua5WCcX6W5fO3Wawj",
+      "title": "Salt Peanuts",
+      "artists": [
+        "Dizzy Gillespie",
+        "Kenny Clarke",
+        "Dizzy Gillespie All-Star Quintet"
+      ],
+      "album": "Gillespie, Dizzy: Groovin' High (1942-1949)",
+      "albumReleaseDate": "2001-09-12",
+      "durationMs": 183240,
+      "isrc": "HKI190123006",
+      "playable": true,
+      "url": "https://open.spotify.com/track/2SQwVua5WCcX6W5fO3Wawj"
+    },
+    {
+      "position": 8,
+      "guides": [
+        9
+      ],
+      "uri": "spotify:track:3WfEmqIaRYo9ytvu6VfMvH",
+      "title": "Be-Bop",
+      "artists": [
+        "Dizzy Gillespie"
+      ],
+      "album": "Gillespie, Dizzy: Groovin' High (1942-1949)",
+      "albumReleaseDate": "2001-09-12",
+      "durationMs": 192360,
+      "isrc": "HKI190123003",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3WfEmqIaRYo9ytvu6VfMvH"
+    },
+    {
+      "position": 9,
+      "guides": [
+        10
+      ],
+      "uri": "spotify:track:5oRM2SYSIFHSkRxVIjjtBn",
+      "title": "Northwest Passage",
+      "artists": [
+        "Chubby Jackson Orchestra"
+      ],
+      "album": "The Small Herd: The Essential Keynote Collection 10",
+      "albumReleaseDate": "1987-01-01",
+      "durationMs": 174533,
+      "isrc": "USUM70503047",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5oRM2SYSIFHSkRxVIjjtBn"
+    },
+    {
+      "position": 10,
+      "guides": [
+        11
+      ],
+      "uri": "spotify:track:5CTO6WFzE0ZTuKQBNW9x3v",
+      "title": "Caldonia - Single Version",
+      "artists": [
+        "Louis Jordan & His Tympany Five"
+      ],
+      "album": "20th Century Masters: The Millennium Collection: Best Of Louis Jordan",
+      "albumReleaseDate": "1999-09-14",
+      "durationMs": 160066,
+      "isrc": "USMC14572711",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5CTO6WFzE0ZTuKQBNW9x3v"
+    },
+    {
+      "position": 11,
+      "guides": [
+        12
+      ],
+      "uri": "spotify:track:5pINEXTXw1wNoaX2hvM4gv",
+      "title": "March of the Boyds",
+      "artists": [
+        "Boyd Raeburn"
+      ],
+      "album": "Boyd's Nest",
+      "albumReleaseDate": "2025-12-19",
+      "durationMs": 200280,
+      "isrc": "AUXN22546151",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5pINEXTXw1wNoaX2hvM4gv"
+    },
+    {
+      "position": 12,
+      "guides": [
+        13
+      ],
+      "uri": "spotify:track:5LJUBbIq5XkTrywAjcowcO",
+      "title": "High Society",
+      "artists": [
+        "Sidney Bechet"
+      ],
+      "album": "Triple Best Of",
+      "albumReleaseDate": "2009-01-01",
+      "durationMs": 200093,
+      "isrc": "USBN24500002",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5LJUBbIq5XkTrywAjcowcO"
+    },
+    {
+      "position": 13,
+      "guides": [
+        14
+      ],
+      "uri": "spotify:track:5JIgEWZSaNihYemgrgahUQ",
+      "title": "Weary Blues",
+      "artists": [
+        "Sidney Bechet's Blue Note Jazzmen"
+      ],
+      "album": "Triple Best Of",
+      "albumReleaseDate": "2009-01-01",
+      "durationMs": 173133,
+      "isrc": "USBN24500009",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5JIgEWZSaNihYemgrgahUQ"
+    },
+    {
+      "position": 14,
+      "guides": [
+        15
+      ],
+      "uri": "spotify:track:1HnboyBbCV4D8Zp1dLEQ9R",
+      "title": "Play Fiddle Play",
+      "artists": [
+        "Slam Stewart"
+      ],
+      "album": "The Grand Slam",
+      "albumReleaseDate": "2025-11-21",
+      "durationMs": 175568,
+      "isrc": "AUXN22541528",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1HnboyBbCV4D8Zp1dLEQ9R"
+    },
+    {
+      "position": 15,
+      "guides": [
+        16
+      ],
+      "uri": "spotify:track:5k7lDErnJObdwvC50N0nFf",
+      "title": "Laff, Slam, Laff",
+      "artists": [
+        "Slam Stewart"
+      ],
+      "album": "Bowin' Singin' Slam",
+      "albumReleaseDate": "1956-01-01",
+      "durationMs": 179200,
+      "isrc": "USSJ10001008",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5k7lDErnJObdwvC50N0nFf"
+    },
+    {
+      "position": 16,
+      "guides": [
+        17
+      ],
+      "uri": "spotify:track:33klP0NbY7JeC0DdVE40LJ",
+      "title": "Conversing In Blue",
+      "artists": [
+        "Benny Morton's All Stars"
+      ],
+      "album": "Victory Stride: Swing Sessions featuring Ben Webster",
+      "albumReleaseDate": "1999-01-27",
+      "durationMs": 283333,
+      "isrc": "USUM72601517",
+      "playable": true,
+      "url": "https://open.spotify.com/track/33klP0NbY7JeC0DdVE40LJ"
+    },
+    {
+      "position": 17,
+      "guides": [
+        18
+      ],
+      "uri": "spotify:track:4f6jUD8s2e75A8Kn6494L7",
+      "title": "Rose Room",
+      "artists": [
+        "Barney Bigard Quintet"
+      ],
+      "album": "The Fabulous Ellingtonians: The Essential Keynote Collection 5",
+      "albumReleaseDate": "1987-01-01",
+      "durationMs": 195600,
+      "isrc": "USUM72317949",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4f6jUD8s2e75A8Kn6494L7"
+    },
+    {
+      "position": 18,
+      "guides": [
+        19
+      ],
+      "uri": "spotify:track:37ujm2c2x6WhFIjdLPCRsB",
+      "title": "Groovin' High",
+      "artists": [
+        "Dexter Gordon"
+      ],
+      "album": "Milestones of a Jazz Legend - Dexter Gordon, Vol. 10",
+      "albumReleaseDate": "2019-06-21",
+      "durationMs": 158933,
+      "isrc": "DEU241901521",
+      "playable": true,
+      "url": "https://open.spotify.com/track/37ujm2c2x6WhFIjdLPCRsB"
+    },
+    {
+      "position": 19,
+      "guides": [
+        20
+      ],
+      "uri": "spotify:track:2MLzuLoaJJtzRUdikYVPos",
+      "title": "Blue 'N' Boogie",
+      "artists": [
+        "Dizzy Gillespie"
+      ],
+      "album": "On Savoy: Dizzy Gillespie",
+      "albumReleaseDate": "2022-10-21",
+      "durationMs": 178600,
+      "isrc": "JPCO05000090",
+      "playable": true,
+      "url": "https://open.spotify.com/track/2MLzuLoaJJtzRUdikYVPos"
+    },
+    {
+      "position": 20,
+      "guides": [
+        21
+      ],
+      "uri": "spotify:track:21i47D5udauynQo2ewozpH",
+      "title": "LAURA",
+      "artists": [
+        "Woody Herman"
+      ],
+      "album": "The Essence of Woody Herman",
+      "albumReleaseDate": "1945",
+      "durationMs": 196626,
+      "isrc": "USSM10604896",
+      "playable": true,
+      "url": "https://open.spotify.com/track/21i47D5udauynQo2ewozpH"
+    },
+    {
+      "position": 21,
+      "guides": [
+        22
+      ],
+      "uri": "spotify:track:536iQ2gyVGBCPwqH4yUem4",
+      "title": "Apple Honey",
+      "artists": [
+        "Woody Herman & His Orchestra"
+      ],
+      "album": "Blowin' Up A Storm: The Columbia Years 1945-1947",
+      "albumReleaseDate": "2001-06-11",
+      "durationMs": 194733,
+      "isrc": "USSM10102699",
+      "playable": true,
+      "url": "https://open.spotify.com/track/536iQ2gyVGBCPwqH4yUem4"
+    },
+    {
+      "position": 22,
+      "guides": [
+        23
+      ],
+      "uri": "spotify:track:6u4SKnylpSavFpUYuGLWkb",
+      "title": "Out of This World - 78rpm Version",
+      "artists": [
+        "Woody Herman & His Orchestra"
+      ],
+      "album": "The Essential Woody Herman",
+      "albumReleaseDate": "2014-03-07",
+      "durationMs": 189173,
+      "isrc": "USSM14500215",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6u4SKnylpSavFpUYuGLWkb"
+    },
+    {
+      "position": 23,
+      "guides": [
+        24
+      ],
+      "uri": "spotify:track:6t9tJuOqjwmyHEbmI0cVKs",
+      "title": "Caldonia",
+      "artists": [
+        "Woody Herman & His Orchestra"
+      ],
+      "album": "Blowin' Up A Storm: The Columbia Years 1945-1947",
+      "albumReleaseDate": "2001-06-11",
+      "durationMs": 181493,
+      "isrc": "USSM10016176",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6t9tJuOqjwmyHEbmI0cVKs"
+    },
+    {
+      "position": 24,
+      "guides": [
+        25
+      ],
+      "uri": "spotify:track:5ZvSODwSXZmTbiZpnFM4th",
+      "title": "Groovin' High",
+      "artists": [
+        "Dizzy Gillespie"
+      ],
+      "album": "Odyssey: 1945-1952",
+      "albumReleaseDate": "2002-05-21",
+      "durationMs": 164133,
+      "isrc": "USSJ10200002",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5ZvSODwSXZmTbiZpnFM4th"
+    },
+    {
+      "position": 25,
+      "guides": [
+        26
+      ],
+      "uri": "spotify:track:6LPqphk2rbt2i63bR2o247",
+      "title": "All The Things You Are",
+      "artists": [
+        "Dizzy Gillespie"
+      ],
+      "album": "Odyssey: 1945-1952",
+      "albumReleaseDate": "2002-05-21",
+      "durationMs": 169506,
+      "isrc": "USSJ10200003",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6LPqphk2rbt2i63bR2o247"
+    },
+    {
+      "position": 26,
+      "guides": [
+        27
+      ],
+      "uri": "spotify:track:6yiAv1kqIQWzrCws6fksQG",
+      "title": "Dizzy Atmosphere",
+      "artists": [
+        "Dizzy Gillespie"
+      ],
+      "album": "Odyssey: 1945-1952",
+      "albumReleaseDate": "2002-05-21",
+      "durationMs": 169426,
+      "isrc": "USSJ10200004",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6yiAv1kqIQWzrCws6fksQG"
+    },
+    {
+      "position": 27,
+      "guides": [
+        28
+      ],
+      "uri": "spotify:track:5mtEU5thn03jKL6oom0UPB",
+      "title": "Goosey Gander - 78rpm Version",
+      "artists": [
+        "Woody Herman & His Orchestra"
+      ],
+      "album": "The Thundering Herds (1946-1947)",
+      "albumReleaseDate": "1988-02-23",
+      "durationMs": 201040,
+      "isrc": "USSM10027500",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5mtEU5thn03jKL6oom0UPB"
+    },
+    {
+      "position": 28,
+      "guides": [
+        29
+      ],
+      "uri": "spotify:track:4xbkIp0oolHFjMVQxChcKs",
+      "title": "Northwest Passage",
+      "artists": [
+        "Woody Herman & His Orchestra"
+      ],
+      "album": "Blowin' Up A Storm: The Columbia Years 1945-1947",
+      "albumReleaseDate": "2001-06-11",
+      "durationMs": 189533,
+      "isrc": "USSM10102702",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4xbkIp0oolHFjMVQxChcKs"
+    },
+    {
+      "position": 29,
+      "guides": [
+        30
+      ],
+      "uri": "spotify:track:1ngKFlUyS2Up3q8wZSCVVf",
+      "title": "Milenberg joys",
+      "artists": [
+        "Sidney Bechet"
+      ],
+      "album": "Triple Best Of",
+      "albumReleaseDate": "2009-01-01",
+      "durationMs": 184853,
+      "isrc": "USBN20700067",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1ngKFlUyS2Up3q8wZSCVVf"
+    },
+    {
+      "position": 30,
+      "guides": [
+        31
+      ],
+      "uri": "spotify:track:3P9slx29DELcizJlsgM1S0",
+      "title": "Lord Let Me In The Lifeboat",
+      "artists": [
+        "Sidney Bechet"
+      ],
+      "album": "Triple Best Of",
+      "albumReleaseDate": "2009-01-01",
+      "durationMs": 187346,
+      "isrc": "USBN20600128",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3P9slx29DELcizJlsgM1S0"
+    },
+    {
+      "position": 31,
+      "guides": [
+        32
+      ],
+      "uri": "spotify:track:6hZWX7aLUiNi1wJkrIi92c",
+      "title": "Up In Sidney's Flat",
+      "artists": [
+        "Sidney Bechet"
+      ],
+      "album": "Triple Best Of",
+      "albumReleaseDate": "2009-01-01",
+      "durationMs": 173680,
+      "isrc": "USBN20600129",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6hZWX7aLUiNi1wJkrIi92c"
+    },
+    {
+      "position": 32,
+      "guides": [
+        33
+      ],
+      "uri": "spotify:track:2KMbE6PP9XgkPmbFmTUlfb",
+      "title": "Blue Turning Grey Over You - Take 1",
+      "artists": [
+        "Ike Quebec Quintet"
+      ],
+      "album": "Tenor Sax: Blue Harlem",
+      "albumReleaseDate": "1999-01-27",
+      "durationMs": 240360,
+      "isrc": "USUM72602119",
+      "playable": true,
+      "url": "https://open.spotify.com/track/2KMbE6PP9XgkPmbFmTUlfb"
+    },
+    {
+      "position": 33,
+      "guides": [
+        34
+      ],
+      "uri": "spotify:track:0D54ZXOdts78x8vjQuXJV2",
+      "title": "I'm A Shy Guy",
+      "artists": [
+        "Nat King Cole Trio"
+      ],
+      "album": "The Complete Capitol Recordings Of The Nat King Cole Trio",
+      "albumReleaseDate": "1993-01-01",
+      "durationMs": 175933,
+      "isrc": "USCA29500357",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0D54ZXOdts78x8vjQuXJV2"
+    },
+    {
+      "position": 34,
+      "guides": [
+        35
+      ],
+      "uri": "spotify:track:5NHL6Or5RmAuhzFCr2j9VF",
+      "title": "Evil Gal Blues",
+      "artists": [
+        "Albinia Jones"
+      ],
+      "album": "Vocal Blues & Jazz Volume 4 (1938 - 1949)",
+      "albumReleaseDate": "2005-03-22",
+      "durationMs": 180506,
+      "isrc": "USA560519861",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5NHL6Or5RmAuhzFCr2j9VF"
+    },
+    {
+      "position": 35,
+      "guides": [
+        36
+      ],
+      "uri": "spotify:track:3DAig35ZSFoRI8Sk0ur5Lw",
+      "title": "Albinia's Blues",
+      "artists": [
+        "Albinia Jones"
+      ],
+      "album": "Vocal Blues & Jazz Volume 4 (1938 - 1949)",
+      "albumReleaseDate": "2005-03-22",
+      "durationMs": 161463,
+      "isrc": "USA560519863",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3DAig35ZSFoRI8Sk0ur5Lw"
+    },
+    {
+      "position": 36,
+      "guides": [
+        37,
+        38
+      ],
+      "uri": "spotify:track:5UyNqZZojWiGM7nbeDpFAE",
+      "title": "The Honey Dripper",
+      "artists": [
+        "Joe Liggins and His Honeydrippers"
+      ],
+      "album": "The Honeydripper",
+      "albumReleaseDate": "1996-04-11",
+      "durationMs": 374173,
+      "isrc": "QMZ961114100",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5UyNqZZojWiGM7nbeDpFAE"
+    },
+    {
+      "position": 37,
+      "guides": [
+        39
+      ],
+      "uri": "spotify:track:3u1rRiAZNApcxEMvTr0Ivq",
+      "title": "Lonesome Lover Blues",
+      "artists": [
+        "Billy Eckstine"
+      ],
+      "album": "The Savoy Sessions: Mister B. And The Band",
+      "albumReleaseDate": "1976-01-01",
+      "durationMs": 168200,
+      "isrc": "USSJ10200242",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3u1rRiAZNApcxEMvTr0Ivq"
+    },
+    {
+      "position": 38,
+      "guides": [
+        40
+      ],
+      "uri": "spotify:track:7tgTBxcmljrwJt0OtIsOCN",
+      "title": "A Cottage For Sale",
+      "artists": [
+        "Billy Eckstine"
+      ],
+      "album": "The Savoy Sessions: Mister B. And The Band",
+      "albumReleaseDate": "1976-01-01",
+      "durationMs": 169333,
+      "isrc": "USSJ10701500",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7tgTBxcmljrwJt0OtIsOCN"
+    },
+    {
+      "position": 39,
+      "guides": [
+        41
+      ],
+      "uri": "spotify:track:6F9gHI5glK7oI9ebGYtcb5",
+      "title": "Tampico",
+      "artists": [
+        "Stan Kenton & His Orchestra",
+        "June Christy"
+      ],
+      "album": "Retrospective - The Capitol Years",
+      "albumReleaseDate": "1992-01-01",
+      "durationMs": 165533,
+      "isrc": "USCA28800851",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6F9gHI5glK7oI9ebGYtcb5"
+    },
+    {
+      "position": 40,
+      "guides": [
+        44
+      ],
+      "uri": "spotify:track:6wktEDaP5ofV1X0Ljbm5yo",
+      "title": "Salt Peanuts",
+      "artists": [
+        "Dizzy Gillespie"
+      ],
+      "album": "Odyssey: 1945-1952",
+      "albumReleaseDate": "2002-05-21",
+      "durationMs": 198440,
+      "isrc": "USSJ10200005",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6wktEDaP5ofV1X0Ljbm5yo"
+    },
+    {
+      "position": 41,
+      "guides": [
+        45
+      ],
+      "uri": "spotify:track:7bNfxr6yGyTRcpqIC0YX2U",
+      "title": "Shaw 'Nuff",
+      "artists": [
+        "Dizzy Gillespie"
+      ],
+      "album": "Odyssey: 1945-1952",
+      "albumReleaseDate": "2002-05-21",
+      "durationMs": 182693,
+      "isrc": "USSJ10200006",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7bNfxr6yGyTRcpqIC0YX2U"
+    },
+    {
+      "position": 42,
+      "guides": [
+        46
+      ],
+      "uri": "spotify:track:3D5N7SI3KjMjLBn7PdWH7L",
+      "title": "Lover Man",
+      "artists": [
+        "Dizzy Gillespie"
+      ],
+      "album": "Odyssey: 1945-1952",
+      "albumReleaseDate": "2002-05-21",
+      "durationMs": 205200,
+      "isrc": "USSJ10200007",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3D5N7SI3KjMjLBn7PdWH7L"
+    },
+    {
+      "position": 43,
+      "guides": [
+        47
+      ],
+      "uri": "spotify:track:4JVu2FecCLTuwJ4nEXEqL2",
+      "title": "Hot House",
+      "artists": [
+        "Dizzy Gillespie"
+      ],
+      "album": "Odyssey: 1945-1952",
+      "albumReleaseDate": "2002-05-21",
+      "durationMs": 193106,
+      "isrc": "USSJ10200008",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4JVu2FecCLTuwJ4nEXEqL2"
+    },
+    {
+      "position": 44,
+      "guides": [
+        50
+      ],
+      "uri": "spotify:track:0ipOLXsf0iGz2uy0UgmOkm",
+      "title": "Jumpin' Room Only",
+      "artists": [
+        "Duke Ellington",
+        "Alvin Raglin",
+        "William Greer"
+      ],
+      "album": "Solos, Duets, & Trios",
+      "albumReleaseDate": "1990-05-25",
+      "durationMs": 155840,
+      "isrc": "USBB19001084",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0ipOLXsf0iGz2uy0UgmOkm"
+    },
+    {
+      "position": 45,
+      "guides": [
+        51
+      ],
+      "uri": "spotify:track:1ZVJY1fQAZwicHIqW99dHn",
+      "title": "You're Nobody 'Til Somebody Loves You",
+      "artists": [
+        "Nat King Cole Trio"
+      ],
+      "album": "The Complete Capitol Recordings Of The Nat King Cole Trio",
+      "albumReleaseDate": "1993-01-01",
+      "durationMs": 171933,
+      "isrc": "USCA29300491",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1ZVJY1fQAZwicHIqW99dHn"
+    },
+    {
+      "position": 46,
+      "guides": [
+        52
+      ],
+      "uri": "spotify:track:6coMBodOByfDX3CUGcfBRX",
+      "title": "Sweet Georgia Brown - Remastered",
+      "artists": [
+        "Nat King Cole Trio"
+      ],
+      "album": "The Complete Capitol Recordings Of The Nat King Cole Trio",
+      "albumReleaseDate": "1993-01-01",
+      "durationMs": 139733,
+      "isrc": "USCA29100334",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6coMBodOByfDX3CUGcfBRX"
+    },
+    {
+      "position": 47,
+      "guides": [
+        53
+      ],
+      "uri": "spotify:track:0XjgDyt15WQdt2Hp0ULcAG",
+      "title": "What More Can A Woman Do",
+      "artists": [
+        "Sarah Vaughan"
+      ],
+      "album": "Sweet, Sultry and Swinging",
+      "albumReleaseDate": "2026-09-25",
+      "durationMs": 184615,
+      "isrc": "US6PD2506380",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0XjgDyt15WQdt2Hp0ULcAG"
+    },
+    {
+      "position": 48,
+      "guides": [
+        54
+      ],
+      "uri": "spotify:track:2JjJ4KErK7uJtWTwchIC4T",
+      "title": "Mean To Me",
+      "artists": [
+        "Sarah Vaughan"
+      ],
+      "album": "Sweet, Sultry and Swinging",
+      "albumReleaseDate": "2026-09-25",
+      "durationMs": 159410,
+      "isrc": "US6PD2506383",
+      "playable": true,
+      "url": "https://open.spotify.com/track/2JjJ4KErK7uJtWTwchIC4T"
+    },
+    {
+      "position": 49,
+      "guides": [
+        55
+      ],
+      "uri": "spotify:track:725zS4shIwg1bhq4hy9tbo",
+      "title": "Hallelujah",
+      "artists": [
+        "Red Norvo"
+      ],
+      "album": "Congo Blues",
+      "albumReleaseDate": "2009-01-01",
+      "durationMs": 239800,
+      "isrc": "USSJ10701107",
+      "playable": true,
+      "url": "https://open.spotify.com/track/725zS4shIwg1bhq4hy9tbo"
+    },
+    {
+      "position": 50,
+      "guides": [
+        56
+      ],
+      "uri": "spotify:track:6DGIqf06mDafSNZS6Sskbd",
+      "title": "Get Happy",
+      "artists": [
+        "Red Norvo"
+      ],
+      "album": "Night And Day",
+      "albumReleaseDate": "2009-11-11",
+      "durationMs": 222066,
+      "isrc": "USSJ10701033",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6DGIqf06mDafSNZS6Sskbd"
+    },
+    {
+      "position": 51,
+      "guides": [
+        57
+      ],
+      "uri": "spotify:track:45vGhxy3RmzZ3TXyZq5Woo",
+      "title": "Slam Slam Blues - Take B",
+      "artists": [
+        "Red Norvo"
+      ],
+      "album": "The Modern Red Norvo",
+      "albumReleaseDate": "2002-05-21",
+      "durationMs": 271133,
+      "isrc": "USSJ10000919",
+      "playable": true,
+      "url": "https://open.spotify.com/track/45vGhxy3RmzZ3TXyZq5Woo"
+    },
+    {
+      "position": 52,
+      "guides": [
+        58
+      ],
+      "uri": "spotify:track:6obwI4EVmiqfL5AjPIGupu",
+      "title": "Congo Blues - Take 5",
+      "artists": [
+        "Charlie Parker"
+      ],
+      "album": "Once There Was Bird",
+      "albumReleaseDate": "1951-06-01",
+      "durationMs": 231377,
+      "isrc": "QM6N22220386",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6obwI4EVmiqfL5AjPIGupu"
+    },
+    {
+      "position": 53,
+      "guides": [
+        64
+      ],
+      "uri": "spotify:track:0ypVQZGpq9aZmjXHlPe7hg",
+      "title": "Should I",
+      "artists": [
+        "Kay Starr"
+      ],
+      "album": "Kay Starr",
+      "albumReleaseDate": "2002",
+      "durationMs": 194560,
+      "isrc": "USY251822306",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0ypVQZGpq9aZmjXHlPe7hg"
+    },
+    {
+      "position": 54,
+      "guides": [
+        65
+      ],
+      "uri": "spotify:track:1Jbmu6SdB3cstf95oTNuXx",
+      "title": "Taurus",
+      "artists": [
+        "Mary Lou Williams"
+      ],
+      "album": "Zodiac Suite",
+      "albumReleaseDate": "1995-10-17",
+      "durationMs": 155733,
+      "isrc": "USSF19581002",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1Jbmu6SdB3cstf95oTNuXx"
+    },
+    {
+      "position": 55,
+      "guides": [
+        66
+      ],
+      "uri": "spotify:track:5JFzqkfRQgTzO70dMHZ2kk",
+      "title": "Gemini",
+      "artists": [
+        "Mary Lou Williams"
+      ],
+      "album": "Zodiac Suite",
+      "albumReleaseDate": "1995-10-17",
+      "durationMs": 132066,
+      "isrc": "USSF19581003",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5JFzqkfRQgTzO70dMHZ2kk"
+    },
+    {
+      "position": 56,
+      "guides": [
+        67
+      ],
+      "uri": "spotify:track:1gFf9O2jyuwcTM9UHCDNKo",
+      "title": "Cancer - 1",
+      "artists": [
+        "Mary Lou Williams"
+      ],
+      "album": "Zodiac Suite",
+      "albumReleaseDate": "1995-10-17",
+      "durationMs": 154600,
+      "isrc": "USSF19581004",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1gFf9O2jyuwcTM9UHCDNKo"
+    },
+    {
+      "position": 57,
+      "guides": [
+        68
+      ],
+      "uri": "spotify:track:6P8Zt3vwby8jMsHKFTSCzO",
+      "title": "Sagittarius",
+      "artists": [
+        "Mary Lou Williams"
+      ],
+      "album": "Zodiac Suite",
+      "albumReleaseDate": "1995-10-17",
+      "durationMs": 112093,
+      "isrc": "USSF19581009",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6P8Zt3vwby8jMsHKFTSCzO"
+    },
+    {
+      "position": 58,
+      "guides": [
+        69
+      ],
+      "uri": "spotify:track:6ymbRh07uC1yPYod80lpZP",
+      "title": "Bass Pandemonium",
+      "artists": [
+        "Jonah Jones"
+      ],
+      "album": "The River Boat Kid",
+      "albumReleaseDate": "2020-10-29",
+      "durationMs": 182506,
+      "isrc": "AUXN22094170",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6ymbRh07uC1yPYod80lpZP"
+    },
+    {
+      "position": 59,
+      "guides": [
+        70
+      ],
+      "uri": "spotify:track:5OaJcMk9luPb390MHcafCS",
+      "title": "Topsy",
+      "artists": [
+        "Ike Quebec Swing Seven"
+      ],
+      "album": "Tenor Sax: Topsy",
+      "albumReleaseDate": "1999-01-27",
+      "durationMs": 187333,
+      "isrc": "USUM72602021",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5OaJcMk9luPb390MHcafCS"
+    },
+    {
+      "position": 60,
+      "guides": [
+        71
+      ],
+      "uri": "spotify:track:2Uwiqb7NuacRk2leQugysz",
+      "title": "Cup-Mute Clayton",
+      "artists": [
+        "Ike Quebec Swing Seven"
+      ],
+      "album": "Tenor Sax: Topsy",
+      "albumReleaseDate": "1999-01-27",
+      "durationMs": 171506,
+      "isrc": "USUM72602023",
+      "playable": true,
+      "url": "https://open.spotify.com/track/2Uwiqb7NuacRk2leQugysz"
+    },
+    {
+      "position": 61,
+      "guides": [
+        72
+      ],
+      "uri": "spotify:track:7ezFb0hCaouFgCNNBXWLoQ",
+      "title": "Rosetta",
+      "artists": [
+        "Sammy Benskin Trio"
+      ],
+      "album": "Victory Stride: Swing Sessions featuring Ben Webster",
+      "albumReleaseDate": "1999-01-27",
+      "durationMs": 164133,
+      "isrc": "USUM72601528",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7ezFb0hCaouFgCNNBXWLoQ"
+    },
+    {
+      "position": 62,
+      "guides": [
+        73
+      ],
+      "uri": "spotify:track:1IDtALr9rpGokrcif2D8Hv",
+      "title": "Don't Explain",
+      "artists": [
+        "Billie Holiday"
+      ],
+      "album": "The Decca Singles Vol. 1: 1945-1949",
+      "albumReleaseDate": "2017-11-10",
+      "durationMs": 204733,
+      "isrc": "USMC14573006",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1IDtALr9rpGokrcif2D8Hv"
+    },
+    {
+      "position": 63,
+      "guides": [
+        74
+      ],
+      "uri": "spotify:track:6kIMwvpnsG2a8jgSt9Jtql",
+      "title": "You Better Go Now",
+      "artists": [
+        "Billie Holiday"
+      ],
+      "album": "The Decca Singles Vol. 1: 1945-1949",
+      "albumReleaseDate": "2017-11-10",
+      "durationMs": 156544,
+      "isrc": "USMC14573008",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6kIMwvpnsG2a8jgSt9Jtql"
+    },
+    {
+      "position": 64,
+      "guides": [
+        75
+      ],
+      "uri": "spotify:track:2uqvDwBCipMzvVk3u5fYRr",
+      "title": "What Is This Thing Called Love",
+      "artists": [
+        "Billie Holiday"
+      ],
+      "album": "The Decca Singles Vol. 1: 1945-1949",
+      "albumReleaseDate": "2017-11-10",
+      "durationMs": 187493,
+      "isrc": "USMC14573009",
+      "playable": true,
+      "url": "https://open.spotify.com/track/2uqvDwBCipMzvVk3u5fYRr"
+    },
+    {
+      "position": 65,
+      "guides": [
+        76
+      ],
+      "uri": "spotify:track:60AqiaDqqShJa20eSJqezK",
+      "title": "Let's Jump For Rita",
+      "artists": [
+        "Charlie Ventura"
+      ],
+      "album": "Jumping With Ventura",
+      "albumReleaseDate": "1955-01-01",
+      "durationMs": 162786,
+      "isrc": "USUM72503341",
+      "playable": true,
+      "url": "https://open.spotify.com/track/60AqiaDqqShJa20eSJqezK"
+    },
+    {
+      "position": 66,
+      "guides": [
+        77
+      ],
+      "uri": "spotify:track:4kj6GIKlNy0DQ5xsBHYLfs",
+      "title": "Nancy (With The Laughing Face) - 78 rpm Version",
+      "artists": [
+        "Frank Sinatra"
+      ],
+      "album": "The Columbia Years (1943-1952): The Complete Recordings: Volume 3",
+      "albumReleaseDate": "2013-04-09",
+      "durationMs": 199106,
+      "isrc": "USSM19919581",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4kj6GIKlNy0DQ5xsBHYLfs"
+    },
+    {
+      "position": 67,
+      "guides": [
+        78
+      ],
+      "uri": "spotify:track:7nDLSC7CayQd8GCwUunP2o",
+      "title": "Takin' Off",
+      "artists": [
+        "Sir Charles Thompson"
+      ],
+      "album": "Takin' Off",
+      "albumReleaseDate": "1993-08-06",
+      "durationMs": 190400,
+      "isrc": "US4B99245001",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7nDLSC7CayQd8GCwUunP2o"
+    },
+    {
+      "position": 68,
+      "guides": [
+        79
+      ],
+      "uri": "spotify:track:03AXpTl4pBTbkIJ4avODa4",
+      "title": "Street Beat",
+      "artists": [
+        "Sir Charles Thompson"
+      ],
+      "album": "Takin' Off",
+      "albumReleaseDate": "1993-08-06",
+      "durationMs": 155800,
+      "isrc": "US4B99245004",
+      "playable": true,
+      "url": "https://open.spotify.com/track/03AXpTl4pBTbkIJ4avODa4"
+    },
+    {
+      "position": 69,
+      "guides": [
+        80
+      ],
+      "uri": "spotify:track:0esfSn5e6yENlKy1Fi8uLy",
+      "title": "Harlem Nocturne",
+      "artists": [
+        "Johnny Otis"
+      ],
+      "album": "Stompin' At The Savoy: Harlem Nocturne (1944-1947)",
+      "albumReleaseDate": "2005-02-08",
+      "durationMs": 189760,
+      "isrc": "USSJ10400885",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0esfSn5e6yENlKy1Fi8uLy"
+    },
+    {
+      "position": 70,
+      "guides": [
+        81
+      ],
+      "uri": "spotify:track:0ZsNQisETmdZlKoIpGzgdu",
+      "title": "Laura",
+      "artists": [
+        "Erroll Garner"
+      ],
+      "album": "The Complete Savoy Master Takes",
+      "albumReleaseDate": "1998-10-06",
+      "durationMs": 164426,
+      "isrc": "USSJ10150062",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0ZsNQisETmdZlKoIpGzgdu"
+    },
+    {
+      "position": 71,
+      "guides": [
+        82
+      ],
+      "uri": "spotify:track:6ecG43eGaUj7iO4LQ11IfY",
+      "title": "Star Dust",
+      "artists": [
+        "Erroll Garner"
+      ],
+      "album": "The Complete Savoy Master Takes",
+      "albumReleaseDate": "1998-10-06",
+      "durationMs": 166066,
+      "isrc": "USSJ10150063",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6ecG43eGaUj7iO4LQ11IfY"
+    },
+    {
+      "position": 72,
+      "guides": [
+        83
+      ],
+      "uri": "spotify:track:229YxLsqG69wROyMo8zTFt",
+      "title": "Suitcase Blues",
+      "artists": [
+        "Sippie Wallace"
+      ],
+      "album": "Sippie Wallace Vol. 2 (1925-1945)",
+      "albumReleaseDate": "1995",
+      "durationMs": 160340,
+      "isrc": "USA560569184",
+      "playable": true,
+      "url": "https://open.spotify.com/track/229YxLsqG69wROyMo8zTFt"
+    },
+    {
+      "position": 73,
+      "guides": [
+        84
+      ],
+      "uri": "spotify:track:448axlIOGIlMq2dauSgR7q",
+      "title": "Buzz Me",
+      "artists": [
+        "Sippie Wallace"
+      ],
+      "album": "Sippie Wallace Vol. 2 (1925-1945)",
+      "albumReleaseDate": "1995",
+      "durationMs": 183876,
+      "isrc": "USA560569201",
+      "playable": true,
+      "url": "https://open.spotify.com/track/448axlIOGIlMq2dauSgR7q"
+    },
+    {
+      "position": 74,
+      "guides": [
+        85
+      ],
+      "uri": "spotify:track:26OYFda5wtpygyToBXXL9d",
+      "title": "Flying Home",
+      "artists": [
+        "Ella Fitzgerald"
+      ],
+      "album": "The War Years (1941-1947)",
+      "albumReleaseDate": "1994-09-13",
+      "durationMs": 145600,
+      "isrc": "USMC14573066",
+      "playable": true,
+      "url": "https://open.spotify.com/track/26OYFda5wtpygyToBXXL9d"
+    },
+    {
+      "position": 75,
+      "guides": [
+        86
+      ],
+      "uri": "spotify:track:7rTDkAb0bPcvA0z0zJaLwj",
+      "title": "Stone Cold Dead In The Market",
+      "artists": [
+        "Ella Fitzgerald",
+        "Louis Jordan & His Tympany Five"
+      ],
+      "album": "The War Years (1941-1947)",
+      "albumReleaseDate": "1994-09-13",
+      "durationMs": 158306,
+      "isrc": "USMC14573073",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7rTDkAb0bPcvA0z0zJaLwj"
+    },
+    {
+      "position": 76,
+      "guides": [
+        87
+      ],
+      "uri": "spotify:track:3Bffqx9wrGRHsrhwIoEeJl",
+      "title": "Petootie Pie",
+      "artists": [
+        "Ella Fitzgerald",
+        "Louis Jordan & His Tympany Five"
+      ],
+      "album": "The War Years (1941-1947)",
+      "albumReleaseDate": "1994-09-13",
+      "durationMs": 155573,
+      "isrc": "USMC14573074",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3Bffqx9wrGRHsrhwIoEeJl"
+    },
+    {
+      "position": 77,
+      "guides": [
+        88
+      ],
+      "uri": "spotify:track:0i5hLa4YUXD63GUMzxpFv5",
+      "title": "Come To Baby, Do! - Remastered",
+      "artists": [
+        "Nat King Cole Trio"
+      ],
+      "album": "The Complete Capitol Recordings Of The Nat King Cole Trio",
+      "albumReleaseDate": "1993-01-01",
+      "durationMs": 186040,
+      "isrc": "USCA29500361",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0i5hLa4YUXD63GUMzxpFv5"
+    },
+    {
+      "position": 78,
+      "guides": [
+        89
+      ],
+      "uri": "spotify:track:0Y0KrrCX77hSTQS79DIVCZ",
+      "title": "The Frim Fram Sauce",
+      "artists": [
+        "Nat King Cole Trio"
+      ],
+      "album": "The Complete Capitol Recordings Of The Nat King Cole Trio",
+      "albumReleaseDate": "1993-01-01",
+      "durationMs": 198426,
+      "isrc": "USCA29200271",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0Y0KrrCX77hSTQS79DIVCZ"
+    },
+    {
+      "position": 79,
+      "guides": [
+        90
+      ],
+      "uri": "spotify:track:6KqncxZ6UeAUmfiMmih6aQ",
+      "title": "This Way Out - 1945 Version / 1991 Remaster",
+      "artists": [
+        "Nat King Cole Trio"
+      ],
+      "album": "The Complete Capitol Recordings Of The Nat King Cole Trio",
+      "albumReleaseDate": "1993-01-01",
+      "durationMs": 183466,
+      "isrc": "USCA29100333",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6KqncxZ6UeAUmfiMmih6aQ"
+    },
+    {
+      "position": 80,
+      "guides": [
+        91
+      ],
+      "uri": "spotify:track:0BWB87Y5FugWWnsyJhkSNZ",
+      "title": "Uptown Blues",
+      "artists": [
+        "Django Reinhardt"
+      ],
+      "album": "Compilation Officielle de l'Exposition \"Swing de Paris\"",
+      "albumReleaseDate": "2012-10-09",
+      "durationMs": 248693,
+      "isrc": "FRZ334515030",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0BWB87Y5FugWWnsyJhkSNZ"
+    },
+    {
+      "position": 81,
+      "guides": [
+        92
+      ],
+      "uri": "spotify:track:05ffDQYNoV6jZpq6bokmbI",
+      "title": "Blow Mr. Dexter",
+      "artists": [
+        "Dexter Gordon"
+      ],
+      "album": "Dexter Rides Again",
+      "albumReleaseDate": "1958-01-01",
+      "durationMs": 180293,
+      "isrc": "JPCO04700360",
+      "playable": true,
+      "url": "https://open.spotify.com/track/05ffDQYNoV6jZpq6bokmbI"
+    },
+    {
+      "position": 82,
+      "guides": [
+        93
+      ],
+      "uri": "spotify:track:3aLXC6bKVqXhtLibKRDccB",
+      "title": "Dexter's Deck",
+      "artists": [
+        "Dexter Gordon"
+      ],
+      "album": "Dexter Rides Again",
+      "albumReleaseDate": "1958-01-01",
+      "durationMs": 178400,
+      "isrc": "JPCO04700370",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3aLXC6bKVqXhtLibKRDccB"
+    },
+    {
+      "position": 83,
+      "guides": [
+        94
+      ],
+      "uri": "spotify:track:05aS265dTmPfxyYv2SEp0g",
+      "title": "Dexter's Cuttin' Out",
+      "artists": [
+        "Dexter Gordon"
+      ],
+      "album": "Dexter Rides Again",
+      "albumReleaseDate": "1958-01-01",
+      "durationMs": 188440,
+      "isrc": "JPCO04700380",
+      "playable": true,
+      "url": "https://open.spotify.com/track/05aS265dTmPfxyYv2SEp0g"
+    },
+    {
+      "position": 84,
+      "guides": [
+        95
+      ],
+      "uri": "spotify:track:3KVhj3A7DiZ5RiiykRpA61",
+      "title": "Blues For Clarinets",
+      "artists": [
+        "Jimmy Hamilton",
+        "The Duke's Men"
+      ],
+      "album": "Victory Stride: Swing Sessions featuring Ben Webster",
+      "albumReleaseDate": "1999-01-27",
+      "durationMs": 267173,
+      "isrc": "USBN29800418",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3KVhj3A7DiZ5RiiykRpA61"
+    },
+    {
+      "position": 85,
+      "guides": [
+        96
+      ],
+      "uri": "spotify:track:5YK7qnvszV18cOrh9ZX4uu",
+      "title": "Billie's Bounce - Original Take 5",
+      "artists": [
+        "Charlie Parker"
+      ],
+      "album": "The Charlie Parker Story",
+      "albumReleaseDate": "2026-08-28",
+      "durationMs": 193133,
+      "isrc": "JPCO04500060",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5YK7qnvszV18cOrh9ZX4uu"
+    },
+    {
+      "position": 86,
+      "guides": [
+        97
+      ],
+      "uri": "spotify:track:7Feqt9ODEKq23ZG4PVmxLX",
+      "title": "Now's The Time - Original Take 4",
+      "artists": [
+        "Charlie Parker"
+      ],
+      "album": "The Charlie Parker Story",
+      "albumReleaseDate": "1956-01-01",
+      "durationMs": 198866,
+      "isrc": "JPCO04500100",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7Feqt9ODEKq23ZG4PVmxLX"
+    },
+    {
+      "position": 87,
+      "guides": [
+        98
+      ],
+      "uri": "spotify:track:2I7otBZRyAcjqGAD6Pe3lq",
+      "title": "Thriving On A Riff - Original Take 3",
+      "artists": [
+        "Charlie Parker"
+      ],
+      "album": "The Charlie Parker Story",
+      "albumReleaseDate": "2026-08-28",
+      "durationMs": 178906,
+      "isrc": "JPCO04500130",
+      "playable": true,
+      "url": "https://open.spotify.com/track/2I7otBZRyAcjqGAD6Pe3lq"
+    },
+    {
+      "position": 88,
+      "guides": [
+        99
+      ],
+      "uri": "spotify:track:0d6m2xfXqMyEKOeRvfL7Ot",
+      "title": "Koko - Original Take 2",
+      "artists": [
+        "Charlie Parker"
+      ],
+      "album": "The Charlie Parker Story",
+      "albumReleaseDate": "1956-01-01",
+      "durationMs": 173733,
+      "isrc": "JPCO04500160",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0d6m2xfXqMyEKOeRvfL7Ot"
+    }
+  ]
+}

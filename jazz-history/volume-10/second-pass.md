@@ -29,4 +29,40 @@ The apparent jump represents eleven days against nearly eleven months. The autum
 
 ## Handoff
 
-No account preview or streaming duration yet. Check historical editions, split or combined sides and playable URIs before planning the Spotify sequence. The next search starts November 27, 1945. Check Hampton’s December 1 “Hey Ba-Ba-Re-Bop,” [Bunk Johnson’s December Victor sessions](https://pool.musicalheritage.org/index.php/HMV_JK_2646) and the [December 29 Gillespie and Slim Gaillard dates](https://www.jazzdisco.org/charlie-parker/discography/).
+See the [account preview](#account-preview). The next search starts November 27, 1945. Check Hampton’s December 1 “Hey Ba-Ba-Re-Bop,” [Bunk Johnson’s December Victor sessions](https://pool.musicalheritage.org/index.php/HMV_JK_2646) and the [December 29 Gillespie and Slim Gaillard dates](https://www.jazzdisco.org/charlie-parker/discography/).
+
+## Account preview
+
+**88 tracks · 4 h 31 min 56 s** · Private preview for **nathan_rooney**, December 15, 2026. Spotify confirmed playability and sequence. Track 36 provisionally covers both sides of “The Honeydripper” (37–38), bringing coverage to 89 of 99 guide entries. Ten remain open. Exact takes require listening. No URI or ISRC repeats a recording in Volumes 1–9.
+
+- **4 · Midriff** — 3:21 matches the Naxos timing. Check N2994-1.
+- **5 · Mood to Be Wooed** — No clear N2997-1. Carnegie Hall, Treasury and Hodges results point to other performances.
+- **8 · Salted Peanuts** — Check the January Byas performance against the May remake.
+- **33 · Blue Turning Grey Over You** — Check take 1 against take 2.
+- **37 · The Honeydripper, Part 1** — 6:14 appears to contain both sides. Listen for the join and ending.
+- **38 · The Honeydripper, Part 2** — Shares track 36 with entry 37. Confirm the second side by ear.
+- **42 · Prelude to a Kiss** — Could not isolate Victor D5VB261-1 among other Ellington versions.
+- **43 · Mood Indigo** — No clear May 1945 D5VB264-1 transfer among earlier and later results.
+- **48 · Solitude** — Could not tie the available versions to Victor D5VB270-1.
+- **49 · He May Be Your Man** — No clear Miss Rhapsody S5814. Other songs by the same singer do not match.
+- **55 · Hallelujah** — Check unlettered 4:00 transfer against T8-F (3:56).
+- **56 · Get Happy** — Check unlettered 3:42 transfer against T9-B (3:43).
+- **57 · Slam Slam Blues** — Take B, 4:31. Compare with T10-B (4:28).
+- **58 · Congo Blues** — Take 5, 3:51. Check against T11-A (3:54).
+- **59 · Bebop** — Spotify rejected this Town Hall track for the account.
+- **60 · A Night in Tunisia** — Spotify rejected this Town Hall track for the account.
+- **61 · Groovin’ High** — Spotify rejected this Town Hall track for the account.
+- **62 · Salt Peanuts** — Spotify rejected this Town Hall track for the account.
+- **63 · Hot House** — Spotify rejected this Town Hall track for the account.
+- **69 · Bass Pandemonium** — Jonah Jones appears in the session personnel. Verify the Hinton performance.
+- **90 · This Way Out** — 3:03 transfer. Check 775-2 against the shorter 1946 transcription.
+
+### Evidence behind the selections
+
+- **4, 7–9.** Compare [Midriff](https://www.naxos.com/CatalogueDetail/?id=8.120810) and the [Gillespie sequence](https://www.naxos.com/CatalogueDetail/?id=8.120582). The [Byas discography](https://www.mosaicrecords.com/product/classic-don-byas-sessions/) matters because the same title returns in May.
+- **19, 25–27, 44–47.** The Gordon and Gillespie versions have distinct identifiers and durations. The seven Odyssey selections follow the [February 28](https://www.plosin.com/milesahead/BirdSessions.aspx?s=450228) and [May 11](https://www.plosin.com/milesahead/BirdSessions.aspx?s=450511) sessions.
+- **55–58.** The [Norvo take list](https://www.plosin.com/milesahead/BirdSessions.aspx?s=450606) gives the timings above. Digital take numbers and letters vary. Duration narrows the choices without settling them.
+- **59–63.** The [Uptown album](https://open.spotify.com/album/6twcAIiSaa4QFnVLRBduEQ) documents the [June 22 concert](https://www.plosin.com/milesahead/BirdSessions.aspx?s=450622). Spotify declined all five selections individually without identifying a cause. Retain these links for later review. [59](https://open.spotify.com/track/36Ir9IascgQnNcAEId7SHC) · [60](https://open.spotify.com/track/5thv9QFTBhTFpoouqLIT8v) · [61](https://open.spotify.com/track/6Hv4KAliw1czlHJg1gV0th) · [62](https://open.spotify.com/track/5M7tzQqL12YxyiQUtW3w1f) · [63](https://open.spotify.com/track/212QhGDINTS3o5mfXVuPpZ)
+- **65–69.** The Zodiac selections use the original suite, including Cancer -1. [Mercury personnel](https://www.jazzdisco.org/mercury-records/discography-1945/) help explain the Jones credit.
+- **73–75, 77, 90.** Holiday’s Decca transfers have ISRC endings 73006, 73008 and 73009. Keep the 1944 recording in Volume 9 distinct. Use Sinatra’s 78 rpm version of Nancy and compare the [Cole Capitol discography](https://www.patsyclinediscography.com/natkingcole/nat-king-cole-capitol-1943-1947.php) for This Way Out.
+- **96–99.** The Charlie Parker Story labels the selected takes 5, 4, 3 and 2, in that order. The playlist skips false starts.

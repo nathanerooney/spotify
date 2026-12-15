@@ -2,7 +2,7 @@
 
 [Research approach and copy-ready continuation prompt](RESEARCH.md)
 
-[Excel workbook](Jazz-History-01-05.xlsx) · [JSON catalog in listening order](Jazz-History-01-05.json) · 554 guide entries across five volumes, including 550 Spotify tracks, two local-only recordings and two gaps.
+[Excel workbook](Jazz-History-01-06.xlsx) · [JSON catalog in listening order](Jazz-History-01-06.json) · 669 guide entries across six volumes, including 661 Spotify tracks, two local-only recordings and six gaps.
 
 ## Listen and compare
 
@@ -13,6 +13,9 @@
 | 03 · 1929–1932 | [Listen on Spotify](https://open.spotify.com/playlist/2CpsHSz1RNC6l5buO8Us52) · [Verified order](volume-03/spotify-order.md) · [Listening guide and session evidence](volume-03/listening.md) | 122 tracks, about 6 h 23 min. January 16, 1929 through December 13, 1932. |
 | 04 · 1932–1935 | [Listen on Spotify](https://open.spotify.com/playlist/3LjdRwvGZB8dTrObGZLaty) · [Verified order](volume-04/spotify-order.md) · [Listening guide](volume-04/listening.md) | 111 tracks, 5 h 37 min 59 s. December 21, 1932 through December 23, 1935. |
 | 05 · 1935–1938 | [Listen on Spotify](https://open.spotify.com/playlist/2c51nomblOjafA9FIion9P) · [Verified order](volume-05/spotify-order.md) · [Listening guide](volume-05/listening.md) · [Book notes](volume-05/book-notes.md) | 107 tracks, 5 h 51 min 46 s. December 24, 1935 through January 16, 1938. |
+| 06 · 1938–1939 | [Listen on Spotify](https://open.spotify.com/playlist/5qHCDKO5rdpBQkunv26Z5R) · [Verified order](volume-06/spotify-order.md) · [Listening guide](volume-06/listening.md) · [Book notes](volume-06/book-notes.md) | 111 tracks, 5 h 31 min 13 s. January 17, 1938 through October 11, 1939. |
+
+Volume 6 keeps four recordings in the guide without a Spotify match. They are Jeep’s Blues (19), the Johnny Hodges vocal version of Prelude to a Kiss with Mary McHugh (37), Yacht Club Swing (48) and Boy Meets Horn (62).
 
 Volume 5 keeps Duke Ellington’s Steppin’ into Swing Society at guide position 102 outside Spotify. The six Carnegie Hall selections at guide positions 103–108 play at Spotify positions 102–107.
 

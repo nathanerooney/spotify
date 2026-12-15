@@ -2,9 +2,9 @@
 
 [Order](spotify-order.md) · [Listening guide](listening.md) · [Book notes](book-notes.md) · [Second pass](second-pass.md) · [Research data](draft.json) · [Spotify preview](spotify-preview.json)
 
-**Proposed · 17 January 1938 – 11 October 1939** · 115 guide entries · 111 Spotify tracks · 5 h 31 min 13 s
+**Verified · 17 January 1938 – 11 October 1939** · 115 guide entries · 111 Spotify tracks · 5 h 31 min 13 s
 
-Private preview for **nathan_rooney** checked December 14, 2026. No playlist created. The track links identify playable candidates. Exact takes remain unconfirmed by ear.
+All 111 positions matched the [private Spotify playlist](https://open.spotify.com/playlist/5qHCDKO5rdpBQkunv26Z5R) for **nathan_rooney** on December 14, 2026. Exact takes remain unconfirmed by ear.
 
 Open with the two Eddie Condon sides cut the day after Goodman’s Carnegie Hall concert. Close with Coleman Hawkins stretching a familiar ballad almost beyond recognition. Compare **14 and 106** for the path of “In the Mood” and **51 and 76** for the moment “Undecided” acquires a voice.
 

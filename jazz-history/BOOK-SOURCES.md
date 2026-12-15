@@ -1,6 +1,6 @@
 # Jazz History book sources
 
-These references support the [Volume 1 notes](volume-01/book-notes.md), the [Volume 2 notes](volume-02/book-notes.md), the [Volume 3 notes](volume-03/book-notes.md), the [Volume 4 draft notes](volume-04/book-notes.md), and the [Volume 2 pilot](volume-02/book-pilot.md). Reuse an entry when another passage draws on the same work. Record the author or institution, the title, and the publication details where known. Add the relevant page, session, or section in the note at the point of use. Give exact quotations quotation marks and a locator.
+These references support the [prologue and introduction](opening.md), the [Volume 1 notes](volume-01/book-notes.md), the [Volume 2 notes](volume-02/book-notes.md), the [Volume 3 notes](volume-03/book-notes.md), the [Volume 4 notes](volume-04/book-notes.md), and the [Volume 2 pilot](volume-02/book-pilot.md). Reuse an entry when another passage draws on the same work. Record the author or institution, the title, and the publication details where known. Add the relevant page, session, or section in the note at the point of use. Give exact quotations quotation marks and a locator.
 
 ## Ashford on the record market
 
@@ -957,3 +957,47 @@ Jazzency, “Krazy Kapers (1933): History and Context.” The entry gives Octobe
 ## Timeless Hawkins and Ramblers reissue
 
 Presto Music, Timeless Records, *Americans in Holland Vol. 2: The Great 1930s Unissued Studio Recordings*. Track 4 is the 2:37 “I Wish I Were Twins” listing. See Evensmo for the distinction between the Hague studio session and the Hilversum broadcast. [Source](https://www.prestomusic.com/jazz/products/8767851--americans-in-holland-vol-2-the-great-1930s-unissued-studio-recordings)
+
+## Tackley on Goodman at Carnegie Hall
+
+Catherine Tackley, “Carnegie Hall Jazz Concert,” National Recording Registry, Library of Congress. The concert, its history sequence, the audience, the personnel of Goodman’s ensembles and the release of the private recording. [Source](https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Carnegie-Hall-Jazz-Concert_Tackley.pdf)
+
+## Ayeroff on Goodman’s concert program
+
+Stan Ayeroff, “Carnegie Hall Jazz Concert,” National Recording Registry, Library of Congress. Running order and arrangement credits, including Fletcher Henderson’s “Blue Skies” arrangement after intermission. [Source](https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Carnegie-Hall-Jazz-Concert_Ayeroff.pdf)
+
+## Clef Club reception in The Crisis
+
+“Music and Art,” *The Crisis*, vol. 4, no. 2 (June 1912), p. 63. Excerpt from the *New York Press* account of the Clef Club benefit at Carnegie Hall. The review is cited through *The Crisis*. [Source](https://www.marxists.org/history/usa/workers/civil-rights/crisis/0600-crisis-v04n02-w020.pdf#page=11)
+
+## Victor catalog for May 1914
+
+Victor Talking Machine Company, *Victor Records*, May 1914. The alphabetical listings for “Down Home Rag” give sizes, prices and dance designations for Victor 17340 and 35359. [Source](https://www.worldradiohistory.com/Archive-Early-Radio-Assorted/Victor-Records-1914-05.pdf#page=85)
+
+## National Park Service on the origins of jazz in New Orleans
+
+National Park Service, New Orleans Jazz National Historical Park, “Jazz Origins in New Orleans.” Neighborhoods, social dances, parades and the work of local bands. [Source](https://www.nps.gov/jazz/learn/historyculture/history_early.htm)
+
+## National Park Service on the music of New Orleans
+
+National Park Service, “Louisiana,” New Orleans Jazz National Historic Park. African, Caribbean and other influences on the city’s brass bands and jazz. [Source](https://www.nps.gov/articles/jazz.htm)
+
+## Tilton on listening to Goodman
+
+Martha Tilton, interview for *American Masters*, PBS, March 12, 1993. Her recollection of listening to *Let’s Dance* during breaks in Los Angeles. [Source](https://www.pbs.org/wnet/americanmasters/archive/interview/martha-tilton/)
+
+## Benny Goodman chronology
+
+Benny Goodman, official website, “Timeline.” The 1934–35 entries cover *Let’s Dance*, the cross-country tour and the Palomar Ballroom opening. [Source](https://www.bennygoodman.com/timeline/)
+
+## Brandman on Mary Lou Williams
+
+Mariana Brandman, “Mary Lou Williams,” National Women’s History Museum, 2022. Williams’s work with Andy Kirk, her role in bebop, her sacred music and her teaching. [Source](https://www.womenshistory.org/stories/biographies/mary-lou-williams)
+
+## Mary Lou Williams at Duke
+
+Duke University Department of Music, “Black History Month,” profile of Mary Lou Williams in its article on six faculty and staff members. Her work as artist-in-residence from 1977 to 1981. [Source](https://music.duke.edu/news/black-history-month-showcasing-contributions-six-faculty-and-staff)
+
+## Williams on the history of jazz
+
+Mary Lou Williams, *The History of Jazz*, Smithsonian Folkways Recordings. Album description and track listing for her spoken and musical account, including “Night Life.” [Source](https://folkways.si.edu/mary-lou-williams/the-history-of-jazz/ragtime/music/album/smithsonian)

@@ -8,11 +8,11 @@ Numbers refer to historical sides in the proposed sequence. The questions are li
 
 ## Yesterday, in another studio
 
-Volume 7 ends with two Ellington pieces, and on December 3 the band plays both again for [Standard Radio](https://ellingtonia.com/discography/1940-1949/). Imagine tuning in halfway through. A listener could encounter “Raincheck” before hearing the commercial record. Start here with a different number from that program, “Easy Street,” and leave the sound of the band in your ear until July.
+Volume 7 closes with “Chelsea Bridge” and “Raincheck,” recorded on December 2, 1941. The next day, Ellington’s band returned to “Raincheck” for [Standard Radio](https://ellingtonia.com/discography/1940-1949/). The musicians also played “Blue Serge,” which we heard back in February at [entry 87](../volume-07/book-notes.md#87-blue-serge--duke-ellington-and-his-orchestra). Imagine tuning in a little later, just as the band begins “Easy Street.”
 
 **1. Easy Street** · Duke Ellington · 1941-12-03 · [Standard P-183 · DE4126i](https://ellingtonia.com/discography/1940-1949/)
 
-Start with a recording made for radio. Yesterday’s Raincheck and Blue Serge are on the same transcription program, but this tune takes us forward to Lunceford in July.
+Listen to the space Ellington leaves between phrases on “Easy Street.” When Lunceford returns to the tune in July, who fills those spaces?
 
 **2. Moonlight Cocktail** · Glenn Miller · 1941-12-08 · [Bluebird 11401 · 68456](https://www.78discography.com/BB11000.htm)
 

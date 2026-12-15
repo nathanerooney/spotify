@@ -4,7 +4,7 @@
 
 14 October 1939 – 2 December 1941 · 122 guide entries · 120 Spotify tracks · 6 h 13 min 41 s
 
-Part III · The swing era. Guide numbers include the two gaps. The issue links identify the performance sought. The questions below are listening prompts for the reader.
+Part III · The swing era. All 120 positions matched the [private Spotify playlist](https://open.spotify.com/playlist/4rcHUFmAT3XKHcQqWmmXvD) on December 15, 2026. Guide numbers include two gaps, 1 and 7. Issue links identify the intended performances. Exact takes still need to be checked by ear. See the [transfer notes](second-pass.md#transfer-notes) for credit and edition questions.
 
 ## An answer from the piano
 
@@ -16,7 +16,7 @@ On this first date even the name at the bass is a question. [Rust](https://mains
 
 *1939-10-14 · [Vocalion / OKeh 5533 · WM-1096-A](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf) · `1939-10-14-skunk-hollow-blues`*
 
-On the first side of Vocalion 5533, look for the piano behind Hodges. The session lists Billy Strayhorn at the keyboard. Keep that name close. At the far end of this volume his writing will determine what a whole orchestra sounds like. **Guide only.**
+On the first side of Vocalion 5533, look for the piano behind Hodges. The session lists Billy Strayhorn at the keyboard. Keep that name close. At the far end of this volume his writing will determine what a whole orchestra sounds like. The session bass credit is disputed. The Spotify account preview rejected the transfer on *Dancing on the Stars*. **Guide only.**
 
 ### 2. “Tired Socks” — Johnny Hodges and His Orchestra
 
@@ -662,7 +662,7 @@ Holiday helped write this song with Arthur Herzog Jr. Listen to the difference b
 
 *1941-05-12 · [Jerry Newman location recording · Vogue 600135 (issued as Topsy)](https://www.soloflight.cc/downs_1.htm) · `1941-05-12-swing-to-bop-topsy`*
 
-The microphone catches a performance already in progress. Give Christian several choruses before deciding what he is doing with a small figure. The time available on this location recording changes what a listener can learn about his choices. [Listen](https://open.spotify.com/track/35JXg2vtBLnXjwnJKAWoWF)
+The microphone catches a performance already in progress. Give Christian several choruses before deciding what he is doing with a small figure. The time available on this location recording changes what a listener can learn about his choices. The session discography lists Joe Guy on trumpet. Spotify’s credits include Dizzy Gillespie. [Listen](https://open.spotify.com/track/35JXg2vtBLnXjwnJKAWoWF)
 
 ### 103. “Carolina Shout” — Fats Waller
 

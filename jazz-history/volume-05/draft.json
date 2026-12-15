@@ -1,0 +1,2774 @@
+{
+  "name": "Jazz History Vol. 05 — 1935–1938",
+  "description": "From Frank Froeba and Jack Purvis on December 24, 1935 to Benny Goodman’s Carnegie Hall concert on January 16, 1938. Swing on records, in ballrooms and on the road.",
+  "state": "Proposed. Spotify preview checked 2026-12-14. Historical transfers not auditioned. No playlist created.",
+  "sources": {
+    "rust": "https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf",
+    "basie": "https://www.mosaicrecords.com/the-lester-young-count-basie-sessions-1936-1947/",
+    "wills": "https://78discography.highdeftrains.com/VOC3000.htm",
+    "hawk": "https://www.jazzdisco.org/prestige-records/discography-1933-1940/",
+    "johnson": "https://trailofblues.wordpress.com/2015/02/10/robert-johnson-discography/",
+    "holiday36": "https://www.billieholidaysongs.com/recording-sessions/1936-sessions/",
+    "holiday37": "https://www.billieholidaysongs.com/recording-sessions/1937-sessions/",
+    "kirk": "https://www.arts.gov/honors/jazz/andy-kirk",
+    "carnegie": "https://www.bennygoodman.com/carnegie-hall/",
+    "ellington": "https://ellingtonia.com/discography/1930-1939/",
+    "johnbio": "https://www.tshaonline.org/handbook/entries/johnson-robert",
+    "andrews": "https://vocalgroup.org/inductees/the-andrews-sisters/",
+    "downbeat": "https://www.worldradiohistory.com/Archive-All-Music/DownBeat/30s/Down-Beat-1937-06-4-5.pdf#page=16",
+    "willsAlt": "https://en.wikipedia.org/wiki/Steel_Guitar_Rag"
+  },
+  "order": [
+    "1935-12-24-the-music-goes-round-and-around",
+    "1936-01-18-the-music-goes-round-and-around",
+    "1936-01-18-rhythm-saved-the-world",
+    "1936-01-24-stompin-at-the-savoy",
+    "1936-01-24-goody-goody",
+    "1936-02-04-im-putting-all-my-eggs-in-one-basket",
+    "1936-02-11-ise-a-muggin-part-1",
+    "1936-02-13-boogie-woogie-stomp",
+    "1936-02-27-clarinet-lament",
+    "1936-02-27-echoes-of-harlem",
+    "1936-02-28-sing-sing-sing",
+    "1936-02-29-swing-is-here",
+    "1936-03-02-walkin-and-swingin",
+    "1936-03-04-bearcat-shuffle",
+    "1936-03-07-corky",
+    "1936-03-20-christopher-columbus",
+    "1936-03-27-christopher-columbus",
+    "1936-04-02-until-the-real-thing-comes-along",
+    "1936-04-09-jangled-nerves",
+    "1936-04-18-oh-red",
+    "1936-04-23-the-glory-of-love",
+    "1936-04-24-china-boy",
+    "1936-05-14-blues-in-c-sharp-minor",
+    "1936-05-18-swing-that-music",
+    "1936-06-05-its-a-sin-to-tell-a-lie",
+    "1936-06-08-lounging-at-the-waldorf",
+    "1936-06-15-swingtime-in-the-rockies",
+    "1936-06-30-these-foolish-things",
+    "1936-06-30-i-cried-for-you",
+    "1936-07-10-summertime",
+    "1936-07-17-trumpet-in-spades",
+    "1936-08-07-the-skeleton-in-the-closet",
+    "1936-08-21-moonglow",
+    "1936-08-26-dinah",
+    "1936-08-26-exactly-like-you",
+    "1936-08-31-organ-grinders-swing",
+    "1936-09-06-high-hat-trumpet-and-rhythm",
+    "1936-09-29-a-fine-romance",
+    "1936-09-29-steel-guitar-rag",
+    "1936-10-14-harlem-shout",
+    "1936-10-15-swing-guitars",
+    "1936-10-15-in-the-still-of-the-night",
+    "1936-10-21-easy-to-love",
+    "1936-10-21-the-way-you-look-tonight",
+    "1936-10-27-just-for-a-thrill",
+    "1936-11-05-goodnight-my-love",
+    "1936-11-09-shoe-shine-boy",
+    "1936-11-09-boogie-woogie",
+    "1936-11-09-oh-lady-be-good",
+    "1936-11-19-pennies-from-heaven",
+    "1936-11-23-terraplane-blues",
+    "1936-12-09-the-lady-who-swings-the-band",
+    "1936-12-19-caravan",
+    "1937-01-18-count-me-out",
+    "1937-01-21-honeysuckle-rose",
+    "1937-01-21-swinging-at-the-daisy-chain",
+    "1937-01-21-roseland-shuffle",
+    "1937-01-23-wabash-stomp",
+    "1937-01-23-hecklers-hop",
+    "1937-01-25-this-years-kisses",
+    "1937-01-25-i-must-have-that-man",
+    "1937-01-29-song-of-india",
+    "1937-01-29-marie",
+    "1937-02-20-the-toy-trumpet",
+    "1937-02-20-powerhouse",
+    "1937-03-03-peckin",
+    "1937-03-05-ive-got-to-be-a-rug-cutter",
+    "1937-03-07-honky-tonk-train-blues",
+    "1937-03-08-blue-reverie",
+    "1937-03-26-exactly-like-you",
+    "1937-03-31-carelessly",
+    "1937-04-01-they-cant-take-that-away-from-me",
+    "1937-04-22-body-and-soul",
+    "1937-04-26-rhythm-rhythm",
+    "1937-04-28-honeysuckle-rose",
+    "1937-05-11-mean-to-me",
+    "1937-05-14-caravan",
+    "1937-05-14-azure",
+    "1937-06-01-easy-living",
+    "1937-06-15-for-dancers-only",
+    "1937-06-15-a-sailboat-in-the-moonlight",
+    "1937-07-06-sing-sing-sing-with-christopher-columbus",
+    "1937-07-07-one-oclock-jump",
+    "1937-07-07-johns-idea",
+    "1937-07-07-back-room-romp",
+    "1937-07-30-avalon",
+    "1937-08-07-i-cant-get-started",
+    "1937-08-09-good-morning-blues",
+    "1937-08-09-topsy",
+    "1937-09-13-getting-some-fun-out-of-life",
+    "1937-09-20-diminuendo-in-blue",
+    "1937-09-20-crescendo-in-blue",
+    "1937-10-07-the-joint-is-jumpin",
+    "1937-10-14-the-dipsy-doodle",
+    "1937-10-27-i-got-a-guy",
+    "1937-11-01-harlem-congo",
+    "1937-11-01-my-man",
+    "1937-11-24-bei-mir-bist-du-schoen",
+    "1937-11-25-minor-swing",
+    "1937-12-07-swinging-with-django",
+    "1937-12-17-the-dipsy-doodle",
+    "1938-01-13-steppin-into-swing-society",
+    "1938-01-16-dont-be-that-way",
+    "1938-01-16-im-coming-virginia",
+    "1938-01-16-blue-reverie",
+    "1938-01-16-honeysuckle-rose",
+    "1938-01-16-sing-sing-sing",
+    "1938-01-16-big-johns-special"
+  ],
+  "recordings": [
+    {
+      "id": "1935-12-24-the-music-goes-round-and-around",
+      "date": "1935-12-24",
+      "title": "The Music Goes ’Round and Around",
+      "artist": "Frank Froeba and His Swing Band with Jack Purvis",
+      "edition": "Columbia 3110-D · CO-18444-1",
+      "ref": "rust",
+      "note": "Start with the joke. A singer tries to explain how a horn works by sending the listener round in circles. Purvis plays trumpet as well as singing, so the record lets a working horn player demonstrate just how much the explanation leaves out.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:5WGiAIPFE9BwBY4d5aDJtM",
+        "title": "The Music Goes 'Round and Around",
+        "artists": [
+          "Jack Purvis",
+          "Frank Froeba and His Swing Band"
+        ],
+        "album": "Jack Purvis 1928-1935",
+        "albumReleaseDate": "2020-01-29",
+        "durationMs": 191013,
+        "isrc": "GBBMR2083573",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5WGiAIPFE9BwBY4d5aDJtM"
+      }
+    },
+    {
+      "id": "1936-01-18-the-music-goes-round-and-around",
+      "date": "1936-01-18",
+      "title": "The Music Goes ’Round and Around",
+      "artist": "Louis Armstrong",
+      "edition": "Decca 685 · 60362-A",
+      "ref": "rust",
+      "note": "Keep Purvis’s delivery in mind when Armstrong comes to the same instructions. Try saying the words in time with him. A syllable that sounded like part of a list becomes a musical accent, and the repeat gives us an immediate way to recognize his timing.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:71BfRpQvvZawr4FsfNByKW",
+        "title": "The Music Goes Round And Around",
+        "artists": [
+          "Louis Armstrong"
+        ],
+        "album": "The Decca Singles 1935-1946",
+        "albumReleaseDate": "2017-08-04",
+        "durationMs": 192577,
+        "isrc": "USMC13660362",
+        "playable": true,
+        "url": "https://open.spotify.com/track/71BfRpQvvZawr4FsfNByKW"
+      }
+    },
+    {
+      "id": "1936-01-18-rhythm-saved-the-world",
+      "date": "1936-01-18",
+      "title": "Rhythm Saved the World",
+      "artist": "Louis Armstrong",
+      "edition": "Decca 685 · 60363-A",
+      "ref": "rust",
+      "note": "Turn the Decca disc over. The band now has a story about rhythm itself to tell. Notice how a group response can put a frame around a single voice. The two faces of the record make a miniature lesson in getting a musical idea across through comedy.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:2WQVlO60VbfuWRhBBmwy1M",
+        "title": "Rhythm Saved The World",
+        "artists": [
+          "Louis Armstrong"
+        ],
+        "album": "The Decca Singles 1935-1946",
+        "albumReleaseDate": "2017-08-04",
+        "durationMs": 171921,
+        "isrc": "USMC13660363",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2WQVlO60VbfuWRhBBmwy1M"
+      }
+    },
+    {
+      "id": "1936-01-24-stompin-at-the-savoy",
+      "date": "1936-01-24",
+      "title": "Stompin’ at the Savoy",
+      "artist": "Benny Goodman",
+      "edition": "Victor 25247 · 96568-1",
+      "ref": "rust",
+      "note": "Think back to Chick Webb in Volume 4. Hum the short opening idea and wait for the answering phrase. Edgar Sampson’s arrangement makes it possible to hear the shape of a Harlem dance number even as a different orchestra gives it a different weight.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:4eNsMguVsMHIZFPBCaM3qe",
+        "title": "Stompin' at the Savoy - 1991 Remastered",
+        "artists": [
+          "Benny Goodman"
+        ],
+        "album": "The Birth Of Swing",
+        "albumReleaseDate": "1991-10-22",
+        "durationMs": 197333,
+        "isrc": "USBB19101511",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4eNsMguVsMHIZFPBCaM3qe"
+      }
+    },
+    {
+      "id": "1936-01-24-goody-goody",
+      "date": "1936-01-24",
+      "title": "Goody Goody",
+      "artist": "Benny Goodman with Helen Ward",
+      "edition": "Victor 25245 · 96569-2",
+      "ref": "rust",
+      "note": "Ward has the delicious problem of congratulating somebody on a broken heart. Count how few notes she needs to make the repeated title sound pointed. The orchestra’s crisp punctuation does some of the teasing for her.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:11Oqs7XkSd8RsfuGL1kVha",
+        "title": "Goody Goody - 1987 Remastered",
+        "artists": [
+          "Benny Goodman"
+        ],
+        "album": "Sing, Sing, Sing",
+        "albumReleaseDate": "1987-09-01",
+        "durationMs": 148586,
+        "isrc": "USBB10400131",
+        "playable": true,
+        "url": "https://open.spotify.com/track/11Oqs7XkSd8RsfuGL1kVha"
+      }
+    },
+    {
+      "id": "1936-02-04-im-putting-all-my-eggs-in-one-basket",
+      "date": "1936-02-04",
+      "title": "I’m Putting All My Eggs in One Basket",
+      "artist": "Louis Armstrong",
+      "edition": "Decca 698 · 60438-A",
+      "ref": "rust",
+      "note": "Try fitting the long title into a single breath. Armstrong finds a different emphasis for the small words on either side of the strong beats. Irving Berlin’s neat verbal balance gives a singer room to upset it and put it back together.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:3Id5DnPEWZN1joQl23pu1t",
+        "title": "I'm Putting All My Eggs In One Basket",
+        "artists": [
+          "Louis Armstrong"
+        ],
+        "album": "The Decca Singles 1935-1946",
+        "albumReleaseDate": "2017-08-04",
+        "durationMs": 176426,
+        "isrc": "USMC13660438",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3Id5DnPEWZN1joQl23pu1t"
+      }
+    },
+    {
+      "id": "1936-02-11-ise-a-muggin-part-1",
+      "date": "1936-02-11",
+      "title": "I’se a Muggin’ (Part 1)",
+      "artist": "Stuff Smith and His Onyx Club Boys",
+      "edition": "Vocalion 3169 · 18654-1",
+      "ref": "rust",
+      "note": "Give the violin a place beside the horns. Smith’s bow can bite into a beat with the abruptness of a trumpet attack. Listen to how readily the joke travels between his speaking, singing and playing voices.",
+      "pass": 2,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:6GoFD1mvkuRLZiqqwmP3La",
+        "title": "I'se A Muggin, Pt. 1",
+        "artists": [
+          "Stuff Smith"
+        ],
+        "album": "The Complete 1936-1937 Sessions",
+        "albumReleaseDate": "2007-02-21",
+        "durationMs": 193866,
+        "isrc": "QM4TX2305921",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6GoFD1mvkuRLZiqqwmP3La"
+      }
+    },
+    {
+      "id": "1936-02-13-boogie-woogie-stomp",
+      "date": "1936-02-13",
+      "title": "Boogie Woogie Stomp",
+      "artist": "Albert Ammons and His Rhythm Kings",
+      "edition": "Decca 749 · 90568-A",
+      "ref": "rust",
+      "note": "Keep a finger on the repeating piano bass. Ammons has to fit a rhythm section and horns around a keyboard style capable of supplying its own band. Which parts reinforce the left hand and which leave it alone?",
+      "pass": 2,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:5tDaWqmQCbdzMECvrD97d7",
+        "title": "Boogie Woogie Stomp",
+        "artists": [
+          "Albert Ammons"
+        ],
+        "album": "Just Boogie!",
+        "albumReleaseDate": "1938-01-23",
+        "durationMs": 177613,
+        "isrc": "DEUE12653521",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5tDaWqmQCbdzMECvrD97d7"
+      },
+      "transferNote": "Check the horns behind Ammons. The later Blue Note solo is a different performance."
+    },
+    {
+      "id": "1936-02-27-clarinet-lament",
+      "date": "1936-02-27",
+      "title": "Clarinet Lament",
+      "artist": "Duke Ellington",
+      "edition": "Brunswick 7650 · B-18736-1",
+      "ref": "rust",
+      "note": "Barney Bigard’s clarinet can move from a low murmur to a penetrating upper note without surrendering the line. Follow it under the answering horns. Ellington gives an individual player the sustained attention a concerto soloist would expect, within the length of a record side.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:7JWZw0If0NNVghu4sYkn7f",
+        "title": "Clarinet Lament",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Ellington In Order, Volume 6 (1934-36)",
+        "albumReleaseDate": "2023-11-17",
+        "durationMs": 192825,
+        "isrc": "USSM10801502",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7JWZw0If0NNVghu4sYkn7f"
+      }
+    },
+    {
+      "id": "1936-02-27-echoes-of-harlem",
+      "date": "1936-02-27",
+      "title": "Echoes of Harlem",
+      "artist": "Duke Ellington",
+      "edition": "Brunswick 7650 · B-18737-1",
+      "ref": "rust",
+      "note": "Cootie Williams takes the place Bigard occupied on the preceding side. Listen to the changing vowel sounds of the muted trumpet over the repeated background. When the accompaniment comes around again, the smallest change in the way Williams opens a note becomes audible.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:10bqCVHS3Mii0U3IaHu8h2",
+        "title": "Echoes of Harlem (Cootie's Concerto)",
+        "artists": [
+          "Duke Ellington",
+          "Duke Ellington Orchestra"
+        ],
+        "album": "Ellington, Duke: Echoes of Harlem (1936-1938)",
+        "albumReleaseDate": "2003-07-01",
+        "durationMs": 183600,
+        "isrc": "HKI190238702",
+        "playable": true,
+        "url": "https://open.spotify.com/track/10bqCVHS3Mii0U3IaHu8h2"
+      }
+    },
+    {
+      "id": "1936-02-28-sing-sing-sing",
+      "date": "1936-02-28",
+      "title": "Sing, Sing, Sing",
+      "artist": "Louis Prima and His New Orleans Gang",
+      "edition": "Brunswick 7628 · LA-1106-A",
+      "ref": "rust",
+      "note": "Remember the sung refrain. By the time we hear Goodman play this piece at Carnegie Hall, an enormous amount of music will have grown around a few words and a readily repeated melodic turn. Prima gives us the song to carry through that transformation.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:2KkOOLkS8r64TZGx2ZjCoO",
+        "title": "Sing, Sing, Sing",
+        "artists": [
+          "Louis Prima",
+          "Joe \"Wingy\" Manone",
+          "Louis Prima & His New Orleans Gang"
+        ],
+        "album": "The Complete Louis Prima And Wingy Manone Brunswick & Vocation Recordings, Vol 1",
+        "albumReleaseDate": "2018-11-16",
+        "durationMs": 167626,
+        "isrc": "USSM13600082",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2KkOOLkS8r64TZGx2ZjCoO"
+      }
+    },
+    {
+      "id": "1936-02-29-swing-is-here",
+      "date": "1936-02-29",
+      "title": "Swing Is Here",
+      "artist": "Gene Krupa’s Swing Band",
+      "edition": "Victor 25276 · 100015-1",
+      "ref": "rust",
+      "note": "Pick out Roy Eldridge’s trumpet, Chu Berry’s tenor and Goodman’s clarinet by their attacks. A drummer leads the date, yet the telling detail is how neatly one horn can slip into the space that another has just left.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:76SMcbhlMmt0NKGdTYFter",
+        "title": "Swing Is Here",
+        "artists": [
+          "Gene Krupa's Swing Band"
+        ],
+        "album": "Heckler's Hop",
+        "albumReleaseDate": "1991-05-04",
+        "durationMs": 177493,
+        "isrc": "QM6P42311217",
+        "playable": true,
+        "url": "https://open.spotify.com/track/76SMcbhlMmt0NKGdTYFter"
+      }
+    },
+    {
+      "id": "1936-03-02-walkin-and-swingin",
+      "date": "1936-03-02",
+      "title": "Walkin’ and Swingin’",
+      "artist": "Andy Kirk and His Twelve Clouds of Joy",
+      "edition": "Decca 809 · 60852-C",
+      "ref": "rust",
+      "note": "Try singing just one strand of the reed writing. Mary Lou Williams lets the lines diverge and fall back into step, making a precisely organized passage feel remarkably light. This Kansas City band made the record in New York. The arrangement traveled with it.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:2aXIj2S8DYHhYSvLR2vvR4",
+        "title": "Walkin' And Swingin'",
+        "artists": [
+          "Andy Kirk",
+          "Mary Lou Williams"
+        ],
+        "album": "Mary's Idea",
+        "albumReleaseDate": "1993-01-05",
+        "durationMs": 160693,
+        "isrc": "USUM70502976",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2aXIj2S8DYHhYSvLR2vvR4"
+      }
+    },
+    {
+      "id": "1936-03-04-bearcat-shuffle",
+      "date": "1936-03-04",
+      "title": "Bearcat Shuffle",
+      "artist": "Andy Kirk and His Twelve Clouds of Joy",
+      "edition": "Decca 1046 · 60866-A",
+      "ref": "rust",
+      "note": "Switch attention from the moving upper parts of Walkin’ and Swingin’ to the repeated accents underneath this shuffle. How many times can the band use the same rhythmic shape before you start to anticipate its return? That anticipation is one of a dancer’s pleasures.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:1TwR8Xv0z2F2T2u90Ou9HW",
+        "title": "Bearcat Shuffle",
+        "artists": [
+          "Andy Kirk"
+        ],
+        "album": "Presenting Andy Kirk",
+        "albumReleaseDate": "1936-04-15",
+        "durationMs": 182746,
+        "isrc": "DEXN92265825",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1TwR8Xv0z2F2T2u90Ou9HW"
+      }
+    },
+    {
+      "id": "1936-03-07-corky",
+      "date": "1936-03-07",
+      "title": "Corky",
+      "artist": "Andy Kirk and His Twelve Clouds of Joy",
+      "edition": "Decca 772 · 60876-A",
+      "ref": "rust",
+      "note": "The third Kirk selection in six days offers a little laboratory for hearing Mary Lou Williams as an arranger. Choose a reed phrase and wait for its reply. Listen for how a change of register can answer a musical question.",
+      "pass": 2,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:71FhhFy49AWZIMtDKo9LPU",
+        "title": "Corky",
+        "artists": [
+          "Andy Kirk"
+        ],
+        "album": "Sax Appeal!",
+        "albumReleaseDate": "1935-01-09",
+        "durationMs": 148613,
+        "isrc": "DEUE12610743",
+        "playable": true,
+        "url": "https://open.spotify.com/track/71FhhFy49AWZIMtDKo9LPU"
+      }
+    },
+    {
+      "id": "1936-03-20-christopher-columbus",
+      "date": "1936-03-20",
+      "title": "Christopher Columbus",
+      "artist": "Benny Goodman",
+      "edition": "Victor 25279 · 100058-1",
+      "ref": "rust",
+      "note": "Memorize the little riff that keeps returning. In Fletcher Henderson’s arrangement for Goodman, a whole section can speak as sharply as one horn. Listen for the answering accents and save the figure for the much longer Sing, Sing, Sing a year from now.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:2gXKmlCm7KIY5I8naTkbdU",
+        "title": "Christopher Columbus",
+        "artists": [
+          "Benny Goodman"
+        ],
+        "album": "Sing, Sing, Sing",
+        "albumReleaseDate": "1987-09-01",
+        "durationMs": 212213,
+        "isrc": "USBB10400132",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2gXKmlCm7KIY5I8naTkbdU"
+      }
+    },
+    {
+      "id": "1936-03-27-christopher-columbus",
+      "date": "1936-03-27",
+      "title": "Christopher Columbus",
+      "artist": "Fletcher Henderson",
+      "edition": "Vocalion 3211 · C-1331-1",
+      "ref": "rust",
+      "note": "A week later the tune turns up in Henderson’s own orchestra. Rust credits Horace Henderson with this arrangement and the piano part. Compare where the riff is placed around the solos. Even the two Henderson brothers found different ways to organize the same material.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:54LcVvEwPAkfVi8OQGXyCl",
+        "title": "Christopher Columbus",
+        "artists": [
+          "Fletcher Henderson"
+        ],
+        "album": "The Craft",
+        "albumReleaseDate": "1921-01-08",
+        "durationMs": 180600,
+        "isrc": "DEUE12612718",
+        "playable": true,
+        "url": "https://open.spotify.com/track/54LcVvEwPAkfVi8OQGXyCl"
+      }
+    },
+    {
+      "id": "1936-04-02-until-the-real-thing-comes-along",
+      "date": "1936-04-02",
+      "title": "Until the Real Thing Comes Along",
+      "artist": "Andy Kirk with Pha Terrell",
+      "edition": "Decca 809 · 60972-A",
+      "ref": "rust",
+      "note": "Terrell holds out a promise long enough to make the extravagant words seem plausible. Hear how gently the band supports him. Decca coupled this vocal with Walkin’ and Swingin’, putting two very different reasons to follow the Clouds of Joy on a single disc.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:6FRks37TRgQmvssRvDR9iA",
+        "title": "Until The Real Thing Comes Along",
+        "artists": [
+          "Andy Kirk"
+        ],
+        "album": "Presenting Andy Kirk",
+        "albumReleaseDate": "1936-04-15",
+        "durationMs": 177493,
+        "isrc": "DEXN92265867",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6FRks37TRgQmvssRvDR9iA"
+      }
+    },
+    {
+      "id": "1936-04-09-jangled-nerves",
+      "date": "1936-04-09",
+      "title": "Jangled Nerves",
+      "artist": "Fletcher Henderson",
+      "edition": "Victor 25317 · 100363-1",
+      "ref": "rust",
+      "note": "Keep your foot moving through the sudden interruptions in the ensemble. The joke in the title depends on the band’s ability to sound unsettled while the players agree exactly where the next accent belongs. Try predicting the return after a break.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:6FW42PUcZlo99SAKRxGNdI",
+        "title": "Jangled Nerves",
+        "artists": [
+          "Fletcher Henderson"
+        ],
+        "album": "Easy Money",
+        "albumReleaseDate": "2007-11-15",
+        "durationMs": 156760,
+        "isrc": "FR6V80715877",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6FW42PUcZlo99SAKRxGNdI"
+      }
+    },
+    {
+      "id": "1936-04-18-oh-red",
+      "date": "1936-04-18",
+      "title": "Oh! Red",
+      "artist": "Harlem Hamfats",
+      "edition": "Decca 7182 · 90691-A",
+      "ref": "rust",
+      "note": "Here is Chicago’s small-band blues market in the middle of the swing story. Follow the guitar under the horns and listen for the little spaces around the vocal. A record built for a quick response still rewards a second trip through its parts.",
+      "pass": 2,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:7FzvWnBslXozfee82QPLUm",
+        "title": "Oh Red!",
+        "artists": [
+          "Harlem Hamfats"
+        ],
+        "album": "Harlem Hamfats Vol. 1 1936",
+        "albumReleaseDate": "1994",
+        "durationMs": 154958,
+        "isrc": "GBENE0300361",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7FzvWnBslXozfee82QPLUm"
+      }
+    },
+    {
+      "id": "1936-04-23-the-glory-of-love",
+      "date": "1936-04-23",
+      "title": "The Glory of Love",
+      "artist": "Benny Goodman with Helen Ward",
+      "edition": "Victor 25316 · 100381-1",
+      "ref": "rust",
+      "note": "Ward has to make a series of paired opposites sound like ordinary advice. Notice whether the second half of each thought arrives as promptly as you expect. The short spaces at the ends of the lines leave room for the band to agree with her.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:0KC9OjRRB8uvI3Ce9Q4swg",
+        "title": "The Glory of Love - 1991 Remastered",
+        "artists": [
+          "Benny Goodman",
+          "Helen Ward"
+        ],
+        "album": "The Birth Of Swing",
+        "albumReleaseDate": "1991-10-22",
+        "durationMs": 161093,
+        "isrc": "USBB19101517",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0KC9OjRRB8uvI3Ce9Q4swg"
+      }
+    },
+    {
+      "id": "1936-04-24-china-boy",
+      "date": "1936-04-24",
+      "title": "China Boy",
+      "artist": "Benny Goodman Trio",
+      "edition": "Victor 25333 · 100395-1",
+      "ref": "rust",
+      "note": "Take away the brass, reeds and string bass of the big band. What keeps the music moving now? Listen to Teddy Wilson’s lower notes alongside Krupa’s drums, then notice how freely Goodman can lengthen a phrase above those two sources of time.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:69D0QGDE1yYL3U1f0yKR58",
+        "title": "China Boy",
+        "artists": [
+          "Benny Goodman Trio"
+        ],
+        "album": "The Complete RCA Victor Small Group Recordings",
+        "albumReleaseDate": "1997-09-18",
+        "durationMs": 151106,
+        "isrc": "USBB19601123",
+        "playable": true,
+        "url": "https://open.spotify.com/track/69D0QGDE1yYL3U1f0yKR58"
+      }
+    },
+    {
+      "id": "1936-05-14-blues-in-c-sharp-minor",
+      "date": "1936-05-14",
+      "title": "Blues in C Sharp Minor",
+      "artist": "Teddy Wilson",
+      "edition": "Brunswick 7684 · C-1379-1",
+      "ref": "rust",
+      "note": "Wilson’s piano often enters this history through a singer’s record. Here the dark instrumental theme gives his playing a different setting. Listen for the small answering figures he fits into a space that a vocalist might otherwise have filled.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:6loBk0wFEbcjRUfvlF9Pj2",
+        "title": "Blues in C Sharp Minor",
+        "artists": [
+          "Teddy Wilson"
+        ],
+        "album": "Easy To Love",
+        "albumReleaseDate": "2021-06-11",
+        "durationMs": 194400,
+        "isrc": "NLHR52104183",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6loBk0wFEbcjRUfvlF9Pj2"
+      }
+    },
+    {
+      "id": "1936-05-18-swing-that-music",
+      "date": "1936-05-18",
+      "title": "Swing That Music",
+      "artist": "Louis Armstrong",
+      "edition": "Decca 866 · 61108-A",
+      "ref": "rust",
+      "note": "Follow the increasing pressure in the trumpet line. Try counting the steady beats while the notes above them crowd together. The effect of the high register depends in part on how long Armstrong makes us wait to get there. Seek the May master.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:1Mkukq9Vv7Y7MEluygaNC6",
+        "title": "Swing That Music - 1936 Single Version",
+        "artists": [
+          "Louis Armstrong"
+        ],
+        "album": "The Best Of Decca Years Volume 2: The Composer",
+        "albumReleaseDate": "1990-01-01",
+        "durationMs": 171626,
+        "isrc": "USMC13661108",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1Mkukq9Vv7Y7MEluygaNC6"
+      }
+    },
+    {
+      "id": "1936-06-05-its-a-sin-to-tell-a-lie",
+      "date": "1936-06-05",
+      "title": "It’s a Sin to Tell a Lie",
+      "artist": "Fats Waller and His Rhythm",
+      "edition": "Victor 25342 · 101667-1",
+      "ref": "rust",
+      "note": "The words ask for absolute sincerity. Waller makes it hard to know just how seriously to take the plea. Listen for a change in emphasis as a line returns, then for the piano’s comment on what the singer has just said.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:7qd7lA9LjnUJsawEql0m0J",
+        "title": "It's A Sin To Tell A Lie",
+        "artists": [
+          "Fats Waller"
+        ],
+        "album": "If You Got To Ask, You Ain't Got It!",
+        "albumReleaseDate": "1926",
+        "durationMs": 173920,
+        "isrc": "USBB10300055",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7qd7lA9LjnUJsawEql0m0J"
+      }
+    },
+    {
+      "id": "1936-06-08-lounging-at-the-waldorf",
+      "date": "1936-06-08",
+      "title": "Lounging at the Waldorf",
+      "artist": "Fats Waller and His Rhythm",
+      "edition": "Victor 25430 · 102020-1",
+      "ref": "rust",
+      "note": "Take the title as an invitation to relax and then try following the pianist’s hands separately. How much work has to go on below the melody to make the person at the keyboard sound so thoroughly at leisure?",
+      "pass": 2,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:7L1leQfPAqVZXDddj1TYrH",
+        "title": "Lounging At the Waldorf",
+        "artists": [
+          "Fats Waller"
+        ],
+        "album": "If You Got To Ask, You Ain't Got It!",
+        "albumReleaseDate": "1926",
+        "durationMs": 175826,
+        "isrc": "USBB10600069",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7L1leQfPAqVZXDddj1TYrH"
+      }
+    },
+    {
+      "id": "1936-06-15-swingtime-in-the-rockies",
+      "date": "1936-06-15",
+      "title": "Swingtime in the Rockies",
+      "artist": "Benny Goodman",
+      "edition": "Victor 25355 · 102217-1",
+      "ref": "rust",
+      "note": "Jimmy Mundy’s arrangement gives the listener a succession of short, sharply profiled figures. Pick one of them and listen for the moment when a response turns into the next musical idea. Keep Mundy’s way of building excitement in mind for Sing, Sing, Sing.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:0R7JH0I1w10jDL05Jx7N6A",
+        "title": "Swingtime In The Rockies",
+        "artists": [
+          "Benny Goodman"
+        ],
+        "album": "Benny Goodman: Very Best of Benny Goodman",
+        "albumReleaseDate": "2000-11-07",
+        "durationMs": 191893,
+        "isrc": "USBB13600003",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0R7JH0I1w10jDL05Jx7N6A"
+      }
+    },
+    {
+      "id": "1936-06-30-these-foolish-things",
+      "date": "1936-06-30",
+      "title": "These Foolish Things",
+      "artist": "Teddy Wilson with Billie Holiday",
+      "edition": "Brunswick 7699 · B-19496-2",
+      "ref": "rust",
+      "note": "A list of ordinary objects becomes a portrait of somebody who is gone. Listen for the difference between the time Holiday spends naming an object and the time she spends getting to the next one. The little hesitations make the memories sound newly recovered.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:1J48uMr4aLdrOdZIaIXHR0",
+        "title": "These Foolish Things (Remind Me of You) (with Teddy Wilson & His Orchestra)",
+        "artists": [
+          "Billie Holiday",
+          "Teddy Wilson"
+        ],
+        "album": "The Centennial Collection",
+        "albumReleaseDate": "2015-03-30",
+        "durationMs": 198000,
+        "isrc": "USSM13600041",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1J48uMr4aLdrOdZIaIXHR0"
+      }
+    },
+    {
+      "id": "1936-06-30-i-cried-for-you",
+      "date": "1936-06-30",
+      "title": "I Cried for You",
+      "artist": "Teddy Wilson with Billie Holiday",
+      "edition": "Brunswick 7729 · B-19498-2",
+      "ref": "rust",
+      "note": "Now the balance of power has shifted. Holiday can make a line about tears sound almost triumphant. Compare the accents she gives the pronouns with the even movement of the rhythm section. A different story has changed the use she makes of the beat.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:42jKa3INNLqFF7ZAF1RjZ2",
+        "title": "I Cried for You (with Teddy Wilson & His Orchestra) - Take 2",
+        "artists": [
+          "Billie Holiday",
+          "Teddy Wilson"
+        ],
+        "album": "The Essential Billie Holiday",
+        "albumReleaseDate": "2010-10-26",
+        "durationMs": 191000,
+        "isrc": "USSM10104012",
+        "playable": true,
+        "url": "https://open.spotify.com/track/42jKa3INNLqFF7ZAF1RjZ2"
+      }
+    },
+    {
+      "id": "1936-07-10-summertime",
+      "date": "1936-07-10",
+      "title": "Summertime",
+      "artist": "Billie Holiday and Her Orchestra",
+      "edition": "Vocalion 3288 · 19537-1",
+      "ref": "rust",
+      "note": "The lullaby from Porgy and Bess has a new setting under Holiday’s own name. Try rocking a regular pulse through the first line and notice how the voice resists settling into it. A familiar stage melody has become a singer’s intimate address.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:62Xj6x2LSWv47PtRAXrg5Z",
+        "title": "Summertime",
+        "artists": [
+          "Billie Holiday"
+        ],
+        "album": "Lady Day: The Complete Billie Holiday On Columbia (1933-1944)",
+        "albumReleaseDate": "2001-10-01",
+        "durationMs": 173493,
+        "isrc": "USSM10104017",
+        "playable": true,
+        "url": "https://open.spotify.com/track/62Xj6x2LSWv47PtRAXrg5Z"
+      }
+    },
+    {
+      "id": "1936-07-17-trumpet-in-spades",
+      "date": "1936-07-17",
+      "title": "Trumpet in Spades",
+      "artist": "Duke Ellington",
+      "edition": "Brunswick 7752 · B-19564-1",
+      "ref": "rust",
+      "note": "The subtitle calls this Rex’s Concerto. Compare Rex Stewart’s cornet with Cootie Williams’s trumpet in Echoes of Harlem. Concentrate on the way each player begins a note. Ellington could make distinct characters out of two neighboring seats in the brass section.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:2KKSjCAOlDX6PScoxQOnKT",
+        "title": "Trumpet In Spades (Rex's Concerto)",
+        "artists": [
+          "Duke Ellington",
+          "Duke Ellington Orchestra"
+        ],
+        "album": "Ellington, Duke: Echoes of Harlem (1936-1938)",
+        "albumReleaseDate": "2003-07-01",
+        "durationMs": 189000,
+        "isrc": "HKI190238706",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2KKSjCAOlDX6PScoxQOnKT"
+      }
+    },
+    {
+      "id": "1936-08-07-the-skeleton-in-the-closet",
+      "date": "1936-08-07",
+      "title": "The Skeleton in the Closet",
+      "artist": "Louis Armstrong with Jimmy Dorsey",
+      "edition": "Decca 949 · DLA-539-A",
+      "ref": "rust",
+      "note": "Armstrong turns a film number into a miniature ghost story. Follow the change from narrative to musical demonstration. The singer’s handling of a punch line gives the trumpet a high standard to meet.",
+      "pass": 2,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:16VhRXGPiqsHgnw4KgKkuU",
+        "title": "The Skeleton In The Closet - Single Version",
+        "artists": [
+          "Louis Armstrong"
+        ],
+        "album": "Volume 2: Heart Full Of Rhythm (1936-38)",
+        "albumReleaseDate": "1993-01-01",
+        "durationMs": 191200,
+        "isrc": "USMC13600539",
+        "playable": true,
+        "url": "https://open.spotify.com/track/16VhRXGPiqsHgnw4KgKkuU"
+      }
+    },
+    {
+      "id": "1936-08-21-moonglow",
+      "date": "1936-08-21",
+      "title": "Moonglow",
+      "artist": "Benny Goodman Quartet",
+      "edition": "Victor 25398 · 97752-1",
+      "ref": "rust",
+      "note": "Volume 4 left a space for this melody. Here Lionel Hampton’s bars ring long enough to make a second line behind the clarinet. Follow the length of a single vibraphone note, then hear how differently Teddy Wilson has to keep a piano phrase alive.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:7uyZDmvtrj60HzN1OmV3ZC",
+        "title": "Moonglow - Take 1",
+        "artists": [
+          "Benny Goodman Quartet"
+        ],
+        "album": "Ultimate Big Band Collection: Benny Goodman",
+        "albumReleaseDate": "2010-08-03",
+        "durationMs": 203093,
+        "isrc": "USBB19601129",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7uyZDmvtrj60HzN1OmV3ZC"
+      }
+    },
+    {
+      "id": "1936-08-26-dinah",
+      "date": "1936-08-26",
+      "title": "Dinah",
+      "artist": "Benny Goodman Quartet",
+      "edition": "Victor 25398 · 97772-1",
+      "ref": "rust",
+      "note": "Try tapping the tune through the first exchange of leads. With no bass player to mark each downbeat, Wilson’s left hand has an enormous say in how far into the air the other three can go.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:6WP80dOgYyUKVjFDrR6WF0",
+        "title": "Dinah",
+        "artists": [
+          "Benny Goodman Quartet"
+        ],
+        "album": "The Complete RCA Victor Small Group Recordings",
+        "albumReleaseDate": "1997-09-18",
+        "durationMs": 159813,
+        "isrc": "USBB19601131",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6WP80dOgYyUKVjFDrR6WF0"
+      }
+    },
+    {
+      "id": "1936-08-26-exactly-like-you",
+      "date": "1936-08-26",
+      "title": "Exactly Like You",
+      "artist": "Benny Goodman Trio with Lionel Hampton",
+      "edition": "Victor 25406 · 97773-1",
+      "ref": "rust",
+      "note": "Listen for Hampton’s voice alongside his other instrument. A singer can give a repeated syllable a different weight each time. Remember that option when Jimmy Rushing takes up the same song in March.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:6qUFE8I57BbisxlobesnwU",
+        "title": "Exactly Like You",
+        "artists": [
+          "Benny Goodman Trio",
+          "Lionel Hampton"
+        ],
+        "album": "After You've Gone:The Original Benny Goodman Trio And Quartet",
+        "albumReleaseDate": "1987-09-01",
+        "durationMs": 198400,
+        "isrc": "USBB10100304",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6qUFE8I57BbisxlobesnwU"
+      },
+      "transferNote": "Hampton sings with the trio here. The reissue may use quartet billing."
+    },
+    {
+      "id": "1936-08-31-organ-grinders-swing",
+      "date": "1936-08-31",
+      "title": "Organ Grinder’s Swing",
+      "artist": "Jimmie Lunceford",
+      "edition": "Decca 908 · 61246-A",
+      "ref": "rust",
+      "note": "A mechanical street instrument makes a sly subject for a dance orchestra. Follow the little recurring figure and see how many changes of instrumental color it takes before the machinery starts to sound mischievously human.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:73jG1Myz0FI7EBkgTdT630",
+        "title": "Organ Grinder's Swing",
+        "artists": [
+          "Jimmie Lunceford"
+        ],
+        "album": "Big Bands of the Swing Era",
+        "albumReleaseDate": "1957-01-11",
+        "durationMs": 158223,
+        "isrc": "QM4TX1897375",
+        "playable": true,
+        "url": "https://open.spotify.com/track/73jG1Myz0FI7EBkgTdT630"
+      }
+    },
+    {
+      "id": "1936-09-06-high-hat-trumpet-and-rhythm",
+      "date": "1936-09-06",
+      "title": "High Hat, Trumpet and Rhythm",
+      "artist": "Valaida Snow",
+      "edition": "Parlophone F-559 · CE-7820-1",
+      "ref": "rust",
+      "note": "Snow brings a touring performer’s sense of occasion to a London studio. Listen for the exchanges between sung words and brass. Compare Armstrong’s August side and ask how each performer makes an instrumental entrance feel like the next line of dialogue.",
+      "pass": 2,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:2ipY1piPe02bnnGs5eBJL6",
+        "title": "High Hat Trumpet and Rhythm",
+        "artists": [
+          "Valaida Snow",
+          "The Six Swingers"
+        ],
+        "album": "Swing is the Thing",
+        "albumReleaseDate": "2020-12-17",
+        "durationMs": 182786,
+        "isrc": "GBBMR3122108",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2ipY1piPe02bnnGs5eBJL6"
+      }
+    },
+    {
+      "id": "1936-09-29-a-fine-romance",
+      "date": "1936-09-29",
+      "title": "A Fine Romance",
+      "artist": "Billie Holiday",
+      "edition": "Vocalion 3333 · 19971-1",
+      "ref": "rust",
+      "note": "Dorothy Fields gives the singer a succession of beautifully timed complaints. Listen for where Holiday makes the title sound like a verdict. A tiny delay can do the work of an entire sarcastic stage gesture.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:0BCgdE2ACi3T0aRacqwlGx",
+        "title": "A Fine Romance - Take 1",
+        "artists": [
+          "Billie Holiday"
+        ],
+        "album": "The Essential Billie Holiday",
+        "albumReleaseDate": "2010-10-26",
+        "durationMs": 171066,
+        "isrc": "USSM10104104",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0BCgdE2ACi3T0aRacqwlGx"
+      }
+    },
+    {
+      "id": "1936-09-29-steel-guitar-rag",
+      "date": "1936-09-29",
+      "title": "Steel Guitar Rag",
+      "artist": "Bob Wills and His Texas Playboys",
+      "edition": "Vocalion 03394 · C-1479-2",
+      "ref": "wills",
+      "note": "Western swing comes into the story on a Chicago record. Follow Leon McAuliffe’s slides between pitches against the steady dance beat. Compare the way a steel string sustains a tone with the way Hampton lets a struck bar ring.",
+      "pass": 2,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:6qG32b77sPj9kk2BRBkcPa",
+        "title": "Steel Guitar Rag",
+        "artists": [
+          "Bob Wills & His Texas Playboys"
+        ],
+        "album": "Legends of Country Music: Bob Wills and His Texas Playboys",
+        "albumReleaseDate": "2017-02-03",
+        "durationMs": 166400,
+        "isrc": "USSM10600814",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6qG32b77sPj9kk2BRBkcPa"
+      },
+      "transferNote": "Use the short Chicago side. Exclude the longer Tiffany transcription."
+    },
+    {
+      "id": "1936-10-14-harlem-shout",
+      "date": "1936-10-14",
+      "title": "Harlem Shout",
+      "artist": "Jimmie Lunceford",
+      "edition": "Decca 980 · 61325-A",
+      "ref": "rust",
+      "note": "The word shout suggests everyone playing at once. Pick a short answer in the lower instruments and follow it under the higher voices. The force of a big ensemble often depends on a part that gets very few notes.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:5mauxpOvHElTbQ3Id0iZOE",
+        "title": "Harlem Shout",
+        "artists": [
+          "Jimmie Lunceford"
+        ],
+        "album": "Big Bands of the Swing Era",
+        "albumReleaseDate": "1957-01-11",
+        "durationMs": 183588,
+        "isrc": "QM4TX1897378",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5mauxpOvHElTbQ3Id0iZOE"
+      }
+    },
+    {
+      "id": "1936-10-15-swing-guitars",
+      "date": "1936-10-15",
+      "title": "Swing Guitars",
+      "artist": "Quintette du Hot Club de France",
+      "edition": "HMV K-7898 · OLA-1291-1",
+      "ref": "rust",
+      "note": "Try hearing the guitars as a drum section for a chorus. Each clipped chord has a beginning and an end, and the space after the cutoff gives Django Reinhardt a springboard for the longer line.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:5WH1iadRs9X5whNpHiRV3N",
+        "title": "Swing Guitars",
+        "artists": [
+          "Django Reinhardt",
+          "Quintette du Hot Club de France"
+        ],
+        "album": "Djangologie Vol.2 / 1936 - 1937",
+        "albumReleaseDate": "2009-11-27",
+        "durationMs": 146560,
+        "isrc": "FRZ113605248",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5WH1iadRs9X5whNpHiRV3N"
+      }
+    },
+    {
+      "id": "1936-10-15-in-the-still-of-the-night",
+      "date": "1936-10-15",
+      "title": "In the Still of the Night",
+      "artist": "Quintette du Hot Club de France",
+      "edition": "HMV K-7898 · OLA-1294-1",
+      "ref": "rust",
+      "note": "Flip the same disc. Hoagy Carmichael and Jo Trent’s melody asks the strings to suggest words while they keep up their rhythmic work. Follow the violin through a held note and count how many guitar strokes pass beneath it.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:0SmcKsi72iGp0Uyq6gQH2w",
+        "title": "In the Still of the Night",
+        "artists": [
+          "Django Reinhardt",
+          "Quintette du Hot Club de France"
+        ],
+        "album": "Djangologie Vol.2 / 1936 - 1937",
+        "albumReleaseDate": "2009-11-27",
+        "durationMs": 186466,
+        "isrc": "FRZ113605256",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0SmcKsi72iGp0Uyq6gQH2w"
+      }
+    },
+    {
+      "id": "1936-10-21-easy-to-love",
+      "date": "1936-10-21",
+      "title": "Easy to Love",
+      "artist": "Teddy Wilson with Billie Holiday",
+      "edition": "Brunswick 7762 · B-20105-1",
+      "ref": "rust",
+      "note": "Six days later in New York, a Cole Porter song gives Wilson a chance to frame Holiday’s voice. Trace the way he makes a space for her. Holiday can enter quietly because the band has already established the motion.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:4Dj7LLTYKmqcqI9pVvNTqT",
+        "title": "Easy to Love (with Teddy Wilson & His Orchestra)",
+        "artists": [
+          "Billie Holiday",
+          "Teddy Wilson"
+        ],
+        "album": "The Essential Billie Holiday",
+        "albumReleaseDate": "2010-10-26",
+        "durationMs": 190666,
+        "isrc": "USSM10104111",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4Dj7LLTYKmqcqI9pVvNTqT"
+      }
+    },
+    {
+      "id": "1936-10-21-the-way-you-look-tonight",
+      "date": "1936-10-21",
+      "title": "The Way You Look Tonight",
+      "artist": "Teddy Wilson with Billie Holiday",
+      "edition": "Brunswick 7762 · B-20107-2",
+      "ref": "rust",
+      "note": "Remember the dry voice of A Fine Romance. The same songwriting partners, Jerome Kern and Dorothy Fields, wrote this tender address for Swing Time. Listen to how little Holiday needs to change her sound to move between the two speakers.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:7Ma4ykGEYiOofyWiR6tfEG",
+        "title": "The Way You Look Tonight (with Teddy Wilson & His Orchestra) - Take 2",
+        "artists": [
+          "Billie Holiday",
+          "Teddy Wilson"
+        ],
+        "album": "Lady Day: The Complete Billie Holiday On Columbia - Vol. 2",
+        "albumReleaseDate": "2015-03-24",
+        "durationMs": 180066,
+        "isrc": "USSM10012051",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7Ma4ykGEYiOofyWiR6tfEG"
+      }
+    },
+    {
+      "id": "1936-10-27-just-for-a-thrill",
+      "date": "1936-10-27",
+      "title": "Just for a Thrill",
+      "artist": "Lil Armstrong and Her Swing Band",
+      "edition": "Decca 1182 · 90971-A",
+      "ref": "rust",
+      "note": "Lil Hardin Armstrong has appeared in this history in other people’s bands. Here the label gives her the group and the microphone. Hear how much of the song’s disappointment comes through the measured delivery of its short title.",
+      "pass": 2,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:47VgMwsxTDie9Yo3FuzzR5",
+        "title": "Just For A Thrill",
+        "artists": [
+          "Lil Hardin Armstrong"
+        ],
+        "album": "1936-1940 Anthology",
+        "albumReleaseDate": "2011-07-01",
+        "durationMs": 172400,
+        "isrc": "USA371387740",
+        "playable": true,
+        "url": "https://open.spotify.com/track/47VgMwsxTDie9Yo3FuzzR5"
+      }
+    },
+    {
+      "id": "1936-11-05-goodnight-my-love",
+      "date": "1936-11-05",
+      "title": "Goodnight My Love",
+      "artist": "Benny Goodman with Ella Fitzgerald",
+      "edition": "Victor 25461 · 02463-1",
+      "ref": "rust",
+      "note": "For a moment take Fitzgerald out of Chick Webb’s ballroom. Hear how she settles a long vowel against the band, then how clearly she releases it. That precision will still be there when the tempo rises back in Harlem.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:1SvYQZI0J0hptAR3detImV",
+        "title": "Goodnight, My Love",
+        "artists": [
+          "Benny Goodman",
+          "Ella Fitzgerald"
+        ],
+        "album": "The Birth Of Swing",
+        "albumReleaseDate": "1991-10-22",
+        "durationMs": 190800,
+        "isrc": "USBB19101536",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1SvYQZI0J0hptAR3detImV"
+      }
+    },
+    {
+      "id": "1936-11-09-shoe-shine-boy",
+      "date": "1936-11-09",
+      "title": "Shoe Shine Boy",
+      "artist": "Jones-Smith Incorporated",
+      "edition": "Vocalion 3441 · C-1657-1",
+      "ref": "basie",
+      "note": "The label hides a remarkable introduction to Count Basie’s band. Follow Walter Page’s walking bass under Lester Young. The tenor can seem to float several inches above the beat because Page and Jo Jones make its location so clear.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:2QWIXvPjKGZzpSYElt0460",
+        "title": "Shoe Shine Boy (78rpm Version)",
+        "artists": [
+          "Jones-Smith, Incorporated"
+        ],
+        "album": "The Columbia, Okeh & Vocalion Sessions (1936-1940) Vol. 1",
+        "albumReleaseDate": "2017-07-01",
+        "durationMs": 179800,
+        "isrc": "USSM13600016",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2QWIXvPjKGZzpSYElt0460"
+      },
+      "transferNote": "Use the 78 version. Skip the alternate and the later Kansas City 7."
+    },
+    {
+      "id": "1936-11-09-boogie-woogie",
+      "date": "1936-11-09",
+      "title": "Boogie Woogie",
+      "artist": "Jones-Smith Incorporated",
+      "edition": "Vocalion 3459 · C-1659-1",
+      "ref": "basie",
+      "note": "Jimmy Rushing brings a different measure of time into the room. Listen to the length of a sung line against the repeated piano motion. The singer can turn the beat around while the accompaniment stays pointed in one direction.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:3EBsQwepj739RhnaxuDRDw",
+        "title": "Boogie Woogie (I May Be Wrong)",
+        "artists": [
+          "Count Basie"
+        ],
+        "album": "America's #1 Band",
+        "albumReleaseDate": "1936",
+        "durationMs": 194026,
+        "isrc": "USSM10306899",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3EBsQwepj739RhnaxuDRDw"
+      },
+      "transferNote": "Seek Rushing with the quintet, also indexed as I May Be Wrong."
+    },
+    {
+      "id": "1936-11-09-oh-lady-be-good",
+      "date": "1936-11-09",
+      "title": "Oh, Lady Be Good!",
+      "artist": "Jones-Smith Incorporated",
+      "edition": "Vocalion 3459 · C-1660-1",
+      "ref": "basie",
+      "note": "Try carrying the Gershwin tune in your head through Young’s solo. Notice the points where the two seem to meet almost by accident. A listener can follow the tenor as a second song with its own peaks and pauses.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:6XBtz0ApwDZ3H1g87F05Zh",
+        "title": "Oh, Lady Be Good",
+        "artists": [
+          "Count Basie"
+        ],
+        "album": "America's #1 Band",
+        "albumReleaseDate": "1936",
+        "durationMs": 185960,
+        "isrc": "USSM10306900",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6XBtz0ApwDZ3H1g87F05Zh"
+      },
+      "transferNote": "Seek the Jones-Smith quintet on Vocalion 3459 under the Basie credit."
+    },
+    {
+      "id": "1936-11-19-pennies-from-heaven",
+      "date": "1936-11-19",
+      "title": "Pennies from Heaven",
+      "artist": "Teddy Wilson with Billie Holiday",
+      "edition": "Brunswick 7789 · B-20298-1",
+      "ref": "rust",
+      "note": "A song about making something of bad weather invites an easy smile. Listen for the places where Holiday puts an extra fraction of a beat between the promise and its payoff. Decide for yourself how thoroughly she believes it.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:2XQANZwblPKt7GhIFb5xgP",
+        "title": "Pennies from Heaven (with Teddy Wilson & His Orchestra) - Take 1",
+        "artists": [
+          "Billie Holiday",
+          "Teddy Wilson"
+        ],
+        "album": "Lady Day: The Complete Billie Holiday On Columbia (1933-1944)",
+        "albumReleaseDate": "2001-10-01",
+        "durationMs": 195560,
+        "isrc": "USSM10012046",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2XQANZwblPKt7GhIFb5xgP"
+      }
+    },
+    {
+      "id": "1936-11-23-terraplane-blues",
+      "date": "1936-11-23",
+      "title": "Terraplane Blues",
+      "artist": "Robert Johnson",
+      "edition": "Vocalion 03416 · San Antonio",
+      "ref": "johnson",
+      "note": "One guitar has to maintain a pulse, answer a voice and suggest a motor in trouble. Follow one of those jobs at a time. This side gives a Southern jukebox listener a place in our account of what sold during the swing years.",
+      "pass": 2,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:1WteIZCYVo7qerccUz3cfw",
+        "title": "Terraplane Blues",
+        "artists": [
+          "Robert Johnson"
+        ],
+        "album": "King Of The Delta Blues Singers",
+        "albumReleaseDate": "1937",
+        "durationMs": 181773,
+        "isrc": "USSM13600026",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1WteIZCYVo7qerccUz3cfw"
+      }
+    },
+    {
+      "id": "1936-12-09-the-lady-who-swings-the-band",
+      "date": "1936-12-09",
+      "title": "The Lady Who Swings the Band",
+      "artist": "Andy Kirk and His Twelve Clouds of Joy",
+      "edition": "Decca 1085 · 61464-A",
+      "ref": "rust",
+      "note": "The title gives Mary Lou Williams a billing the band name rarely could. Go back to Walkin’ and Swingin’ and compare the way a piano figure and a whole section can each set the next phrase in motion.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:51vS016ZRXaSx9tBWEJPqN",
+        "title": "The Lady Who Swings The Band",
+        "artists": [
+          "Andy Kirk",
+          "Mary Lou Williams"
+        ],
+        "album": "Mary's Idea",
+        "albumReleaseDate": "1993-01-05",
+        "durationMs": 164000,
+        "isrc": "USUM70611670",
+        "playable": true,
+        "url": "https://open.spotify.com/track/51vS016ZRXaSx9tBWEJPqN"
+      }
+    },
+    {
+      "id": "1936-12-19-caravan",
+      "date": "1936-12-19",
+      "title": "Caravan",
+      "artist": "Barney Bigard and His Jazzopators",
+      "edition": "Variety 515 · LO-373-1",
+      "ref": "rust",
+      "note": "Juan Tizol’s tune first comes into view on a small record under Bigard’s name. Hang on to the pulsing accompaniment when the melody opens out in the middle. In May the full Ellington band will have a turn at the same problem.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:10tC5bRACzRpA9IgYmBhPx",
+        "title": "Caravan (with Duke Ellington) - Take 1",
+        "artists": [
+          "Barney Bigard & His Jazzopators",
+          "Duke Ellington"
+        ],
+        "album": "Ellington In Order, Volume 7 (1936-37)",
+        "albumReleaseDate": "2024-01-26",
+        "durationMs": 186843,
+        "isrc": "USSM10407842",
+        "playable": true,
+        "url": "https://open.spotify.com/track/10tC5bRACzRpA9IgYmBhPx"
+      }
+    },
+    {
+      "id": "1937-01-18-count-me-out",
+      "date": "1937-01-18",
+      "title": "Count Me Out",
+      "artist": "Jimmie Lunceford",
+      "edition": "Decca 1229 · 61532-A",
+      "ref": "rust",
+      "note": "The new year begins with a useful counting exercise. Keep the pulse going through the breaks, then check your hand against the returning band. A precisely timed absence can give a dancer as much information as a cymbal stroke.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:4chErUMUUvSIXp4PsrptqW",
+        "title": "Count Me Out",
+        "artists": [
+          "Jimmie Lunceford"
+        ],
+        "album": "The Decca Singles Vol. 2: 1935-1937",
+        "albumReleaseDate": "2017-11-10",
+        "durationMs": 193186,
+        "isrc": "USUM71107432",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4chErUMUUvSIXp4PsrptqW"
+      }
+    },
+    {
+      "id": "1937-01-21-honeysuckle-rose",
+      "date": "1937-01-21",
+      "title": "Honeysuckle Rose",
+      "artist": "Count Basie and His Orchestra",
+      "edition": "Decca 1141 · 61542-A",
+      "ref": "rust",
+      "note": "Here is the larger band behind the Chicago quintet. Fats Waller’s familiar tune gives us a map. Follow a short piano comment into the next orchestral entrance and listen for how much room Basie leaves around it.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:4Wv6ufNvSciJmmLRQ0qkfo",
+        "title": "Honeysuckle Rose",
+        "artists": [
+          "Count Basie"
+        ],
+        "album": "The Complete Decca Recordings",
+        "albumReleaseDate": "1992-01-01",
+        "durationMs": 180026,
+        "isrc": "USMC13761542",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4Wv6ufNvSciJmmLRQ0qkfo"
+      }
+    },
+    {
+      "id": "1937-01-21-swinging-at-the-daisy-chain",
+      "date": "1937-01-21",
+      "title": "Swinging at the Daisy Chain",
+      "artist": "Count Basie and His Orchestra",
+      "edition": "Decca 1121 · 61544-A",
+      "ref": "rust",
+      "note": "Pick out the smallest repeating phrase you can find. Listen for what happens to its emphasis when another section joins it. Much of the excitement of this band lies in how long it can afford to wait before adding another layer.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:34xBE6iQOf3YruqKwvCGfX",
+        "title": "Swinging At The Daisy Chain",
+        "artists": [
+          "Count Basie",
+          "Buck Clayton",
+          "Herschel Evans"
+        ],
+        "album": "The Complete Decca Recordings",
+        "albumReleaseDate": "1992-01-01",
+        "durationMs": 170706,
+        "isrc": "USMC13761544",
+        "playable": true,
+        "url": "https://open.spotify.com/track/34xBE6iQOf3YruqKwvCGfX"
+      }
+    },
+    {
+      "id": "1937-01-21-roseland-shuffle",
+      "date": "1937-01-21",
+      "title": "Roseland Shuffle",
+      "artist": "Count Basie and His Orchestra",
+      "edition": "Decca 1141 · 61545-A",
+      "ref": "rust",
+      "note": "Listen for a conversation between piano and tenor. Basie and Young can make a full orchestra feel about the size of the Jones-Smith group. The return of the ensemble gives the listener a sudden sense of the room’s dimensions.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:3rABAOaZZI1QehFovn7Zzb",
+        "title": "Roseland Shuffle",
+        "artists": [
+          "Count Basie"
+        ],
+        "album": "The Complete Decca Recordings",
+        "albumReleaseDate": "1992-01-01",
+        "durationMs": 154132,
+        "isrc": "USMC13761545",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3rABAOaZZI1QehFovn7Zzb"
+      }
+    },
+    {
+      "id": "1937-01-23-wabash-stomp",
+      "date": "1937-01-23",
+      "title": "Wabash Stomp",
+      "artist": "Roy Eldridge",
+      "edition": "Vocalion 3479 · C-1793-1",
+      "ref": "rust",
+      "note": "Eldridge makes a useful answer to Young. Follow the trumpet up through its registers and listen for the pressure he builds on the way. The two men can cross a bar line with strikingly different degrees of urgency.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:76I2bb8QZUjvSAFh0C7Ouo",
+        "title": "Wabash Stomp",
+        "artists": [
+          "Roy Eldridge"
+        ],
+        "album": "Little Jazz",
+        "albumReleaseDate": "2016-03-04",
+        "durationMs": 186055,
+        "isrc": "USLZJ1623673",
+        "playable": true,
+        "url": "https://open.spotify.com/track/76I2bb8QZUjvSAFh0C7Ouo"
+      }
+    },
+    {
+      "id": "1937-01-23-hecklers-hop",
+      "date": "1937-01-23",
+      "title": "Heckler’s Hop",
+      "artist": "Roy Eldridge",
+      "edition": "Vocalion 3577 · C-1795-1",
+      "ref": "rust",
+      "note": "Try listening to the starts of Eldridge’s phrases this time. A sharp attack can set a whole passage racing, even when the rhythm players hold their ground. Notice where he gives himself a breath before trying it again.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:7izeG8UbnSxE1w3IYbfr2Y",
+        "title": "Heckler's Hop",
+        "artists": [
+          "Roy Eldridge"
+        ],
+        "album": "The Early Years",
+        "albumReleaseDate": "2010-09-30",
+        "durationMs": 155175,
+        "isrc": "GBLGL0999585",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7izeG8UbnSxE1w3IYbfr2Y"
+      }
+    },
+    {
+      "id": "1937-01-25-this-years-kisses",
+      "date": "1937-01-25",
+      "title": "This Year’s Kisses",
+      "artist": "Teddy Wilson with Billie Holiday",
+      "edition": "Brunswick 7824 · B-20569-2",
+      "ref": "rust",
+      "note": "Listen past the end of a sung sentence for Young’s tenor. Both voices seem to have ample time. Their quiet agreement about where a phrase can land makes a particularly intimate sound on a record made for a mass audience.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:6D1nL4D4kpWSRdxNXoyZG3",
+        "title": "This Year's Kisses (with Teddy Wilson & His Orchestra)",
+        "artists": [
+          "Billie Holiday",
+          "Teddy Wilson"
+        ],
+        "album": "Lady Day: The Complete Billie Holiday On Columbia (1933-1944)",
+        "albumReleaseDate": "2001-10-01",
+        "durationMs": 187960,
+        "isrc": "USSM10012039",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6D1nL4D4kpWSRdxNXoyZG3"
+      }
+    },
+    {
+      "id": "1937-01-25-i-must-have-that-man",
+      "date": "1937-01-25",
+      "title": "I Must Have That Man",
+      "artist": "Teddy Wilson with Billie Holiday",
+      "edition": "Brunswick 7859 · B-20571-1",
+      "ref": "rust",
+      "note": "The same players now have a more insistent lyric. Listen for the point at which a horn takes up the sense of a line after the words stop. Try deciding who sounds more impatient, the singer or her answering voice.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:61jzBIBFsxuU99q6KynTGT",
+        "title": "I Must Have That Man (with Teddy Wilson & His Orchestra)",
+        "artists": [
+          "Billie Holiday",
+          "Teddy Wilson"
+        ],
+        "album": "A Musical Romance",
+        "albumReleaseDate": "1937",
+        "durationMs": 174306,
+        "isrc": "USSM13700028",
+        "playable": true,
+        "url": "https://open.spotify.com/track/61jzBIBFsxuU99q6KynTGT"
+      }
+    },
+    {
+      "id": "1937-01-29-song-of-india",
+      "date": "1937-01-29",
+      "title": "Song of India",
+      "artist": "Tommy Dorsey",
+      "edition": "Victor 25523 · 04533-3",
+      "ref": "rust",
+      "note": "An orchestral melody from Rimsky-Korsakov’s Sadko finds a new setting on a dance record. Keep an ear on the distance between Dorsey’s sustained trombone line and the short punctuations behind it. The contrast can carry a whole arrangement.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:4ou73CMygT62S9gubMZxIe",
+        "title": "Song of India",
+        "artists": [
+          "Tommy Dorsey"
+        ],
+        "album": "The Sentimental Gentleman Of Swing - The Tommy Dorsey Centennial Collection",
+        "albumReleaseDate": "2005-10-04",
+        "durationMs": 186960,
+        "isrc": "USBB19800756",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4ou73CMygT62S9gubMZxIe"
+      }
+    },
+    {
+      "id": "1937-01-29-marie",
+      "date": "1937-01-29",
+      "title": "Marie",
+      "artist": "Tommy Dorsey",
+      "edition": "Victor 25523 · 04534-1",
+      "ref": "rust",
+      "note": "Jack Leonard has company. The men answering his romantic declarations turn a private address into a public event. Wait for Bunny Berigan’s trumpet and consider how a soloist can upstage an entire room of commentators.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:47c6hVC9hL8KoAclJCVOXC",
+        "title": "Marie",
+        "artists": [
+          "Tommy Dorsey"
+        ],
+        "album": "The Sentimental Gentleman Of Swing - The Tommy Dorsey Centennial Collection",
+        "albumReleaseDate": "2005-10-04",
+        "durationMs": 197786,
+        "isrc": "USBB19800720",
+        "playable": true,
+        "url": "https://open.spotify.com/track/47c6hVC9hL8KoAclJCVOXC"
+      }
+    },
+    {
+      "id": "1937-02-20-the-toy-trumpet",
+      "date": "1937-02-20",
+      "title": "The Toy Trumpet",
+      "artist": "Raymond Scott Quintette",
+      "edition": "Master 111 · M-119-1",
+      "ref": "rust",
+      "note": "Imagine a toy soldier trying to maintain his dignity. Scott gives his players very little margin for a late entrance. Listen for a repeated figure that sounds just a little too nimble for the mechanism it seems to imitate.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:6Ya2qO1RUIFJhFMmNXJgse",
+        "title": "The Toy Trumpet",
+        "artists": [
+          "Raymond Scott"
+        ],
+        "album": "The Music Of Raymond Scott: Reckless Nights And Turkish Twilights",
+        "albumReleaseDate": "1937",
+        "durationMs": 177160,
+        "isrc": "USSM13700076",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6Ya2qO1RUIFJhFMmNXJgse"
+      }
+    },
+    {
+      "id": "1937-02-20-powerhouse",
+      "date": "1937-02-20",
+      "title": "Powerhouse",
+      "artist": "Raymond Scott Quintette",
+      "edition": "Master 111 · M-120-2",
+      "ref": "rust",
+      "note": "Draw a line where the music changes jobs. One passage scurries, another seems to advance on a conveyor belt. Long before these sounds became familiar through cartoons, the record offered listeners the pleasure of making up their own pictures.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:1LmGTM3Cem6sBRmaX8EdVQ",
+        "title": "Powerhouse",
+        "artists": [
+          "Raymond Scott",
+          "The Raymond Scott Quintette"
+        ],
+        "album": "The Music Of Raymond Scott: Reckless Nights And Turkish Twilights",
+        "albumReleaseDate": "1937",
+        "durationMs": 174133,
+        "isrc": "USSM13700075",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1LmGTM3Cem6sBRmaX8EdVQ"
+      }
+    },
+    {
+      "id": "1937-03-03-peckin",
+      "date": "1937-03-03",
+      "title": "Peckin’",
+      "artist": "Cab Calloway",
+      "edition": "Variety 612 · M-156-1",
+      "ref": "rust",
+      "note": "A dance craze needs a gesture people can recognize from across a crowded floor. See if you can locate that gesture in the accents before trying to supply it with your shoulders and head.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:7KGCzdlTnK7gfNJWiZq7yc",
+        "title": "Peckin'",
+        "artists": [
+          "Cab Calloway"
+        ],
+        "album": "Presenting Cab Calloway",
+        "albumReleaseDate": "1931-05-12",
+        "durationMs": 179440,
+        "isrc": "DEUD92395684",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7KGCzdlTnK7gfNJWiZq7yc"
+      }
+    },
+    {
+      "id": "1937-03-05-ive-got-to-be-a-rug-cutter",
+      "date": "1937-03-05",
+      "title": "I’ve Got to Be a Rug Cutter",
+      "artist": "Duke Ellington with Ivie Anderson",
+      "edition": "Master 101 · M-179",
+      "ref": "rust",
+      "note": "Anderson has to tell us about the compulsion to dance while making that compulsion audible. Catch the crisp consonants against the band. Each one can act like an extra tap from the rhythm section.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:4rsWipnt7003YjxoYvKEfd",
+        "title": "I've Got to Be a Rug Cutter",
+        "artists": [
+          "Duke Ellington",
+          "Ivie Anderson",
+          "Duke Ellington Orchestra"
+        ],
+        "album": "Ellington, Duke: Echoes of Harlem (1936-1938)",
+        "albumReleaseDate": "2003-07-01",
+        "durationMs": 156600,
+        "isrc": "HKI190238713",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4rsWipnt7003YjxoYvKEfd"
+      }
+    },
+    {
+      "id": "1937-03-07-honky-tonk-train-blues",
+      "date": "1937-03-07",
+      "title": "Honky Tonk Train Blues",
+      "artist": "Meade Lux Lewis",
+      "edition": "Victor 25541 · 06301-1",
+      "ref": "rust",
+      "note": "Lewis had recorded this train piece before. Here he sets the machinery running again for Victor. Listen for the points at which the two hands seem to run at different speeds. A familiar title can conceal a fresh trip over the route.",
+      "pass": 2,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:7oTDuYHa8B8M6MpfR68oGy",
+        "title": "Honky Tonk Train Blues",
+        "artists": [
+          "Meade \"Lux\" Lewis"
+        ],
+        "album": "The Very Best Of Boogie Woogie",
+        "albumReleaseDate": "1937-01-01",
+        "durationMs": 178000,
+        "isrc": "USA560649287",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7oTDuYHa8B8M6MpfR68oGy"
+      },
+      "transferNote": "Check the Victor master against the Paramount and Blue Note recordings. Duration alone cannot settle it."
+    },
+    {
+      "id": "1937-03-08-blue-reverie",
+      "date": "1937-03-08",
+      "title": "Blue Reverie",
+      "artist": "Cootie Williams and His Rug Cutters",
+      "edition": "Variety 527 · M-188-2",
+      "ref": "rust",
+      "note": "Set Williams’s muted trumpet beside Echoes of Harlem. Give the grain of the sound as much attention as the pitches. Remember the voices in this small group when some of them walk onto Goodman’s concert stage.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:0h1894sRRBPGkDqG9ThGIt",
+        "title": "Blue Reverie (with Duke Ellington) - Take 2",
+        "artists": [
+          "Cootie Williams & His Rug Cutters",
+          "Duke Ellington"
+        ],
+        "album": "Ellington In Order, Volume 7 (1936-37)",
+        "albumReleaseDate": "2024-01-26",
+        "durationMs": 176753,
+        "isrc": "USSM13700162",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0h1894sRRBPGkDqG9ThGIt"
+      }
+    },
+    {
+      "id": "1937-03-26-exactly-like-you",
+      "date": "1937-03-26",
+      "title": "Exactly Like You",
+      "artist": "Count Basie and His Orchestra",
+      "edition": "Decca 1252 · 62078-A",
+      "ref": "rust",
+      "note": "Put Jimmy Rushing beside Lionel Hampton on last August’s side. Follow one phrase of the lyric in both versions. Hear how much force Rushing can bring to a syllable without disturbing the band’s easy stride.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:4yfRsWzbZpYcnrwlfpGhYJ",
+        "title": "Exactly Like You",
+        "artists": [
+          "Count Basie",
+          "Jack Washington",
+          "Jimmy Rushing",
+          "Buck Clayton",
+          "Lester Young",
+          "Bobby Moore"
+        ],
+        "album": "The Complete Decca Recordings",
+        "albumReleaseDate": "1992-01-01",
+        "durationMs": 163026,
+        "isrc": "USMC13762078",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4yfRsWzbZpYcnrwlfpGhYJ"
+      }
+    },
+    {
+      "id": "1937-03-31-carelessly",
+      "date": "1937-03-31",
+      "title": "Carelessly",
+      "artist": "Teddy Wilson with Billie Holiday",
+      "edition": "Brunswick 7867 · B-20911-3",
+      "ref": "rust",
+      "note": "A good test of the difference between a song and its delivery is to read its title aloud. Then hear the care Holiday lavishes on that one word, and how Wilson shapes the air immediately around her.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:5wevvLaA4gepNnzMtGKTio",
+        "title": "Carelessly (with Teddy Wilson & His Orchestra) - Take 3",
+        "artists": [
+          "Billie Holiday",
+          "Teddy Wilson"
+        ],
+        "album": "Lady Day: The Complete Billie Holiday On Columbia (1933-1944)",
+        "albumReleaseDate": "2001-10-01",
+        "durationMs": 185960,
+        "isrc": "USSM10104160",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5wevvLaA4gepNnzMtGKTio"
+      }
+    },
+    {
+      "id": "1937-04-01-they-cant-take-that-away-from-me",
+      "date": "1937-04-01",
+      "title": "They Can’t Take That Away from Me",
+      "artist": "Billie Holiday and Her Orchestra",
+      "edition": "Vocalion 3520 · 20920-1",
+      "ref": "rust",
+      "note": "Holiday changes from guest to named leader overnight. The Gershwins supply a list of small remembered things. Follow the little shifts in emphasis that let each memory arrive as if the singer had only just thought of it.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:1JxRV6ytxSw21FX41AKNU0",
+        "title": "They Can't Take That Away from Me - Take 1",
+        "artists": [
+          "Billie Holiday"
+        ],
+        "album": "Lady Day: The Complete Billie Holiday On Columbia (1933-1944)",
+        "albumReleaseDate": "2001-10-01",
+        "durationMs": 182000,
+        "isrc": "USSM10104167",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1JxRV6ytxSw21FX41AKNU0"
+      }
+    },
+    {
+      "id": "1937-04-22-body-and-soul",
+      "date": "1937-04-22",
+      "title": "Body and Soul",
+      "artist": "Quintette du Hot Club de France",
+      "edition": "HMV B-8598 · OLA-1710-1",
+      "ref": "rust",
+      "note": "This melody will return in the history of the tenor saxophone. First hear what bowed and plucked strings can do with its long opening line. Follow the changes underneath even when the lead seems suspended in place.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:0cUYaSLfUFhWzjPdmaaeNd",
+        "title": "Body and Soul",
+        "artists": [
+          "Stéphane Grappelli",
+          "Quintette du Hot Club de France",
+          "Django Reinhardt",
+          "Louis Vola",
+          "Marcel Bianchi",
+          "Baro Ferret"
+        ],
+        "album": "Djangologie Vol3 / 1937",
+        "albumReleaseDate": "1970",
+        "durationMs": 206666,
+        "isrc": "FRZ113705330",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0cUYaSLfUFhWzjPdmaaeNd"
+      }
+    },
+    {
+      "id": "1937-04-26-rhythm-rhythm",
+      "date": "1937-04-26",
+      "title": "Rhythm, Rhythm",
+      "artist": "Lionel Hampton",
+      "edition": "Victor 25586 · 07865-1",
+      "ref": "rust",
+      "note": "Now give the vibraphonist the billing. Compare the weight of the beat behind Hampton with the open space of Moonglow. Listen for the way the metallic attack of a bar can cut through a cluster of horns.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:5aCvaXnEXFEREVxpVGYnh9",
+        "title": "Rhythm, Rhythm (I Got Rhythm)",
+        "artists": [
+          "Lionel Hampton"
+        ],
+        "album": "The Essential Lionel Hampton",
+        "albumReleaseDate": "2014-03-07",
+        "durationMs": 170133,
+        "isrc": "USBB10200773",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5aCvaXnEXFEREVxpVGYnh9"
+      }
+    },
+    {
+      "id": "1937-04-28-honeysuckle-rose",
+      "date": "1937-04-28",
+      "title": "Honeysuckle Rose",
+      "artist": "Coleman Hawkins and His All Star Jam Band",
+      "edition": "Swing SW 1 OLA-1742-1",
+      "ref": "hawk",
+      "note": "Hawkins, Benny Carter and Django Reinhardt meet in Paris on a tune Basie recorded in January. Follow the weight of the tenor against the guitar. The same melody will give another international audience a way into a jam at Carnegie Hall.",
+      "pass": 2,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:73ZHeBvlP4UYa2F3Tjqx3x",
+        "title": "Honeysuckle Rose",
+        "artists": [
+          "Coleman Hawkins"
+        ],
+        "album": "Coleman Hawkins in Europe",
+        "albumReleaseDate": "1993",
+        "durationMs": 186360,
+        "isrc": "NLA410810366",
+        "playable": true,
+        "url": "https://open.spotify.com/track/73ZHeBvlP4UYa2F3Tjqx3x"
+      }
+    },
+    {
+      "id": "1937-05-11-mean-to-me",
+      "date": "1937-05-11",
+      "title": "Mean to Me",
+      "artist": "Teddy Wilson with Billie Holiday",
+      "edition": "Brunswick 7903 · B-21120-1",
+      "ref": "rust",
+      "note": "The melody gives a singer ample opportunity to plead. Mark where Holiday holds back and where a horn replies more expansively. Between them they can suggest two different ways of telling the same story.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:5iPwWmrRRiAtgmm3WJ8yUm",
+        "title": "Mean to Me (with Teddy Wilson & His Orchestra) - Take 1",
+        "artists": [
+          "Billie Holiday",
+          "Teddy Wilson"
+        ],
+        "album": "A Musical Romance",
+        "albumReleaseDate": "1937",
+        "durationMs": 185693,
+        "isrc": "USSM10104172",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5iPwWmrRRiAtgmm3WJ8yUm"
+      }
+    },
+    {
+      "id": "1937-05-14-caravan",
+      "date": "1937-05-14",
+      "title": "Caravan",
+      "artist": "Duke Ellington",
+      "edition": "Master 131 · M-470-2",
+      "ref": "rust",
+      "note": "Recover the rhythm from Bigard’s December record before starting this one. Listen for how many different sounds Ellington can place in front of that pulse. The listener gets a lesson in orchestration without having to learn a new tune.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:1QYl7lV5v1XeTx0fbQuf4P",
+        "title": "Caravan",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "The Essential Duke Ellington",
+        "albumReleaseDate": "2007-09-04",
+        "durationMs": 158933,
+        "isrc": "USSM10502235",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1QYl7lV5v1XeTx0fbQuf4P"
+      },
+      "transferNote": "Check the full band against the small-group December side. The reissue omits the take."
+    },
+    {
+      "id": "1937-05-14-azure",
+      "date": "1937-05-14",
+      "title": "Azure",
+      "artist": "Duke Ellington",
+      "edition": "Master 131 · M-471-1",
+      "ref": "rust",
+      "note": "Stay for the next matrix. Try to find the edge where one sustained sound gives way to another. A band that can make its players immediately recognizable can also make it wonderfully hard to tell them apart.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:1UOMvnnyDWLJAa9vH8xrUl",
+        "title": "Azure - Take 1",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Ellington In Order, Volume 7 (1936-37)",
+        "albumReleaseDate": "2024-01-26",
+        "durationMs": 193711,
+        "isrc": "USSM11005144",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1UOMvnnyDWLJAa9vH8xrUl"
+      }
+    },
+    {
+      "id": "1937-06-01-easy-living",
+      "date": "1937-06-01",
+      "title": "Easy Living",
+      "artist": "Teddy Wilson with Billie Holiday",
+      "edition": "Brunswick 7911 · B-21218-2",
+      "ref": "rust",
+      "note": "Take one breath with Holiday, then count the beats before she takes another. The lyric makes extravagant promises in an almost conversational voice. Listen to the delicacy with which the other musicians enter that conversation.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:0XsbCr34semDxq0ZX84BCh",
+        "title": "Easy Living",
+        "artists": [
+          "Billie Holiday"
+        ],
+        "album": "Billie Holiday Love Songs",
+        "albumReleaseDate": "1996-01-30",
+        "durationMs": 181333,
+        "isrc": "USSM13700008",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0XsbCr34semDxq0ZX84BCh"
+      }
+    },
+    {
+      "id": "1937-06-15-for-dancers-only",
+      "date": "1937-06-15",
+      "title": "For Dancers Only",
+      "artist": "Jimmie Lunceford",
+      "edition": "Decca 1340 · 62263-A",
+      "ref": "rust",
+      "note": "Count in two for a few bars, then try four. The long lift of the ensemble and the smaller steps underneath it give dancers a choice. See which count your feet keep when you stop thinking about the exercise.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:156f7rAAhCBHzkdcYkmB2c",
+        "title": "For Dancers Only",
+        "artists": [
+          "Jimmie Lunceford"
+        ],
+        "album": "Big Bands of the Swing Era",
+        "albumReleaseDate": "1957-01-11",
+        "durationMs": 163017,
+        "isrc": "QM4TX1897372",
+        "playable": true,
+        "url": "https://open.spotify.com/track/156f7rAAhCBHzkdcYkmB2c"
+      }
+    },
+    {
+      "id": "1937-06-15-a-sailboat-in-the-moonlight",
+      "date": "1937-06-15",
+      "title": "A Sailboat in the Moonlight",
+      "artist": "Billie Holiday and Her Orchestra",
+      "edition": "Vocalion 3605 · 21250-1",
+      "ref": "rust",
+      "note": "On the same date a smaller group finds a different kind of lift. Follow Lester Young through the gaps in Holiday’s line. Notice how a reply can begin before the question seems quite finished.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:2p77uME3lMujc6RVyZGSy7",
+        "title": "A Sailboat In the Moonlight",
+        "artists": [
+          "Billie Holiday"
+        ],
+        "album": "The Essential Billie Holiday",
+        "albumReleaseDate": "2010-10-26",
+        "durationMs": 168840,
+        "isrc": "USSM10104179",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2p77uME3lMujc6RVyZGSy7"
+      }
+    },
+    {
+      "id": "1937-07-06-sing-sing-sing-with-christopher-columbus",
+      "date": "1937-07-06",
+      "title": "Sing, Sing, Sing (with Christopher Columbus)",
+      "artist": "Benny Goodman",
+      "edition": "Victor 36205 · 09571-2 + 09572-2",
+      "ref": "rust",
+      "note": "Keep Prima’s vocal refrain and the Henderson band’s riff in mind as Gene Krupa starts the engine. Try to catch the moment one tune crosses into the other. Two sides of a twelve-inch record give the arrangement room to keep changing the listener’s idea of where the climax belongs.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:5L8ta4ECl5zeA6bGqY7G38",
+        "title": "Sing, Sing, Sing",
+        "artists": [
+          "Benny Goodman"
+        ],
+        "album": "The Essential Benny Goodman",
+        "albumReleaseDate": "2007-05-22",
+        "durationMs": 520293,
+        "isrc": "USBB10400146",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5L8ta4ECl5zeA6bGqY7G38"
+      },
+      "transferNote": "One joined transfer for two Victor sides."
+    },
+    {
+      "id": "1937-07-07-one-oclock-jump",
+      "date": "1937-07-07",
+      "title": "One O’Clock Jump",
+      "artist": "Count Basie and His Orchestra",
+      "edition": "Decca 1363 · 62332-A",
+      "ref": "rust",
+      "note": "Count twelve bars from a return to the home chord. Keep counting while the solo voices give way to riffs. A whole band can build a finish out of short phrases that a listener might remember after hearing them only once.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:6DDhXGwCHmzT3EVoXr9lS2",
+        "title": "One O'Clock Jump",
+        "artists": [
+          "Count Basie"
+        ],
+        "album": "The Complete Decca Recordings",
+        "albumReleaseDate": "1992-01-01",
+        "durationMs": 182666,
+        "isrc": "USMC13747731",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6DDhXGwCHmzT3EVoXr9lS2"
+      }
+    },
+    {
+      "id": "1937-07-07-johns-idea",
+      "date": "1937-07-07",
+      "title": "John’s Idea",
+      "artist": "Count Basie and His Orchestra",
+      "edition": "Decca 1363 · 62334-A",
+      "ref": "rust",
+      "note": "With the famous side still in your ear, listen for the distribution of labor here. Find a phrase that works as background and imagine sliding it into the foreground. The line between accompaniment and tune keeps moving.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:0gWya0pcyZT9pkpVDqxamq",
+        "title": "John's Idea",
+        "artists": [
+          "Count Basie"
+        ],
+        "album": "The Complete Decca Recordings",
+        "albumReleaseDate": "1992-01-01",
+        "durationMs": 175466,
+        "isrc": "USMC13762334",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0gWya0pcyZT9pkpVDqxamq"
+      }
+    },
+    {
+      "id": "1937-07-07-back-room-romp",
+      "date": "1937-07-07",
+      "title": "Back Room Romp",
+      "artist": "Rex Stewart and His 52nd Street Stompers",
+      "edition": "Variety 618 · M-549-1",
+      "ref": "rust",
+      "note": "A third record from that Wednesday takes us back inside Ellington’s orchestra by a side door. Compare Stewart’s pinched and open sounds with Trumpet in Spades. Small groups make especially revealing portraits of the individual brass players.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:0E7ReqXI7PTPHTFCHZCdsD",
+        "title": "Back Room Romp",
+        "artists": [
+          "Rex Stewart & His 52nd St. Stompers"
+        ],
+        "album": "The Essential Duke Ellington",
+        "albumReleaseDate": "2007-09-04",
+        "durationMs": 166826,
+        "isrc": "USSM10407838",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0E7ReqXI7PTPHTFCHZCdsD"
+      }
+    },
+    {
+      "id": "1937-07-30-avalon",
+      "date": "1937-07-30",
+      "title": "Avalon",
+      "artist": "Benny Goodman Quartet",
+      "edition": "Victor 25644 · 09627-2",
+      "ref": "rust",
+      "note": "The small band can make an old song race. Listen for the clean edge of each vibraphone stroke against the clarinet’s ability to run several notes together. See if you can keep the words in mind at this speed.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:5KbiSszvY2N6OwMgAdSsJ0",
+        "title": "Avalon - Take 2",
+        "artists": [
+          "Benny Goodman Quartet"
+        ],
+        "album": "The Legendary Small Groups (Bluebird's Best Series)",
+        "albumReleaseDate": "2002-10-07",
+        "durationMs": 165280,
+        "isrc": "USBB19601148",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5KbiSszvY2N6OwMgAdSsJ0"
+      }
+    },
+    {
+      "id": "1937-08-07-i-cant-get-started",
+      "date": "1937-08-07",
+      "title": "I Can’t Get Started",
+      "artist": "Bunny Berigan",
+      "edition": "Victor 36208 · 011675-1",
+      "ref": "rust",
+      "note": "Berigan gets two chances to tell the story, once in words and once through the horn. Listen for the distance between the fallible human voice and the reach of the trumpet. The long Victor recording gives the final ascent time to matter.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:25H34nIiYoeN1hoyngWNON",
+        "title": "I Can't Get Started",
+        "artists": [
+          "Bunny Berigan"
+        ],
+        "album": "Essential Jazz Anthems",
+        "albumReleaseDate": "2011-12-13",
+        "durationMs": 286640,
+        "isrc": "SEWDL0478506",
+        "playable": true,
+        "url": "https://open.spotify.com/track/25H34nIiYoeN1hoyngWNON"
+      },
+      "transferNote": "Check the long Victor side against the shorter 1936 recording."
+    },
+    {
+      "id": "1937-08-09-good-morning-blues",
+      "date": "1937-08-09",
+      "title": "Good Morning Blues",
+      "artist": "Count Basie and His Orchestra",
+      "edition": "Decca 1446 · 62511-A",
+      "ref": "rust",
+      "note": "Jimmy Rushing addresses the blues as if they had come through the front door. Listen for how the band answers that greeting. Count the familiar twelve bars again and hear what a speaking voice can do to their proportions.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:7eTuwtQajSutojz1IReuw3",
+        "title": "Good Morning Blues",
+        "artists": [
+          "Count Basie"
+        ],
+        "album": "The Complete Decca Recordings",
+        "albumReleaseDate": "1992-01-01",
+        "durationMs": 194466,
+        "isrc": "USMC13762511",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7eTuwtQajSutojz1IReuw3"
+      }
+    },
+    {
+      "id": "1937-08-09-topsy",
+      "date": "1937-08-09",
+      "title": "Topsy",
+      "artist": "Count Basie and His Orchestra",
+      "edition": "Decca 1770 · 62514-A",
+      "ref": "rust",
+      "note": "Hold on to the recurring low figure. The higher voices can change the apparent weight of each beat without moving the foundation. Try switching your attention between the two levels halfway through a chorus.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:24Mi1vVBzYLMZ26gwhnOIE",
+        "title": "Topsy",
+        "artists": [
+          "Count Basie"
+        ],
+        "album": "The Complete Decca Recordings",
+        "albumReleaseDate": "1992-01-01",
+        "durationMs": 194492,
+        "isrc": "USMC13762514",
+        "playable": true,
+        "url": "https://open.spotify.com/track/24Mi1vVBzYLMZ26gwhnOIE"
+      }
+    },
+    {
+      "id": "1937-09-13-getting-some-fun-out-of-life",
+      "date": "1937-09-13",
+      "title": "Getting Some Fun out of Life",
+      "artist": "Billie Holiday and Her Orchestra",
+      "edition": "Vocalion 3701 · 21686-1",
+      "ref": "rust",
+      "note": "Holiday lets a cheerful song walk at its own pace. Listen for where a small stretch of a vowel makes the following words tumble closer together. The rhythm section gives her a wonderfully steady surface to play against.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:4QQcu0I9nEoSoYtdjE732Q",
+        "title": "Getting Some Fun Out of Life",
+        "artists": [
+          "Billie Holiday"
+        ],
+        "album": "Lady Day: The Complete Billie Holiday On Columbia (1933-1944)",
+        "albumReleaseDate": "2001-10-01",
+        "durationMs": 180933,
+        "isrc": "USSM10104181",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4QQcu0I9nEoSoYtdjE732Q"
+      }
+    },
+    {
+      "id": "1937-09-20-diminuendo-in-blue",
+      "date": "1937-09-20",
+      "title": "Diminuendo in Blue",
+      "artist": "Duke Ellington",
+      "edition": "Brunswick 8004 · M-648",
+      "ref": "rust",
+      "note": "Start with the two original sides and leave Newport for a later volume. Track the changes in density as well as volume. Which individual voices become easier to distinguish as Ellington thins out the crowd?",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:1HcLr0B0ULVdt1N2k8cRwh",
+        "title": "Diminuendo In Blue",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "The Essential Duke Ellington",
+        "albumReleaseDate": "2007-09-04",
+        "durationMs": 163506,
+        "isrc": "USSM10502236",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1HcLr0B0ULVdt1N2k8cRwh"
+      },
+      "transferNote": "Keep both 1937 sides separate. Skip the Newport performance."
+    },
+    {
+      "id": "1937-09-20-crescendo-in-blue",
+      "date": "1937-09-20",
+      "title": "Crescendo in Blue",
+      "artist": "Duke Ellington",
+      "edition": "Brunswick 8004 · M-649",
+      "ref": "rust",
+      "note": "Turn the imaginary disc. Listen for the way Ellington rebuilds pressure and see if the route back feels symmetrical. A reversal of direction gives these two short records the shape of a much longer performance.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:2rlTDLHftUbK2NlwyhhQbk",
+        "title": "Crescendo in Blue",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "The Essential Duke Ellington",
+        "albumReleaseDate": "2007-09-04",
+        "durationMs": 194360,
+        "isrc": "USSM10502237",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2rlTDLHftUbK2NlwyhhQbk"
+      }
+    },
+    {
+      "id": "1937-10-07-the-joint-is-jumpin",
+      "date": "1937-10-07",
+      "title": "The Joint Is Jumpin’",
+      "artist": "Fats Waller and His Rhythm",
+      "edition": "Victor 25689 · 014646-1",
+      "ref": "rust",
+      "note": "Try sorting the people at this party by sound alone. Waller can turn an interjection into a character entrance. Beneath the mounting disorder, listen to how reliably the band keeps the floor under everyone’s feet.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:4mo3AVxhJPwV4yQMIAhMou",
+        "title": "The Joint Is Jumpin'",
+        "artists": [
+          "Fats Waller"
+        ],
+        "album": "If You Got To Ask, You Ain't Got It!",
+        "albumReleaseDate": "1926",
+        "durationMs": 167800,
+        "isrc": "USBB10000338",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4mo3AVxhJPwV4yQMIAhMou"
+      }
+    },
+    {
+      "id": "1937-10-14-the-dipsy-doodle",
+      "date": "1937-10-14",
+      "title": "The Dipsy Doodle",
+      "artist": "Tommy Dorsey with Edythe Wright",
+      "edition": "Victor 25693 · 014684-1",
+      "ref": "rust",
+      "note": "A lyric about getting things backward gives the singer a comic obstacle course. Notice how squarely Wright has to place the scrambled words for the joke to register. Save that phrasing for comparison with Ella Fitzgerald in December.",
+      "pass": 2,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:0HzyiE8tCfPA0XqjeYGsSK",
+        "title": "The Dipsy Doodle",
+        "artists": [
+          "Tommy Dorsey"
+        ],
+        "album": "The Indispensable Tommy Dorsey, Vol. 3 & 4",
+        "albumReleaseDate": "2011-01-01",
+        "durationMs": 190170,
+        "isrc": "GBLGL1033995",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0HzyiE8tCfPA0XqjeYGsSK"
+      }
+    },
+    {
+      "id": "1937-10-27-i-got-a-guy",
+      "date": "1937-10-27",
+      "title": "I Got a Guy",
+      "artist": "Chick Webb with Ella Fitzgerald",
+      "edition": "Decca 1681 · 62726-A",
+      "ref": "rust",
+      "note": "Listen for the difference between Fitzgerald’s assured attack and the lightness of her release. In a few days we will hear the Webb band without its singer. Mark the places where the drums help make her words easy to catch.",
+      "pass": 2,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:0gRp0Y9n7EeeGp7HFqEM2N",
+        "title": "I Got A Guy",
+        "artists": [
+          "Ella Fitzgerald",
+          "Chick Webb"
+        ],
+        "album": "The Early Years - Part 1 (1935-1938)",
+        "albumReleaseDate": "1992-05-02",
+        "durationMs": 198760,
+        "isrc": "USMC13762726",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0gRp0Y9n7EeeGp7HFqEM2N"
+      }
+    },
+    {
+      "id": "1937-11-01-harlem-congo",
+      "date": "1937-11-01",
+      "title": "Harlem Congo",
+      "artist": "Chick Webb",
+      "edition": "Decca 1681 · 62740-A",
+      "ref": "rust",
+      "note": "Follow the drums as a line with a shape of its own. Webb can give a section its cue, comment on the phrase and prepare the next entrance in the space another player might use for a single fill.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:64Jjl6ynJdUDN8U8fgGmMi",
+        "title": "Harlem Congo",
+        "artists": [
+          "Chick Webb"
+        ],
+        "album": "Spinnin' The Webb",
+        "albumReleaseDate": "1994-01-01",
+        "durationMs": 194506,
+        "isrc": "USMC13762740",
+        "playable": true,
+        "url": "https://open.spotify.com/track/64Jjl6ynJdUDN8U8fgGmMi"
+      }
+    },
+    {
+      "id": "1937-11-01-my-man",
+      "date": "1937-11-01",
+      "title": "My Man",
+      "artist": "Teddy Wilson with Billie Holiday",
+      "edition": "Brunswick 8008 · B-21984-1",
+      "ref": "rust",
+      "note": "Try hearing this stage lament beside the very different spectacle Webb recorded the same day. Holiday can bring the listener close enough to hear a change of mind in the length of a single syllable.",
+      "pass": 2,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:2QsCf2yXa9tjB5lWTZHNN4",
+        "title": "My Man (with Teddy Wilson & His Orchestra)",
+        "artists": [
+          "Billie Holiday",
+          "Teddy Wilson"
+        ],
+        "album": "Lady Day: The Complete Billie Holiday On Columbia (1933-1944)",
+        "albumReleaseDate": "2001-10-01",
+        "durationMs": 181066,
+        "isrc": "USSM13700065",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2QsCf2yXa9tjB5lWTZHNN4"
+      }
+    },
+    {
+      "id": "1937-11-24-bei-mir-bist-du-schoen",
+      "date": "1937-11-24",
+      "title": "Bei Mir Bist Du Schoen",
+      "artist": "The Andrews Sisters",
+      "edition": "Decca 1562 · 62811-A",
+      "ref": "rust",
+      "note": "Three voices have to agree on exactly where a vowel ends. Follow one lower part through the familiar refrain, then listen again to the group as a single instrument. Compare their precision with a tightly drilled saxophone section.",
+      "pass": 2,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:4ddRi8AgHJL4CxNdhveYlA",
+        "title": "Bei Mir Bist Du Schoen - 1937 Single Version",
+        "artists": [
+          "The Andrews Sisters"
+        ],
+        "album": "50th Anniversary Collection (Vol. 1)",
+        "albumReleaseDate": "1987-01-01",
+        "durationMs": 188866,
+        "isrc": "USMC13762811",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4ddRi8AgHJL4CxNdhveYlA"
+      }
+    },
+    {
+      "id": "1937-11-25-minor-swing",
+      "date": "1937-11-25",
+      "title": "Minor Swing",
+      "artist": "Quintette du Hot Club de France",
+      "edition": "Swing 23 · OLA-1990-1",
+      "ref": "rust",
+      "note": "Remember the outlines at the beginning and wait for their return at the end. In between, the repeated harmonic path gives Reinhardt and Stéphane Grappelli a meeting place even when their phrases travel in quite different directions.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:0NDjQezJaEC1KX9TfwEfzf",
+        "title": "Minor Swing",
+        "artists": [
+          "Django Reinhardt",
+          "Stéphane Grappelli",
+          "Quintette du Hot Club de France"
+        ],
+        "album": "Djangologie Vol6 / 1937",
+        "albumReleaseDate": "1970",
+        "durationMs": 196626,
+        "isrc": "FRZ113705332",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0NDjQezJaEC1KX9TfwEfzf"
+      }
+    },
+    {
+      "id": "1937-12-07-swinging-with-django",
+      "date": "1937-12-07",
+      "title": "Swinging with Django",
+      "artist": "Quintette du Hot Club de France",
+      "edition": "Swing 40 · OLA-1994-1",
+      "ref": "rust",
+      "note": "Michel Warlop adds a second violin to the group. Now try to separate the bowed lines from the sharp end of a guitar chord. Compare the crowded upper register with the room Grappelli had to himself in Minor Swing.",
+      "pass": 2,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:75LBvLhNCU8KWqeOr6BSOd",
+        "title": "Swinging with Django",
+        "artists": [
+          "Django Reinhardt",
+          "Stéphane Grappelli",
+          "Quintette du Hot Club de France",
+          "Michel Warlop"
+        ],
+        "album": "Djangologie Vol6 / 1937",
+        "albumReleaseDate": "1970",
+        "durationMs": 172160,
+        "isrc": "FRZ113705334",
+        "playable": true,
+        "url": "https://open.spotify.com/track/75LBvLhNCU8KWqeOr6BSOd"
+      }
+    },
+    {
+      "id": "1937-12-17-the-dipsy-doodle",
+      "date": "1937-12-17",
+      "title": "The Dipsy Doodle",
+      "artist": "Chick Webb with Ella Fitzgerald",
+      "edition": "Decca 1587 · 62887-A",
+      "ref": "rust",
+      "note": "Close the studio year with a second solution to the Dorsey band’s puzzle. Pay attention to where Fitzgerald takes a breath and whether the band fills the space. The same novelty can accommodate two quite distinct rhythmic personalities.",
+      "pass": 2,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:4tMo2o7agYzzTQq8ulhF5C",
+        "title": "The Dipsy Doodle",
+        "artists": [
+          "Ella Fitzgerald",
+          "Chick Webb"
+        ],
+        "album": "The Early Years - Part 1 (1935-1938)",
+        "albumReleaseDate": "1992-05-02",
+        "durationMs": 190560,
+        "isrc": "USMC13762887",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4tMo2o7agYzzTQq8ulhF5C"
+      }
+    },
+    {
+      "id": "1938-01-13-steppin-into-swing-society",
+      "date": "1938-01-13",
+      "title": "Steppin’ into Swing Society",
+      "artist": "Duke Ellington",
+      "edition": "Brunswick 8063 · M-713-1",
+      "ref": "rust",
+      "note": "Three days before Carnegie Hall, Ellington offers a wryly apt title for the occasion. Listen for the small individual inflections inside the polished ensemble. Some of these voices will shortly have a very different acoustic around them.",
+      "pass": 1,
+      "status": "unresolved",
+      "spotify": null,
+      "search": "https://open.spotify.com/search/Duke%20Ellington%20Steppin%E2%80%99%20into%20Swing%20Society",
+      "transferNote": "No convincing match. Retain in the guide only."
+    },
+    {
+      "id": "1938-01-16-dont-be-that-way",
+      "date": "1938-01-16",
+      "title": "Don’t Be That Way",
+      "artist": "Benny Goodman",
+      "edition": "Columbia A-1049 · concert opening",
+      "ref": "rust",
+      "note": "The room is now part of the record. Listen to the distance between the band and the audience and to how the response comes back. This is the first of six windows into a single evening, with much of the program between them omitted.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:4hKAtK5wZ2ionlboLtt5Qj",
+        "title": "Don't Be That Way - Live",
+        "artists": [
+          "Benny Goodman Big Band"
+        ],
+        "album": "Live At Carnegie Hall-1938 Complete",
+        "albumReleaseDate": "1938",
+        "durationMs": 252400,
+        "isrc": "USSM19908573",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4hKAtK5wZ2ionlboLtt5Qj"
+      }
+    },
+    {
+      "id": "1938-01-16-im-coming-virginia",
+      "date": "1938-01-16",
+      "title": "I’m Coming Virginia",
+      "artist": "Benny Goodman with Bobby Hackett",
+      "edition": "Columbia 45-X-39280 · concert history sequence",
+      "ref": "rust",
+      "note": "Carry the 1927 Trumbauer record into the hall. Bobby Hackett has the peculiar job of bringing Bix Beiderbecke to mind while sounding like a living musician. Try the earlier Ethel Waters vocal too, to put words back under the horn.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:552vLVm59480hKNAqR7ymP",
+        "title": "I'm Coming Virginia - Live",
+        "artists": [
+          "Benny Goodman"
+        ],
+        "album": "Live At Carnegie Hall-1938 Complete",
+        "albumReleaseDate": "1938",
+        "durationMs": 131106,
+        "isrc": "USSM19908576",
+        "playable": true,
+        "url": "https://open.spotify.com/track/552vLVm59480hKNAqR7ymP"
+      }
+    },
+    {
+      "id": "1938-01-16-blue-reverie",
+      "date": "1938-01-16",
+      "title": "Blue Reverie",
+      "artist": "Benny Goodman with Cootie Williams",
+      "edition": "Columbia A-1049 · concert history sequence",
+      "ref": "rust",
+      "note": "Less than a year has passed since the studio side. Listen to whose sound identifies the music when Goodman joins the Ellington players. The concert’s history lesson has caught up with musicians still busy writing the next chapter.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:4UCplmlBFhhX99K8LbBffr",
+        "title": "Blue Reverie - Live",
+        "artists": [
+          "Benny Goodman"
+        ],
+        "album": "Live At Carnegie Hall-1938 Complete",
+        "albumReleaseDate": "1938",
+        "durationMs": 211840,
+        "isrc": "USSM13800087",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4UCplmlBFhhX99K8LbBffr"
+      }
+    },
+    {
+      "id": "1938-01-16-honeysuckle-rose",
+      "date": "1938-01-16",
+      "title": "Honeysuckle Rose",
+      "artist": "Benny Goodman",
+      "edition": "Columbia A-1049 · concert jam session",
+      "ref": "rust",
+      "note": "Use Waller’s tune to keep your place in this extended jam. Each time a new player steps forward, listen first to the accompaniment. Find the point where a change of soloist seems to alter the tempo even though the pulse holds.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:6EBFq9aN6HbeLgrV7wfHus",
+        "title": "Honeysuckle Rose - Live",
+        "artists": [
+          "Benny Goodman"
+        ],
+        "album": "Live At Carnegie Hall-1938 Complete",
+        "albumReleaseDate": "1938",
+        "durationMs": 1002106,
+        "isrc": "USSM19908580",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6EBFq9aN6HbeLgrV7wfHus"
+      },
+      "transferNote": "Keep the extended concert jam, including the solo handoffs."
+    },
+    {
+      "id": "1938-01-16-sing-sing-sing",
+      "date": "1938-01-16",
+      "title": "Sing, Sing, Sing",
+      "artist": "Benny Goodman",
+      "edition": "Columbia A-1049 · concert finale",
+      "ref": "rust",
+      "note": "After the two studio sides, the surprise is how much further the band can go by quieting down. Wait for Jess Stacy’s exposed piano and hear what becomes possible once the drums and brass have set the scale of the evening.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:7uMH3LhITNf4xq4eDrfdah",
+        "title": "Sing Sing Sing (With a Swing) - Live",
+        "artists": [
+          "Benny Goodman"
+        ],
+        "album": "Live At Carnegie Hall-1938 Complete",
+        "albumReleaseDate": "1938",
+        "durationMs": 722173,
+        "isrc": "USSM19908593",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7uMH3LhITNf4xq4eDrfdah"
+      }
+    },
+    {
+      "id": "1938-01-16-big-johns-special",
+      "date": "1938-01-16",
+      "title": "Big John’s Special",
+      "artist": "Benny Goodman",
+      "edition": "Columbia A-1049 · concert encore",
+      "ref": "rust",
+      "note": "Leave the hall with a tune from the Henderson orbit. Compare the earlier Fletcher Henderson orchestra side in Volume 4. A concert advertised under one clarinetist’s name ends our selection with the work of Horace Henderson.",
+      "pass": 1,
+      "status": "API",
+      "spotify": {
+        "uri": "spotify:track:0TR0EH6eO8pzwzZufcEzsp",
+        "title": "Big John's Special - Live",
+        "artists": [
+          "Benny Goodman"
+        ],
+        "album": "Live At Carnegie Hall-1938 Complete",
+        "albumReleaseDate": "1938",
+        "durationMs": 220666,
+        "isrc": "USSM19908594",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0TR0EH6eO8pzwzZufcEzsp"
+      }
+    }
+  ]
+}

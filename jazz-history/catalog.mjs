@@ -96,7 +96,8 @@ export function review(key) {
     rows.length + ' recording choices · ' + payload.uris.length + ' Spotify tracks · ' + minutes + ' minutes on Spotify · ' + catalog.asOf,'',
     'Dates and editions describe the historical target. Track links open the selected transfer. Each source link gives the basis for the choice. Spotify metadata alone cannot establish a take.',''];
   if (omitted.length) lines.push('Outside the Spotify sequence · ' + omitted.join(', ') +
-    (rows.some(r => !r.spotify && r.listeningUrl) ? '. See the separate listening link in the table.' : '. Use the local links in the table.'),'');
+    (rows.some(r => !r.spotify && r.listeningUrl) ? '. See the separate listening link in the table.' :
+      rows.some(r => r.local?.length) ? '. Use the local links in the table.' : '. No matching Spotify transfer was found.'),'');
   lines.push('| Guide order | Spotify | Date | Recording | Artist | Edition | Evidence | Listening notes |',
     '|---:|---:|---|---|---|---|---|---|');
   let play = 0;

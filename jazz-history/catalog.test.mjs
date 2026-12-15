@@ -114,6 +114,25 @@ test('Volume 4 preserves the approved Spotify order and the separate Goodman sid
   assert.deepEqual(exported.volumes[3].entries.filter(r=>r.spotify).map(r=>r.spotifyPosition),payload.uris.map((_,i)=>i+1));
 });
 
+test('Volume 5 matches the approved preview and keeps the Ellington gap before Carnegie Hall', () => {
+  const volume = volumes['05'], rows = selectVolume(volume);
+  const {payload, omitted} = prepare(volume);
+  const preview = JSON.parse(read('volume-05/spotify-preview.json'));
+  const exported = JSON.parse(read('Jazz-History-01-05.json'));
+  const fifth = exported.volumes[4];
+  assert.deepEqual(exported.volumes.slice(0,4), JSON.parse(read('Jazz-History-01-04.json')).volumes);
+  assert.equal(rows.length,108);
+  assert.equal(payload.uris.length,107);
+  assert.deepEqual(omitted,['1938-01-13-steppin-into-swing-society']);
+  assert.equal(rows[101].id,omitted[0]);
+  assert.deepEqual(payload.uris,preview.recordings.map(r=>r.uri));
+  assert.deepEqual(fifth.entries.map(r=>r.id),volume.order);
+  assert.deepEqual(fifth.entries.map(r=>r.spotifyPosition),rows.map((r,i)=>r.spotify ? i+1-Number(i>101) : null));
+  assert.deepEqual(fifth.entries.filter(r=>r.spotify).map(r=>r.spotify.uri),payload.uris);
+  assert.equal(fifth.durationMs,preview.durationMs);
+  assert.equal(read('volume-05/listening.md'),review('05'));
+});
+
 test('saved listening guides and source audit reflect current selections', () => {
   for (const key of ['01','02']) assert.equal(read('volume-'+key+'/listening.md'),review(key));
   assert.equal(read('volume-02/candidates.md'),poolReport('02'));

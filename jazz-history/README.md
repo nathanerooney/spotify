@@ -2,7 +2,7 @@
 
 [Research approach and copy-ready continuation prompt](RESEARCH.md)
 
-[Excel workbook](Jazz-History-01-04.xlsx) · [JSON catalog in listening order](Jazz-History-01-04.json) · 446 guide entries across four volumes, including 443 Spotify tracks, two local-only recordings and one gap.
+[Excel workbook](Jazz-History-01-05.xlsx) · [JSON catalog in listening order](Jazz-History-01-05.json) · 554 guide entries across five volumes, including 550 Spotify tracks, two local-only recordings and two gaps.
 
 ## Listen and compare
 
@@ -12,6 +12,9 @@
 | 02 · 1925–1928 | [Listen on Spotify](https://open.spotify.com/playlist/7aQ28Fi1LovUoqXvvx9Ct4) · [Listening guide](volume-02/listening.md) · [Selected Spotify releases](volume-02/spotify-order.md) · [Comparison with the 163-track playlist](volume-02/candidates.md) | 107 tracks, about 5 h 30 min. November 18, 1925 through December 29, 1928. |
 | 03 · 1929–1932 | [Listen on Spotify](https://open.spotify.com/playlist/2CpsHSz1RNC6l5buO8Us52) · [Verified order](volume-03/spotify-order.md) · [Listening guide and session evidence](volume-03/listening.md) | 122 tracks, about 6 h 23 min. January 16, 1929 through December 13, 1932. |
 | 04 · 1932–1935 | [Listen on Spotify](https://open.spotify.com/playlist/3LjdRwvGZB8dTrObGZLaty) · [Verified order](volume-04/spotify-order.md) · [Listening guide](volume-04/listening.md) | 111 tracks, 5 h 37 min 59 s. December 21, 1932 through December 23, 1935. |
+| 05 · 1935–1938 | [Listen on Spotify](https://open.spotify.com/playlist/2c51nomblOjafA9FIion9P) · [Verified order](volume-05/spotify-order.md) · [Listening guide](volume-05/listening.md) · [Book notes](volume-05/book-notes.md) | 107 tracks, 5 h 51 min 46 s. December 24, 1935 through January 16, 1938. |
+
+Volume 5 keeps Duke Ellington’s Steppin’ into Swing Society at guide position 102 outside Spotify. The six Carnegie Hall selections at guide positions 103–108 play at Spotify positions 102–107.
 
 Volume 4 includes Ethel Waters with Benny Goodman at 30. [Goodman’s 1934 Moonglow](https://www.youtube.com/watch?v=UmNU_-0ZHmc) remains at guide position 47 outside Spotify. From guide position 48 onward, subtract one for the Spotify position.
 

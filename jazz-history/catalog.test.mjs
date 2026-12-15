@@ -153,6 +153,26 @@ test('Volume 6 preserves the first five volumes and skips four gaps in Spotify o
   assert.equal(read('volume-06/listening.md'),review('06'));
 });
 
+test('Volume 7 preserves the previous export and matches the verified Spotify positions', () => {
+  const volume = volumes['07'], rows = selectVolume(volume);
+  const {payload, omitted} = prepare(volume);
+  const preview = JSON.parse(read('volume-07/spotify-preview.json'));
+  const exported = JSON.parse(read('Jazz-History-01-07.json'));
+  const seventh = exported.volumes[6];
+  assert.deepEqual(exported.volumes.slice(0,6), JSON.parse(read('Jazz-History-01-06.json')).volumes);
+  assert.deepEqual([exported.entryCount, exported.spotifyCount, exported.localOnlyCount, exported.gapCount], [791,781,2,8]);
+  assert.equal(rows.length,122);
+  assert.equal(payload.uris.length,120);
+  assert.deepEqual(omitted,[rows[0].id, rows[6].id]);
+  assert.deepEqual(payload.uris,preview.recordings.map(r=>r.uri));
+  assert.deepEqual(seventh.entries.map(r=>r.id),volume.order);
+  assert.deepEqual(seventh.entries.map(r=>r.spotifyPosition),rows.map((_,i)=>preview.recordings.find(t=>t.guide===i+1)?.position ?? null));
+  assert.deepEqual(seventh.entries.filter(r=>r.spotify).map(r=>r.spotify.uri),payload.uris);
+  assert.equal(seventh.durationMs,preview.durationMs);
+  assert.equal(seventh.playlistUrl,preview.verification.playlistUrl);
+  assert.equal(read('volume-07/listening.md'),review('07'));
+});
+
 test('saved listening guides and source audit reflect current selections', () => {
   for (const key of ['01','02']) assert.equal(read('volume-'+key+'/listening.md'),review(key));
   assert.equal(read('volume-02/candidates.md'),poolReport('02'));

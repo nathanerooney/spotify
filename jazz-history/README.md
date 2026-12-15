@@ -2,11 +2,11 @@
 
 [Research approach and copy-ready continuation prompt](RESEARCH.md)
 
-[Excel workbook](Jazz-History-01-06.xlsx) · [JSON catalog in listening order](Jazz-History-01-06.json) · 669 guide entries across six volumes, including 661 Spotify tracks, two local-only recordings and six gaps.
+[Excel workbook](Jazz-History-01-07.xlsx) · [JSON catalog in listening order](Jazz-History-01-07.json) · 791 guide entries across seven volumes, including 781 Spotify tracks, two local-only recordings and eight gaps.
 
 ## Listen and compare
 
-[Volume 7 workbook](volume-07/Volume-07.xlsx) · [Volume 7 research JSON](volume-07/draft.json) · This volume is available separately from the consolidated Volumes 1–6 export.
+[Volume 7 workbook](volume-07/Volume-07.xlsx) · [Volume 7 research JSON](volume-07/draft.json)
 
 | Volume | Listening guide | Coverage |
 |---|---|---|

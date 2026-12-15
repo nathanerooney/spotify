@@ -1,6 +1,6 @@
 # Jazz History Vol. 05 — 1935–1938
 
-108 recording choices · 107 Spotify tracks · 352 minutes on Spotify · 2026-12-14
+108 recording choices · 107 Spotify tracks · 352 minutes on Spotify · 2026-12-15
 
 Dates and editions describe the historical target. Track links open the selected transfer. Each source link gives the basis for the choice. Spotify metadata alone cannot establish a take.
 

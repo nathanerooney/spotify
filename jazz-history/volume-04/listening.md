@@ -1,6 +1,6 @@
 # Jazz History Vol. 04 — 1932–1935
 
-112 recording choices · 111 Spotify tracks · 338 minutes on Spotify · 2026-12-14
+112 recording choices · 111 Spotify tracks · 338 minutes on Spotify · 2026-12-15
 
 Dates and editions describe the historical target. Track links open the selected transfer. Each source link gives the basis for the choice. Spotify metadata alone cannot establish a take.
 

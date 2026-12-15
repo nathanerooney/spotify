@@ -1,0 +1,1823 @@
+{
+  "state": "Preview only",
+  "asOf": "2026-12-14",
+  "account": "nathan_rooney",
+  "name": "Jazz History Vol. 06 — 1938–1939",
+  "description": "From Eddie Condon’s Carnegie sides on January 17, 1938 through Coleman Hawkins’s Body and Soul on October 11, 1939. Swing, boogie-woogie, voices and electric guitar.",
+  "public": false,
+  "count": 111,
+  "durationMs": 19873054,
+  "recordings": [
+    {
+      "position": 1,
+      "guide": 1,
+      "id": "1938-01-17-carnegie-drag",
+      "uri": "spotify:track:59EQ1iCtowWkwyBCqezzcS",
+      "title": "Carnegie Drag",
+      "artists": [
+        "Eddie Condon"
+      ],
+      "album": "1927-1943",
+      "albumReleaseDate": "1997-01-01",
+      "durationMs": 196933,
+      "isrc": "uscgh0763064",
+      "playable": true,
+      "url": "https://open.spotify.com/track/59EQ1iCtowWkwyBCqezzcS"
+    },
+    {
+      "position": 2,
+      "guide": 2,
+      "id": "1938-01-17-carnegie-jump",
+      "uri": "spotify:track:3czZXZxjPpA0Vr9mYHD8wI",
+      "title": "Carnegie Jump",
+      "artists": [
+        "Eddie Condon"
+      ],
+      "album": "1927-1943",
+      "albumReleaseDate": "1997-01-01",
+      "durationMs": 163226,
+      "isrc": "uscgh0763063",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3czZXZxjPpA0Vr9mYHD8wI"
+    },
+    {
+      "position": 3,
+      "guide": 3,
+      "id": "1938-01-18-ring-dem-bells",
+      "uri": "spotify:track:5Gi1LHxpMAhz0CXyOQmfDh",
+      "title": "Ring Dem Bells",
+      "artists": [
+        "Lionel Hampton"
+      ],
+      "album": "The Essential Lionel Hampton",
+      "albumReleaseDate": "2014-03-07",
+      "durationMs": 202560,
+      "isrc": "USBB10000259",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5Gi1LHxpMAhz0CXyOQmfDh"
+    },
+    {
+      "position": 4,
+      "guide": 4,
+      "id": "1938-01-18-dont-be-that-way",
+      "uri": "spotify:track:7lz2zICKohIxEa7Ka5FNVz",
+      "title": "Don't be that way",
+      "artists": [
+        "Lionel Hampton"
+      ],
+      "album": "Classics 1937-1939",
+      "albumReleaseDate": "2005-12-15",
+      "durationMs": 155373,
+      "isrc": "FR6V89000290",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7lz2zICKohIxEa7Ka5FNVz"
+    },
+    {
+      "position": 5,
+      "guide": 5,
+      "id": "1938-01-31-daphne",
+      "uri": "spotify:track:5Xf76fjBg295cz5Wzq3D6w",
+      "title": "Daphne",
+      "artists": [
+        "Django Reinhardt",
+        "Django's Music"
+      ],
+      "album": "Reinhardt, Django: Nuages (1940)",
+      "albumReleaseDate": "2004-08-05",
+      "durationMs": 171733,
+      "isrc": "HKI190307601",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5Xf76fjBg295cz5Wzq3D6w"
+    },
+    {
+      "position": 6,
+      "guide": 6,
+      "id": "1938-02-02-the-gal-from-joes",
+      "uri": "spotify:track:4d3S005NgXaA2Wl7R0ah5g",
+      "title": "The Gal from Joe's",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "album": "The Duke: The Columbia Years (1927-1962)",
+      "albumReleaseDate": "2000-01-31",
+      "durationMs": 173933,
+      "isrc": "USSM13800096",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4d3S005NgXaA2Wl7R0ah5g"
+    },
+    {
+      "position": 7,
+      "guide": 7,
+      "id": "1938-02-08-little-joe-from-chicago",
+      "uri": "spotify:track:1x8eOBSrUjlhiecYBpi8tQ",
+      "title": "Little Joe from Chicago",
+      "artists": [
+        "Andy Kirk"
+      ],
+      "album": "Sax Appeal!",
+      "albumReleaseDate": "1935-01-09",
+      "durationMs": 171773,
+      "isrc": "DEUE12610787",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1x8eOBSrUjlhiecYBpi8tQ"
+    },
+    {
+      "position": 8,
+      "guide": 8,
+      "id": "1938-02-16-sent-for-you-yesterday-and-here-you-come-today",
+      "uri": "spotify:track:0jXSghMAEE2ImajlWNBoiT",
+      "title": "Sent For You Yesterday",
+      "artists": [
+        "Count Basie"
+      ],
+      "album": "The Complete Decca Recordings",
+      "albumReleaseDate": "1992-01-01",
+      "durationMs": 178959,
+      "isrc": "USMC13863286",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0jXSghMAEE2ImajlWNBoiT"
+    },
+    {
+      "position": 9,
+      "guide": 9,
+      "id": "1938-02-16-every-tub",
+      "uri": "spotify:track:2OtwjAjo4ONREEHmviPL1M",
+      "title": "Every Tub",
+      "artists": [
+        "Count Basie"
+      ],
+      "album": "The Complete Decca Recordings",
+      "albumReleaseDate": "1992-01-01",
+      "durationMs": 195999,
+      "isrc": "USMC13863287",
+      "playable": true,
+      "url": "https://open.spotify.com/track/2OtwjAjo4ONREEHmviPL1M"
+    },
+    {
+      "position": 10,
+      "guide": 10,
+      "id": "1938-02-16-swinging-the-blues",
+      "uri": "spotify:track:6e3kI3nnfqcSUWBFvyFKCP",
+      "title": "Swingin' The Blues",
+      "artists": [
+        "Count Basie"
+      ],
+      "album": "The Complete Decca Recordings",
+      "albumReleaseDate": "1992-01-01",
+      "durationMs": 167906,
+      "isrc": "USMC13863289",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6e3kI3nnfqcSUWBFvyFKCP"
+    },
+    {
+      "position": 11,
+      "guide": 11,
+      "id": "1938-02-16-dont-be-that-way",
+      "uri": "spotify:track:7Bto5shUBaNnD3YDv1rnXv",
+      "title": "Don't Be That Way",
+      "artists": [
+        "Benny Goodman"
+      ],
+      "album": "The Essential Benny Goodman",
+      "albumReleaseDate": "2007-05-22",
+      "durationMs": 201586,
+      "isrc": "USBB10400143",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7Bto5shUBaNnD3YDv1rnXv"
+    },
+    {
+      "position": 12,
+      "guide": 12,
+      "id": "1938-02-16-one-oclock-jump",
+      "uri": "spotify:track:2fh1OMphmD4chKuSapS7Lj",
+      "title": "One O'Clock Jump",
+      "artists": [
+        "Benny Goodman"
+      ],
+      "album": "Sing, Sing, Sing",
+      "albumReleaseDate": "1987-09-01",
+      "durationMs": 192960,
+      "isrc": "USBB10400144",
+      "playable": true,
+      "url": "https://open.spotify.com/track/2fh1OMphmD4chKuSapS7Lj"
+    },
+    {
+      "position": 13,
+      "guide": 13,
+      "id": "1938-02-17-the-flat-foot-floogie",
+      "uri": "spotify:track:7GaZIBNgA8O4zm7kZH9cXX",
+      "title": "The Flat Foot Floogee",
+      "artists": [
+        "Slim & Slam"
+      ],
+      "album": "1938-1939",
+      "albumReleaseDate": "1996",
+      "durationMs": 171693,
+      "isrc": "ushm80598642",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7GaZIBNgA8O4zm7kZH9cXX"
+    },
+    {
+      "position": 14,
+      "guide": 14,
+      "id": "1938-02-17-in-the-mood",
+      "uri": "spotify:track:2MB9g24JCcBsQEiBHyjz0F",
+      "title": "In the Mood",
+      "artists": [
+        "Edgar Hayes"
+      ],
+      "album": "Kentuckian Bandleader",
+      "albumReleaseDate": "2022-09-16",
+      "durationMs": 198960,
+      "isrc": "AUXN22266679",
+      "playable": true,
+      "url": "https://open.spotify.com/track/2MB9g24JCcBsQEiBHyjz0F"
+    },
+    {
+      "position": 15,
+      "guide": 15,
+      "id": "1938-03-03-i-let-a-song-go-out-of-my-heart",
+      "uri": "spotify:track:5nFgEPwbnJYJZsj6evlv4y",
+      "title": "I Let a Song Go Out of My Heart",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "album": "The Essential Duke Ellington",
+      "albumReleaseDate": "2007-09-04",
+      "durationMs": 185000,
+      "isrc": "USSM13800065",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5nFgEPwbnJYJZsj6evlv4y"
+    },
+    {
+      "position": 16,
+      "guide": 16,
+      "id": "1938-03-03-braggin-in-brass",
+      "uri": "spotify:track:18XTiqtp6pqjBFwyG5EZjX",
+      "title": "Braggin' in Brass - From the Broadway Revue, \"Cotton Club Parade of 1938\"",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "album": "The Duke: The Columbia Years (1927-1962)",
+      "albumReleaseDate": "2000-01-31",
+      "durationMs": 163533,
+      "isrc": "USSM13800097",
+      "playable": true,
+      "url": "https://open.spotify.com/track/18XTiqtp6pqjBFwyG5EZjX"
+    },
+    {
+      "position": 17,
+      "guide": 17,
+      "id": "1938-03-18-laughing-at-life",
+      "uri": "spotify:track:5OBlFXUA10JkvKZEKX0owc",
+      "title": "Laughing At Life",
+      "artists": [
+        "Kansas City Five",
+        "Lester Young"
+      ],
+      "album": "The \"Kansas City\" Sessions",
+      "albumReleaseDate": "1997-01-01",
+      "durationMs": 187733,
+      "isrc": "USMC13848390",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5OBlFXUA10JkvKZEKX0owc"
+    },
+    {
+      "position": 18,
+      "guide": 18,
+      "id": "1938-03-18-good-morning-blues",
+      "uri": "spotify:track:4dwOfxBsTFFHjP08TG4ZlB",
+      "title": "Good Morning Blues",
+      "artists": [
+        "Kansas City Five",
+        "Lester Young"
+      ],
+      "album": "The \"Kansas City\" Sessions",
+      "albumReleaseDate": "1997-01-01",
+      "durationMs": 173933,
+      "isrc": "USMC13848391",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4dwOfxBsTFFHjP08TG4ZlB"
+    },
+    {
+      "position": 19,
+      "guide": 20,
+      "id": "1938-05-02-a-tisket-a-tasket",
+      "uri": "spotify:track:78rkBokCZzFn6KJ04P3zyg",
+      "title": "A-Tisket, A-Tasket",
+      "artists": [
+        "Ella Fitzgerald",
+        "Chick Webb"
+      ],
+      "album": "The Early Years - Part 1 (1935-1938)",
+      "albumReleaseDate": "1992-05-02",
+      "durationMs": 159733,
+      "isrc": "USMC13846860",
+      "playable": true,
+      "url": "https://open.spotify.com/track/78rkBokCZzFn6KJ04P3zyg"
+    },
+    {
+      "position": 20,
+      "guide": 21,
+      "id": "1938-05-11-you-go-to-my-head",
+      "uri": "spotify:track:2gO8JWuzl0U9PtwcVnIsEa",
+      "title": "You Go to My Head - Take 1",
+      "artists": [
+        "Billie Holiday"
+      ],
+      "album": "Lady Day: The Complete Billie Holiday On Columbia (1933-1944)",
+      "albumReleaseDate": "2001-10-01",
+      "durationMs": 172426,
+      "isrc": "USSM13800004",
+      "playable": true,
+      "url": "https://open.spotify.com/track/2gO8JWuzl0U9PtwcVnIsEa"
+    },
+    {
+      "position": 21,
+      "guide": 22,
+      "id": "1938-05-13-when-the-saints-go-marching-in",
+      "uri": "spotify:track:3GMxobnrcay3xl6jJ7fbVz",
+      "title": "When The Saints Go Marching In",
+      "artists": [
+        "Louis Armstrong"
+      ],
+      "album": "Louis Armstrong Of New Orleans",
+      "albumReleaseDate": "1989",
+      "durationMs": 162160,
+      "isrc": "USMC13863778",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3GMxobnrcay3xl6jJ7fbVz"
+    },
+    {
+      "position": 22,
+      "guide": 23,
+      "id": "1938-06-06-blue-and-sentimental",
+      "uri": "spotify:track:4BZRTQXbK2nn9DP4Vpkstl",
+      "title": "Blue And Sentimental",
+      "artists": [
+        "Count Basie"
+      ],
+      "album": "The Complete Decca Recordings",
+      "albumReleaseDate": "1992-01-01",
+      "durationMs": 192666,
+      "isrc": "USMC13863919",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4BZRTQXbK2nn9DP4Vpkstl"
+    },
+    {
+      "position": 23,
+      "guide": 24,
+      "id": "1938-06-06-doggin-around",
+      "uri": "spotify:track:13VjhfBNlRV7IfvBMhxfue",
+      "title": "Doggin' Around",
+      "artists": [
+        "Count Basie"
+      ],
+      "album": "The Complete Decca Recordings",
+      "albumReleaseDate": "1992-01-01",
+      "durationMs": 184226,
+      "isrc": "USMC13863920",
+      "playable": true,
+      "url": "https://open.spotify.com/track/13VjhfBNlRV7IfvBMhxfue"
+    },
+    {
+      "position": 24,
+      "guide": 25,
+      "id": "1938-06-10-the-flat-foot-floogie",
+      "uri": "spotify:track:3UzFNEcWJOSmghr7isA43X",
+      "title": "Flat Foot Floogie",
+      "artists": [
+        "Louis Armstrong",
+        "The Mills Brothers"
+      ],
+      "album": "Louis Armstrong And The Mills Brothers",
+      "albumReleaseDate": "1954-01-01",
+      "durationMs": 177165,
+      "isrc": "USMC15401366",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3UzFNEcWJOSmghr7isA43X"
+    },
+    {
+      "position": 25,
+      "guide": 26,
+      "id": "1938-06-14-billet-doux",
+      "uri": "spotify:track:2aTNA3HbIqOQbhMluVpaZ0",
+      "title": "Billets doux",
+      "artists": [
+        "Django Reinhardt"
+      ],
+      "album": "Swing From Paris",
+      "albumReleaseDate": "2000-01-01",
+      "durationMs": 174946,
+      "isrc": "FRZ023580090",
+      "playable": true,
+      "url": "https://open.spotify.com/track/2aTNA3HbIqOQbhMluVpaZ0"
+    },
+    {
+      "position": 26,
+      "guide": 27,
+      "id": "1938-06-14-swing-from-paris",
+      "uri": "spotify:track:5jFDqzBN8lpJIiCW1vD7e5",
+      "title": "Swing From Paris",
+      "artists": [
+        "Django Reinhardt"
+      ],
+      "album": "Jazz in Paris: 50 Reasons To Love Paris",
+      "albumReleaseDate": "2020-03-20",
+      "durationMs": 153266,
+      "isrc": "FRZ023580100",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5jFDqzBN8lpJIiCW1vD7e5"
+    },
+    {
+      "position": 27,
+      "guide": 28,
+      "id": "1938-07-19-nagasaki",
+      "uri": "spotify:track:3HPOkONXq6T0b7tAQMyMpu",
+      "title": "Nagasaki",
+      "artists": [
+        "Gene Krupa"
+      ],
+      "album": "Sing, Sing, Sing with Gene Krupa",
+      "albumReleaseDate": "1953-04-14",
+      "durationMs": 151693,
+      "isrc": "DEUD92335903",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3HPOkONXq6T0b7tAQMyMpu"
+    },
+    {
+      "position": 28,
+      "guide": 29,
+      "id": "1938-07-21-im-in-the-mood-for-swing",
+      "uri": "spotify:track:0oV8kuX4KXnI2e6gUqDbpw",
+      "title": "I'm in the Mood for Swing",
+      "artists": [
+        "Lionel Hampton",
+        "Benny Carter"
+      ],
+      "album": "The Complete Victor Lionel Hampton Sessions, Vol. 1",
+      "albumReleaseDate": "2007-04-07",
+      "durationMs": 167773,
+      "isrc": "USBB10000273",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0oV8kuX4KXnI2e6gUqDbpw"
+    },
+    {
+      "position": 29,
+      "guide": 30,
+      "id": "1938-07-24-begin-the-beguine",
+      "uri": "spotify:track:1H13WKDhOgwVeWzveBPTh0",
+      "title": "Begin The Beguine",
+      "artists": [
+        "Artie Shaw"
+      ],
+      "album": "The Essential Artie Shaw",
+      "albumReleaseDate": "2005-06-28",
+      "durationMs": 194933,
+      "isrc": "USBB19700689",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1H13WKDhOgwVeWzveBPTh0"
+    },
+    {
+      "position": 30,
+      "guide": 31,
+      "id": "1938-07-24-back-bay-shuffle",
+      "uri": "spotify:track:1ACsZPUFGE1lN5FzcQOw03",
+      "title": "Back Bay Shuffle",
+      "artists": [
+        "Artie Shaw"
+      ],
+      "album": "The Essential Artie Shaw",
+      "albumReleaseDate": "2005-06-28",
+      "durationMs": 194200,
+      "isrc": "USBB19800724",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1ACsZPUFGE1lN5FzcQOw03"
+    },
+    {
+      "position": 31,
+      "guide": 32,
+      "id": "1938-07-24-any-old-time",
+      "uri": "spotify:track:5laScgxkUUe2jlJu01aKRJ",
+      "title": "Any Old Time",
+      "artists": [
+        "Artie Shaw",
+        "Billie Holiday"
+      ],
+      "album": "Ultimate Big Band Collection: Artie Shaw",
+      "albumReleaseDate": "2011-03-01",
+      "durationMs": 189786,
+      "isrc": "USBB10000410",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5laScgxkUUe2jlJu01aKRJ"
+    },
+    {
+      "position": 32,
+      "guide": 33,
+      "id": "1938-08-09-prelude-to-a-kiss",
+      "uri": "spotify:track:0AJ9oPB0txqylWUq4T2dgd",
+      "title": "Prelude to a Kiss",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "album": "The Duke: The Columbia Years (1927-1962)",
+      "albumReleaseDate": "2000-01-31",
+      "durationMs": 176000,
+      "isrc": "USSM13800100",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0AJ9oPB0txqylWUq4T2dgd"
+    },
+    {
+      "position": 33,
+      "guide": 34,
+      "id": "1938-08-17-wacky-dust",
+      "uri": "spotify:track:1oRyIMq5okdTv4Owdblt2m",
+      "title": "Wacky Dust",
+      "artists": [
+        "Ella Fitzgerald",
+        "Chick Webb"
+      ],
+      "album": "The Early Years - Part 1 (1935-1938)",
+      "albumReleaseDate": "1992-05-02",
+      "durationMs": 182960,
+      "isrc": "USMC13864459",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1oRyIMq5okdTv4Owdblt2m"
+    },
+    {
+      "position": 34,
+      "guide": 35,
+      "id": "1938-08-22-texas-shuffle",
+      "uri": "spotify:track:7rpQAfr4064s65u8817OjU",
+      "title": "Texas Shuffle",
+      "artists": [
+        "Count Basie"
+      ],
+      "album": "The Complete Decca Recordings",
+      "albumReleaseDate": "1992-01-01",
+      "durationMs": 189199,
+      "isrc": "USMC13864473",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7rpQAfr4064s65u8817OjU"
+    },
+    {
+      "position": 35,
+      "guide": 36,
+      "id": "1938-08-22-jumpin-at-the-woodside",
+      "uri": "spotify:track:7fQ36cp4KwU3MRBjHoiR4L",
+      "title": "Jumpin' At The Woodside",
+      "artists": [
+        "Count Basie"
+      ],
+      "album": "The Complete Decca Recordings",
+      "albumReleaseDate": "1992-01-01",
+      "durationMs": 190026,
+      "isrc": "USMC13864474",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7fQ36cp4KwU3MRBjHoiR4L"
+    },
+    {
+      "position": 36,
+      "guide": 38,
+      "id": "1938-08-28-lonesome-road",
+      "uri": "spotify:track:5M6FjsEJfyzyks5XXnJkSy",
+      "title": "Lonesome Road - Pipe Organ",
+      "artists": [
+        "Fats Waller"
+      ],
+      "album": "The London Suites and Assorted Rarities",
+      "albumReleaseDate": "2022-04-08",
+      "durationMs": 161400,
+      "isrc": "USCXG2200164",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5M6FjsEJfyzyks5XXnJkSy"
+    },
+    {
+      "position": 37,
+      "guide": 39,
+      "id": "1938-09-09-harlem-on-saturday-night",
+      "uri": "spotify:track:1it29SVLL2fhnfQvdaR52p",
+      "title": "Harlem on Saturday Night",
+      "artists": [
+        "Lil Hardin Armstrong"
+      ],
+      "album": "You Are Locked Up In My Heart",
+      "albumReleaseDate": "1931-01-09",
+      "durationMs": 162973,
+      "isrc": "DEUE12636756",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1it29SVLL2fhnfQvdaR52p"
+    },
+    {
+      "position": 38,
+      "guide": 40,
+      "id": "1938-09-15-the-very-thought-of-you",
+      "uri": "spotify:track:5myJUFhCIrOGoIFfof3JfQ",
+      "title": "The Very Thought of You",
+      "artists": [
+        "Billie Holiday"
+      ],
+      "album": "Lady Day: The Complete Billie Holiday On Columbia (1933-1944)",
+      "albumReleaseDate": "2001-10-01",
+      "durationMs": 164893,
+      "isrc": "USSM13800041",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5myJUFhCIrOGoIFfof3JfQ"
+    },
+    {
+      "position": 39,
+      "guide": 41,
+      "id": "1938-09-16-boogie-woogie",
+      "uri": "spotify:track:5YYbVEtvB0PHxYVXrJTDpM",
+      "title": "Boogie Woogie",
+      "artists": [
+        "Tommy Dorsey"
+      ],
+      "album": "The Sentimental Gentleman Of Swing - The Tommy Dorsey Centennial Collection",
+      "albumReleaseDate": "2005-10-04",
+      "durationMs": 189786,
+      "isrc": "USBB19800727",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5YYbVEtvB0PHxYVXrJTDpM"
+    },
+    {
+      "position": 40,
+      "guide": 42,
+      "id": "1938-09-27-way-down-yonder-in-new-orleans",
+      "uri": "spotify:track:5y2hJh8EX0Bv27KXIKiALK",
+      "title": "Way Down Yonder In New Orleans",
+      "artists": [
+        "Lester Young",
+        "Kansas City Six"
+      ],
+      "album": "The \"Kansas City\" Sessions",
+      "albumReleaseDate": "1997-01-01",
+      "durationMs": 182760,
+      "isrc": "USMC13848372",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5y2hJh8EX0Bv27KXIKiALK"
+    },
+    {
+      "position": 41,
+      "guide": 43,
+      "id": "1938-09-27-pagin-the-devil",
+      "uri": "spotify:track:256saCC96WjkwPrDYqSubI",
+      "title": "Pagin' The Devil",
+      "artists": [
+        "Lester Young",
+        "Kansas City Six"
+      ],
+      "album": "The \"Kansas City\" Sessions",
+      "albumReleaseDate": "1997-01-01",
+      "durationMs": 179840,
+      "isrc": "USMC13848380",
+      "playable": true,
+      "url": "https://open.spotify.com/track/256saCC96WjkwPrDYqSubI"
+    },
+    {
+      "position": 42,
+      "guide": 44,
+      "id": "1938-09-27-nightmare",
+      "uri": "spotify:track:2Z3ZqLsK5YxY756378DOEM",
+      "title": "Nightmare",
+      "artists": [
+        "Artie Shaw"
+      ],
+      "album": "Ultimate Big Band Collection: Artie Shaw",
+      "albumReleaseDate": "2011-03-01",
+      "durationMs": 168160,
+      "isrc": "USBB10000411",
+      "playable": true,
+      "url": "https://open.spotify.com/track/2Z3ZqLsK5YxY756378DOEM"
+    },
+    {
+      "position": 43,
+      "guide": 45,
+      "id": "1938-09-27-non-stop-flight",
+      "uri": "spotify:track:1exg5svsCVho0cxr2ukhQw",
+      "title": "Non Stop Flight",
+      "artists": [
+        "Artie Shaw"
+      ],
+      "album": "The Essential Artie Shaw",
+      "albumReleaseDate": "2005-06-28",
+      "durationMs": 166520,
+      "isrc": "USBB19800717",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1exg5svsCVho0cxr2ukhQw"
+    },
+    {
+      "position": 44,
+      "guide": 46,
+      "id": "1938-10-11-down-home-jump",
+      "uri": "spotify:track:0ItO5r35kT7fRhmAo6aWbd",
+      "title": "Down Home Jump",
+      "artists": [
+        "Lionel Hampton"
+      ],
+      "album": "The Complete Victor Lionel Hampton Sessions, Vol. 1",
+      "albumReleaseDate": "2007-04-07",
+      "durationMs": 196346,
+      "isrc": "USBB10000271",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0ItO5r35kT7fRhmAo6aWbd"
+    },
+    {
+      "position": 45,
+      "guide": 47,
+      "id": "1938-10-13-two-sleepy-people",
+      "uri": "spotify:track:0eInL1bLAFdHJDL04R0OCP",
+      "title": "Two Sleepy People",
+      "artists": [
+        "Fats Waller"
+      ],
+      "album": "If You Got To Ask, You Ain't Got It!",
+      "albumReleaseDate": "1926",
+      "durationMs": 183560,
+      "isrc": "USBB10600043",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0eInL1bLAFdHJDL04R0OCP"
+    },
+    {
+      "position": 46,
+      "guide": 49,
+      "id": "1938-10-14-the-big-noise-from-winnetka",
+      "uri": "spotify:track:6t7QP1dczlcZN59xre45sU",
+      "title": "The Big Noise From Winnetka",
+      "artists": [
+        "Bob Crosby & His Orchestra",
+        "Bob Haggart",
+        "Ray Bauduc"
+      ],
+      "album": "South Rampart Street Parade",
+      "albumReleaseDate": "1992-01-01",
+      "durationMs": 154066,
+      "isrc": "USMC13691518",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6t7QP1dczlcZN59xre45sU"
+    },
+    {
+      "position": 47,
+      "guide": 50,
+      "id": "1938-10-28-rehearsin-for-a-nervous-breakdown",
+      "uri": "spotify:track:1cE0hZfr9CgN0H3S3u13jj",
+      "title": "Rehearsin' For A Nervous Breakdown",
+      "artists": [
+        "John Kirby And His Onyx Club Boys (Charlie Shavers)"
+      ],
+      "album": "The Ultimate Jazz Archive 21 (2 Of 4)",
+      "albumReleaseDate": "2007-02-18",
+      "durationMs": 155866,
+      "isrc": "US2Y30704185",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1cE0hZfr9CgN0H3S3u13jj"
+    },
+    {
+      "position": 48,
+      "guide": 51,
+      "id": "1938-10-28-undecided",
+      "uri": "spotify:track:6Rg7rcHpKYBdWESHiT6VT2",
+      "title": "Undecided",
+      "artists": [
+        "John Kirby And His Onyx Club Boys (Charlie Shavers)"
+      ],
+      "album": "The Ultimate Jazz Archive 21 (2 Of 4)",
+      "albumReleaseDate": "2007-02-18",
+      "durationMs": 176799,
+      "isrc": "US2Y30704184",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6Rg7rcHpKYBdWESHiT6VT2"
+    },
+    {
+      "position": 49,
+      "guide": 52,
+      "id": "1938-10-31-rock-me",
+      "uri": "spotify:track:3Gak5BQMg8YbytCZoJoKQk",
+      "title": "Rock Me - 1938 Single Version",
+      "artists": [
+        "Sister Rosetta Tharpe"
+      ],
+      "album": "Men Are Like Street Cars - Women Blues Singers 1928 - 1969",
+      "albumReleaseDate": "1999-01-01",
+      "durationMs": 159426,
+      "isrc": "USMC10400359",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3Gak5BQMg8YbytCZoJoKQk"
+    },
+    {
+      "position": 50,
+      "guide": 53,
+      "id": "1938-11-16-shorty-george",
+      "uri": "spotify:track:10YY3e6m491QY1YNJ7fl47",
+      "title": "Shorty George",
+      "artists": [
+        "Count Basie"
+      ],
+      "album": "The Complete Decca Recordings",
+      "albumReleaseDate": "1992-01-01",
+      "durationMs": 166532,
+      "isrc": "USMC13864747",
+      "playable": true,
+      "url": "https://open.spotify.com/track/10YY3e6m491QY1YNJ7fl47"
+    },
+    {
+      "position": 51,
+      "guide": 54,
+      "id": "1938-11-16-panassie-stomp",
+      "uri": "spotify:track:3I7XxBvQ4s33IBbGHytST8",
+      "title": "Panassie Stomp",
+      "artists": [
+        "Count Basie"
+      ],
+      "album": "The Complete Decca Recordings",
+      "albumReleaseDate": "1992-01-01",
+      "durationMs": 167332,
+      "isrc": "USMC13864750",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3I7XxBvQ4s33IBbGHytST8"
+    },
+    {
+      "position": 52,
+      "guide": 55,
+      "id": "1938-11-16-conga-de-noche",
+      "uri": "spotify:track:5QV1JsCHaExT4SuPLqpJVY",
+      "title": "Conga de Noche",
+      "artists": [
+        "Xavier Cugat & His Orchestra",
+        "Catalino Rolon"
+      ],
+      "album": "One, Two, Three, Kick. Congas",
+      "albumReleaseDate": "2019-12-14",
+      "durationMs": 176355,
+      "isrc": "GBLPF0249313",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5QV1JsCHaExT4SuPLqpJVY"
+    },
+    {
+      "position": 53,
+      "guide": 56,
+      "id": "1938-11-16-chant-in-the-night",
+      "uri": "spotify:track:3QICVuYIhLbw1K5y95O66H",
+      "title": "Chant in the Night - 78rpm Version",
+      "artists": [
+        "Sidney Bechet"
+      ],
+      "album": "The Essential Sidney Bechet",
+      "albumReleaseDate": "2014-03-07",
+      "durationMs": 143520,
+      "isrc": "USSM13900189",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3QICVuYIhLbw1K5y95O66H"
+    },
+    {
+      "position": 54,
+      "guide": 57,
+      "id": "1938-11-17-softly-as-in-a-morning-sunrise",
+      "uri": "spotify:track:6y8ptSvYTlhjzhnZKmEf5z",
+      "title": "Softly, As In A Morning Sunrise",
+      "artists": [
+        "Artie Shaw"
+      ],
+      "album": "The Essential Artie Shaw",
+      "albumReleaseDate": "2005-06-28",
+      "durationMs": 192240,
+      "isrc": "USBB10000308",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6y8ptSvYTlhjzhnZKmEf5z"
+    },
+    {
+      "position": 55,
+      "guide": 58,
+      "id": "1938-11-28-san-antonio-rose",
+      "uri": "spotify:track:1MIdHr7RXEy7j8JxJBWKUs",
+      "title": "San Antonio Rose",
+      "artists": [
+        "Bob Wills & His Texas Playboys"
+      ],
+      "album": "The Essential Bob Wills And His Texas Playboys",
+      "albumReleaseDate": "2013-11-19",
+      "durationMs": 152533,
+      "isrc": "USSM10600833",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1MIdHr7RXEy7j8JxJBWKUs"
+    },
+    {
+      "position": 56,
+      "guide": 59,
+      "id": "1938-11-28-really-the-blues",
+      "uri": "spotify:track:0RB30o6sj3ZlVRPlHh8cZj",
+      "title": "Really the Blues - Remastered 2022",
+      "artists": [
+        "Tommy Ladnier",
+        "Sidney Bechet",
+        "Mezz Merrow"
+      ],
+      "album": "Great Jazz - Great Trumpets 1936-1952 (Remaster)",
+      "albumReleaseDate": "2022-03-28",
+      "durationMs": 216080,
+      "isrc": "GBBMR2232511",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0RB30o6sj3ZlVRPlHh8cZj"
+    },
+    {
+      "position": 57,
+      "guide": 60,
+      "id": "1938-12-06-marys-idea",
+      "uri": "spotify:track:0VUqdh5UjBzlt7bCzHt3Lo",
+      "title": "Mary's Idea",
+      "artists": [
+        "Andy Kirk",
+        "Mary Lou Williams"
+      ],
+      "album": "Mary's Idea",
+      "albumReleaseDate": "1993-01-05",
+      "durationMs": 178866,
+      "isrc": "USGR10401288",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0VUqdh5UjBzlt7bCzHt3Lo"
+    },
+    {
+      "position": 58,
+      "guide": 61,
+      "id": "1938-12-20-honey-in-the-bee-ball",
+      "uri": "spotify:track:5bGJXOUy5EE57XOrnuDFHo",
+      "title": "Honey In The Bee Ball",
+      "artists": [
+        "Louis Jordon's Elks Rendezvous Band"
+      ],
+      "album": "The Complete Decca Recordings 1938-1939",
+      "albumReleaseDate": "2026-11-27",
+      "durationMs": 189800,
+      "isrc": "USMC13864826",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5bGJXOUy5EE57XOrnuDFHo"
+    },
+    {
+      "position": 59,
+      "guide": 63,
+      "id": "1938-12-23-deep-purple",
+      "uri": "spotify:track:7wMkkbK0EMnkzveWCu2i4F",
+      "title": "Deep Purple",
+      "artists": [
+        "Larry Clinton",
+        "Bea Wain"
+      ],
+      "album": "Presenting Larry Clinton",
+      "albumReleaseDate": "1937-12-15",
+      "durationMs": 222493,
+      "isrc": "DEXO42349168",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7wMkkbK0EMnkzveWCu2i4F"
+    },
+    {
+      "position": 60,
+      "guide": 64,
+      "id": "1938-12-23-blues-with-lips",
+      "uri": "spotify:track:6QwCIcfravz96Ke2NsNiWY",
+      "title": "Blues With Lips",
+      "artists": [
+        "Hot Lips Page",
+        "Count Basie"
+      ],
+      "album": "Swinging At Carnegie Hall (Live)",
+      "albumReleaseDate": "2000-01-01",
+      "durationMs": 191333,
+      "isrc": "USVG20083857",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6QwCIcfravz96Ke2NsNiWY"
+    },
+    {
+      "position": 61,
+      "guide": 65,
+      "id": "1938-12-30-roll-em-pete",
+      "uri": "spotify:track:23DnwVRtZDPDCKeF1mXxoa",
+      "title": "Roll 'Em Pete (with Big Joe Turner)",
+      "artists": [
+        "Pete Johnson",
+        "Big Joe Turner"
+      ],
+      "album": "Juke Joint Jump: A Boogie Woogie Celebration",
+      "albumReleaseDate": "1996-07-23",
+      "durationMs": 167800,
+      "isrc": "USSM13800014",
+      "playable": true,
+      "url": "https://open.spotify.com/track/23DnwVRtZDPDCKeF1mXxoa"
+    },
+    {
+      "position": 62,
+      "guide": 66,
+      "id": "1939-01-03-taint-what-you-do-its-the-way-that-you-do-it",
+      "uri": "spotify:track:6omAOQxWzNUuE3DZkI4cwr",
+      "title": "Tain't What You Do (It's The Way That You Do It)",
+      "artists": [
+        "Jimmie Lunceford"
+      ],
+      "album": "Lunceford Special",
+      "albumReleaseDate": "1939",
+      "durationMs": 183200,
+      "isrc": "USSM10102447",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6omAOQxWzNUuE3DZkI4cwr"
+    },
+    {
+      "position": 63,
+      "guide": 67,
+      "id": "1939-01-06-boogie-woogie-stomp",
+      "uri": "spotify:track:2jZXAZ07wtsPETniGqkqBp",
+      "title": "Boogie Woogie Stomp",
+      "artists": [
+        "Albert Ammons"
+      ],
+      "album": "The First Day",
+      "albumReleaseDate": "1992-01-01",
+      "durationMs": 218506,
+      "isrc": "USBN20500300",
+      "playable": true,
+      "url": "https://open.spotify.com/track/2jZXAZ07wtsPETniGqkqBp"
+    },
+    {
+      "position": 64,
+      "guide": 68,
+      "id": "1939-01-06-solitude",
+      "uri": "spotify:track:6IkrQcfKjEwyoc6Lxbuqfv",
+      "title": "Solitude",
+      "artists": [
+        "Albert Ammons",
+        "Meade \"Lux\" Lewis"
+      ],
+      "album": "The First Day",
+      "albumReleaseDate": "1992-01-01",
+      "durationMs": 252600,
+      "isrc": "USBN20700219",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6IkrQcfKjEwyoc6Lxbuqfv"
+    },
+    {
+      "position": 65,
+      "guide": 69,
+      "id": "1939-01-19-jeepers-creepers",
+      "uri": "spotify:track:3wN1334oIaaRHKqgNauCr2",
+      "title": "Jeepers Creepers",
+      "artists": [
+        "Louis Armstrong"
+      ],
+      "album": "Highlights From His Decca Years",
+      "albumReleaseDate": "1994-01-01",
+      "durationMs": 165066,
+      "isrc": "USMC13964907",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3wN1334oIaaRHKqgNauCr2"
+    },
+    {
+      "position": 66,
+      "guide": 70,
+      "id": "1939-01-30-more-than-you-know",
+      "uri": "spotify:track:20uGXvQblrwLzNFA3ko8c9",
+      "title": "More Than You Know (with Teddy Wilson & His Orchestra) - Take 2",
+      "artists": [
+        "Billie Holiday",
+        "Teddy Wilson"
+      ],
+      "album": "Lady Day: The Complete Billie Holiday On Columbia - Vol. 9",
+      "albumReleaseDate": "2015-03-24",
+      "durationMs": 183906,
+      "isrc": "USSM10104568",
+      "playable": true,
+      "url": "https://open.spotify.com/track/20uGXvQblrwLzNFA3ko8c9"
+    },
+    {
+      "position": 67,
+      "guide": 71,
+      "id": "1939-01-31-the-lonesome-road",
+      "uri": "spotify:track:6pa2MvbZZx5Q6hiAufoWTA",
+      "title": "The Lonesome Road",
+      "artists": [
+        "Jimmie Lunceford"
+      ],
+      "album": "Lunceford Special",
+      "albumReleaseDate": "1939",
+      "durationMs": 150493,
+      "isrc": "USSM10102455",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6pa2MvbZZx5Q6hiAufoWTA"
+    },
+    {
+      "position": 68,
+      "guide": 72,
+      "id": "1939-02-01-and-the-angels-sing",
+      "uri": "spotify:track:6N2I2nV6hNWtjW9Exqkhb4",
+      "title": "And the Angels Sing - Remastered",
+      "artists": [
+        "Benny Goodman",
+        "Martha Tilton"
+      ],
+      "album": "King Of Swing",
+      "albumReleaseDate": "2002-03-03",
+      "durationMs": 190813,
+      "isrc": "USBB10101122",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6N2I2nV6hNWtjW9Exqkhb4"
+    },
+    {
+      "position": 69,
+      "guide": 73,
+      "id": "1939-02-03-cherokee-part-1",
+      "uri": "spotify:track:7jJTR4E6WxsBb27I8sHWCX",
+      "title": "Cherokee - Pt. 1",
+      "artists": [
+        "Count Basie"
+      ],
+      "album": "The Complete Decca Recordings",
+      "albumReleaseDate": "1992-01-01",
+      "durationMs": 192066,
+      "isrc": "USMC13964979",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7jJTR4E6WxsBb27I8sHWCX"
+    },
+    {
+      "position": 70,
+      "guide": 74,
+      "id": "1939-02-03-cherokee-part-2",
+      "uri": "spotify:track:7LuVSlK0jMli7OHmhXJn4x",
+      "title": "Cherokee - Pt. 2",
+      "artists": [
+        "Count Basie"
+      ],
+      "album": "The Complete Decca Recordings",
+      "albumReleaseDate": "1992-01-01",
+      "durationMs": 185732,
+      "isrc": "USMC13964980",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7LuVSlK0jMli7OHmhXJn4x"
+    },
+    {
+      "position": 71,
+      "guide": 75,
+      "id": "1939-02-04-jive-at-five",
+      "uri": "spotify:track:3EEubyZzgtUrBKiESJw5VD",
+      "title": "Jive At Five",
+      "artists": [
+        "Count Basie"
+      ],
+      "album": "The Complete Decca Recordings",
+      "albumReleaseDate": "1992-01-01",
+      "durationMs": 171199,
+      "isrc": "USMC13964982",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3EEubyZzgtUrBKiESJw5VD"
+    },
+    {
+      "position": 72,
+      "guide": 76,
+      "id": "1939-02-17-undecided",
+      "uri": "spotify:track:36KStm44i8gAqnQkm3PY9c",
+      "title": "Undecided",
+      "artists": [
+        "Ella Fitzgerald",
+        "Chick Webb"
+      ],
+      "album": "The Early Years - Part 2 (1939-1941)",
+      "albumReleaseDate": "1993-06-30",
+      "durationMs": 199226,
+      "isrc": "USMC13965039",
+      "playable": true,
+      "url": "https://open.spotify.com/track/36KStm44i8gAqnQkm3PY9c"
+    },
+    {
+      "position": 73,
+      "guide": 77,
+      "id": "1939-03-12-deep-purple",
+      "uri": "spotify:track:0Hnd95H90FD4lRC538KH41",
+      "title": "Deep Purple",
+      "artists": [
+        "Artie Shaw",
+        "Helen Forrest"
+      ],
+      "album": "The Essential Artie Shaw",
+      "albumReleaseDate": "2005-06-28",
+      "durationMs": 191800,
+      "isrc": "USBB19900013",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0Hnd95H90FD4lRC538KH41"
+    },
+    {
+      "position": 74,
+      "guide": 78,
+      "id": "1939-03-21-hungaria",
+      "uri": "spotify:track:6rN8aBViIOKUueGnlquNgk",
+      "title": "Hungaria",
+      "artists": [
+        "Django Reinhardt",
+        "Stéphane Grappelli",
+        "Pierre Feret",
+        "Joseph Reinhardt",
+        "Emmanuel Soudieux",
+        "Hot Club de France Quintet"
+      ],
+      "album": "Reinhardt, Django: H. C. Q. Strut (1938-1939)",
+      "albumReleaseDate": "2004-05-26",
+      "durationMs": 165933,
+      "isrc": "HKI190251508",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6rN8aBViIOKUueGnlquNgk"
+    },
+    {
+      "position": 75,
+      "guide": 79,
+      "id": "1939-03-28-the-ghost-of-smokey-joe",
+      "uri": "spotify:track:34LTPimLjIG8Cumg0ZeScS",
+      "title": "The Ghost Of Smokey Joe",
+      "artists": [
+        "Cab Calloway"
+      ],
+      "album": "Halloween Classics: Songs That Scared The Bloomers Off Your Great-Grandma",
+      "albumReleaseDate": "2007-10-09",
+      "durationMs": 164280,
+      "isrc": "USSM13900226",
+      "playable": true,
+      "url": "https://open.spotify.com/track/34LTPimLjIG8Cumg0ZeScS"
+    },
+    {
+      "position": 76,
+      "guide": 80,
+      "id": "1939-03-29-doug-the-jitterbug",
+      "uri": "spotify:track:0iqOOiKcJxIwIz5nIfBSgd",
+      "title": "Doug The Jitterbug",
+      "artists": [
+        "Louis Jordan & His Tympany Five"
+      ],
+      "album": "The Complete Decca Recordings 1938-1939",
+      "albumReleaseDate": "2026-11-27",
+      "durationMs": 154680,
+      "isrc": "USMC13965308",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0iqOOiKcJxIwIz5nIfBSgd"
+    },
+    {
+      "position": 77,
+      "guide": 81,
+      "id": "1939-04-04-moonlight-serenade",
+      "uri": "spotify:track:3ziJFd6JeioC8Xfct0UXpJ",
+      "title": "Moonlight Serenade",
+      "artists": [
+        "Glenn Miller"
+      ],
+      "album": "Ultimate Big Band Collection: Glenn Miller",
+      "albumReleaseDate": "2010-08-03",
+      "durationMs": 202760,
+      "isrc": "USBB10200877",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3ziJFd6JeioC8Xfct0UXpJ"
+    },
+    {
+      "position": 78,
+      "guide": 82,
+      "id": "1939-04-05-sweethearts-on-parade",
+      "uri": "spotify:track:7IC6tm5ULFJKx44HzvkilV",
+      "title": "Sweethearts on Parade",
+      "artists": [
+        "Lionel Hampton"
+      ],
+      "album": "The Essential Lionel Hampton",
+      "albumReleaseDate": "2014-03-07",
+      "durationMs": 178813,
+      "isrc": "USBB10000301",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7IC6tm5ULFJKx44HzvkilV"
+    },
+    {
+      "position": 79,
+      "guide": 83,
+      "id": "1939-04-05-montmartre-djangos-jump",
+      "uri": "spotify:track:4xKOPH17zTLnjQWcGdKTbI",
+      "title": "Montmartre",
+      "artists": [
+        "Django Reinhardt",
+        "Rex Stewart"
+      ],
+      "album": "Djangologie Vol8 / 1937 - 1938",
+      "albumReleaseDate": "1970",
+      "durationMs": 145973,
+      "isrc": "FRZ113904821",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4xKOPH17zTLnjQWcGdKTbI"
+    },
+    {
+      "position": 80,
+      "guide": 84,
+      "id": "1939-04-10-little-brown-jug",
+      "uri": "spotify:track:5z2YS1lQDY91oX2HRjfacN",
+      "title": "Little Brown Jug",
+      "artists": [
+        "Glenn Miller"
+      ],
+      "album": "Pure Gold",
+      "albumReleaseDate": "1980-04-09",
+      "durationMs": 169733,
+      "isrc": "USRC19901218",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5z2YS1lQDY91oX2HRjfacN"
+    },
+    {
+      "position": 81,
+      "guide": 85,
+      "id": "1939-04-12-woodchoppers-ball",
+      "uri": "spotify:track:4rHjZlNFyBhY6CgjlR5y5W",
+      "title": "Woodchopper's Ball",
+      "artists": [
+        "Woody Herman & His Orchestra"
+      ],
+      "album": "Blues On Parade",
+      "albumReleaseDate": "1991-01-01",
+      "durationMs": 194026,
+      "isrc": "USMC13965379",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4rHjZlNFyBhY6CgjlR5y5W"
+    },
+    {
+      "position": 82,
+      "guide": 86,
+      "id": "1939-04-20-strange-fruit",
+      "uri": "spotify:track:3YL9s7DupJSruynQLpcMWi",
+      "title": "Strange Fruit",
+      "artists": [
+        "Billie Holiday"
+      ],
+      "album": "The Complete Commodore/Decca Masters",
+      "albumReleaseDate": "2009-11-06",
+      "durationMs": 192013,
+      "isrc": "USMC13924403",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3YL9s7DupJSruynQLpcMWi"
+    },
+    {
+      "position": 83,
+      "guide": 87,
+      "id": "1939-04-20-yesterdays",
+      "uri": "spotify:track:4gGIeqMHvrvmOiC3hJHAgp",
+      "title": "Yesterdays",
+      "artists": [
+        "Billie Holiday"
+      ],
+      "album": "The Commodore Master Takes",
+      "albumReleaseDate": "2000-08-02",
+      "durationMs": 206826,
+      "isrc": "USMC13948334",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4gGIeqMHvrvmOiC3hJHAgp"
+    },
+    {
+      "position": 84,
+      "guide": 88,
+      "id": "1939-04-20-fine-and-mellow",
+      "uri": "spotify:track:4du59jN1sonBxVR2LMNz8E",
+      "title": "Fine And Mellow",
+      "artists": [
+        "Billie Holiday"
+      ],
+      "album": "The Commodore Master Takes",
+      "albumReleaseDate": "2000-08-02",
+      "durationMs": 198333,
+      "isrc": "USMC13948336",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4du59jN1sonBxVR2LMNz8E"
+    },
+    {
+      "position": 85,
+      "guide": 89,
+      "id": "1939-05-19-anitras-dance",
+      "uri": "spotify:track:2SX2Ux1Nwfk6BH4fr8KSap",
+      "title": "Anitra's Dance",
+      "artists": [
+        "John Kirby"
+      ],
+      "album": "Front & Center",
+      "albumReleaseDate": "2025-03-28",
+      "durationMs": 167600,
+      "isrc": "AUXN22507660",
+      "playable": true,
+      "url": "https://open.spotify.com/track/2SX2Ux1Nwfk6BH4fr8KSap"
+    },
+    {
+      "position": 86,
+      "guide": 90,
+      "id": "1939-06-08-blues-for-tommy",
+      "uri": "spotify:track:5gyCoQNLIQQvIbHJcwJrho",
+      "title": "Blues For Tommy",
+      "artists": [
+        "Sidney Bechet"
+      ],
+      "album": "Triple Best Of",
+      "albumReleaseDate": "2009-01-01",
+      "durationMs": 255133,
+      "isrc": "USBN20700304",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5gyCoQNLIQQvIbHJcwJrho"
+    },
+    {
+      "position": 87,
+      "guide": 91,
+      "id": "1939-06-08-summertime",
+      "uri": "spotify:track:4PN5gbJNYWx9yQ6hJepPbG",
+      "title": "Summertime",
+      "artists": [
+        "Sidney Bechet"
+      ],
+      "album": "The Best Of Sidney Bechet",
+      "albumReleaseDate": "1994-01-01",
+      "durationMs": 252266,
+      "isrc": "USBN28900036",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4PN5gbJNYWx9yQ6hJepPbG"
+    },
+    {
+      "position": 88,
+      "guide": 92,
+      "id": "1939-06-12-im-checkin-out-goom-bye",
+      "uri": "spotify:track:64fIMbTZTX2H0g8kqui7bM",
+      "title": "I'm Checkin' Out Goo'm Bye",
+      "artists": [
+        "Ivie Anderson",
+        "Duke Ellington"
+      ],
+      "album": "Ivie And Duke Vol 2",
+      "albumReleaseDate": "2000-06-13",
+      "durationMs": 146346,
+      "isrc": "QM7282345107",
+      "playable": true,
+      "url": "https://open.spotify.com/track/64fIMbTZTX2H0g8kqui7bM"
+    },
+    {
+      "position": 89,
+      "guide": 93,
+      "id": "1939-06-12-traffic-jam",
+      "uri": "spotify:track:0NSnVnrItHJl6foR76GTiP",
+      "title": "Traffic Jam",
+      "artists": [
+        "Artie Shaw"
+      ],
+      "album": "The Essential Artie Shaw",
+      "albumReleaseDate": "2005-06-28",
+      "durationMs": 133280,
+      "isrc": "USBB10100809",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0NSnVnrItHJl6foR76GTiP"
+    },
+    {
+      "position": 90,
+      "guide": 94,
+      "id": "1939-06-13-london-suite-piccadilly",
+      "uri": "spotify:track:3cM30U6Bqy1osvkEJlIjNb",
+      "title": "The London Suite Pt. 1 - Piccadilly",
+      "artists": [
+        "Fats Waller"
+      ],
+      "album": "The London Suites and Assorted Rarities",
+      "albumReleaseDate": "2022-04-08",
+      "durationMs": 104059,
+      "isrc": "USCXG2200151",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3cM30U6Bqy1osvkEJlIjNb"
+    },
+    {
+      "position": 91,
+      "guide": 95,
+      "id": "1939-06-13-london-suite-chelsea",
+      "uri": "spotify:track:083N6ho3JYbPZlAMrspgER",
+      "title": "The London Suite Pt. 2 - Chelsea",
+      "artists": [
+        "Fats Waller"
+      ],
+      "album": "The London Suites and Assorted Rarities",
+      "albumReleaseDate": "2022-04-08",
+      "durationMs": 166729,
+      "isrc": "USCXG2200152",
+      "playable": true,
+      "url": "https://open.spotify.com/track/083N6ho3JYbPZlAMrspgER"
+    },
+    {
+      "position": 92,
+      "guide": 96,
+      "id": "1939-06-13-london-suite-soho",
+      "uri": "spotify:track:515irA1WbSYHYsJLubOvKM",
+      "title": "The London Suite Pt. 3 - Soho",
+      "artists": [
+        "Fats Waller"
+      ],
+      "album": "The London Suites and Assorted Rarities",
+      "albumReleaseDate": "2022-04-08",
+      "durationMs": 175571,
+      "isrc": "USCXG2200153",
+      "playable": true,
+      "url": "https://open.spotify.com/track/515irA1WbSYHYsJLubOvKM"
+    },
+    {
+      "position": 93,
+      "guide": 97,
+      "id": "1939-06-13-london-suite-bond-street",
+      "uri": "spotify:track:3EwdylIGNwtbHhXOtnppkG",
+      "title": "The London Suite Pt. 4 - Bond Street",
+      "artists": [
+        "Fats Waller"
+      ],
+      "album": "The London Suites and Assorted Rarities",
+      "albumReleaseDate": "2022-04-08",
+      "durationMs": 170729,
+      "isrc": "USCXG2200154",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3EwdylIGNwtbHhXOtnppkG"
+    },
+    {
+      "position": 94,
+      "guide": 98,
+      "id": "1939-06-13-london-suite-limehouse",
+      "uri": "spotify:track:0ZIVI5BX0fpweAC1dI8FLp",
+      "title": "The London Suite Pt. 5 - Limehouse",
+      "artists": [
+        "Fats Waller"
+      ],
+      "album": "The London Suites and Assorted Rarities",
+      "albumReleaseDate": "2022-04-08",
+      "durationMs": 196562,
+      "isrc": "USCXG2200155",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0ZIVI5BX0fpweAC1dI8FLp"
+    },
+    {
+      "position": 95,
+      "guide": 99,
+      "id": "1939-06-13-london-suite-whitechapel",
+      "uri": "spotify:track:4oEP8JisJ8GQq4A90BNQ69",
+      "title": "The London Suite Pt. 6 - Whitechapel",
+      "artists": [
+        "Fats Waller"
+      ],
+      "album": "The London Suites and Assorted Rarities",
+      "albumReleaseDate": "2022-04-08",
+      "durationMs": 194000,
+      "isrc": "USCXG2200156",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4oEP8JisJ8GQq4A90BNQ69"
+    },
+    {
+      "position": 96,
+      "guide": 100,
+      "id": "1939-06-28-honey-hush",
+      "uri": "spotify:track:4zC4COjgpINYWZfAULgHs2",
+      "title": "Honey Hush",
+      "artists": [
+        "Fats Waller"
+      ],
+      "album": "If You Got To Ask, You Ain't Got It!",
+      "albumReleaseDate": "1926",
+      "durationMs": 197013,
+      "isrc": "USBB10200663",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4zC4COjgpINYWZfAULgHs2"
+    },
+    {
+      "position": 97,
+      "guide": 101,
+      "id": "1939-07-05-them-there-eyes",
+      "uri": "spotify:track:6RLOlJ5mbK1hKst0qNjLfA",
+      "title": "Them There Eyes",
+      "artists": [
+        "Billie Holiday"
+      ],
+      "album": "Billie Holiday Love Songs",
+      "albumReleaseDate": "1996-01-30",
+      "durationMs": 168800,
+      "isrc": "USSM13900025",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6RLOlJ5mbK1hKst0qNjLfA"
+    },
+    {
+      "position": 98,
+      "guide": 102,
+      "id": "1939-07-12-piano-man",
+      "uri": "spotify:track:4pgtDXZC0V0GrOHCbIHxYA",
+      "title": "Piano Man",
+      "artists": [
+        "Earl Hines"
+      ],
+      "album": "The Great Terrace Band",
+      "albumReleaseDate": "2010-04-30",
+      "durationMs": 160977,
+      "isrc": "GBLGL0944922",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4pgtDXZC0V0GrOHCbIHxYA"
+    },
+    {
+      "position": 99,
+      "guide": 103,
+      "id": "1939-07-17-the-jumpin-jive",
+      "uri": "spotify:track:0XudDOmAKd1O3yV7bFDLox",
+      "title": "The Jumpin' Jive",
+      "artists": [
+        "Cab Calloway"
+      ],
+      "album": "Best Of The Big Bands",
+      "albumReleaseDate": "1989",
+      "durationMs": 167360,
+      "isrc": "USSM10026834",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0XudDOmAKd1O3yV7bFDLox"
+    },
+    {
+      "position": 100,
+      "guide": 104,
+      "id": "1939-07-18-gin-mill-special",
+      "uri": "spotify:track:7EvWkpW70TuQvQkjHipaeu",
+      "title": "Gin Mill Special",
+      "artists": [
+        "Erskine Hawkins"
+      ],
+      "album": "Wrap Your Troubles!",
+      "albumReleaseDate": "1946",
+      "durationMs": 199200,
+      "isrc": "DEUE12611236",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7EvWkpW70TuQvQkjHipaeu"
+    },
+    {
+      "position": 101,
+      "guide": 105,
+      "id": "1939-07-18-tuxedo-junction",
+      "uri": "spotify:track:2Auvf9323aflLwtcZLeK6e",
+      "title": "Tuxedo Junction",
+      "artists": [
+        "Erskine Hawkins & His Orchestra"
+      ],
+      "album": "The Original Tuxedo Junction",
+      "albumReleaseDate": "1989-03-01",
+      "durationMs": 197773,
+      "isrc": "USBB18901061",
+      "playable": true,
+      "url": "https://open.spotify.com/track/2Auvf9323aflLwtcZLeK6e"
+    },
+    {
+      "position": 102,
+      "guide": 106,
+      "id": "1939-08-01-in-the-mood",
+      "uri": "spotify:track:1xsY8IFXUrxeet1Fcmk4oC",
+      "title": "In the Mood",
+      "artists": [
+        "Glenn Miller"
+      ],
+      "album": "Ultimate Big Band Collection: Glenn Miller",
+      "albumReleaseDate": "2010-08-03",
+      "durationMs": 216746,
+      "isrc": "USBB10200858",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1xsY8IFXUrxeet1Fcmk4oC"
+    },
+    {
+      "position": 103,
+      "guide": 107,
+      "id": "1939-08-10-therell-be-some-changes-made",
+      "uri": "spotify:track:3oMJ1AwcSE1HOuG2yxuLSP",
+      "title": "There'll Be Some Changes Made",
+      "artists": [
+        "Benny Goodman"
+      ],
+      "album": "Benny Goodman & His Great Vocalists",
+      "albumReleaseDate": "1995-05-08",
+      "durationMs": 165840,
+      "isrc": "USSM10022704",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3oMJ1AwcSE1HOuG2yxuLSP"
+    },
+    {
+      "position": 104,
+      "guide": 108,
+      "id": "1939-09-05-dickies-dream",
+      "uri": "spotify:track:66p8uenCJ8AIWBO3NZiVuX",
+      "title": "Dickie's Dream",
+      "artists": [
+        "Count Basie's Kansas City Seven"
+      ],
+      "album": "America's #1 Band",
+      "albumReleaseDate": "1936",
+      "durationMs": 188866,
+      "isrc": "USSM10306980",
+      "playable": true,
+      "url": "https://open.spotify.com/track/66p8uenCJ8AIWBO3NZiVuX"
+    },
+    {
+      "position": 105,
+      "guide": 109,
+      "id": "1939-09-05-lester-leaps-in",
+      "uri": "spotify:track:4Wq8HlQgd0mXYYD7zf9DPP",
+      "title": "Lester Leaps In (feat. Lester Young)",
+      "artists": [
+        "Count Basie",
+        "Lester Young"
+      ],
+      "album": "The Essential Count Basie",
+      "albumReleaseDate": "2014-03-07",
+      "durationMs": 191106,
+      "isrc": "USSM10014544",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4Wq8HlQgd0mXYYD7zf9DPP"
+    },
+    {
+      "position": 106,
+      "guide": 110,
+      "id": "1939-09-11-when-lights-are-low",
+      "uri": "spotify:track:3VsiUnzMU8Y4Ph7xuOCl1H",
+      "title": "When Lights are Low",
+      "artists": [
+        "Lionel Hampton"
+      ],
+      "album": "The Essential Lionel Hampton",
+      "albumReleaseDate": "2014-03-07",
+      "durationMs": 132386,
+      "isrc": "USBB10000262",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3VsiUnzMU8Y4Ph7xuOCl1H"
+    },
+    {
+      "position": 107,
+      "guide": 111,
+      "id": "1939-09-11-hot-mallets",
+      "uri": "spotify:track:3Bj1fTJC5zIqAUybuCyRl2",
+      "title": "Hot Mallets",
+      "artists": [
+        "Lionel Hampton"
+      ],
+      "album": "The Complete Victor Lionel Hampton Sessions, Vol. 2",
+      "albumReleaseDate": "2007-04-14",
+      "durationMs": 136746,
+      "isrc": "USBB18701030",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3Bj1fTJC5zIqAUybuCyRl2"
+    },
+    {
+      "position": 108,
+      "guide": 112,
+      "id": "1939-10-02-flying-home",
+      "uri": "spotify:track:69FPbzFGIzHUb4SEfzeuis",
+      "title": "Flying Home (feat. Benny Goodman & Charlie Christian)",
+      "artists": [
+        "Benny Goodman Sextet",
+        "Benny Goodman",
+        "Charlie Christian"
+      ],
+      "album": "The Essential Charlie Christian",
+      "albumReleaseDate": "2017-11-03",
+      "durationMs": 192440,
+      "isrc": "USSM10201390",
+      "playable": true,
+      "url": "https://open.spotify.com/track/69FPbzFGIzHUb4SEfzeuis"
+    },
+    {
+      "position": 109,
+      "guide": 113,
+      "id": "1939-10-02-rose-room",
+      "uri": "spotify:track:5CQvsgBwGrZBSKfkNcOx3o",
+      "title": "Rose Room (feat. Charlie Christian)",
+      "artists": [
+        "Benny Goodman Sextet",
+        "Charlie Christian"
+      ],
+      "album": "The Essential Benny Goodman",
+      "albumReleaseDate": "2007-05-22",
+      "durationMs": 168013,
+      "isrc": "USSM10012540",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5CQvsgBwGrZBSKfkNcOx3o"
+    },
+    {
+      "position": 110,
+      "guide": 114,
+      "id": "1939-10-11-meet-doctor-foo",
+      "uri": "spotify:track:7lGI8ltpxPD1vBUDtJPwJI",
+      "title": "Meet Doctor Foo",
+      "artists": [
+        "Coleman Hawkins"
+      ],
+      "album": "Body & Soul",
+      "albumReleaseDate": "1996-05-21",
+      "durationMs": 153560,
+      "isrc": "USBB19601185",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7lGI8ltpxPD1vBUDtJPwJI"
+    },
+    {
+      "position": 111,
+      "guide": 115,
+      "id": "1939-10-11-body-and-soul",
+      "uri": "spotify:track:5LucwdrsPJ11MkweMTFF4w",
+      "title": "Body and Soul",
+      "artists": [
+        "Coleman Hawkins"
+      ],
+      "album": "Greatest Hits",
+      "albumReleaseDate": "1996-07-11",
+      "durationMs": 181746,
+      "isrc": "USBB13900277",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5LucwdrsPJ11MkweMTFF4w"
+    }
+  ]
+}

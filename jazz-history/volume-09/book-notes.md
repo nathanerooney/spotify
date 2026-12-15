@@ -4,7 +4,7 @@
 
 August 29, 1942 – December 20, 1944 · 103 listening entries
 
-Numbers follow the proposed listening order. The edition references identify the historical performances. Spotify matching is pending. The review lists [candidate transfers](second-pass.md#local-transfer-leads) and the editions they need to be checked against.
+Numbers follow the proposed listening order. The edition references identify the historical performances. The [95-track preview](proposed-order.md#playback-order) covers 94 of the 103 guide entries. See [open recordings and edition checks](second-pass.md#account-preview).
 
 ## Where would you have heard it?
 

@@ -1,5 +1,5 @@
 {
-  "state": "Spotify preview for review. No playlist created. Exact takes unconfirmed.",
+  "state": "Approved and verified on Spotify. Exact takes and edits remain subject to listening checks.",
   "asOf": "2026-12-15",
   "account": "nathan_rooney",
   "name": "Jazz History Vol. 10 — 1944–1945",
@@ -1516,5 +1516,12 @@
       "playable": true,
       "url": "https://open.spotify.com/track/0d6m2xfXqMyEKOeRvfL7Ot"
     }
-  ]
+  ],
+  "verification": {
+    "verifiedOn": "2026-12-15",
+    "playlistId": "6794QPlsObJzrPqwugDlvS",
+    "playlistUrl": "https://open.spotify.com/playlist/6794QPlsObJzrPqwugDlvS",
+    "snapshotId": "AAAAAVR8P4cFdP5VdWXBc1/flMntQ4aN",
+    "matchedPositions": 88
+  }
 }

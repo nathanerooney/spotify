@@ -2,9 +2,9 @@
 
 [Workbook](Volume-10.xlsx) · [Session data](draft.json) · [Book notes](book-notes.md) · [Second pass](second-pass.md)
 
-December 31, 1944 – November 26, 1945 · 99 proposed entries on 50 dates. These numbers describe the historical order. **88 tracks · 4 h 31 min 56 s** · Private preview for **nathan_rooney**, December 15, 2026. Spotify confirmed playability and sequence. Track 36 provisionally covers both sides of “The Honeydripper” (37–38), bringing coverage to 89 of 99 guide entries. Ten remain open. Exact takes require listening.
+December 31, 1944 – November 26, 1945 · 99 historical entries on 50 dates. These numbers describe the historical order. **88 tracks · 4 h 31 min 56 s** · [Verified private playlist](https://open.spotify.com/playlist/6794QPlsObJzrPqwugDlvS) for **nathan_rooney**, December 15, 2026. Spotify confirmed playability and sequence. Track 36 provisionally covers both sides of “The Honeydripper” (37–38), bringing coverage to 89 of 99 guide entries. Ten remain open. Exact takes require listening.
 
-[Spotify credits and albums](spotify-order.md) · [Playback order](#playback-order) · [Edition checks](second-pass.md#account-preview) · [Preview JSON](spotify-preview.json)
+[Spotify credits and albums](spotify-order.md) · [Playback order](#playback-order) · [Edition checks](second-pass.md#account-preview) · [Verified JSON](spotify-preview.json)
 
 “Apple Honey” and both parts of “The Honeydripper” have disputed dates. The [date notes](second-pass.md) explain their positions. Entry 63 is an incomplete concert recording.
 
@@ -112,7 +112,7 @@ No. | Session | Artist | Title | Edition or session | Pass | Spotify
 
 ## Playback order
 
-The links below follow the exact Spotify preview. Artist credits retain the historical leader. An asterisk indicates a specific edition check in the research notes.
+The links below follow the verified Spotify order. Artist credits retain the historical leader. An asterisk indicates a specific edition check in the research notes.
 
 | Track | Guide | Session | Performer | Recording | Length |
 |---:|---:|---|---|---|---:|

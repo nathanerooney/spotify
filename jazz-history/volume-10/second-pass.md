@@ -33,7 +33,7 @@ See the [account preview](#account-preview). The next search starts November 27,
 
 ## Account preview
 
-**88 tracks · 4 h 31 min 56 s** · Private preview for **nathan_rooney**, December 15, 2026. Spotify confirmed playability and sequence. Track 36 provisionally covers both sides of “The Honeydripper” (37–38), bringing coverage to 89 of 99 guide entries. Ten remain open. Exact takes require listening. No URI or ISRC repeats a recording in Volumes 1–9.
+**88 tracks · 4 h 31 min 56 s** · [Verified private playlist](https://open.spotify.com/playlist/6794QPlsObJzrPqwugDlvS) for **nathan_rooney**, December 15, 2026. Spotify confirmed playability and sequence. Track 36 provisionally covers both sides of “The Honeydripper” (37–38), bringing coverage to 89 of 99 guide entries. Ten remain open. Exact takes require listening. No URI or ISRC repeats a recording in Volumes 1–9.
 
 - **4 · Midriff** — 3:21 matches the Naxos timing. Check N2994-1.
 - **5 · Mood to Be Wooed** — No clear N2997-1. Carnegie Hall, Treasury and Hodges results point to other performances.

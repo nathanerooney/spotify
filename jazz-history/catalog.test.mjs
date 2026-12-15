@@ -230,6 +230,31 @@ test('Volume 9 expands the Waller V-Disc into two consecutive verified tracks', 
   assert.throws(()=>prepare(volume,data),/Unverified availability/);
 });
 
+test('Volume 10 counts both Honeydripper sides once in the verified sequence', () => {
+  const volume = volumes['10'], {payload, omitted} = prepare(volume);
+  const preview = JSON.parse(read('volume-10/spotify-preview.json'));
+  const exported = JSON.parse(read('Jazz-History-01-10.json'));
+  const tenth = exported.volumes[9];
+  assert.deepEqual(exported.volumes.slice(0,9), JSON.parse(read('Jazz-History-01-09.json')).volumes);
+  assert.deepEqual([exported.entryCount, exported.spotifyCount, exported.localOnlyCount,
+    exported.gapCount, exported.sharedSideCount, exported.additionalTrackCount], [1087,1048,2,36,2,1]);
+  assert.deepEqual(omitted,[5,42,43,48,49,59,60,61,62,63].map(n=>volume.order[n-1]));
+  assert.equal(volume.snapshotId,preview.verification.snapshotId);
+  assert.equal(tenth.playlistUrl,preview.verification.playlistUrl);
+  assert.equal(payload.uris.length,88);
+  assert.deepEqual(payload.uris,preview.tracks.map(t=>t.uri));
+  assert.deepEqual(tenth.entries.map(r=>r.id),volume.order);
+  assert.deepEqual(tenth.entries.filter(r=>r.spotify).map(r=>r.spotify.uri),payload.uris);
+  assert.deepEqual(tenth.entries.map(r=>r.spotifyPosition),
+    tenth.entries.map(r=>preview.tracks.find(t=>t.guides.includes(r.position))?.position ?? null));
+  assert.equal(tenth.entries[37].medium,'Shared');
+  assert.equal(tenth.entries[37].listeningUrl,tenth.entries[36].spotify.url);
+  assert.equal(tenth.entries[37].durationMs,null);
+  assert.equal(tenth.entries.reduce((sum,r)=>sum+(r.durationMs??0),0),16315772);
+  assert.equal(tenth.durationMs,preview.durationMs);
+  assert.equal(read('volume-10/listening.md'),review('10'));
+});
+
 test('saved listening guides and source audit reflect current selections', () => {
   for (const key of ['01','02']) assert.equal(read('volume-'+key+'/listening.md'),review(key));
   assert.equal(read('volume-02/candidates.md'),poolReport('02'));

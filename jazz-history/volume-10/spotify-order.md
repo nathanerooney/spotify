@@ -1,6 +1,10 @@
 # Jazz History Vol. 10 — 1944–1945
 
-Private · nathan_rooney · 88 tracks · 4 h 31 min 56 s · 89 of 99 guide entries. Exact takes need listening checks.
+[Open the private Spotify playlist](https://open.spotify.com/playlist/6794QPlsObJzrPqwugDlvS) · **nathan_rooney** · All 88 positions verified on December 15, 2026.
+
+[Listening guide](listening.md) · [Workbook](Volume-10.xlsx) · [Edition checks](second-pass.md#account-preview)
+
+Verified · 88 tracks · 4 h 31 min 56 s · 89 of 99 guide entries. Exact takes need listening checks.
 
 From Sarah Vaughan’s Interlude to Charlie Parker’s Ko-Ko. Hear bebop take shape alongside big bands, piano portraits and jump blues.
 

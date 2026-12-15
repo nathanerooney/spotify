@@ -1,10 +1,10 @@
 # Volume 8 book notes · What comes on the other side?
 
-[Proposed order](proposed-order.md) · [Workbook](Volume-08.xlsx) · [Second pass](second-pass.md) · [Research](draft.json)
+[Verified order](spotify-order.md) · [Workbook](Volume-08.xlsx) · [Second pass](second-pass.md) · [Research](draft.json)
 
 Part III · The swing era · December 3, 1941 – July 31, 1942
 
-Numbers refer to historical sides in the proposed sequence. The questions are listening prompts. Issue links document the intended performances. See the [account preview](proposed-order.md) and [transfer checks](second-pass.md#account-preview). The 84 preview tracks cover 85 sides. Sides 10 and 11 share one track. Approval is pending.
+Numbers refer to historical sides in the historical sequence. The questions are listening prompts. Issue links document the intended performances. See the [private playlist](https://open.spotify.com/playlist/1u0rM7kImxFRxQYnUy9Sk7) and [transfer checks](second-pass.md#account-preview). The 84 verified tracks cover 85 sides. Sides 10 and 11 share one track. All 84 positions matched on December 15, 2026.
 
 ## Yesterday, in another studio
 

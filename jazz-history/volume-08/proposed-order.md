@@ -2,7 +2,7 @@
 
 [Research workbook](Volume-08.xlsx) · [Session data](draft.json) · [Book notes](book-notes.md) · [Second pass](second-pass.md)
 
-Account preview for **nathan_rooney** on December 15, 2026. **84 tracks · 4 h 19 min 28 s · 85 of 94 sides**. Private playlist proposed, awaiting approval. The first playable side is 2. Sides 10–11 share one 5:24 transfer. Nine sides remain open. Spotify confirmed the sequence was playable. Exact takes and the two-part join still need listening checks.
+[Verified Spotify order](spotify-order.md) · This approved proposal was created and verified on December 15, 2026. The original preview numbers are retained below.
 
 [Preview JSON](spotify-preview.json) · [Open sides and checks](second-pass.md#account-preview) · Track numbers show playback order. “Check” marks a specific edition question.
 

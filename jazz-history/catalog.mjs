@@ -28,7 +28,13 @@ export function selectVolume(volume, data = catalog) {
 // Omitted recordings are reported separately. Only the explicit Spotify selections enter the MCP payload.
 export function prepare(volume, data = catalog) {
   const rows = selectVolume(volume, data);
-  const omitted = rows.filter(r => !r.spotify).map(r => r.id);
+  const omitted = rows.filter((r,i) => {
+    if (!r.combinedWith) return !r.spotify;
+    const previous = rows[i-1];
+    if (r.spotify || !previous?.spotify || previous.id !== r.combinedWith)
+      throw Error('Invalid combined side ' + r.id);
+    return false;
+  }).map(r => r.id);
   const uris = rows.filter(r => r.spotify).map(r => {
     if (r.spotify.playable !== true) throw Error('Unverified availability for ' + r.id);
     return r.spotify.uri;
@@ -107,8 +113,9 @@ export function review(key) {
     const files = (r.local ?? []).map((f,n) => '[Local' + (r.local.length > 1 ? ' part ' + (n+1) : '') +
       '](../.local/audio/' + encodeURIComponent(f.file) + ')');
     if (r.listeningUrl) files.push('[Listen separately](' + r.listeningUrl + ')');
-    const title = [r.spotify ? link(r.title,r.spotify.uri) : r.title, ...files].join(' · ');
-    lines.push('| ' + [i+1,r.spotify ? ++play : '—',r.date,title,r.artist,r.edition,source,
+    const track = r.combinedWith ? rows[i-1].spotify : r.spotify;
+    const title = [track ? link(r.title,track.uri) : r.title, ...files].join(' · ');
+    lines.push('| ' + [i+1,r.spotify ? ++play : r.combinedWith ? play + ' (shared)' : '—',r.date,title,r.artist,r.edition,source,
       r.note ?? catalog.research[r.research] ?? ''].join(' | ') + ' |');
   }
   return lines.join('\n') + '\n';

@@ -173,6 +173,33 @@ test('Volume 7 preserves the previous export and matches the verified Spotify po
   assert.equal(read('volume-07/listening.md'),review('07'));
 });
 
+test('Volume 8 preserves both Lunceford sides at one verified Spotify position', () => {
+  const volume = volumes['08'], rows = selectVolume(volume);
+  const preview = JSON.parse(read('volume-08/spotify-preview.json'));
+  const exported = JSON.parse(read('Jazz-History-01-08.json'));
+  const eighth = exported.volumes[7];
+  const {payload, omitted} = prepare(volume);
+  assert.deepEqual(exported.volumes.slice(0,7), JSON.parse(read('Jazz-History-01-07.json')).volumes);
+  assert.deepEqual([exported.entryCount, exported.spotifyCount, exported.localOnlyCount,
+    exported.gapCount, exported.sharedSideCount], [885,865,2,17,1]);
+  assert.equal(rows.length,94);
+  assert.equal(payload.uris.length,84);
+  assert.deepEqual(payload.uris,preview.tracks.map(t=>t.uri));
+  assert.deepEqual(omitted,[1,3,18,22,28,40,41,75,92].map(n=>rows[n-1].id));
+  assert.equal(volume.snapshotId,preview.verification.snapshotId);
+  assert.equal(eighth.playlistUrl,preview.verification.playlistUrl);
+  assert.deepEqual(eighth.entries.map(r=>r.id),volume.order);
+  assert.deepEqual(eighth.entries.filter(r=>r.spotify).map(r=>r.spotify.uri),payload.uris);
+  assert.deepEqual(eighth.entries.map(r=>r.spotifyPosition),
+    rows.map((_,i)=>preview.tracks.find(t=>t.guides.includes(i+1))?.position ?? null));
+  assert.equal(eighth.entries[10].medium,'Shared');
+  assert.equal(eighth.entries[10].durationMs,null);
+  assert.equal(eighth.entries.reduce((sum,r)=>sum+(r.durationMs??0),0),15568007);
+  assert.equal(eighth.durationMs,preview.durationMs);
+  assert.throws(()=>prepare({...volume,order:volume.order.filter(id=>id!==rows[9].id)}),/Invalid combined side/);
+  assert.equal(read('volume-08/listening.md'),review('08'));
+});
+
 test('saved listening guides and source audit reflect current selections', () => {
   for (const key of ['01','02']) assert.equal(read('volume-'+key+'/listening.md'),review(key));
   assert.equal(read('volume-02/candidates.md'),poolReport('02'));

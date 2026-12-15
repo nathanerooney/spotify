@@ -48,13 +48,15 @@ At the first checkpoint, 55 rows had a candidate link. The other 39 include part
 - **59.** The [Holiday discography](https://billieholiday.be/song/0278_trav%27lin%27_light.html) gives 3:17 for CAP-30-A. The duet credit and 3:18 duration fit the Whiteman performance.
 - **61 and 85.** Both candidate titles specify 78 transfers. Goodman and Haymes are credited on “Idaho,” and Basie and Rushing on “Rusty Dusty Blues.” Verify the exact issue independently of the collection title or ISRC year.
 
-The workbook, order and book use the same side numbers. Same-day sessions by different artists have editorial ordering. Preserve the two [June 11 matrices](https://www.jazzdisco.org/contemporary-records/jazz-man-records-catalog-78-rpm-series/) in ascending order. The consolidated catalog remains unchanged pending playlist creation and readback.
+The workbook, order and book use the same side numbers. Same-day sessions by different artists have editorial ordering. Preserve the two [June 11 matrices](https://www.jazzdisco.org/contemporary-records/jazz-man-records-catalog-78-rpm-series/) in ascending order. The consolidated catalog includes all 94 sides.
 
 ## Account preview
 
-Account preview for **nathan_rooney** on December 15, 2026. **84 tracks · 4 h 19 min 28 s · 85 of 94 sides**. Private playlist proposed, awaiting approval. The first playable side is 2. Sides 10–11 share one 5:24 transfer. Nine sides remain open. Spotify confirmed the sequence was playable. Exact takes and the two-part join still need listening checks.
+[Open the private Spotify playlist](https://open.spotify.com/playlist/1u0rM7kImxFRxQYnUy9Sk7) · **nathan_rooney** · All 84 positions matched the approved order on December 15, 2026.
 
-[Order](proposed-order.md) · [Account results](spotify-preview.json) · The 55 earlier candidates and 29 new selections matched all 84 returned URIs in order without relinking. No playlist was written. A new preview is needed if the approval window expires.
+**4 h 19 min 28 s** · 94 historical sides · 85 represented · 9 open. Sides 10–11 share track 8. Exact takes and the join remain subject to listening checks.
+
+[Order](proposed-order.md) · [Account results](spotify-preview.json) · The 55 earlier candidates and 29 new selections matched all 84 returned URIs in order without relinking. After approval, [playlist readback](spotify-order.md) confirmed the same order.
 
 ### Open sides
 

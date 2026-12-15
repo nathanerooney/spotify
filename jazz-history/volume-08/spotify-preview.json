@@ -1,5 +1,5 @@
 {
-  "state": "Account preview only. Awaiting approval. No playlist created.",
+  "state": "Approved and verified on Spotify. Exact takes remain subject to listening checks.",
   "asOf": "2026-12-15",
   "account": "nathan_rooney",
   "name": "Jazz History Vol. 08 — 1941–1942",
@@ -1460,5 +1460,12 @@
       "playable": true,
       "url": "https://open.spotify.com/track/0gSn4hfvCU5AMSXFvuOTf9"
     }
-  ]
+  ],
+  "verification": {
+    "verifiedOn": "2026-12-15",
+    "playlistId": "1u0rM7kImxFRxQYnUy9Sk7",
+    "playlistUrl": "https://open.spotify.com/playlist/1u0rM7kImxFRxQYnUy9Sk7",
+    "snapshotId": "AAAAAgLn9Z2+2umcRfYUluV63JitpI5+",
+    "matchedPositions": 84
+  }
 }

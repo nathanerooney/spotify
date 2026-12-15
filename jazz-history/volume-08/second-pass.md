@@ -2,7 +2,7 @@
 
 ## Local transfer leads
 
-These additional leads come from prior cached searches. They have no playback positions and do not change the workbook’s match counts. Review them before using new searches.
+These leads come from prior cached searches. Rows 44, 52, 61 and 85 are now included in the workbook’s candidate count. Rows 22 and 80 still need independent confirmation. No lead has a playback position.
 
 No. | Cached track | ISRC | What to check
 ---:|---|---|---
@@ -35,6 +35,17 @@ July alone contributes 29 sides. This is a dense final month in the selection. I
 
 ## Matching still open
 
-52 rows have a candidate link. The other 42 include part two of Decca 4125. The 324-second Lunceford candidate bills both parts together. Confirm continuity and count it once if used. Do not add an extra part two. Check the Victor vocal “At Last” against Ray Eberle, avoid the later Goodman *In Hi-Fi* “Jersey Bounce,” and distinguish Basie’s HCO-873-1 from his earlier “How Long Blues.” No search miss is classified as a historical gap at this stage.
+55 rows have a candidate link. The other 39 include part two of Decca 4125. The 324-second Lunceford candidate bills both parts together. Confirm continuity and count it once if used. Do not add an extra part two. Check the Victor vocal “At Last” against Ray Eberle, avoid the later Goodman *In Hi-Fi* “Jersey Bounce,” and distinguish Basie’s HCO-873-1 from his earlier “How Long Blues.” No search miss is classified as a historical gap at this stage.
+
+## Edition review before the account preview
+
+- **13–15.** [Lee’s session listing](https://www.peggyleediscography.com/p/Lee_78s.php) identifies three consecutive masters. Use the three tracks from *The Complete Recordings 1941–1947* as a group, including the explicitly labeled 78 transfer of “Where or When.”
+- **23–25, 37, 62–63 and 87.** The [Never No Lament listing](https://musicbrainz.org/release/c059861d-381c-4f7c-ad30-360b1d62555d) is a useful session check. Preserve the selected Victor masters when the same title appears again in the bonus takes.
+- **29.** Removed the cached “Skylark” credited to Helen Forrest and Artie Shaw. Look for [Forrest with Harry James](https://musicbrainz.org/release/db23129e-c8c6-4d60-9df3-2399dfd704e1) on January 29, 1942. A similar duration cannot resolve a different orchestra credit.
+- **32–33.** The [Holiday session list](https://billieholiday.be/session/0055_1942-feb-10.html) times the masters at 3:04 and 3:11. The leads run about 3:02 and 3:09. The first is shorter than the documented alternates. A splice of the second has the same published timing as the master, so flag take uncertainty.
+- **44–45.** Keep the two Djangologie transfers together. Compare the second to the [March session listing](https://musicbrainz.org/release/daab74b1-0cdd-4edb-bf3d-9bf0da0a01c5). The first runs 2:31.
+- **52–55.** Moved “At Last” into candidate review on the Miller and Eberle credit. Prefer the Capitol collection for Morse. The Hampton pairing now has a single-version “In the Bag” with an identifier ending in 70774, alongside “Flying Home” ending in 70773. The Decca numbers agree, but a code alone does not establish the transfer.
+- **59.** The [Holiday discography](https://billieholiday.be/song/0278_trav%27lin%27_light.html) gives 3:17 for CAP-30-A. The duet credit and 3:18 duration fit the Whiteman performance.
+- **61 and 85.** Both candidate titles specify 78 transfers. Goodman and Haymes are credited on “Idaho,” and Basie and Rushing on “Rusty Dusty Blues.” Verify the exact issue independently of the collection title or ISRC year.
 
 The workbook, order and book use the same side numbers. Same-day sessions by different artists have editorial ordering. Preserve the two [June 11 matrices](https://www.jazzdisco.org/contemporary-records/jazz-man-records-catalog-78-rpm-series/) in ascending order. Resume with McShann after the search cooldown, then check each candidate against the issue, preview the account sequence and reconcile playback before adding anything to the consolidated catalog.

@@ -268,18 +268,17 @@
       "note": "Lee’s quiet attack leaves the listener close enough to hear the consonants land.",
       "status": "candidate",
       "candidate": {
-        "uri": "spotify:track:2AFLjcssAvJq62eeHZ0Q4q",
-        "title": "Where Or When",
+        "uri": "spotify:track:6PoSm31BJ8ZxhVL2v5ycq4",
+        "title": "Where or When - 78rpm Version",
         "artists": [
-          "Benny Goodman",
-          "Benny Goodman Sextet"
+          "Peggy Lee"
         ],
-        "album": "Small Groups: 1941-1945",
-        "albumReleaseDate": "1989-03-28",
-        "durationMs": 200600,
-        "isrc": "USSM10024196",
+        "album": "The Complete Recordings 1941-1947",
+        "albumReleaseDate": "1999-05-20",
+        "durationMs": 200933,
+        "isrc": "USSM14100136",
         "playable": true,
-        "url": "https://open.spotify.com/track/2AFLjcssAvJq62eeHZ0Q4q"
+        "url": "https://open.spotify.com/track/6PoSm31BJ8ZxhVL2v5ycq4"
       },
       "search": "https://open.spotify.com/search/Benny%20Goodman%20with%20Peggy%20Lee%20Where%20or%20When"
     },
@@ -621,20 +620,8 @@
       "pass": 1,
       "spotify": null,
       "note": "Listen to the space Forrest leaves after the opening call. Save that distance for Billy Eckstine in March.",
-      "status": "candidate",
-      "candidate": {
-        "uri": "spotify:track:4cSqcPxGBAI7FuWgxRwoPd",
-        "title": "Skylark - Remastered",
-        "artists": [
-          "Helen Forrest and Artie Shaw"
-        ],
-        "album": "A Kiss And A Sigh",
-        "albumReleaseDate": "2013-01-15",
-        "durationMs": 210394,
-        "isrc": "DEA371248468",
-        "playable": true,
-        "url": "https://open.spotify.com/track/4cSqcPxGBAI7FuWgxRwoPd"
-      },
+      "status": "pending",
+      "candidate": null,
       "search": "https://open.spotify.com/search/Harry%20James%20with%20Helen%20Forrest%20Skylark"
     },
     {
@@ -952,8 +939,21 @@
       "pass": 1,
       "spotify": null,
       "note": "In Paris, listen for the clarinet against the rapid guitar pulse. Where would you have expected the violin?",
-      "status": "pending",
-      "candidate": null,
+      "status": "candidate",
+      "candidate": {
+        "uri": "spotify:track:1iAA3dgTbZwHYODfBAkhGm",
+        "title": "Belleville - With Quintette du Hot Club de France",
+        "artists": [
+          "Django Reinhardt",
+          "Quintette du Hot Club de France"
+        ],
+        "album": "Djangologie Vol13 / 1942 - 1943",
+        "albumReleaseDate": "1970",
+        "durationMs": 151160,
+        "isrc": "FRZ114205094",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1iAA3dgTbZwHYODfBAkhGm"
+      },
       "search": "https://open.spotify.com/search/Django%20Reinhardt%20Belleville"
     },
     {
@@ -1113,8 +1113,21 @@
       "pass": 2,
       "spotify": null,
       "note": "This is the Victor vocal side. Set aside later versions and listen for the dance pulse under Eberle.",
-      "status": "pending",
-      "candidate": null,
+      "status": "candidate",
+      "candidate": {
+        "uri": "spotify:track:07evE9euzYr8LW5T50ZiS2",
+        "title": "At Last (From \"Orchestra Wives\") - Remastered 1994",
+        "artists": [
+          "Glenn Miller",
+          "Ray Eberle"
+        ],
+        "album": "Falling In Love With Glenn Miller",
+        "albumReleaseDate": "2000-01-11",
+        "durationMs": 186533,
+        "isrc": "USBB14200132",
+        "playable": true,
+        "url": "https://open.spotify.com/track/07evE9euzYr8LW5T50ZiS2"
+      },
       "search": "https://open.spotify.com/search/Glenn%20Miller%20with%20Ray%20Eberle%20At%20Last"
     },
     {
@@ -1129,17 +1142,17 @@
       "note": "Listen for a western gait against the pull of boogie piano. Morse makes the two appear to agree.",
       "status": "candidate",
       "candidate": {
-        "uri": "spotify:track:5VoLCXMmbABUFmAd6mIDuU",
-        "title": "Cow-Cow Boogie",
+        "uri": "spotify:track:7IPoyv2Gulbf9pY9MgT93n",
+        "title": "Cow Cow Boogie",
         "artists": [
           "Ella Mae Morse"
         ],
-        "album": "Ella Mae Morse - The Beyond Essential",
-        "albumReleaseDate": "2010-07-01",
-        "durationMs": 193600,
-        "isrc": "DEU472400868",
+        "album": "Capitol Collectors Series",
+        "albumReleaseDate": "1992-01-01",
+        "durationMs": 193906,
+        "isrc": "USCA28800569",
         "playable": true,
-        "url": "https://open.spotify.com/track/5VoLCXMmbABUFmAd6mIDuU"
+        "url": "https://open.spotify.com/track/7IPoyv2Gulbf9pY9MgT93n"
       },
       "search": "https://open.spotify.com/search/Freddie%20Slack%20with%20Ella%20Mae%20Morse%20Cow%20Cow%20Boogie"
     },
@@ -1182,17 +1195,17 @@
       "note": "The other side of Decca 18394 lets you test how much of the excitement belongs to the ensemble.",
       "status": "candidate",
       "candidate": {
-        "uri": "spotify:track:0cwMT2U7QO6vAnMg46nhZv",
-        "title": "In the Bag",
+        "uri": "spotify:track:10E460aZvvXOCgWu3x7ghm",
+        "title": "In The Bag - Single Version",
         "artists": [
           "Lionel Hampton"
         ],
-        "album": "Flying Home",
-        "albumReleaseDate": "1965-04-30",
-        "durationMs": 201338,
-        "isrc": "QM4TW1887049",
+        "album": "Swingsation: Lionel Hampton",
+        "albumReleaseDate": "1998-01-01",
+        "durationMs": 201706,
+        "isrc": "USMC14270774",
         "playable": true,
-        "url": "https://open.spotify.com/track/0cwMT2U7QO6vAnMg46nhZv"
+        "url": "https://open.spotify.com/track/10E460aZvvXOCgWu3x7ghm"
       },
       "search": "https://open.spotify.com/search/Lionel%20Hampton%20In%20the%20Bag"
     },
@@ -1289,8 +1302,21 @@
       "pass": 2,
       "spotify": null,
       "note": "Listen for the rhythmic figure underneath the tune and follow it when the melody changes hands.",
-      "status": "pending",
-      "candidate": null,
+      "status": "candidate",
+      "candidate": {
+        "uri": "spotify:track:7J084PxtZe6TZYiykaFYHm",
+        "title": "Idaho - 78rpm Version",
+        "artists": [
+          "Benny Goodman",
+          "Dick Haymes"
+        ],
+        "album": "Dick Haymes with Harry James & Benny Goodman: The Complete Columbia Recordings",
+        "albumReleaseDate": "1998-06-12",
+        "durationMs": 180493,
+        "isrc": "USSM14200092",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7J084PxtZe6TZYiykaFYHm"
+      },
       "search": "https://open.spotify.com/search/Benny%20Goodman%20Idaho"
     },
     {
@@ -1798,8 +1824,20 @@
       "pass": 2,
       "spotify": null,
       "note": "A different use of words over the blues. Listen for the response that lands closest to the end of the vocal line.",
-      "status": "pending",
-      "candidate": null,
+      "status": "candidate",
+      "candidate": {
+        "uri": "spotify:track:4YpwU0KOt31tWxWIVQ3SUu",
+        "title": "Rusty Dusty Blues - 78rpm Version",
+        "artists": [
+          "Count Basie & His Orchestra; Vocal by Jimmy Rushing"
+        ],
+        "album": "Blues By Basie",
+        "albumReleaseDate": "2007-06-04",
+        "durationMs": 192293,
+        "isrc": "USSM14300027",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4YpwU0KOt31tWxWIVQ3SUu"
+      },
       "search": "https://open.spotify.com/search/Count%20Basie%20Rusty%20Dusty%20Blues"
     },
     {

@@ -1,5 +1,18 @@
 # Volume 8 · Testing the cutoff
 
+## Local transfer leads
+
+These additional leads come from prior cached searches. They have no playback positions and do not change the workbook’s match counts. Review them before using new searches.
+
+No. | Cached track | ISRC | What to check
+---:|---|---|---
+22 | [One O’Clock Jump](https://open.spotify.com/track/5MNdrBR0VSjNTiluJRNcdm) | USSM10307001 | “Version Two” is ambiguous. Require the January OKeh master. Exclude the earlier Decca transfer.
+44 | [Belleville](https://open.spotify.com/track/1iAA3dgTbZwHYODfBAkhGm) | FRZ114205094 | The Djangologie 1942–43 collection and [2:31 timing](https://musicbrainz.org/release/5a21a2a5-3e05-4927-906f-497a53b83ff4) agree. Prefer this to the undated 2:56 result.
+52 | [At Last](https://open.spotify.com/track/07evE9euzYr8LW5T50ZiS2) | USBB14200132 | Credits Ray Eberle and Miller. Check the Victor performance against the film soundtrack.
+61 | [Idaho](https://open.spotify.com/track/7J084PxtZe6TZYiykaFYHm) | USSM14200092 | Dick Haymes and Goodman are credited on the individual track. Harry James also appears in the collection title.
+80 | [How Long Blues](https://open.spotify.com/track/7nMZ5et93C0wl5XmLjr1Fy) | USSM10026893 | The compilation leaves the session uncertain. Distinguish the 1942 quartet from Decca’s earlier date.
+85 | [Rusty Dusty Blues](https://open.spotify.com/track/4YpwU0KOt31tWxWIVQ3SUu) | USSM14300027 | Jimmy Rushing and a 78 transfer are identified. Confirm the July matrix independently of the release year.
+
 [Proposed order](proposed-order.md) · [Book notes](book-notes.md) · [Data](draft.json)
 
 The first pass follows 62 sides from the December 3 [Standard session](https://ellingtonia.com/discography/1940-1949/) to Ella Fitzgerald’s July 31 [Decca date](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf). The second pass adds 32. The [union order](https://www.worldradiohistory.com/Archive-All-Music/Billboard/40s/1944/BB-1944-YB.pdf#page=147) effective August 1 provides a boundary for American commercial recording. Radio, live performances and other countries still belong in the story. The [staggered settlements](https://ipmall.law.unh.edu/sites/default/files/hosted_resources/crs/95-969_960228.pdf#page=8) matter for the next volume.

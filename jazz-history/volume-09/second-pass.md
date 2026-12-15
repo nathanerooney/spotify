@@ -1,5 +1,19 @@
 # Volume 9 · How much music did the strike hide?
 
+## Local transfer leads
+
+These additional leads come from prior cached searches. They have no playback positions and do not change the workbook’s match counts. Review them before using new searches.
+
+No. | Cached track | ISRC | What to check
+---:|---|---|---
+5 | [All for You](https://open.spotify.com/track/6M1g4I09rGvlyMrmV05bSj) | USCA29300481 | The Capitol set includes Excelsior material. Check RR8114-C and count the three editions of this ISRC only once.
+29 | [Sweet Lorraine](https://open.spotify.com/track/5S5DrBNFk54Yj7P8lKLgUX) | USCA29200121 | The Capitol set is a better starting point than the earlier Decca collection. Check for 139-1.
+64 | [Lester Leaps Again](https://open.spotify.com/track/5xho3an6mBPAxCjw1J13pF) | USUM71214494 | Filed under Basie in the Lester Young Keynote set. Check the long performance against HL23-1.
+65 | [I Cover the Waterfront](https://open.spotify.com/track/2ACx6c851YfpUQygrASE6v) | USMC14401469 | Compare the 3:29 transfer against the 1941 version before selecting the Commodore performance.
+66 | [I’ll Be Seeing You](https://open.spotify.com/track/4smkJW6uzoHxGReZqqwHS5) | USMC14448351 | Generic album name. Check the Commodore master and length before assigning this recording.
+94 | [Lover Man](https://open.spotify.com/track/3j5KpHITNuqW1ANihKuiqF) | USMC14450716 | The Decca singles collection starts its title in 1945. Use the October 1944 session date.
+102 | [St. Louis Blues](https://open.spotify.com/track/12clnbJesNo5ez43Z8XYFW) | USBN29400373 | Both cached editions name the Blue Note Jazzmen. Compare running times and check BN206-1.
+
 [Order and sources](proposed-order.md) · [Book notes](book-notes.md) · [Session data](draft.json)
 
 The first pass followed private sessions, concerts, a few small labels and the return of commercial recording. It yielded 57 entries. The second pass added 46, including radio, music for the armed forces, vocal groups and hit records. A movement of a suite or a continuous concert performance counts once here. No streaming count or duration is implied.

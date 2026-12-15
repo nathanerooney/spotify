@@ -4,7 +4,7 @@
 
 Part III · The swing era · December 3, 1941 – July 31, 1942
 
-Numbers refer to historical sides in the proposed sequence. The questions are listening prompts. Issue links document the intended performances. The proposed order and [transfer leads](second-pass.md#local-transfer-leads) list Spotify candidates for review. No transfer has passed the account preview. Sides 10 and 11 may share one Spotify track.
+Numbers refer to historical sides in the proposed sequence. The questions are listening prompts. Issue links document the intended performances. See the [account preview](proposed-order.md) and [transfer checks](second-pass.md#account-preview). The 84 preview tracks cover 85 sides. Sides 10 and 11 share one track. Approval is pending.
 
 ## Yesterday, in another studio
 

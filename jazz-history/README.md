@@ -6,6 +6,8 @@
 
 ## Listen and compare
 
+[Volume 7 workbook](volume-07/Volume-07.xlsx) · [Volume 7 research JSON](volume-07/draft.json) · This volume is available separately from the consolidated Volumes 1–6 export.
+
 | Volume | Listening guide | Coverage |
 |---|---|---|
 | 01 · 1913–1925 | [Listen on Spotify](https://open.spotify.com/playlist/4dQeQZ05QG7hdznZLmCs0o) · [Full sequence](volume-01/listening.md) · [Local MP3s only](volume-01/local-recordings.m3u8) | 105 positions. The guide order matches the live playlist. The Spotify column counts only the 103 catalog tracks. |
@@ -14,6 +16,7 @@
 | 04 · 1932–1935 | [Listen on Spotify](https://open.spotify.com/playlist/3LjdRwvGZB8dTrObGZLaty) · [Verified order](volume-04/spotify-order.md) · [Listening guide](volume-04/listening.md) | 111 tracks, 5 h 37 min 59 s. December 21, 1932 through December 23, 1935. |
 | 05 · 1935–1938 | [Listen on Spotify](https://open.spotify.com/playlist/2c51nomblOjafA9FIion9P) · [Verified order](volume-05/spotify-order.md) · [Listening guide](volume-05/listening.md) · [Book notes](volume-05/book-notes.md) | 107 tracks, 5 h 51 min 46 s. December 24, 1935 through January 16, 1938. |
 | 06 · 1938–1939 | [Listen on Spotify](https://open.spotify.com/playlist/5qHCDKO5rdpBQkunv26Z5R) · [Verified order](volume-06/spotify-order.md) · [Listening guide](volume-06/listening.md) · [Book notes](volume-06/book-notes.md) | 111 tracks, 5 h 31 min 13 s. January 17, 1938 through October 11, 1939. |
+| 07 · 1939–1941 | [Listen on Spotify](https://open.spotify.com/playlist/4rcHUFmAT3XKHcQqWmmXvD) · [Verified order](volume-07/spotify-order.md) · [Listening guide](volume-07/listening.md) · [Book notes](volume-07/book-notes.md) | 120 tracks, 6 h 13 min 41 s. October 14, 1939 through December 2, 1941. Guide 1 and 7 remain open. |
 
 Volume 6 keeps four recordings in the guide without a Spotify match. They are Jeep’s Blues (19), the Johnny Hodges vocal version of Prelude to a Kiss with Mary McHugh (37), Yacht Club Swing (48) and Boy Meets Horn (62).
 

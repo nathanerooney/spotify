@@ -1,0 +1,3132 @@
+{
+  "name": "Jazz History Vol. 07 — 1939–1941",
+  "description": "From Johnny Hodges on October 14, 1939 to Billy Strayhorn’s Chelsea Bridge and Raincheck with Duke Ellington on December 2, 1941. Swing, blues and the changing sound of the rhythm section.",
+  "state": "Research selection and Spotify preview. See spotify-order.md for playlist status. Transfers have not been auditioned.",
+  "sources": {
+    "rust": "https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf",
+    "mg": "https://www.78discography.com/BB10500.htm",
+    "mg2": "https://78discography.com/BB11000.htm",
+    "mg3": "https://www.78discography.com/BB11000.htm",
+    "wills": "https://78discography.com/OK6800.htm",
+    "arm": "https://www.78discography.com/Dec25000.htm",
+    "ella": "https://www.78discography.com/Dec3000.htm",
+    "cole2": "https://www.jazzdisco.org/nat-king-cole/catalog/",
+    "boog": "https://www.78discography.com/Dec3500.htm",
+    "min": "https://www.soloflight.cc/downs_1.htm",
+    "blues": "https://78discography.com/OK6000.htm",
+    "cur": "https://ellingtonia.com/discography/full/",
+    "swing": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Blanton-Webster-Era-Recordings_Bower.pdf#page=2",
+    "duke": "https://ellingtonia.com/discography/1940-1949/",
+    "b": "https://billieholiday.be/album/0243_the_chronological_1939-1940_%28melodie_jazz_classics_601%29.html",
+    "god2": "https://billieholiday.be/session/0052_1941-may-09.html",
+    "extra": "https://soloflight.cc/xTopsy.htm",
+    "park": "https://www.plosin.com/milesahead/BirdSessions.aspx?s=410430",
+    "cc2": "https://soloflight.cc/transcrpts.htm",
+    "day": "https://billieholiday.be/song/0015_all_of_me.html",
+    "ch": "https://blogs.loc.gov/music/2021/04/the-chattanooga-choo-choo-that-could-the-life-and-legacy-of-glenn-miller/?loclr=eapab",
+    "turn": "https://www.pendergastkc.org/collection/internet-archive/gbia0007636b-0001/piney-brown-blues",
+    "hits": "https://www.musicvf.com/top_songs_of_1941",
+    "kjoe": "https://nmaahc.si.edu/object/nmaahc_2014.3.20.2ab",
+    "fren": "https://artieshaw.com/songs/frenesi/",
+    "sax": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/BodyAndSoul.pdf#page=1",
+    "hod": "https://harlem-fuss.com/pdf/soloists/harlem_fuss_soloists_taylor_billy.pdf#page=34",
+    "wild": "https://blogs.loc.gov/now-see-hear/2015/12/duke-ellington-on-the-national-film-registry-jam-session-1942/",
+    "tr": "https://musicbrainz.org/release/317a321d-ef07-4164-97b0-09129b488b77"
+  },
+  "recordings": [
+    {
+      "id": "1939-10-14-skunk-hollow-blues",
+      "date": "1939-10-14",
+      "edition": "Vocalion / OKeh 5533 · WM-1096-A",
+      "ref": "rust",
+      "artist": "Johnny Hodges and His Orchestra",
+      "title": "Skunk Hollow Blues",
+      "pass": 2,
+      "spotify": null,
+      "note": "On the first side of Vocalion 5533, look for the piano behind Hodges. The session lists Billy Strayhorn at the keyboard. Keep that name close. At the far end of this volume his writing will determine what a whole orchestra sounds like.",
+      "status": "unresolved",
+      "search": "https://open.spotify.com/search/Johnny%20Hodges%20and%20His%20Orchestra%20Skunk%20Hollow%20Blues",
+      "transferNote": "Spotify lists a transfer on Dancing on the Stars, but the account preview rejected it. The session bass credit is disputed."
+    },
+    {
+      "id": "1939-10-14-tired-socks",
+      "date": "1939-10-14",
+      "edition": "Vocalion / OKeh 5533 · WM-1099-A",
+      "ref": "rust",
+      "artist": "Johnny Hodges and His Orchestra",
+      "title": "Tired Socks",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:24KoimOhNTNqfZtTResuoS",
+        "title": "Tired Socks - 78rpm Version",
+        "artists": [
+          "Johnny Hodges & His Orchestra"
+        ],
+        "album": "The Essential Duke Ellington",
+        "albumReleaseDate": "2007-09-04",
+        "durationMs": 168560,
+        "isrc": "USSM10502239",
+        "playable": true,
+        "url": "https://open.spotify.com/track/24KoimOhNTNqfZtTResuoS"
+      },
+      "note": "Begin the playlist by picking out the short piano answers behind the horns. Strayhorn gets remarkably little room between phrases. Try to catch him setting up the next entrance before the last note has died away.",
+      "status": "API"
+    },
+    {
+      "id": "1939-10-20-i-thought-about-you",
+      "date": "1939-10-20",
+      "edition": "Columbia 35313 · WCO-26196-A",
+      "ref": "rust",
+      "artist": "Benny Goodman with Mildred Bailey",
+      "title": "I Thought About You",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:4VNeXBtQrsPRwNB0bzofPT",
+        "title": "I Thought About You",
+        "artists": [
+          "Benny Goodman"
+        ],
+        "album": "The Essential Benny Goodman",
+        "albumReleaseDate": "2007-05-22",
+        "durationMs": 152080,
+        "isrc": "USSM13900141",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4VNeXBtQrsPRwNB0bzofPT"
+      },
+      "note": "A train journey keeps presenting the singer with things that remind her of one person. Listen for the extra time Mildred Bailey allows a conversational word. How regularly do the wheels seem to turn underneath her?",
+      "status": "API"
+    },
+    {
+      "id": "1939-10-25-yancey-stomp",
+      "date": "1939-10-25",
+      "edition": "Victor 26589 · 044006-1",
+      "ref": "rust",
+      "artist": "Jimmy Yancey",
+      "title": "Yancey Stomp",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:2rQ7wBq2aglvwDgRS9mPmx",
+        "title": "Yancey Stomp",
+        "artists": [
+          "Jimmy Yancey"
+        ],
+        "album": "The Very Best Of Boogie Woogie",
+        "albumReleaseDate": "1937-01-01",
+        "durationMs": 172533,
+        "isrc": "USA560649289",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2rQ7wBq2aglvwDgRS9mPmx"
+      },
+      "note": "A pianist alone can divide the work of a band between two hands. Tap along with Yancey’s left hand and try singing the treble in the same rhythm. Notice how often the two parts want to pull apart.",
+      "status": "API"
+    },
+    {
+      "id": "1939-11-06-the-apple-jump",
+      "date": "1939-11-06",
+      "edition": "OKeh 5862 · 26276-A",
+      "ref": "rust",
+      "artist": "Count Basie and His Orchestra",
+      "title": "The Apple Jump",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:2KnYcN2FPex5xPmT8ZvVGH",
+        "title": "The Apple Jump - 78rpm Version",
+        "artists": [
+          "Count Basie"
+        ],
+        "album": "The Essential Count Basie",
+        "albumReleaseDate": "2014-03-07",
+        "durationMs": 176480,
+        "isrc": "USSM10027024",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2KnYcN2FPex5xPmT8ZvVGH"
+      },
+      "note": "Basie has a roomful of musicians at his disposal. Count how few notes he needs at the keyboard to get a response from them. Compare the size of the answer with the size of the invitation.",
+      "status": "API"
+    },
+    {
+      "id": "1939-11-06-i-left-my-baby",
+      "date": "1939-11-06",
+      "edition": "Columbia 35231 · 26277-A",
+      "ref": "rust",
+      "artist": "Count Basie with Jimmy Rushing",
+      "title": "I Left My Baby",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:6gP2EqAIMTnal5SZ29eU6p",
+        "title": "I Left My Baby",
+        "artists": [
+          "Count Basie"
+        ],
+        "album": "The Real Kansas City Of The '20s, '30s & '40s",
+        "albumReleaseDate": "1996-05-28",
+        "durationMs": 192173,
+        "isrc": "USSM13900036",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6gP2EqAIMTnal5SZ29eU6p"
+      },
+      "note": "Jimmy Rushing gives the band a sentence long enough to lean against. Follow the little spaces between his words. Which seem to invite the horns in and which would you leave empty?",
+      "status": "API"
+    },
+    {
+      "id": "1939-11-22-plucked-again",
+      "date": "1939-11-22",
+      "edition": "Columbia 35322 · WM-1121-A",
+      "ref": "rust",
+      "artist": "Duke Ellington and Jimmy Blanton",
+      "title": "Plucked Again",
+      "pass": 1,
+      "spotify": null,
+      "note": "Take the horns away and leave Duke Ellington with Jimmy Blanton. A plucked bass note loses its volume quickly. Listen for the ways a player can connect one attack to the next and make a sustained argument.",
+      "status": "unresolved",
+      "search": "https://open.spotify.com/search/Duke%20Ellington%20and%20Jimmy%20Blanton%20Plucked%20Again",
+      "transferNote": "A compilation listing could not be matched to a playable track ID. No later duet substituted."
+    },
+    {
+      "id": "1939-11-22-soft-winds",
+      "date": "1939-11-22",
+      "edition": "Columbia 35320 · WCO-26285-B",
+      "ref": "rust",
+      "artist": "Benny Goodman Sextet",
+      "title": "Soft Winds",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:1fKzySsuhEyxxrCKEaZW6s",
+        "title": "Soft Winds (feat. Benny Goodman & Charlie Christian)",
+        "artists": [
+          "Benny Goodman Sextet",
+          "Benny Goodman",
+          "Charlie Christian"
+        ],
+        "album": "Benny Goodman Sextet Feat. Charlie Christian",
+        "albumReleaseDate": "1989-08-22",
+        "durationMs": 148200,
+        "isrc": "USSM10112750",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1fKzySsuhEyxxrCKEaZW6s"
+      },
+      "note": "A small Goodman group gives another string player the floor. Listen for the rounded end of an electric guitar note and compare it with the clarinet’s ability to swell after a note has started.",
+      "status": "API"
+    },
+    {
+      "id": "1939-11-22-seven-come-eleven",
+      "date": "1939-11-22",
+      "edition": "Columbia 35349 · WCO-26286-A",
+      "ref": "rust",
+      "artist": "Benny Goodman Sextet",
+      "title": "Seven Come Eleven",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:73aghDdr1zIXZNOXi1oUmR",
+        "title": "Seven Come Eleven (feat. Benny Goodman & Charlie Christian)",
+        "artists": [
+          "Benny Goodman Sextet",
+          "Benny Goodman",
+          "Charlie Christian"
+        ],
+        "album": "The Essential Charlie Christian",
+        "albumReleaseDate": "2017-11-03",
+        "durationMs": 166760,
+        "isrc": "USSM10102187",
+        "playable": true,
+        "url": "https://open.spotify.com/track/73aghDdr1zIXZNOXi1oUmR"
+      },
+      "note": "Try learning just the accents of the opening figure. Charlie Christian can make a line of single notes come across as a succession of little chords by the way he groups them.",
+      "status": "API"
+    },
+    {
+      "id": "1939-11-22-darn-that-dream",
+      "date": "1939-11-22",
+      "edition": "Columbia 35331 · WCO-26287-A",
+      "ref": "rust",
+      "artist": "Benny Goodman with Mildred Bailey",
+      "title": "Darn That Dream",
+      "pass": 2,
+      "spotify": {
+        "uri": "spotify:track:0IbWDJHyBgJ4PWikW7pAif",
+        "title": "Darn That Dream (feat. Mildred Bailey)",
+        "artists": [
+          "Benny Goodman",
+          "Mildred Bailey"
+        ],
+        "album": "The Complete Columbia Recording Sessions, Vol. 3 - 1938-1942",
+        "albumReleaseDate": "2017-04-14",
+        "durationMs": 176493,
+        "isrc": "USSM11102977",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0IbWDJHyBgJ4PWikW7pAif"
+      },
+      "note": "Stay with Goodman on the same day and move back to the orchestra. Mildred Bailey has to find a place in Eddie Sauter’s shifting accompaniment. Hear how calmly she holds a syllable while the harmony moves.",
+      "status": "API"
+    },
+    {
+      "id": "1939-12-13-the-man-i-love",
+      "date": "1939-12-13",
+      "edition": "Vocalion / OKeh 5377 · 26342-A",
+      "ref": "rust",
+      "artist": "Billie Holiday",
+      "title": "The Man I Love",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:0ndEbK6LnERIPBG6t4gXDX",
+        "title": "The Man I Love",
+        "artists": [
+          "Billie Holiday"
+        ],
+        "album": "Lady Day: The Complete Billie Holiday On Columbia (1933-1944)",
+        "albumReleaseDate": "2001-10-01",
+        "durationMs": 184440,
+        "isrc": "USSM13900056",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0ndEbK6LnERIPBG6t4gXDX"
+      },
+      "note": "Gershwin gives the singer a future to imagine. Billie Holiday parcels it out a few words at a time. Listen to how far she lets an instrumental reply develop before she comes back in.",
+      "status": "API"
+    },
+    {
+      "id": "1939-12-14-wham-re-bop-boom-bam",
+      "date": "1939-12-14",
+      "edition": "Vocalion / OKeh 5326 · 25753-1",
+      "ref": "rust",
+      "artist": "Jimmie Lunceford and His Orchestra",
+      "title": "Wham (Re-Bop-Boom-Bam)",
+      "pass": 2,
+      "spotify": {
+        "uri": "spotify:track:2koq4Qyludc3AxuREitqPX",
+        "title": "Wham! (Re-Bop-Boom-Bam)",
+        "artists": [
+          "Jimmie Lunceford"
+        ],
+        "album": "Lunceford Special",
+        "albumReleaseDate": "1939",
+        "durationMs": 171560,
+        "isrc": "USSM10102513",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2koq4Qyludc3AxuREitqPX"
+      },
+      "note": "The title is practically a drum part. The syllables have to land together to make the joke work. Keep the sound of this ensemble in mind for Mildred Bailey’s much smaller company in January.",
+      "status": "API"
+    },
+    {
+      "id": "1939-12-14-uptown-blues",
+      "date": "1939-12-14",
+      "edition": "Vocalion / OKeh 5362 · 25755-1",
+      "ref": "rust",
+      "artist": "Jimmie Lunceford and His Orchestra",
+      "title": "Uptown Blues",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:7kK2GqB9SRw6PxuMHjOAU0",
+        "title": "Uptown Blues",
+        "artists": [
+          "Jimmie Lunceford"
+        ],
+        "album": "Lunceford Special",
+        "albumReleaseDate": "1939",
+        "durationMs": 175026,
+        "isrc": "USSM10102583",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7kK2GqB9SRw6PxuMHjOAU0"
+      },
+      "note": "Set the words aside and listen to the band count in pairs. Can you feel a longer, easier rocking motion underneath all those short attacks? That difference in scale helps explain how a busy arrangement could feel so relaxed.",
+      "status": "API"
+    },
+    {
+      "id": "1939-12-14-the-crave",
+      "date": "1939-12-14",
+      "edition": "General 4003 · R-2562",
+      "ref": "rust",
+      "artist": "Jelly Roll Morton",
+      "title": "The Crave",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:6dHiqX30vTcRAxfbwBiVdg",
+        "title": "The Crave",
+        "artists": [
+          "Jelly Roll Morton"
+        ],
+        "album": "Last Sessions: The Complete General Recordings",
+        "albumReleaseDate": "1997-01-01",
+        "durationMs": 187266,
+        "isrc": "USWWW0123358",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6dHiqX30vTcRAxfbwBiVdg"
+      },
+      "note": "Morton sits down alone and sets two patterns turning at once. Keep the repeating bass in your ear through a change of strain. Does the change register first in the tune or in the weight of the accompaniment?",
+      "status": "API"
+    },
+    {
+      "id": "1939-12-14-king-porter-stomp",
+      "date": "1939-12-14",
+      "edition": "General 4005 · R-2565",
+      "ref": "rust",
+      "artist": "Jelly Roll Morton",
+      "title": "King Porter Stomp",
+      "pass": 2,
+      "spotify": {
+        "uri": "spotify:track:2dlPHT0QMqygQiD7YPijX9",
+        "title": "King Porter Stomp",
+        "artists": [
+          "Jelly Roll Morton"
+        ],
+        "album": "Last Sessions: The Complete General Recordings",
+        "albumReleaseDate": "1997-01-01",
+        "durationMs": 173360,
+        "isrc": "USWWW0123361",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2dlPHT0QMqygQiD7YPijX9"
+      },
+      "note": "Return to Morton’s 1923 record, then to Goodman’s orchestra in 1935. Now the composer is alone at the piano again. Which changes of register still sound like cues for a brass section to enter?",
+      "status": "API"
+    },
+    {
+      "id": "1939-12-16-buddy-boldens-blues",
+      "date": "1939-12-16",
+      "edition": "General 4003 · R-2570",
+      "ref": "rust",
+      "artist": "Jelly Roll Morton",
+      "title": "Buddy Bolden’s Blues",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:3qbo8gHqMiE9MF3XuBPR8m",
+        "title": "Buddy Bolden's Blues (I Thought I Heard Buddy Bolden Say)",
+        "artists": [
+          "Jelly Roll Morton"
+        ],
+        "album": "Last Sessions: The Complete General Recordings",
+        "albumReleaseDate": "1997-01-01",
+        "durationMs": 168533,
+        "isrc": "USWWW0123364",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3qbo8gHqMiE9MF3XuBPR8m"
+      },
+      "note": "Morton remembers a cornet player through a song. Listen to the way his singing overlaps the piano. The distance between a remembered musician and the surviving record is particularly important here. We are hearing Morton’s portrait of Bolden.",
+      "status": "API"
+    },
+    {
+      "id": "1939-12-20-shivers",
+      "date": "1939-12-20",
+      "edition": "Columbia 35349 · WCO-26354-A",
+      "ref": "rust",
+      "artist": "Benny Goodman Sextet",
+      "title": "Shivers",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:3oXR8vzcBY14ijeNo9OJQe",
+        "title": "Shivers (feat. Charlie Christian)",
+        "artists": [
+          "Benny Goodman Sextet",
+          "Charlie Christian"
+        ],
+        "album": "Benny Goodman Sextet Feat. Charlie Christian",
+        "albumReleaseDate": "1989-08-22",
+        "durationMs": 168973,
+        "isrc": "USSM10112751",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3oXR8vzcBY14ijeNo9OJQe"
+      },
+      "note": "Goodman’s sextet can change the temperature of a room in a few bars. Follow the little tremor in the tune as it passes between players. Which instrument makes it sound most like the title?",
+      "status": "API"
+    },
+    {
+      "id": "1940-01-15-wham-re-bop-boom-bam",
+      "date": "1940-01-15",
+      "edition": "Columbia 35370 · 26413-A",
+      "ref": "rust",
+      "artist": "Mildred Bailey",
+      "title": "Wham (Re-Bop-Boom-Bam)",
+      "pass": 2,
+      "spotify": {
+        "uri": "spotify:track:695cslXM6PkfdxcFKv4Ots",
+        "title": "Wham (Re Bop Boom Bam)",
+        "artists": [
+          "Mildred Bailey"
+        ],
+        "album": "The Incomparable Mildred Bailey",
+        "albumReleaseDate": "1933",
+        "durationMs": 195360,
+        "isrc": "USSM10304060",
+        "playable": true,
+        "url": "https://open.spotify.com/track/695cslXM6PkfdxcFKv4Ots"
+      },
+      "note": "Put the Lunceford side back on for a few seconds. Here Bailey has Roy Eldridge beside her and Teddy Wilson at the piano. Follow the way the trumpeter handles the same clipped syllables as a singer and as a horn player.",
+      "status": "API"
+    },
+    {
+      "id": "1940-01-25-june-tenth-jamboree",
+      "date": "1940-01-25",
+      "edition": "Decca 7723 · 67111-A",
+      "ref": "rust",
+      "artist": "Louis Jordan and His Tympany Five",
+      "title": "June Tenth Jamboree",
+      "pass": 2,
+      "spotify": {
+        "uri": "spotify:track:0tUXMUNCcgapZZnJZwSJph",
+        "title": "June Tenth Jamboree",
+        "artists": [
+          "Louis Jordan & His Tympany Five"
+        ],
+        "album": "The Complete Decca Recordings 1940",
+        "albumReleaseDate": "2026-11-27",
+        "durationMs": 164800,
+        "isrc": "USMC14067111",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0tUXMUNCcgapZZnJZwSJph"
+      },
+      "note": "The title points to the June nineteenth celebration of emancipation. Listen to how Jordan brings a crowd into the story with his voice. A small band has to suggest a very large gathering.",
+      "status": "API"
+    },
+    {
+      "id": "1940-01-26-sugar-blues",
+      "date": "1940-01-26",
+      "edition": "Decca 3078 · 67120-A",
+      "ref": "rust",
+      "artist": "Ella Fitzgerald and Her Orchestra",
+      "title": "Sugar Blues",
+      "pass": 2,
+      "spotify": {
+        "uri": "spotify:track:0OkXnr18fdL8ihyvVu8WVx",
+        "title": "Sugar Blues",
+        "artists": [
+          "Ella Fitzgerald and Her Famous Orchestra"
+        ],
+        "album": "The Early Years - Part 2 (1939-1941)",
+        "albumReleaseDate": "1993-06-30",
+        "durationMs": 166360,
+        "isrc": "USMC14067120",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0OkXnr18fdL8ihyvVu8WVx"
+      },
+      "note": "Fitzgerald leads a band after the death of Chick Webb. Listen to the way she sets a bright consonant against the brass. Where would the band put its accent if she were to leave that space open?",
+      "status": "API"
+    },
+    {
+      "id": "1940-02-05-tuxedo-junction",
+      "date": "1940-02-05",
+      "edition": "Bluebird B-10612 · 46786",
+      "ref": "mg",
+      "artist": "Glenn Miller and His Orchestra",
+      "title": "Tuxedo Junction",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:1GFBBzqU8trjyVgpLB6Acm",
+        "title": "Tuxedo Junction",
+        "artists": [
+          "Glenn Miller"
+        ],
+        "album": "Pure Gold",
+        "albumReleaseDate": "1980-04-09",
+        "durationMs": 205160,
+        "isrc": "USRC19901124",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1GFBBzqU8trjyVgpLB6Acm"
+      },
+      "note": "Go back to the Erskine Hawkins record in Volume 6. Listen for changes in how the riff is spaced and how long Miller keeps a repeated phrase in reserve. The same musical address now has a very different front door.",
+      "status": "API"
+    },
+    {
+      "id": "1940-02-07-how-high-the-moon",
+      "date": "1940-02-07",
+      "edition": "Columbia 35391 · WCO-26491-A",
+      "ref": "rust",
+      "artist": "Benny Goodman with Helen Forrest",
+      "title": "How High the Moon",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:13cuDMJlsgLRTvM1rIpcIK",
+        "title": "How High The Moon?",
+        "artists": [
+          "Benny Goodman"
+        ],
+        "album": "Best Of The Big Bands",
+        "albumReleaseDate": "1989",
+        "durationMs": 177133,
+        "isrc": "USSM10023693",
+        "playable": true,
+        "url": "https://open.spotify.com/track/13cuDMJlsgLRTvM1rIpcIK"
+      },
+      "note": "Helen Forrest gives us the words and a clear outline of the melody. Remember the sensation of the harmony moving down in stages. Later improvisers will find a surprising number of routes through those changes.",
+      "status": "API"
+    },
+    {
+      "id": "1940-02-07-till-tom-special",
+      "date": "1940-02-07",
+      "edition": "Columbia 35404 · WCO-26494-A",
+      "ref": "rust",
+      "artist": "Benny Goodman Sextet",
+      "title": "Till Tom Special",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:4ybFe316TRY0txAasJXfGo",
+        "title": "Till Tom Special (feat. Benny Goodman & Charlie Christian)",
+        "artists": [
+          "Benny Goodman Sextet",
+          "Benny Goodman",
+          "Charlie Christian"
+        ],
+        "album": "The Genius Of The Electric Guitar",
+        "albumReleaseDate": "1987-09-15",
+        "durationMs": 179600,
+        "isrc": "USSM10102188",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4ybFe316TRY0txAasJXfGo"
+      },
+      "note": "The sextet takes over from the big band on the same date. Follow the difference between the hard edge of Lionel Hampton’s bars and Christian’s picked string as the clarinet threads its way between them.",
+      "status": "API"
+    },
+    {
+      "id": "1940-02-13-boogie-woogie-on-st-louis-blues",
+      "date": "1940-02-13",
+      "edition": "Bluebird B-10674 · 047055-1",
+      "ref": "rust",
+      "artist": "Earl Hines and His Orchestra",
+      "title": "Boogie Woogie on St. Louis Blues",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:46QPq9fkl4YkhkvlJoQiwS",
+        "title": "Boogie Woogie On St. Louis Blues",
+        "artists": [
+          "Earl Hines"
+        ],
+        "album": "The Ultimate Jazz Archive 20 - Piano Men (1 Of 4)",
+        "albumReleaseDate": "2007-02-18",
+        "durationMs": 172239,
+        "isrc": "US2Y30704093",
+        "playable": true,
+        "url": "https://open.spotify.com/track/46QPq9fkl4YkhkvlJoQiwS"
+      },
+      "note": "Hines brings a familiar W. C. Handy melody into the boogie craze. Find the recurring low figure and see how far the right hand can travel away from it before the tune comes back into focus.",
+      "status": "API"
+    },
+    {
+      "id": "1940-02-29-body-and-soul",
+      "date": "1940-02-29",
+      "edition": "Vocalion / OKeh 5481 · 26573-A",
+      "ref": "rust",
+      "artist": "Billie Holiday",
+      "title": "Body and Soul",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:4cBTO5GJqclDK2dzfUKChU",
+        "title": "Body and Soul",
+        "artists": [
+          "Billie Holiday"
+        ],
+        "album": "Lady Day: The Complete Billie Holiday On Columbia (1933-1944)",
+        "albumReleaseDate": "2001-10-01",
+        "durationMs": 177200,
+        "isrc": "USSM14000056",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4cBTO5GJqclDK2dzfUKChU"
+      },
+      "note": "Five months after Hawkins, the words of the song come back. Try singing the first phrase where you remember the tenor beginning it. Holiday’s pauses make a different set of possibilities audible over the same harmonies.",
+      "status": "API"
+    },
+    {
+      "id": "1940-03-03-frenesi",
+      "date": "1940-03-03",
+      "edition": "Victor 26542 · 042546-1",
+      "ref": "rust",
+      "artist": "Artie Shaw and His Orchestra",
+      "title": "Frenesi",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:5Mt5Q5J5mDFIKs4r2HRQsT",
+        "title": "Frenesi",
+        "artists": [
+          "Artie Shaw"
+        ],
+        "album": "Begin The Beguine",
+        "albumReleaseDate": "1987-09-01",
+        "durationMs": 186506,
+        "isrc": "USBB14000743",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5Mt5Q5J5mDFIKs4r2HRQsT"
+      },
+      "note": "Alberto Domínguez’s tune brings a Mexican songwriter into an American dance band’s repertoire. Listen to how Shaw draws one long clarinet breath across the shorter pulses beneath it.",
+      "status": "API"
+    },
+    {
+      "id": "1940-03-06-jack-the-bear",
+      "date": "1940-03-06",
+      "edition": "Victor 26536 · 044888-1",
+      "ref": "rust",
+      "artist": "Duke Ellington and His Orchestra",
+      "title": "Jack the Bear",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:4IgrJy02lTzJh8iFF5xynz",
+        "title": "Jack The Bear - 1999 Remastered",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Never No Lament: The Blanton-Webster Band",
+        "albumReleaseDate": "2003-04-01",
+        "durationMs": 195066,
+        "isrc": "USBB14001008",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4IgrJy02lTzJh8iFF5xynz"
+      },
+      "note": "Here is a bass player who can start an argument with the whole orchestra. Listen for Blanton stepping into the open and then returning to the regular beat. How much of the band’s momentum goes with him?",
+      "status": "API"
+    },
+    {
+      "id": "1940-03-06-ko-ko",
+      "date": "1940-03-06",
+      "edition": "Victor 26577 · 044889-2",
+      "ref": "rust",
+      "artist": "Duke Ellington and His Orchestra",
+      "title": "Ko-Ko",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:3Ons06W6kJez2pS4jL7C0L",
+        "title": "Ko-Ko - 1999 Remastered - Take 2",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Never No Lament: The Blanton-Webster Band",
+        "albumReleaseDate": "2003-04-01",
+        "durationMs": 160706,
+        "isrc": "USBB14001010",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3Ons06W6kJez2pS4jL7C0L"
+      },
+      "note": "Follow the low instruments before you attend to the lead. Ellington lets the same small area of sound grow more crowded and more urgent. Try to identify the point at which the accompanying parts begin to command the foreground.",
+      "status": "API"
+    },
+    {
+      "id": "1940-03-15-conga-brava",
+      "date": "1940-03-15",
+      "edition": "Victor 26577 · 049015-1",
+      "ref": "rust",
+      "artist": "Duke Ellington and His Orchestra",
+      "title": "Conga Brava",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:0Usp2sU8LBGGhch4HNljMA",
+        "title": "Conga Brava - 1999 Remastered",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Never No Lament: The Blanton-Webster Band",
+        "albumReleaseDate": "2003-04-01",
+        "durationMs": 176933,
+        "isrc": "USBB14001013",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0Usp2sU8LBGGhch4HNljMA"
+      },
+      "note": "Juan Tizol’s melody gives the brass an unusually supple line. Follow it against the repeating accents. What changes when a dance rhythm passes from the percussion into a section of horns?",
+      "status": "API"
+    },
+    {
+      "id": "1940-03-15-concerto-for-cootie",
+      "date": "1940-03-15",
+      "edition": "Victor 26598 · 049016-1",
+      "ref": "rust",
+      "artist": "Duke Ellington and His Orchestra",
+      "title": "Concerto for Cootie",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:3H5J3ynlgbAErQTWBDMU2N",
+        "title": "Concerto for Cootie - 1999 Remastered",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Never No Lament: The Blanton-Webster Band",
+        "albumReleaseDate": "2003-04-01",
+        "durationMs": 198106,
+        "isrc": "USBB14001014",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3H5J3ynlgbAErQTWBDMU2N"
+      },
+      "note": "Cootie Williams can make a change in the shape of one note register like the arrival of a new character. Listen for the move between a pinched sound and a broad open one. The orchestra frames each appearance.",
+      "status": "API"
+    },
+    {
+      "id": "1940-03-19-i-never-knew",
+      "date": "1940-03-19",
+      "edition": "Columbia 35521 · 26655-1",
+      "ref": "rust",
+      "artist": "Count Basie and His Orchestra",
+      "title": "I Never Knew",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:3Sj0ul9eew1jKbfLuvCatF",
+        "title": "I Never Knew",
+        "artists": [
+          "Count Basie"
+        ],
+        "album": "The Essential Count Basie",
+        "albumReleaseDate": "2014-03-07",
+        "durationMs": 159026,
+        "isrc": "USSM10020409",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3Sj0ul9eew1jKbfLuvCatF"
+      },
+      "note": "Listen to the way the Basie band releases a chord. The distance between the end of one figure and the beginning of the next gives the rhythm section a chance to come into view.",
+      "status": "API"
+    },
+    {
+      "id": "1940-03-19-tickle-toe",
+      "date": "1940-03-19",
+      "edition": "Columbia 35521 · 26656-1",
+      "ref": "rust",
+      "artist": "Count Basie and His Orchestra",
+      "title": "Tickle Toe",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:2Ifuc6daF8s3xzYcSTIzoM",
+        "title": "Tickle Toe",
+        "artists": [
+          "Count Basie Orchestra"
+        ],
+        "album": "America's #1 Band",
+        "albumReleaseDate": "1936",
+        "durationMs": 157560,
+        "isrc": "USSM10101807",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2Ifuc6daF8s3xzYcSTIzoM"
+      },
+      "note": "Lester Young’s line has the lightness of something invented on the spot. Try singing the opening at half speed. Now hear the work the section has to do to make those turns sound effortless together.",
+      "status": "API"
+    },
+    {
+      "id": "1940-03-20-easy-does-it",
+      "date": "1940-03-20",
+      "edition": "Columbia 35448 · 26659-A",
+      "ref": "rust",
+      "artist": "Count Basie and His Orchestra",
+      "title": "Easy Does It",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:0YvlhJwAE08jrpXMNWnHyL",
+        "title": "Easy Does It",
+        "artists": [
+          "Count Basie"
+        ],
+        "album": "The Essential Count Basie",
+        "albumReleaseDate": "2014-03-07",
+        "durationMs": 205266,
+        "isrc": "USSM10025286",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0YvlhJwAE08jrpXMNWnHyL"
+      },
+      "note": "Carry the pulse of Tickle Toe into this slower piece. The separation between the parts is easier to hear here. Try following the guitar through a change of soloist without letting the horns reset your clock.",
+      "status": "API"
+    },
+    {
+      "id": "1940-04-16-new-san-antonio-rose",
+      "date": "1940-04-16",
+      "edition": "OKeh 6894 · DAL981",
+      "ref": "wills",
+      "artist": "Bob Wills and His Texas Playboys with Tommy Duncan",
+      "title": "New San Antonio Rose",
+      "pass": 2,
+      "spotify": {
+        "uri": "spotify:track:3Wjssx9xBkQ1CWdlMmlbpY",
+        "title": "New San Antonio Rose",
+        "artists": [
+          "Bob Wills & His Texas Playboys"
+        ],
+        "album": "The Essential Bob Wills & His Texas Playboys",
+        "albumReleaseDate": "1992-10-13",
+        "durationMs": 157266,
+        "isrc": "USSM10026254",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3Wjssx9xBkQ1CWdlMmlbpY"
+      },
+      "note": "The Texas Playboys brought us the instrumental in Volume 6. Now Tommy Duncan gives it words. Listen for the syllables that stretch across the spaces once filled by an instrumental turn.",
+      "status": "API"
+    },
+    {
+      "id": "1940-04-28-pennsylvania-6-5000",
+      "date": "1940-04-28",
+      "edition": "Bluebird B-10754 · 48963",
+      "ref": "mg",
+      "artist": "Glenn Miller and His Orchestra",
+      "title": "Pennsylvania 6-5000",
+      "pass": 2,
+      "spotify": {
+        "uri": "spotify:track:0H5dnOYw1mgdk7yhqpoVJh",
+        "title": "Pennsylvania 6-5000",
+        "artists": [
+          "Glenn Miller"
+        ],
+        "album": "Pure Gold",
+        "albumReleaseDate": "1980-04-09",
+        "durationMs": 192240,
+        "isrc": "USRC19901350",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0H5dnOYw1mgdk7yhqpoVJh"
+      },
+      "note": "A hotel telephone number becomes something an entire room can shout. Count the beats before the interruption. How does the arrangement prepare you to join in even on a first hearing?",
+      "status": "API"
+    },
+    {
+      "id": "1940-05-04-cotton-tail",
+      "date": "1940-05-04",
+      "edition": "Victor 26610 · 049655-1",
+      "ref": "rust",
+      "artist": "Duke Ellington and His Orchestra",
+      "title": "Cotton Tail",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:71DoOi4NyoQht1Pso0r05O",
+        "title": "Cotton Tail",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Never No Lament: The Blanton-Webster Band",
+        "albumReleaseDate": "2003-04-01",
+        "durationMs": 191133,
+        "isrc": "USBB14001017",
+        "playable": true,
+        "url": "https://open.spotify.com/track/71DoOi4NyoQht1Pso0r05O"
+      },
+      "note": "Ben Webster has to make a place for himself inside a fast succession of chords. Listen for the rough edge of the tenor and then for the saxophones moving as one. What happens to the energy when the solo becomes section writing?",
+      "status": "API"
+    },
+    {
+      "id": "1940-05-04-never-no-lament",
+      "date": "1940-05-04",
+      "edition": "Victor 26610 · 049656-1",
+      "ref": "rust",
+      "artist": "Duke Ellington and His Orchestra",
+      "title": "Never No Lament",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:0n5C3zilxS0nivrFxvWTUX",
+        "title": "Never No Lament - Remastered",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Never No Lament: The Blanton-Webster Band",
+        "albumReleaseDate": "2003-04-01",
+        "durationMs": 196800,
+        "isrc": "USBB14001018",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0n5C3zilxS0nivrFxvWTUX"
+      },
+      "note": "The other side of Victor 26610 contains a tune many listeners know with words as Don’t Get Around Much Anymore. Try supplying those words in your head. Where does the instrumental line resist them?",
+      "status": "API"
+    },
+    {
+      "id": "1940-05-10-central-avenue-breakdown",
+      "date": "1940-05-10",
+      "edition": "Victor 26652 · 049676-1",
+      "ref": "rust",
+      "artist": "Lionel Hampton and His Orchestra",
+      "title": "Central Avenue Breakdown",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:4hcJpSqG8C60jclPMKzSjh",
+        "title": "Central Avenue Breakdown",
+        "artists": [
+          "Lionel Hampton"
+        ],
+        "album": "The Essential Lionel Hampton",
+        "albumReleaseDate": "2014-03-07",
+        "durationMs": 182013,
+        "isrc": "USBB10200415",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4hcJpSqG8C60jclPMKzSjh"
+      },
+      "note": "Hampton moves from the vibraphone to the piano. Listen for the force of two hands striking keys in close succession. The street in the title belongs to Los Angeles, a useful reminder of where this session took place.",
+      "status": "API"
+    },
+    {
+      "id": "1940-05-21-beat-me-daddy-eight-to-the-bar-parts-1-and-2",
+      "date": "1940-05-21",
+      "edition": "Columbia 35530 · 27329-1 and 27330-1",
+      "ref": "rust",
+      "artist": "Will Bradley and His Orchestra with Ray McKinley",
+      "title": "Beat Me Daddy, Eight to the Bar (Parts 1 and 2)",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:7GQkNfsz9tbv63IJhNUyl8",
+        "title": "Beat Me Daddy, Eight To The Bar",
+        "artists": [
+          "Will Bradley",
+          "Ray McKinley"
+        ],
+        "album": "It's Square, But It Rocks",
+        "albumReleaseDate": "2002-03-01",
+        "durationMs": 312866,
+        "isrc": "QM4TX2326607",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7GQkNfsz9tbv63IJhNUyl8"
+      },
+      "note": "The record originally occupied two sides. Keep counting the eight bass notes through the changes of texture. How does a pianist share the work of sustaining a dance with a drummer who also has to sing?",
+      "status": "API",
+      "transferNote": "One joined transfer for two Columbia sides. Check the side break by ear."
+    },
+    {
+      "id": "1940-05-23-ill-never-smile-again",
+      "date": "1940-05-23",
+      "edition": "Victor 26628 · 048942-4",
+      "ref": "rust",
+      "artist": "Tommy Dorsey with Frank Sinatra and the Pied Pipers",
+      "title": "I’ll Never Smile Again",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:2Pi0rY9FcbaecqO0AyhXbu",
+        "title": "I'll Never Smile Again",
+        "artists": [
+          "Tommy Dorsey",
+          "Frank Sinatra",
+          "The Pied Pipers"
+        ],
+        "album": "The Seventeen Number Ones",
+        "albumReleaseDate": "1990-07-17",
+        "durationMs": 189466,
+        "isrc": "USBB19001114",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2Pi0rY9FcbaecqO0AyhXbu"
+      },
+      "note": "The Pied Pipers and Frank Sinatra make the edges of the solo voice hard to locate. Listen for a vowel that begins in one voice and seems to dissolve into the group. Compare the length of Dorsey’s trombone breath.",
+      "status": "API",
+      "transferNote": "Use the May remake. The April attempts were unissued."
+    },
+    {
+      "id": "1940-05-27-perdido-street-blues",
+      "date": "1940-05-27",
+      "edition": "Decca 25099 · 67817",
+      "ref": "arm",
+      "artist": "Louis Armstrong and His Orchestra with Sidney Bechet",
+      "title": "Perdido Street Blues",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:05GWVocfAfUNFitDAZ5IKw",
+        "title": "Perdido Street Blues",
+        "artists": [
+          "Louis Armstrong"
+        ],
+        "album": "Louis Armstrong Of New Orleans",
+        "albumReleaseDate": "1989",
+        "durationMs": 180466,
+        "isrc": "USMC14067817",
+        "playable": true,
+        "url": "https://open.spotify.com/track/05GWVocfAfUNFitDAZ5IKw"
+      },
+      "note": "Return to the New Orleans Wanderers in 1926. In this reunion of Armstrong and Bechet, try following the second line when the first is at its loudest. Which player decides when the phrase is over?",
+      "status": "API"
+    },
+    {
+      "id": "1940-05-27-coal-cart-blues",
+      "date": "1940-05-27",
+      "edition": "Decca 25100 · 67820",
+      "ref": "arm",
+      "artist": "Louis Armstrong and His Orchestra with Sidney Bechet",
+      "title": "Coal Cart Blues",
+      "pass": 2,
+      "spotify": {
+        "uri": "spotify:track:722XOsIHnZA45obM7njYjM",
+        "title": "Coal Cart Blues",
+        "artists": [
+          "Louis Armstrong"
+        ],
+        "album": "Louis Armstrong Of New Orleans",
+        "albumReleaseDate": "1989",
+        "durationMs": 172213,
+        "isrc": "USMC14067820",
+        "playable": true,
+        "url": "https://open.spotify.com/track/722XOsIHnZA45obM7njYjM"
+      },
+      "note": "Stay in the same studio and change the tune. Try listening for a low answering voice beneath the two more conspicuous leads. The impression of a conversation depends as much on the spaces each player leaves as on the notes.",
+      "status": "API"
+    },
+    {
+      "id": "1940-05-28-dusk",
+      "date": "1940-05-28",
+      "edition": "Victor 26677 · 053020-1",
+      "ref": "rust",
+      "artist": "Duke Ellington and His Orchestra",
+      "title": "Dusk",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:6Gj4bbUbOVfiV7heUWQqru",
+        "title": "Dusk - 1999 Remastered - Take 1",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Never No Lament: The Blanton-Webster Band",
+        "albumReleaseDate": "2003-04-01",
+        "durationMs": 198373,
+        "isrc": "USBB14001020",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6Gj4bbUbOVfiV7heUWQqru"
+      },
+      "note": "The ensemble seems to be playing at the edge of audibility. Follow the changing color under one sustained line. How much of the impression of twilight comes from hearing two instruments at once?",
+      "status": "API"
+    },
+    {
+      "id": "1940-05-28-bojangles-a-portrait-of-bill-robinson",
+      "date": "1940-05-28",
+      "edition": "Victor 26644 · 053021-1",
+      "ref": "rust",
+      "artist": "Duke Ellington and His Orchestra",
+      "title": "Bojangles (A Portrait of Bill Robinson)",
+      "pass": 2,
+      "spotify": {
+        "uri": "spotify:track:1WL22XroYP3p2hgYNMz9Gv",
+        "title": "Bojangles - 1999 Remastered",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Never No Lament: The Blanton-Webster Band",
+        "albumReleaseDate": "2003-04-01",
+        "durationMs": 163626,
+        "isrc": "USBB14001016",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1WL22XroYP3p2hgYNMz9Gv"
+      },
+      "note": "Bill Robinson’s dancing supplies the subject. Listen for a short figure that seems to change its footing while the beat underneath stays steady. What can a band suggest about the movement of a single pair of shoes?",
+      "status": "API"
+    },
+    {
+      "id": "1940-06-10-after-hours",
+      "date": "1940-06-10",
+      "edition": "Bluebird B-10879 · 051264-1",
+      "ref": "rust",
+      "artist": "Erskine Hawkins and His Orchestra",
+      "title": "After Hours",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:3DazvBao04sbsPCIQyRYUJ",
+        "title": "After Hours",
+        "artists": [
+          "Erskine Hawkins & His Orchestra"
+        ],
+        "album": "The Original Tuxedo Junction",
+        "albumReleaseDate": "1989-03-01",
+        "durationMs": 202066,
+        "isrc": "USBB18901062",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3DazvBao04sbsPCIQyRYUJ"
+      },
+      "note": "Avery Parrish puts the piano in the foreground and lets the band supply the room around it. Listen to how much time he takes approaching a blues note and how quickly he leaves it.",
+      "status": "API"
+    },
+    {
+      "id": "1940-06-27-fifteen-minute-intermission",
+      "date": "1940-06-27",
+      "edition": "OKeh 5644 · WC-3160-A",
+      "ref": "rust",
+      "artist": "Cab Calloway and His Orchestra",
+      "title": "Fifteen Minute Intermission",
+      "pass": 2,
+      "spotify": {
+        "uri": "spotify:track:7yl1eRHACcPbA7xC5KxtOr",
+        "title": "Fifteen Minute Intermission",
+        "artists": [
+          "Cab Calloway"
+        ],
+        "album": "Jukebox Hits 1930-1950",
+        "albumReleaseDate": "2005-03-29",
+        "durationMs": 173133,
+        "isrc": "USA560524638",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7yl1eRHACcPbA7xC5KxtOr"
+      },
+      "note": "Calloway turns a practical announcement into entertainment. Listen to how he sells the prospect of the band leaving the stage. Even the promise of a break has a beat.",
+      "status": "API"
+    },
+    {
+      "id": "1940-06-27-a-ghost-of-a-chance",
+      "date": "1940-06-27",
+      "edition": "OKeh 5687 · WC-3163-A",
+      "ref": "rust",
+      "artist": "Cab Calloway and His Orchestra",
+      "title": "A Ghost of a Chance",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:19TLT2YRJP1Bq2VZI1cWYd",
+        "title": "(I Don't Stand) A Ghost of a Chance (With You) - 78rpm Version",
+        "artists": [
+          "Cab Calloway & His Orchestra"
+        ],
+        "album": "The Columbia And Victor Sessions, Vol. 3",
+        "albumReleaseDate": "2019-07-05",
+        "durationMs": 182560,
+        "isrc": "USSM14000283",
+        "playable": true,
+        "url": "https://open.spotify.com/track/19TLT2YRJP1Bq2VZI1cWYd"
+      },
+      "note": "Chu Berry gets the kind of space usually reserved for Calloway’s voice. Follow the tenor as it approaches a long note. Try to hear how much of the tune he can imply before settling on the pitch.",
+      "status": "API"
+    },
+    {
+      "id": "1940-07-19-pompton-turnpike",
+      "date": "1940-07-19",
+      "edition": "Bluebird B-10825 · 054601-1",
+      "ref": "rust",
+      "artist": "Charlie Barnet and His Orchestra",
+      "title": "Pompton Turnpike",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:0EB1b1drzNvKYmcfoe1UBR",
+        "title": "Pompton Turnpike",
+        "artists": [
+          "Charlie Barnet"
+        ],
+        "album": "The Indispensable Charlie Barnet, Vol. 3 & 4",
+        "albumReleaseDate": "2010-09-30",
+        "durationMs": 178416,
+        "isrc": "GBLGL0999505",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0EB1b1drzNvKYmcfoe1UBR"
+      },
+      "note": "A stretch of New Jersey road has become a dance number. Try counting how many repetitions it takes to recognize the riff even underneath another melody. Save that sound for Louis Jordan at 62.",
+      "status": "API"
+    },
+    {
+      "id": "1940-07-22-harlem-air-shaft",
+      "date": "1940-07-22",
+      "edition": "Victor 26731 · 054606-1",
+      "ref": "rust",
+      "artist": "Duke Ellington and His Orchestra",
+      "title": "Harlem Air-Shaft",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:7L1iuvro1pd499yb9lBhiW",
+        "title": "Harlem Air-Shaft",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Never No Lament: The Blanton-Webster Band",
+        "albumReleaseDate": "2003-04-01",
+        "durationMs": 177533,
+        "isrc": "USBB14001025",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7L1iuvro1pd499yb9lBhiW"
+      },
+      "note": "Imagine an apartment window open above a shaft full of competing sounds. Follow just one of the parts that enters at the edge of the arrangement. When you turn back to the others, who has moved to the center?",
+      "status": "API"
+    },
+    {
+      "id": "1940-07-22-all-too-soon",
+      "date": "1940-07-22",
+      "edition": "Victor 27247 · 054608-1",
+      "ref": "rust",
+      "artist": "Duke Ellington and His Orchestra",
+      "title": "All Too Soon",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:26U7rwX4fDkde0tb5UXQNl",
+        "title": "All Too Soon - 1999 Remastered",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Never No Lament: The Blanton-Webster Band",
+        "albumReleaseDate": "2003-04-01",
+        "durationMs": 209133,
+        "isrc": "USBB14001027",
+        "playable": true,
+        "url": "https://open.spotify.com/track/26U7rwX4fDkde0tb5UXQNl"
+      },
+      "note": "Listen to the attack of the tenor in a ballad after hearing Webster in Cotton Tail. How long can he hold a single note before its changing surface begins to feel like a melody of its own?",
+      "status": "API"
+    },
+    {
+      "id": "1940-07-24-sepia-panorama",
+      "date": "1940-07-24",
+      "edition": "Victor 26731 · 054625-1",
+      "ref": "rust",
+      "artist": "Duke Ellington and His Orchestra",
+      "title": "Sepia Panorama",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:6ATGA8xQf1VadDjLXSv014",
+        "title": "Sepia Panorama - Remastered - Take 1",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Never No Lament: The Blanton-Webster Band",
+        "albumReleaseDate": "2003-04-01",
+        "durationMs": 203066,
+        "isrc": "USBB14001030",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6ATGA8xQf1VadDjLXSv014"
+      },
+      "note": "The bass moves between accompaniment and a part that demands attention in its own right. Follow Blanton through the first exchange with the ensemble. How does a group this large make room for a sound that dies away so quickly?",
+      "status": "API"
+    },
+    {
+      "id": "1940-08-08-moten-swing",
+      "date": "1940-08-08",
+      "edition": "OKeh 5732 · WC-3257-A",
+      "ref": "rust",
+      "artist": "Count Basie and His Orchestra",
+      "title": "Moten Swing",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:7pmuE45g0X1aHMa21lBd6T",
+        "title": "Moten Swing (feat. Lester Young)",
+        "artists": [
+          "Count Basie",
+          "Lester Young"
+        ],
+        "album": "The Essential Count Basie, Volume Iii",
+        "albumReleaseDate": "1988-08-29",
+        "durationMs": 137373,
+        "isrc": "USSM10027182",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7pmuE45g0X1aHMa21lBd6T"
+      },
+      "note": "Find the Bennie Moten performance from the last session in Volume 3. Basie was already part of that story. Listen for changes in the weight of the beat and the way the band sets up a riff.",
+      "status": "API",
+      "transferNote": "Short 2:17 performance credited to Lester Young with Basie. Check against OKeh 5732."
+    },
+    {
+      "id": "1940-08-12-down-the-road-a-piece",
+      "date": "1940-08-12",
+      "edition": "Columbia 35707 · 27872-1",
+      "ref": "rust",
+      "artist": "Will Bradley Trio",
+      "title": "Down the Road a Piece",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:5DVcee5Fd6U3GrMAxdBTSo",
+        "title": "Down The Road A Piece (with Will Bradley Trio)",
+        "artists": [
+          "Freddie Slack",
+          "Will Bradley Trio"
+        ],
+        "album": "Juke Joint Jump: A Boogie Woogie Celebration",
+        "albumReleaseDate": "1996-07-23",
+        "durationMs": 184626,
+        "isrc": "USSM14000011",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5DVcee5Fd6U3GrMAxdBTSo"
+      },
+      "note": "Freddie Slack, Doc Goldberg and Ray McKinley get the billing of a trio on a Will Bradley record. Listen for the way the talk between McKinley and Don Raye helps you picture the place where the piano is playing.",
+      "status": "API",
+      "transferNote": "Freddie Slack receives the streaming credit for the Will Bradley Trio."
+    },
+    {
+      "id": "1940-08-28-are-you-hep-to-the-jive",
+      "date": "1940-08-28",
+      "edition": "OKeh 5804 · 28515-1",
+      "ref": "rust",
+      "artist": "Cab Calloway and His Orchestra",
+      "title": "Are You Hep to the Jive?",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:1c77fKsRXLfNsbW4rxvkis",
+        "title": "Are You Hep To The Jive",
+        "artists": [
+          "Cab Calloway"
+        ],
+        "album": "The Chu & Dizzy Years",
+        "albumReleaseDate": "2003-05-31",
+        "durationMs": 170640,
+        "isrc": "QM6P42382971",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1c77fKsRXLfNsbW4rxvkis"
+      },
+      "note": "Calloway puts the listener through a little examination. Hear how precisely the ensemble times its replies. Where does a spoken question become a musical figure that everyone in the room could repeat?",
+      "status": "API"
+    },
+    {
+      "id": "1940-09-03-special-delivery-stomp",
+      "date": "1940-09-03",
+      "edition": "Victor 26762 · 055061-1-3",
+      "ref": "rust",
+      "artist": "Artie Shaw and His Gramercy Five",
+      "title": "Special Delivery Stomp",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:4YxtmrqQxxkZ0dMf0QHDxQ",
+        "title": "Special Delivery Stomp",
+        "artists": [
+          "Artie Shaw",
+          "Artie Shaw & his Gramercy Five"
+        ],
+        "album": "Complete Gramercy 5 Sessions",
+        "albumReleaseDate": "1989-01-31",
+        "durationMs": 164293,
+        "isrc": "USBB10101039",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4YxtmrqQxxkZ0dMf0QHDxQ"
+      },
+      "note": "Listen for a brittle, rapidly vanishing sound in the middle of Shaw’s small band. Johnny Guarnieri has a harpsichord to compete with a trumpet, a clarinet and an electric guitar. Follow his attack through the first changes.",
+      "status": "API"
+    },
+    {
+      "id": "1940-09-03-summit-ridge-drive",
+      "date": "1940-09-03",
+      "edition": "Victor 26763 · 055062-1",
+      "ref": "rust",
+      "artist": "Artie Shaw and His Gramercy Five",
+      "title": "Summit Ridge Drive",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:5vAC2tlLWPwAqUyS6n7PYM",
+        "title": "Summit Ridge Drive",
+        "artists": [
+          "Artie Shaw",
+          "Artie Shaw & his Gramercy Five"
+        ],
+        "album": "Complete Gramercy 5 Sessions",
+        "albumReleaseDate": "1989-01-31",
+        "durationMs": 198133,
+        "isrc": "USBB14001099",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5vAC2tlLWPwAqUyS6n7PYM"
+      },
+      "note": "On the companion performance, try singing the harpsichord part instead of the lead. A neighborhood street name has acquired a very particular sound. Which of the other players leaves Guarnieri the most room?",
+      "status": "API"
+    },
+    {
+      "id": "1940-09-05-in-a-mellotone",
+      "date": "1940-09-05",
+      "edition": "Victor 26788 · 053428-1",
+      "ref": "rust",
+      "artist": "Duke Ellington and His Orchestra",
+      "title": "In a Mellotone",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:7e4xBouRCBOZ8TINWnDlzq",
+        "title": "In a Mellotone - Remastered",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Never No Lament: The Blanton-Webster Band",
+        "albumReleaseDate": "2003-04-01",
+        "durationMs": 195093,
+        "isrc": "USBB14001033",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7e4xBouRCBOZ8TINWnDlzq"
+      },
+      "note": "A melody easy enough to whistle can be surprisingly hard to place against the beat. Listen for the bass moving in even steps while the accents in the horns seem to keep changing the starting point.",
+      "status": "API"
+    },
+    {
+      "id": "1940-09-05-five-oclock-whistle",
+      "date": "1940-09-05",
+      "edition": "Victor 26748 · 053429-1",
+      "ref": "rust",
+      "artist": "Duke Ellington with Ivie Anderson",
+      "title": "Five O’Clock Whistle",
+      "pass": 2,
+      "spotify": {
+        "uri": "spotify:track:0ltRAFkc92fPUv67JB1y9O",
+        "title": "Five O'Clock Whistle - 1999 Remastered",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Never No Lament: The Blanton-Webster Band",
+        "albumReleaseDate": "2003-04-01",
+        "durationMs": 197293,
+        "isrc": "USBB14001034",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0ltRAFkc92fPUv67JB1y9O"
+      },
+      "note": "Ivie Anderson sings about the end of a working day. Listen to the sound the band makes around the idea of a whistle. Remember where she puts the emphasis when the time comes for Ella Fitzgerald’s version.",
+      "status": "API"
+    },
+    {
+      "id": "1940-09-06-blues-in-thirds",
+      "date": "1940-09-06",
+      "edition": "Victor 27204 · 053431-2",
+      "ref": "rust",
+      "artist": "Sidney Bechet",
+      "title": "Blues in Thirds",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:6KSWQae88ZsKzFomWzxjvr",
+        "title": "Blues in Thirds - Take 2",
+        "artists": [
+          "Sidney Bechet and his New Orleans Feetwarmers"
+        ],
+        "album": "Classic Earl Hines Sessions (1928-1945) - Vol. 5 & 6",
+        "albumReleaseDate": "2014-02-28",
+        "durationMs": 173786,
+        "isrc": "USBB14001126",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6KSWQae88ZsKzFomWzxjvr"
+      },
+      "note": "There are only three people here. Pick out Bechet’s clarinet, Earl Hines’s piano and Baby Dodds’s drums. Without a bass player, which of them gives you the surest sense of the ground under the tune?",
+      "status": "API"
+    },
+    {
+      "id": "1940-09-12-i-hear-music",
+      "date": "1940-09-12",
+      "edition": "OKeh 5831 · 28618-1",
+      "ref": "rust",
+      "artist": "Billie Holiday",
+      "title": "I Hear Music",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:4MgPqxXAiDPi26JoKVD5B4",
+        "title": "I Hear Music - Take 1",
+        "artists": [
+          "Billie Holiday"
+        ],
+        "album": "Lady Day: The Complete Billie Holiday On Columbia (1933-1944)",
+        "albumReleaseDate": "2001-10-01",
+        "durationMs": 159973,
+        "isrc": "USSM10104286",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4MgPqxXAiDPi26JoKVD5B4"
+      },
+      "note": "Holiday sings about a private soundtrack to everyday life. Listen for the instant she drops a word into a gap the band has left for her. Could you tell where the next word belongs from the accompaniment alone?",
+      "status": "API"
+    },
+    {
+      "id": "1940-09-25-five-oclock-whistle",
+      "date": "1940-09-25",
+      "edition": "Decca 3420-B · 68146",
+      "ref": "ella",
+      "artist": "Ella Fitzgerald and Her Orchestra",
+      "title": "Five O’Clock Whistle",
+      "pass": 2,
+      "spotify": {
+        "uri": "spotify:track:68DGpfKO2RncMqzXQTfwl9",
+        "title": "Five O'Clock Whistle",
+        "artists": [
+          "Ella Fitzgerald and Her Famous Orchestra"
+        ],
+        "album": "The Early Years - Part 2 (1939-1941)",
+        "albumReleaseDate": "1993-06-30",
+        "durationMs": 189866,
+        "isrc": "USMC14068146",
+        "playable": true,
+        "url": "https://open.spotify.com/track/68DGpfKO2RncMqzXQTfwl9"
+      },
+      "note": "Fitzgerald has had less than three weeks on our calendar to answer Anderson. Compare the way each approaches the same high point in the tune. Which singer makes it sound most like the sudden release of a whole shift of workers?",
+      "status": "API"
+    },
+    {
+      "id": "1940-09-30-pompton-turnpike",
+      "date": "1940-09-30",
+      "edition": "Decca 8500 · 68170-A",
+      "ref": "rust",
+      "artist": "Louis Jordan and His Tympany Five",
+      "title": "Pompton Turnpike",
+      "pass": 2,
+      "spotify": {
+        "uri": "spotify:track:03vTyP8kd8KQPe8sQZbcly",
+        "title": "Pompton Turnpike",
+        "artists": [
+          "Louis Jordan & His Tympany Five"
+        ],
+        "album": "The Complete Decca Recordings 1940",
+        "albumReleaseDate": "2026-11-27",
+        "durationMs": 190613,
+        "isrc": "USMC14068170",
+        "playable": true,
+        "url": "https://open.spotify.com/track/03vTyP8kd8KQPe8sQZbcly"
+      },
+      "note": "Now the road has a narrator. Compare the number of instruments in Jordan’s band with the sound of Barnet at 48. How much of the work of a brass section can the inflection of a voice take over?",
+      "status": "API"
+    },
+    {
+      "id": "1940-10-01-rythme-futur",
+      "date": "1940-10-01",
+      "edition": "Swing 83 · OSW-128-1",
+      "ref": "rust",
+      "artist": "Quintette du Hot Club de France",
+      "title": "Rythme Futur",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:01diCOX196M1eROeKOyMqA",
+        "title": "Rhythme Futur",
+        "artists": [
+          "Django Reinhardt"
+        ],
+        "album": "Djangologie Vol10 / 1940",
+        "albumReleaseDate": "1970",
+        "durationMs": 160373,
+        "isrc": "FRZ110701258",
+        "playable": true,
+        "url": "https://open.spotify.com/track/01diCOX196M1eROeKOyMqA"
+      },
+      "note": "A fast, insistent figure can do more than set the tempo. Follow it through the sudden changes of direction. Try to keep the accents in your head when the guitar breaks away from the group.",
+      "status": "API"
+    },
+    {
+      "id": "1940-10-01-pitter-panther-patter",
+      "date": "1940-10-01",
+      "edition": "Victor 27221 · 053504-2",
+      "ref": "rust",
+      "artist": "Duke Ellington and Jimmy Blanton",
+      "title": "Pitter Panther Patter",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:3insNcmx7F9JTtEBSbByRf",
+        "title": "Pitter Panther Patter - 1999 Remastered - Take 2",
+        "artists": [
+          "Duke Ellington",
+          "Jimmie Blanton"
+        ],
+        "album": "Never No Lament: The Blanton-Webster Band",
+        "albumReleaseDate": "2003-04-01",
+        "durationMs": 181066,
+        "isrc": "USBB14001037",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3insNcmx7F9JTtEBSbByRf"
+      },
+      "note": "The piano and bass are exposed to view. Listen for the little delays that make one sound almost like an echo of the other. Switch your attention from the lower to the higher line without assuming which player has the melody.",
+      "status": "API",
+      "transferNote": "Use the transfer labeled take 2."
+    },
+    {
+      "id": "1940-10-01-body-and-soul",
+      "date": "1940-10-01",
+      "edition": "Victor 27406 · 053505-3",
+      "ref": "rust",
+      "artist": "Duke Ellington and Jimmy Blanton",
+      "title": "Body and Soul",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:6QZW0N2jDQuX8ii5oIymPB",
+        "title": "Body and Soul - 1999 Remastered - Take 3",
+        "artists": [
+          "Duke Ellington",
+          "Jimmie Blanton"
+        ],
+        "album": "Never No Lament: The Blanton-Webster Band",
+        "albumReleaseDate": "2003-04-01",
+        "durationMs": 188333,
+        "isrc": "USBB14001040",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6QZW0N2jDQuX8ii5oIymPB"
+      },
+      "note": "Now give the same pair Hawkins’s tune. Holiday had words and Hawkins had a band behind him. How much of the song can Blanton and Ellington recover between them, and who marks out the harmony when the bass takes flight?",
+      "status": "API"
+    },
+    {
+      "id": "1940-10-07-stardust",
+      "date": "1940-10-07",
+      "edition": "Victor 27230 · 055097-1",
+      "ref": "rust",
+      "artist": "Artie Shaw and His Orchestra",
+      "title": "Stardust",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:0rgrTA1Tbpz6K7CZpGBJHs",
+        "title": "Stardust",
+        "artists": [
+          "Artie Shaw"
+        ],
+        "album": "Begin The Beguine",
+        "albumReleaseDate": "1987-09-01",
+        "durationMs": 214666,
+        "isrc": "USBB14001001",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0rgrTA1Tbpz6K7CZpGBJHs"
+      },
+      "note": "Play a little of Carmichael’s 1927 record first. Listen to the reach of Shaw’s clarinet against this much fuller background. How long does the band let the melody float before reminding us of the dance pulse?",
+      "status": "API"
+    },
+    {
+      "id": "1940-10-17-warm-valley",
+      "date": "1940-10-17",
+      "edition": "Victor 26796 · 053430-3",
+      "ref": "rust",
+      "artist": "Duke Ellington and His Orchestra",
+      "title": "Warm Valley",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:0XI6AfUN3KX0DwjntdaubX",
+        "title": "Warm Valley - 1999 Remastered - Take 3",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Never No Lament: The Blanton-Webster Band",
+        "albumReleaseDate": "2003-04-01",
+        "durationMs": 201160,
+        "isrc": "USBB14001049",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0XI6AfUN3KX0DwjntdaubX"
+      },
+      "note": "Hodges makes a connection between pitches sound like a destination in itself. Listen to the slide, then to the stillness when he finally settles. Try to hear what the orchestra is doing to support that moment of arrival.",
+      "status": "API",
+      "transferNote": "October take 3. September takes are different."
+    },
+    {
+      "id": "1940-11-02-day-dream",
+      "date": "1940-11-02",
+      "edition": "Bluebird B-11021 · 053603-1",
+      "ref": "rust",
+      "artist": "Johnny Hodges and His Orchestra",
+      "title": "Day Dream",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:66vNamMy9ikLtfuQ0zRpuy",
+        "title": "Day Dream - Remastered - 1995",
+        "artists": [
+          "Johnny Hodges & His Orchestra"
+        ],
+        "album": "Passion Flower 1940-46",
+        "albumReleaseDate": "1940",
+        "durationMs": 176760,
+        "isrc": "USBB14000302",
+        "playable": true,
+        "url": "https://open.spotify.com/track/66vNamMy9ikLtfuQ0zRpuy"
+      },
+      "note": "Strayhorn’s writing affords Hodges another kind of space in a smaller group. Listen to the chord under the end of a phrase. Does it seem to resolve what the alto has said or leave the thought suspended?",
+      "status": "API"
+    },
+    {
+      "id": "1940-11-07-wholly-cats",
+      "date": "1940-11-07",
+      "edition": "Columbia 35810 · CO-29027-1",
+      "ref": "rust",
+      "artist": "Benny Goodman Sextet with Count Basie",
+      "title": "Wholly Cats",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:18t0ZjEhc707LUtDpiDzdp",
+        "title": "Wholly Cats",
+        "artists": [
+          "Benny Goodman",
+          "Charlie Christian",
+          "Benny Goodman Sextet"
+        ],
+        "album": "The Genius Of The Electric Guitar",
+        "albumReleaseDate": "1987-09-15",
+        "durationMs": 178760,
+        "isrc": "USSM10102192",
+        "playable": true,
+        "url": "https://open.spotify.com/track/18t0ZjEhc707LUtDpiDzdp"
+      },
+      "note": "Count Basie sits in Goodman’s sextet alongside Cootie Williams. Hear what happens when a pianist famous for leaving space meets a guitar player with enough ideas to fill it. Listen for one place where both hold back.",
+      "status": "API"
+    },
+    {
+      "id": "1940-11-07-bennys-bugle",
+      "date": "1940-11-07",
+      "edition": "Columbia 35901 · CO-29030-1",
+      "ref": "rust",
+      "artist": "Benny Goodman Sextet with Count Basie",
+      "title": "Benny’s Bugle",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:79erTDJgCkUMQA0lA3hhUv",
+        "title": "Benny's Bugle (feat. Benny Goodman & Charlie Christian)",
+        "artists": [
+          "Benny Goodman Sextet",
+          "Benny Goodman",
+          "Charlie Christian"
+        ],
+        "album": "The Original Guitar Hero",
+        "albumReleaseDate": "1940",
+        "durationMs": 184800,
+        "isrc": "USSM10102195",
+        "playable": true,
+        "url": "https://open.spotify.com/track/79erTDJgCkUMQA0lA3hhUv"
+      },
+      "note": "The same musicians change the balance of power. Compare Williams’s trumpet with the character he played in Concerto for Cootie. How does a musician with such a distinctive voice fit into a new leader’s group?",
+      "status": "API"
+    },
+    {
+      "id": "1940-11-11-piney-brown-blues",
+      "date": "1940-11-11",
+      "edition": "Decca 18121-B · 68333-A",
+      "ref": "rust",
+      "artist": "Joe Turner and His Fly Cats",
+      "title": "Piney Brown Blues",
+      "pass": 2,
+      "spotify": {
+        "uri": "spotify:track:3hD0eQEvgYQv0vRJsTQoRp",
+        "title": "Piney Brown Blues",
+        "artists": [
+          "Pete Johnson"
+        ],
+        "album": "Boogie",
+        "albumReleaseDate": "2018-09-05",
+        "durationMs": 177133,
+        "isrc": "DEKB71649877",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3hD0eQEvgYQv0vRJsTQoRp"
+      },
+      "note": "Turner remembers a Kansas City figure in a New York studio. Listen for Pete Johnson behind the voice, then for the answering instruments around them. Recall the much barer partnership in Roll ’Em Pete at the end of 1938.",
+      "status": "API",
+      "transferNote": "Spotify credits Pete Johnson. The duration matches the 2:57 compilation listing. Turner’s vocal needs an ear check."
+    },
+    {
+      "id": "1940-11-13-walkin-by-the-river",
+      "date": "1940-11-13",
+      "edition": "Bluebird B-11033 · 057641-1",
+      "ref": "rust",
+      "artist": "Una Mae Carlisle",
+      "title": "Walkin’ by the River",
+      "pass": 2,
+      "spotify": {
+        "uri": "spotify:track:4KxLNsxrh1DxwTLZ3xwFwl",
+        "title": "Walkin' By the River",
+        "artists": [
+          "Una Mae Carlisle"
+        ],
+        "album": "Out Your Mind",
+        "albumReleaseDate": "1939-01-09",
+        "durationMs": 184466,
+        "isrc": "DEUE12647725",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4KxLNsxrh1DxwTLZ3xwFwl"
+      },
+      "note": "Carlisle sings and plays her own song. Benny Carter is playing trumpet here. Follow the space between the end of a vocal line and the first instrumental comment. Can you hear her hands continuing a thought her voice has just finished?",
+      "status": "API"
+    },
+    {
+      "id": "1940-11-13-benny-rides-again",
+      "date": "1940-11-13",
+      "edition": "Columbia 55001 · XCO-29065-1",
+      "ref": "rust",
+      "artist": "Benny Goodman and His Orchestra",
+      "title": "Benny Rides Again",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:30UGymI0dg6AKEgij6xRhn",
+        "title": "Benny Rides Again",
+        "artists": [
+          "Benny Goodman"
+        ],
+        "album": "Benny Goodman's Greatest Hits",
+        "albumReleaseDate": "1997-10-24",
+        "durationMs": 282773,
+        "isrc": "USSM14000055",
+        "playable": true,
+        "url": "https://open.spotify.com/track/30UGymI0dg6AKEgij6xRhn"
+      },
+      "note": "An expanded running time gives Eddie Sauter room to manage several changes of scene. Listen for a figure from early in the record that comes back in different company. How do you know that the band has returned home?",
+      "status": "API"
+    },
+    {
+      "id": "1940-11-19-broadway",
+      "date": "1940-11-19",
+      "edition": "OKeh 6095 · 29090-1",
+      "ref": "rust",
+      "artist": "Count Basie and His Orchestra",
+      "title": "Broadway",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:1TT1nCzOxNCXxedtjCoWiG",
+        "title": "Broadway - 78rpm Version",
+        "artists": [
+          "Count Basie"
+        ],
+        "album": "The Essential Count Basie",
+        "albumReleaseDate": "2014-03-07",
+        "durationMs": 177093,
+        "isrc": "USSM14000019",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1TT1nCzOxNCXxedtjCoWiG"
+      },
+      "note": "The Basie orchestra takes a tune associated with a busy street and gives the rhythm section room to breathe. Follow the little spring after each accent. The pace seems to come as much from the releases as from the attacks.",
+      "status": "API"
+    },
+    {
+      "id": "1940-12-02-jelly-jelly",
+      "date": "1940-12-02",
+      "edition": "Bluebird B-11065 · 055180-1",
+      "ref": "rust",
+      "artist": "Earl Hines with Billy Eckstine",
+      "title": "Jelly, Jelly",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:0O7YcBGwtfxC0AmwEEXF6s",
+        "title": "Jelly, Jelly",
+        "artists": [
+          "Earl Hines & His Orchestra"
+        ],
+        "album": "Classic Earl Hines Sessions (1928-1945) - Vol. 5 & 6",
+        "albumReleaseDate": "2014-02-28",
+        "durationMs": 207920,
+        "isrc": "USBB10000145",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0O7YcBGwtfxC0AmwEEXF6s"
+      },
+      "note": "Billy Eckstine’s low voice gives the band a very different center of gravity. Try following the piano behind a sustained word. Hines can suggest another complete vocal line in the time Eckstine spends on one vowel.",
+      "status": "API"
+    },
+    {
+      "id": "1940-12-06-sweet-lorraine",
+      "date": "1940-12-06",
+      "edition": "Decca 8520 · DLA-2255-A",
+      "ref": "cole2",
+      "artist": "King Cole Trio",
+      "title": "Sweet Lorraine",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:4uoZ9j5mkZPICenrxZLYsQ",
+        "title": "Sweet Lorraine",
+        "artists": [
+          "Nat King Cole Trio"
+        ],
+        "album": "Hit That Jive, Jack",
+        "albumReleaseDate": "1996-01-01",
+        "durationMs": 174266,
+        "isrc": "USWWW0124078",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4uoZ9j5mkZPICenrxZLYsQ"
+      },
+      "note": "A piano, guitar and bass make a setting for Cole’s voice. Compare the instrumental Sweet Lorraine in Volume 2. Where does the guitar now answer the singer, and when does it simply help the words move forward?",
+      "status": "API"
+    },
+    {
+      "id": "1940-12-13-nuages",
+      "date": "1940-12-13",
+      "edition": "Swing 88 · OSW-146-1",
+      "ref": "rust",
+      "artist": "Quintette du Hot Club de France",
+      "title": "Nuages",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:4So363PZdsfRcMDYXedCF3",
+        "title": "Nuages - avec le Quintette Hot Club de France",
+        "artists": [
+          "Django Reinhardt",
+          "Quintette du Hot Club de France"
+        ],
+        "album": "Djangologie Vol11 / 1940",
+        "albumReleaseDate": "1970",
+        "durationMs": 197280,
+        "isrc": "FRZ114011730",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4So363PZdsfRcMDYXedCF3"
+      },
+      "note": "A clarinet has taken a place listeners to the earlier Hot Club might expect a violin to occupy. Follow the end of the guitar phrase into the next reed entrance. How does that change the apparent distance between the two voices?",
+      "status": "API"
+    },
+    {
+      "id": "1940-12-13-les-yeux-noirs",
+      "date": "1940-12-13",
+      "edition": "Swing 88 · OSW-153-1",
+      "ref": "rust",
+      "artist": "Quintette du Hot Club de France",
+      "title": "Les Yeux noirs",
+      "pass": 2,
+      "spotify": {
+        "uri": "spotify:track:7yWaaLOaZBATcGKNvBxvkV",
+        "title": "Les Yeux noirs",
+        "artists": [
+          "Django Reinhardt",
+          "Quintette du Hot Club de France"
+        ],
+        "album": "Djangologie Vol11 / 1940",
+        "albumReleaseDate": "1970",
+        "durationMs": 134906,
+        "isrc": "FRZ110902565",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7yWaaLOaZBATcGKNvBxvkV"
+      },
+      "note": "The other side of Swing 88 gives the Paris group a melody it can accelerate against. Try keeping your ear on the accompanying guitar. How evenly does it mark the beat while the lead is busy changing direction?",
+      "status": "API"
+    },
+    {
+      "id": "1940-12-28-flamingo",
+      "date": "1940-12-28",
+      "edition": "Victor 27326 · 053781-1",
+      "ref": "rust",
+      "artist": "Duke Ellington with Herb Jeffries",
+      "title": "Flamingo",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:6XsOplIuJJf8xOUMgeEGg1",
+        "title": "Flamingo - 1999 Remastered",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Never No Lament: The Blanton-Webster Band",
+        "albumReleaseDate": "2003-04-01",
+        "durationMs": 202666,
+        "isrc": "USBB14001080",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6XsOplIuJJf8xOUMgeEGg1"
+      },
+      "note": "Herb Jeffries sings against an orchestral background that keeps suggesting new colors. Listen for a low instrumental voice that might almost take the next word out of his mouth. Then find the piano inside that sound.",
+      "status": "API"
+    },
+    {
+      "id": "1941-01-02-boogie-woogie-bugle-boy",
+      "date": "1941-01-02",
+      "edition": "Decca 3598-A · DLA2326",
+      "ref": "boog",
+      "artist": "The Andrews Sisters",
+      "title": "Boogie Woogie Bugle Boy",
+      "pass": 2,
+      "spotify": {
+        "uri": "spotify:track:7IP2Z5A2D7Yf0Vy23Hll44",
+        "title": "Boogie Woogie Bugle Boy - 1941 Single Version",
+        "artists": [
+          "The Andrews Sisters"
+        ],
+        "album": "20th Century Masters: Best Of The Andrews Sisters (The Millennium Collection)",
+        "albumReleaseDate": "2000-02-03",
+        "durationMs": 163866,
+        "isrc": "USMC14102326",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7IP2Z5A2D7Yf0Vy23Hll44"
+      },
+      "note": "Three voices turn a bugle call into a whole arrangement. Try following the lowest voice through a fast passage. The sisters keep the words intelligible even when the parts move like the sections of a swing band.",
+      "status": "API"
+    },
+    {
+      "id": "1941-01-06-oh-look-at-me-now",
+      "date": "1941-01-06",
+      "edition": "Victor 27274 · 058760-1",
+      "ref": "rust",
+      "artist": "Tommy Dorsey with Frank Sinatra, Connie Haines and the Pied Pipers",
+      "title": "Oh! Look at Me Now",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:2Wnpr51tn2cBHbPSPhNM5n",
+        "title": "Oh! Look At Me Now",
+        "artists": [
+          "Frank Sinatra",
+          "Tommy Dorsey Orchestra"
+        ],
+        "album": "The Song Is You",
+        "albumReleaseDate": "1994-08-26",
+        "durationMs": 195826,
+        "isrc": "USBB14100672",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2Wnpr51tn2cBHbPSPhNM5n"
+      },
+      "note": "Follow the conversation among Sinatra, Connie Haines and the Pied Pipers. How quickly can a solo become a group opinion? Compare the effect with the almost invisible joins between voices in I’ll Never Smile Again.",
+      "status": "API"
+    },
+    {
+      "id": "1941-01-08-egyptian-fantasy",
+      "date": "1941-01-08",
+      "edition": "Victor 27337 · 058777-1",
+      "ref": "rust",
+      "artist": "Sidney Bechet",
+      "title": "Egyptian Fantasy",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:2oyCW72TkneqYNaoOjGAm1",
+        "title": "Egyptian Fantasy",
+        "artists": [
+          "Sidney Bechet"
+        ],
+        "album": "Ken Burns Jazz-Sidney Bechet",
+        "albumReleaseDate": "2000-11-03",
+        "durationMs": 179533,
+        "isrc": "USLIC0601240",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2oyCW72TkneqYNaoOjGAm1"
+      },
+      "note": "Bechet plays clarinet here. Follow the winding interval that gives the tune its air of mystery. The label on a piece called Egyptian Fantasy tells us about the imagination of the New York bandstand. Treat it cautiously as geography.",
+      "status": "API"
+    },
+    {
+      "id": "1941-01-15-breakfast-feud",
+      "date": "1941-01-15",
+      "edition": "Columbia 36039 · CO-29512-2",
+      "ref": "rust",
+      "artist": "Benny Goodman Sextet with Count Basie",
+      "title": "Breakfast Feud",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:28RqPaD3vASHLuyiwBZDyb",
+        "title": "Breakfast Feud (feat. Benny Goodman & Charlie Christian)",
+        "artists": [
+          "Benny Goodman Sextet",
+          "Benny Goodman",
+          "Charlie Christian"
+        ],
+        "album": "The Original Guitar Hero",
+        "albumReleaseDate": "1940",
+        "durationMs": 183106,
+        "isrc": "USSM10203930",
+        "playable": true,
+        "url": "https://open.spotify.com/track/28RqPaD3vASHLuyiwBZDyb"
+      },
+      "note": "At breakfast with Basie and Christian, a brief pattern becomes the occasion for an extended exchange. Listen for a phrase whose ending could double as the beginning of the next one. Where is the argument most animated?",
+      "status": "API",
+      "transferNote": "January master targeted. December attempts and later alternate issues require an ear check."
+    },
+    {
+      "id": "1941-01-15-i-found-a-new-baby",
+      "date": "1941-01-15",
+      "edition": "Columbia 36039 · CO-29514-1",
+      "ref": "rust",
+      "artist": "Benny Goodman Sextet with Count Basie",
+      "title": "I Found a New Baby",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:651OpXqL6blBV0KOswQ2yh",
+        "title": "I Found a New Baby",
+        "artists": [
+          "Charlie Christian"
+        ],
+        "album": "The Genius Of The Electric Guitar",
+        "albumReleaseDate": "1987-09-15",
+        "durationMs": 174973,
+        "isrc": "USSM10102197",
+        "playable": true,
+        "url": "https://open.spotify.com/track/651OpXqL6blBV0KOswQ2yh"
+      },
+      "note": "Take an old song into the same small group. Try keeping the original melody going while Christian finds his own line through the changes. The farther apart the two get, the more important the rhythm section becomes.",
+      "status": "API"
+    },
+    {
+      "id": "1941-01-17-drum-boogie",
+      "date": "1941-01-17",
+      "edition": "OKeh 6046 · C-3530-1",
+      "ref": "rust",
+      "artist": "Gene Krupa with Irene Daye",
+      "title": "Drum Boogie",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:3D3SvOaOEYZKHuhHyEKb2C",
+        "title": "Drum Boogie",
+        "artists": [
+          "Gene Krupa",
+          "Irene Daye"
+        ],
+        "album": "Sing, Sing, Sing with Gene Krupa",
+        "albumReleaseDate": "1953-04-14",
+        "durationMs": 189560,
+        "isrc": "DEUD92335883",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3D3SvOaOEYZKHuhHyEKb2C"
+      },
+      "note": "Irene Daye has a drummer for a bandleader and a title that practically demands a demonstration. Try to distinguish the pulse you could dance to from the much busier figure Krupa lays across it.",
+      "status": "API"
+    },
+    {
+      "id": "1941-02-15-take-the-a-train",
+      "date": "1941-02-15",
+      "edition": "Victor 27380 · 055283-1",
+      "ref": "rust",
+      "artist": "Duke Ellington and His Orchestra",
+      "title": "Take the “A” Train",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:4PSSl2dWKhnNKFM0hUfMVy",
+        "title": "Take the \"A\" Train",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Never No Lament: The Blanton-Webster Band",
+        "albumReleaseDate": "2003-04-01",
+        "durationMs": 174560,
+        "isrc": "USBB14101006",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4PSSl2dWKhnNKFM0hUfMVy"
+      },
+      "note": "A piano introduction gives us a direction of travel. Follow Strayhorn’s melody to the break where Ray Nance makes his entrance. What has the orchestra done to make a single trumpet seem large enough to pull the whole train?",
+      "status": "API"
+    },
+    {
+      "id": "1941-02-15-blue-serge",
+      "date": "1941-02-15",
+      "edition": "Victor 27356 · 055286-1",
+      "ref": "rust",
+      "artist": "Duke Ellington and His Orchestra",
+      "title": "Blue Serge",
+      "pass": 2,
+      "spotify": {
+        "uri": "spotify:track:2MTKUIrR25H1wMo0iW0ThE",
+        "title": "Blue Serge - 1999 Remastered",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Never No Lament: The Blanton-Webster Band",
+        "albumReleaseDate": "2003-04-01",
+        "durationMs": 200733,
+        "isrc": "USBB14101010",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2MTKUIrR25H1wMo0iW0ThE"
+      },
+      "note": "Mercer Ellington’s writing gives us a second view of the same band on the same day. Let your ear settle on a middle part. How long can you hear it before it disappears back into the ensemble color?",
+      "status": "API"
+    },
+    {
+      "id": "1941-03-04-solo-flight",
+      "date": "1941-03-04",
+      "edition": "Columbia 36684 · CO-29865-1",
+      "ref": "rust",
+      "artist": "Benny Goodman with Charlie Christian",
+      "title": "Solo Flight",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:3PGzIgN0KGbo1jzo8EviEs",
+        "title": "Solo Flight (feat. Charlie Christian) - 78 rpm Version",
+        "artists": [
+          "Benny Goodman",
+          "Charlie Christian"
+        ],
+        "album": "The Essential Charlie Christian",
+        "albumReleaseDate": "2017-11-03",
+        "durationMs": 167080,
+        "isrc": "USSM14100191",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3PGzIgN0KGbo1jzo8EviEs"
+      },
+      "note": "Christian gets the expanse of Goodman’s orchestra behind his guitar. Listen for a line that might fit quite comfortably on a tenor saxophone. What changes when each new note begins with the contact of a pick and a string?",
+      "status": "API"
+    },
+    {
+      "id": "1941-03-13-a-smooth-one",
+      "date": "1941-03-13",
+      "edition": "Columbia 36099 · CO-29942-2",
+      "ref": "rust",
+      "artist": "Benny Goodman Sextet",
+      "title": "A Smooth One",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:31dURQGPlGcipsjXBq1P4E",
+        "title": "A Smo-o-o-oth One (feat. Benny Goodman & Charlie Christian)",
+        "artists": [
+          "Benny Goodman Sextet",
+          "Benny Goodman",
+          "Charlie Christian"
+        ],
+        "album": "Benny Goodman Sextet Feat. Charlie Christian",
+        "albumReleaseDate": "1989-08-22",
+        "durationMs": 196960,
+        "isrc": "USSM10112764",
+        "playable": true,
+        "url": "https://open.spotify.com/track/31dURQGPlGcipsjXBq1P4E"
+      },
+      "note": "Let the title set the challenge. A line that seems to move without seams has little interruptions inside it. Try counting the spaces between the guitar phrases and listening for who takes them up.",
+      "status": "API",
+      "transferNote": "Spotify uses the extended spelling A Smo-o-o-oth One."
+    },
+    {
+      "id": "1941-03-13-good-enough-to-keep-air-mail-special",
+      "date": "1941-03-13",
+      "edition": "Columbia 36099 · CO-29943-1",
+      "ref": "rust",
+      "artist": "Benny Goodman Sextet",
+      "title": "Good Enough to Keep (Air Mail Special)",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:45CAzHMaTyzyoGsqn4ywPk",
+        "title": "Good Enough to Keep (Air Mail Special) (feat. Benny Goodman & Charlie Christian)",
+        "artists": [
+          "Benny Goodman Sextet",
+          "Benny Goodman",
+          "Charlie Christian"
+        ],
+        "album": "The Essential Charlie Christian",
+        "albumReleaseDate": "2017-11-03",
+        "durationMs": 173360,
+        "isrc": "USSM10112758",
+        "playable": true,
+        "url": "https://open.spotify.com/track/45CAzHMaTyzyoGsqn4ywPk"
+      },
+      "note": "Here the tune later called Air Mail Special is in the hands of the small group. Follow the repeated figure through a change in lead instrument. It is a useful test of how many notes can disappear while a riff stays recognizable.",
+      "status": "API",
+      "transferNote": "Small group March recording, distinct from the May orchestra record."
+    },
+    {
+      "id": "1941-03-21-georgia-on-my-mind",
+      "date": "1941-03-21",
+      "edition": "OKeh 6134 · 29988-1",
+      "ref": "rust",
+      "artist": "Billie Holiday",
+      "title": "Georgia on My Mind",
+      "pass": 2,
+      "spotify": {
+        "uri": "spotify:track:2JrkYswtbsdxOATXvGTlNf",
+        "title": "Georgia On My Mind (with Eddie Heywood & His Orchestra) - Take 1",
+        "artists": [
+          "Billie Holiday",
+          "Eddie Heywood"
+        ],
+        "album": "Lady Day: The Complete Billie Holiday On Columbia (1933-1944)",
+        "albumReleaseDate": "2001-10-01",
+        "durationMs": 198560,
+        "isrc": "USSM10104290",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2JrkYswtbsdxOATXvGTlNf"
+      },
+      "note": "Holiday takes up a tune already heard twice in Volume 3. Listen for how she changes the balance between the name of the place and the words that follow it. What does the band do with the time she gives back?",
+      "status": "API"
+    },
+    {
+      "id": "1941-03-21-all-of-me",
+      "date": "1941-03-21",
+      "edition": "OKeh 6214 · 29990-1",
+      "ref": "rust",
+      "artist": "Billie Holiday",
+      "title": "All of Me",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:1LGqJ3nvxpVXDWpEzq4DJD",
+        "title": "All of Me",
+        "artists": [
+          "Billie Holiday"
+        ],
+        "album": "Lady Day: The Complete Billie Holiday On Columbia (1933-1944)",
+        "albumReleaseDate": "2001-10-01",
+        "durationMs": 181440,
+        "isrc": "USSM10104292",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1LGqJ3nvxpVXDWpEzq4DJD"
+      },
+      "note": "Try clapping the rhythm of the title as you remember it. Now hear where Holiday actually puts the three words. The rhythm section keeps a clear enough account of time for the singer to spend it very freely.",
+      "status": "API"
+    },
+    {
+      "id": "1941-04-10-9-20-special",
+      "date": "1941-04-10",
+      "edition": "OKeh 6244 · C-3678-1",
+      "ref": "rust",
+      "artist": "Count Basie and His Orchestra",
+      "title": "9:20 Special",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:1RjDcBgpR8pExhsXGtbbFF",
+        "title": "9:20 Special",
+        "artists": [
+          "Count Basie"
+        ],
+        "album": "This Is Jazz #11",
+        "albumReleaseDate": "1996-09-22",
+        "durationMs": 186840,
+        "isrc": "USSM14100015",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1RjDcBgpR8pExhsXGtbbFF"
+      },
+      "note": "Listen to the way the sections start a figure together and let it bounce away from the beat. How much of that apparent lift depends on the quieter work of the guitar and bass?",
+      "status": "API"
+    },
+    {
+      "id": "1941-04-10-goin-to-chicago-blues",
+      "date": "1941-04-10",
+      "edition": "OKeh 6244 · C-3681-1",
+      "ref": "rust",
+      "artist": "Count Basie with Jimmy Rushing",
+      "title": "Goin’ to Chicago Blues",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:63xTJPYaBQeRcM9L6A0PQS",
+        "title": "Goin' to Chicago Blues",
+        "artists": [
+          "Count Basie"
+        ],
+        "album": "The Essential Count Basie",
+        "albumReleaseDate": "2014-03-07",
+        "durationMs": 184560,
+        "isrc": "USSM10027028",
+        "playable": true,
+        "url": "https://open.spotify.com/track/63xTJPYaBQeRcM9L6A0PQS"
+      },
+      "note": "Flip the disc and Jimmy Rushing gives the same band a journey to make. Listen to the way one line of blues can occupy two different amounts of time when he sings it again.",
+      "status": "API"
+    },
+    {
+      "id": "1941-04-18-the-sheik-of-araby",
+      "date": "1941-04-18",
+      "edition": "Victor 27485 · 063785-1",
+      "ref": "rust",
+      "artist": "Sidney Bechet",
+      "title": "The Sheik of Araby",
+      "pass": 2,
+      "spotify": {
+        "uri": "spotify:track:7fUE1hJEVeeJZ0WsCXbjc9",
+        "title": "The Sheik of Araby",
+        "artists": [
+          "Sidney Bechet's One Man Band"
+        ],
+        "album": "The Legendary Sidney Bechet",
+        "albumReleaseDate": "1988-08-02",
+        "durationMs": 132293,
+        "isrc": "USBB14101073",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7fUE1hJEVeeJZ0WsCXbjc9"
+      },
+      "note": "Bechet layers his own parts to make a band. Pick a background instrument and stay with it while a louder version of the same musician steps forward. What tells you that these players are listening to one another?",
+      "status": "API",
+      "transferNote": "One-man band session targeted. Confirm take by ear."
+    },
+    {
+      "id": "1941-04-30-swingmatism",
+      "date": "1941-04-30",
+      "edition": "Decca 8570 · 93730-A",
+      "ref": "rust",
+      "artist": "Jay McShann and His Orchestra",
+      "title": "Swingmatism",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:0qoirxPp6rsdivaMyRgAn4",
+        "title": "Swingmatism",
+        "artists": [
+          "Jay McShann Orchestra"
+        ],
+        "album": "Blues From Kansas City",
+        "albumReleaseDate": "1992-07-21",
+        "durationMs": 159066,
+        "isrc": "USGR10300295",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0qoirxPp6rsdivaMyRgAn4"
+      },
+      "note": "The Dallas session gives us a chance to hear Charlie Parker working inside a territory orchestra. Follow the alto line back to the ensemble and ask where the player starts to depart from the accents around him.",
+      "status": "API"
+    },
+    {
+      "id": "1941-04-30-hootie-blues",
+      "date": "1941-04-30",
+      "edition": "Decca 8559 · 93731-A",
+      "ref": "rust",
+      "artist": "Jay McShann with Walter Brown",
+      "title": "Hootie Blues",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:1QeprL94EGr7U2iZBpJ8a8",
+        "title": "Hootie Blues",
+        "artists": [
+          "Jay McShann Orchestra",
+          "Walter Brown"
+        ],
+        "album": "Blues From Kansas City",
+        "albumReleaseDate": "1992-07-21",
+        "durationMs": 176226,
+        "isrc": "USMC14193731",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1QeprL94EGr7U2iZBpJ8a8"
+      },
+      "note": "Walter Brown’s singing provides a different measure of time. Listen for a horn filling in behind him. Can a player suggest a second line of blues without competing with the words of the first?",
+      "status": "API"
+    },
+    {
+      "id": "1941-04-30-confessin-the-blues",
+      "date": "1941-04-30",
+      "edition": "Decca 8559 · 93734-A",
+      "ref": "rust",
+      "artist": "Jay McShann with Walter Brown",
+      "title": "Confessin’ the Blues",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:67hG2ngr9b0ILalOYpFvd6",
+        "title": "Confessin' The Blues",
+        "artists": [
+          "Jay McShann",
+          "Walter Brown"
+        ],
+        "album": "Blues From Kansas City",
+        "albumReleaseDate": "1992-07-21",
+        "durationMs": 173426,
+        "isrc": "USMC14148775",
+        "playable": true,
+        "url": "https://open.spotify.com/track/67hG2ngr9b0ILalOYpFvd6"
+      },
+      "note": "The other side of Decca 8559 puts the title in the singer’s hands. Try hearing the repeated band figure as a comment on what Brown has just admitted. How does the next verse change the meaning of an identical reply?",
+      "status": "API"
+    },
+    {
+      "id": "1941-05-07-chattanooga-choo-choo",
+      "date": "1941-05-07",
+      "edition": "Bluebird B-11230-B · 61245",
+      "ref": "mg2",
+      "artist": "Glenn Miller and His Orchestra",
+      "title": "Chattanooga Choo Choo",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:1XogctkYSgvS6R4zSKRLkQ",
+        "title": "Chattanooga Choo Choo",
+        "artists": [
+          "Glenn Miller"
+        ],
+        "album": "The Essential Glenn Miller",
+        "albumReleaseDate": "2005-06-27",
+        "durationMs": 206213,
+        "isrc": "USBB10200838",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1XogctkYSgvS6R4zSKRLkQ"
+      },
+      "note": "A train enters the picture again, this time with stops, questions and a chorus of fellow travelers. Compare the scene with Strayhorn’s train. Which sounds suggest machinery and which suggest the people on board?",
+      "status": "API"
+    },
+    {
+      "id": "1941-05-08-let-me-off-uptown",
+      "date": "1941-05-08",
+      "edition": "OKeh 6210 · 30443-1",
+      "ref": "rust",
+      "artist": "Gene Krupa with Anita O’Day and Roy Eldridge",
+      "title": "Let Me Off Uptown",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:1Xb3qIAl9NfGFGM99l0dte",
+        "title": "Let Me Off Uptown",
+        "artists": [
+          "Gene Krupa & His Orchestra"
+        ],
+        "album": "Let Me Off Uptown",
+        "albumReleaseDate": "1996",
+        "durationMs": 185212,
+        "isrc": "US2Y30738169",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1Xb3qIAl9NfGFGM99l0dte"
+      },
+      "note": "Anita O’Day asks Roy Eldridge to take her somewhere. Listen to the transition from his speaking voice to the trumpet. The exchange is so easy to follow that it takes a second listen to hear how carefully the band has timed it.",
+      "status": "API",
+      "transferNote": "Avoid the 1956 Drummer Man remake. Verify the original spoken exchange on this reissue."
+    },
+    {
+      "id": "1941-05-09-god-bless-the-child",
+      "date": "1941-05-09",
+      "edition": "OKeh 6270 · 30458-1",
+      "ref": "rust",
+      "artist": "Billie Holiday",
+      "title": "God Bless the Child",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:2FXuh6ekocaGT7YubxgO4C",
+        "title": "God Bless the Child - Take 1",
+        "artists": [
+          "Billie Holiday"
+        ],
+        "album": "Lady Day: The Complete Billie Holiday On Columbia (1933-1944)",
+        "albumReleaseDate": "2001-10-01",
+        "durationMs": 174666,
+        "isrc": "USSM10104300",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2FXuh6ekocaGT7YubxgO4C"
+      },
+      "note": "Holiday helped write this song with Arthur Herzog Jr. Listen to the difference between the phrases that sound like received wisdom and the ones that sound like personal experience. At what point does the accompaniment seem to agree with her?",
+      "status": "API",
+      "transferNote": "Selected the transfer labeled take 1."
+    },
+    {
+      "id": "1941-05-12-swing-to-bop-topsy",
+      "date": "1941-05-12",
+      "edition": "Jerry Newman location recording · Vogue 600135 (issued as Topsy)",
+      "ref": "min",
+      "artist": "Charlie Christian at Minton’s Playhouse",
+      "title": "Swing to Bop (Topsy)",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:35JXg2vtBLnXjwnJKAWoWF",
+        "title": "Swing to Bop - Live",
+        "artists": [
+          "Charlie Christian",
+          "Dizzy Gillespie"
+        ],
+        "album": "Jazz Immortal: After Hours Monroe's Harlem Mintons - Live",
+        "albumReleaseDate": "1965",
+        "durationMs": 533391,
+        "isrc": "QMBZ91761731",
+        "playable": true,
+        "url": "https://open.spotify.com/track/35JXg2vtBLnXjwnJKAWoWF"
+      },
+      "note": "The microphone catches a performance already in progress. Give Christian several choruses before deciding what he is doing with a small figure. The time available on this location recording changes what a listener can learn about his choices.",
+      "status": "API",
+      "transferNote": "The live excerpt runs 8:53. Session discography names Joe Guy on trumpet. Streaming credits include Dizzy Gillespie."
+    },
+    {
+      "id": "1941-05-13-carolina-shout",
+      "date": "1941-05-13",
+      "edition": "Victor 27563 · 063889-2",
+      "ref": "rust",
+      "artist": "Fats Waller",
+      "title": "Carolina Shout",
+      "pass": 2,
+      "spotify": {
+        "uri": "spotify:track:7GUP6CQubCwyJdsUvO89jP",
+        "title": "Carolina Shout",
+        "artists": [
+          "Fats Waller"
+        ],
+        "album": "If You Got To Ask, You Ain't Got It!",
+        "albumReleaseDate": "1926",
+        "durationMs": 156320,
+        "isrc": "USBB10600066",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7GUP6CQubCwyJdsUvO89jP"
+      },
+      "note": "A day after the long guitar improvisation, return to the piano test piece associated with James P. Johnson. Put the 1921 entry beside Waller’s. Where does a leap of the left hand carry the weight of an entire rhythm section?",
+      "status": "API",
+      "transferNote": "The reissue spans multiple years. Its album year does not date this piano solo."
+    },
+    {
+      "id": "1941-05-21-me-and-my-chauffeur-blues",
+      "date": "1941-05-21",
+      "edition": "OKeh 6288 · C3765",
+      "ref": "blues",
+      "artist": "Memphis Minnie",
+      "title": "Me and My Chauffeur Blues",
+      "pass": 2,
+      "spotify": {
+        "uri": "spotify:track:061ECBK9FQKLIKsOEdr1tP",
+        "title": "Me And My Chauffeur Blues",
+        "artists": [
+          "Memphis Minnie"
+        ],
+        "album": "Memphis Minnie Vol. 5 (1940-1941)",
+        "albumReleaseDate": "1991",
+        "durationMs": 169404,
+        "isrc": "USA370501482",
+        "playable": true,
+        "url": "https://open.spotify.com/track/061ECBK9FQKLIKsOEdr1tP"
+      },
+      "note": "Minnie has the advantage of being both the singer and a guitarist. Listen for the place where a short picked reply changes the sense of the request she has just made. How does she keep the two voices distinct?",
+      "status": "API"
+    },
+    {
+      "id": "1941-06-26-i-got-it-bad-and-that-aint-good",
+      "date": "1941-06-26",
+      "edition": "Victor 27531 · 061319-1",
+      "ref": "rust",
+      "artist": "Duke Ellington with Ivie Anderson",
+      "title": "I Got It Bad and That Ain’t Good",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:3vuBTN0znVm4fpnHzerkmr",
+        "title": "I Got It Bad (and That Ain't Good) - 1999 Remastered - Take 1",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Never No Lament: The Blanton-Webster Band",
+        "albumReleaseDate": "2003-04-01",
+        "durationMs": 198733,
+        "isrc": "USBB14101022",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3vuBTN0znVm4fpnHzerkmr"
+      },
+      "note": "Ivie Anderson has to hold together a melody that seems to keep stopping for breath. Listen to the answering horns as she approaches the title. How much of the character’s predicament can you hear in the accompaniment?",
+      "status": "API"
+    },
+    {
+      "id": "1941-07-02-rockin-chair",
+      "date": "1941-07-02",
+      "edition": "OKeh 6352 · 30830-1",
+      "ref": "rust",
+      "artist": "Gene Krupa with Roy Eldridge",
+      "title": "Rockin’ Chair",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:7CrSoUZrxeJRAxkdX4gODQ",
+        "title": "Rockin' Chair (with The Gene Krupa Orchestra feat. Anita O'Day)",
+        "artists": [
+          "Roy Eldridge",
+          "Anita O'Day",
+          "Gene Krupa Orchestra"
+        ],
+        "album": "Uptown (with The Gene Krupa Orchestra feat. Anita O'Day)",
+        "albumReleaseDate": "1990-01-30",
+        "durationMs": 181800,
+        "isrc": "USSM10027483",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7CrSoUZrxeJRAxkdX4gODQ"
+      },
+      "note": "Compare Eldridge speaking to Anita O’Day at 100 with the voice he produces through a trumpet here. Try to locate a moment when he seems to take a breath exactly where a singer would have to keep going.",
+      "status": "API"
+    },
+    {
+      "id": "1941-07-02-jump-for-joy",
+      "date": "1941-07-02",
+      "edition": "Victor 27517 · 061340-1",
+      "ref": "rust",
+      "artist": "Duke Ellington with Herb Jeffries",
+      "title": "Jump for Joy",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:5Y1rdiEXiUdHWd9acsIUTq",
+        "title": "Jump For Joy - 1999 Remastered - Take 1",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Never No Lament: The Blanton-Webster Band",
+        "albumReleaseDate": "2003-04-01",
+        "durationMs": 172200,
+        "isrc": "USBB14101026",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5Y1rdiEXiUdHWd9acsIUTq"
+      },
+      "note": "Herb Jeffries has a theatrical assignment. Listen for the point where the band’s accents turn a public declaration into an invitation to dance. The title also names the Ellington revue being prepared in Los Angeles.",
+      "status": "API"
+    },
+    {
+      "id": "1941-07-03-squaty-roo",
+      "date": "1941-07-03",
+      "edition": "Bluebird B-11447 · 061346-1",
+      "ref": "rust",
+      "artist": "Johnny Hodges and His Orchestra",
+      "title": "Squaty Roo",
+      "pass": 2,
+      "spotify": {
+        "uri": "spotify:track:66Zrz4B7CPbzOAdHC2nq65",
+        "title": "Squaty Roo - Remastered - 1995",
+        "artists": [
+          "Johnny Hodges & His Orchestra"
+        ],
+        "album": "Passion Flower 1940-46",
+        "albumReleaseDate": "1940",
+        "durationMs": 143666,
+        "isrc": "USBB14100314",
+        "playable": true,
+        "url": "https://open.spotify.com/track/66Zrz4B7CPbzOAdHC2nq65"
+      },
+      "note": "On the next day Hodges takes a handful of musicians into the studio. The top line skims over the beat. Follow the short replies underneath and try to decide which one is giving the soloist his most useful cue.",
+      "status": "API"
+    },
+    {
+      "id": "1941-07-03-passion-flower",
+      "date": "1941-07-03",
+      "edition": "Bluebird 30-0817 · 061347-1",
+      "ref": "rust",
+      "artist": "Johnny Hodges and His Orchestra",
+      "title": "Passion Flower",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:0se8hTKFJIKbvjNL5ggrpG",
+        "title": "Passion Flower - Remastered - 1995",
+        "artists": [
+          "Johnny Hodges & His Orchestra"
+        ],
+        "album": "Passion Flower 1940-46",
+        "albumReleaseDate": "1940",
+        "durationMs": 187426,
+        "isrc": "USBB14100315",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0se8hTKFJIKbvjNL5ggrpG"
+      },
+      "note": "Strayhorn supplies a setting in which a single change of pitch can seem to take a long time. Follow Hodges through one of those slow bends and listen to how many things have changed underneath him by the time he arrives.",
+      "status": "API"
+    },
+    {
+      "id": "1941-07-03-things-aint-what-they-used-to-be",
+      "date": "1941-07-03",
+      "edition": "Bluebird B-11447 · 061348-1",
+      "ref": "rust",
+      "artist": "Johnny Hodges and His Orchestra",
+      "title": "Things Ain’t What They Used to Be",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:61HOxhLI26v49GePTFZ1pN",
+        "title": "Things Ain't What They Used To Be - 1995 Remastered",
+        "artists": [
+          "Johnny Hodges & His Orchestra"
+        ],
+        "album": "Passion Flower 1940-46",
+        "albumReleaseDate": "1940",
+        "durationMs": 217933,
+        "isrc": "USBB10500110",
+        "playable": true,
+        "url": "https://open.spotify.com/track/61HOxhLI26v49GePTFZ1pN"
+      },
+      "note": "Mercer Ellington builds a blues out of a phrase that is easy to remember. Hum it through the solo passages. Why does it sound so satisfying when the band finally states something you have been singing all along?",
+      "status": "API"
+    },
+    {
+      "id": "1941-07-17-47th-street-jive",
+      "date": "1941-07-17",
+      "edition": "Decca 4042 · 69520-B",
+      "ref": "rust",
+      "artist": "Andy Kirk and His Twelve Clouds of Joy",
+      "title": "47th Street Jive",
+      "pass": 2,
+      "spotify": {
+        "uri": "spotify:track:5dg7eDVRihoSNilniWJhtM",
+        "title": "47th Street Jive",
+        "artists": [
+          "Andy Kirk & His Twelve Clouds Of Joy",
+          "Mary Lou Williams"
+        ],
+        "album": "1930-1941",
+        "albumReleaseDate": "2008-07-28",
+        "durationMs": 196546,
+        "isrc": "GBSUW0716816",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5dg7eDVRihoSNilniWJhtM"
+      },
+      "note": "The title takes us to Chicago’s South Side even though the band recorded in New York. Listen for Mary Lou Williams’s place at the piano in Andy Kirk’s ensemble. How does the keyboard share the work of marking the beat?",
+      "status": "API"
+    },
+    {
+      "id": "1941-08-07-i-cover-the-waterfront",
+      "date": "1941-08-07",
+      "edition": "Columbia 37493 · 31003-1",
+      "ref": "rust",
+      "artist": "Billie Holiday",
+      "title": "I Cover the Waterfront",
+      "pass": 2,
+      "spotify": {
+        "uri": "spotify:track:3jo0ueWLfBnouRVKKZIHUw",
+        "title": "I Cover the Waterfront",
+        "artists": [
+          "Billie Holiday"
+        ],
+        "album": "Lady Day: The Complete Billie Holiday On Columbia (1933-1944)",
+        "albumReleaseDate": "2001-10-01",
+        "durationMs": 175560,
+        "isrc": "USSM10104308",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3jo0ueWLfBnouRVKKZIHUw"
+      },
+      "note": "Holiday sings about watching and waiting. Listen for an accompaniment figure that seems impatient to go on while she holds her ground. How does Teddy Wilson respond to a voice that keeps its own hours?",
+      "status": "API"
+    },
+    {
+      "id": "1941-08-07-gloomy-sunday",
+      "date": "1941-08-07",
+      "edition": "OKeh 6451 · 31005-1",
+      "ref": "rust",
+      "artist": "Billie Holiday",
+      "title": "Gloomy Sunday",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:41CHb7F7SXcmkj0h8wekeF",
+        "title": "Gloomy Sunday (with Teddy Wilson & His Orchestra) - Take 1",
+        "artists": [
+          "Billie Holiday",
+          "Teddy Wilson"
+        ],
+        "album": "Lady Day: The Complete Billie Holiday On Columbia (1933-1944)",
+        "albumReleaseDate": "2001-10-01",
+        "durationMs": 190800,
+        "isrc": "USSM14100078",
+        "playable": true,
+        "url": "https://open.spotify.com/track/41CHb7F7SXcmkj0h8wekeF"
+      },
+      "note": "This song describes grief and suicide. The contrast with the preceding waterfront song is worth a pause. Listen to how the weight of a repeated word changes when Holiday returns to it with a different ending in view.",
+      "status": "API"
+    },
+    {
+      "id": "1941-08-26-yard-dog-mazurka",
+      "date": "1941-08-26",
+      "edition": "Decca 4032 · 69682-A",
+      "ref": "rust",
+      "artist": "Jimmie Lunceford and His Orchestra",
+      "title": "Yard Dog Mazurka",
+      "pass": 2,
+      "spotify": {
+        "uri": "spotify:track:6F6o6axN8ZzD3UjY39XYWR",
+        "title": "Yard Dog Mazurka",
+        "artists": [
+          "Jimmie Lunceford"
+        ],
+        "album": "The Decca Singles Vol. 4: 1941-1945",
+        "albumReleaseDate": "2017-11-10",
+        "durationMs": 194346,
+        "isrc": "USUM71107649",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6F6o6axN8ZzD3UjY39XYWR"
+      },
+      "note": "Listen to the way a blunt brass figure leans against the reeds. Try counting where it begins each time it comes around. Remember the outline when we reach the later swing bands that made a specialty of this kind of exchange.",
+      "status": "API"
+    },
+    {
+      "id": "1941-09-05-shout-sister-shout",
+      "date": "1941-09-05",
+      "edition": "Decca 18386 · 69707-A",
+      "ref": "rust",
+      "artist": "Lucky Millinder with Sister Rosetta Tharpe",
+      "title": "Shout, Sister, Shout",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:52ppD2ntvCjr22dP17fuJ7",
+        "title": "Shout, Sister, Shout!",
+        "artists": [
+          "Lucky Millinder & His Orchestra",
+          "Sister Rosetta Tharpe"
+        ],
+        "album": "The Gospel Of The Blues",
+        "albumReleaseDate": "2003-01-01",
+        "durationMs": 160520,
+        "isrc": "USMC10345787",
+        "playable": true,
+        "url": "https://open.spotify.com/track/52ppD2ntvCjr22dP17fuJ7"
+      },
+      "note": "A gospel singer and a dance orchestra share a call and response. Try following Tharpe’s attack on the first consonant of a phrase. Which player comes closest to matching the sharpness and the length of that sound?",
+      "status": "API"
+    },
+    {
+      "id": "1941-09-24-fiesta-in-blue",
+      "date": "1941-09-24",
+      "edition": "OKeh 6440 · 31354-1",
+      "ref": "rust",
+      "artist": "Count Basie and His Orchestra",
+      "title": "Fiesta in Blue",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:0XYVCAqALOCgKYF6SzIXmV",
+        "title": "Fiesta in Blue",
+        "artists": [
+          "Count Basie"
+        ],
+        "album": "Milestones of a Jazz Legend - Meets the Vocalists, Vol. 4",
+        "albumReleaseDate": "2019-05-03",
+        "durationMs": 196560,
+        "isrc": "DEU241801165",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0XYVCAqALOCgKYF6SzIXmV"
+      },
+      "note": "Listen to how the riff lies across the rhythm section. A short answer from a different part of the band can make the original phrase feel as though it has shifted. Keep the beat going to test that impression.",
+      "status": "API"
+    },
+    {
+      "id": "1941-10-01-king-joe-parts-1-and-2",
+      "date": "1941-10-01",
+      "edition": "OKeh 6475 · 31373-1 and 31374-1",
+      "ref": "rust",
+      "artist": "Count Basie with Paul Robeson",
+      "title": "King Joe (Parts 1 and 2)",
+      "pass": 2,
+      "spotify": {
+        "uri": "spotify:track:4e4yQYjE36yWR5RrxAm5sM",
+        "title": "King Joe, Parts 1- 2: King Joe, Parts 1 and 2",
+        "artists": [
+          "Richard Wright",
+          "Paul Robeson",
+          "Count Basie",
+          "Count Basie Orchestra"
+        ],
+        "album": "Basie, Count: Coming Out Party (1940 - 1942)",
+        "albumReleaseDate": "2005-12-13",
+        "durationMs": 391213,
+        "isrc": "HKI190540204",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4e4yQYjE36yWR5RrxAm5sM"
+      },
+      "note": "Richard Wright’s words give Paul Robeson and Basie a common subject in heavyweight champion Joe Louis. Listen through the join between the two record sides. How much space does the band leave for the weight of Robeson’s low notes?",
+      "status": "API",
+      "transferNote": "Single transfer joins both sides of OKeh 6475."
+    },
+    {
+      "id": "1941-11-03-a-string-of-pearls",
+      "date": "1941-11-03",
+      "edition": "Bluebird B-11382-B · 68068",
+      "ref": "mg3",
+      "artist": "Glenn Miller and His Orchestra",
+      "title": "A String of Pearls",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:4Q5cK2G0oSTO8Col01lB54",
+        "title": "A String of Pearls",
+        "artists": [
+          "Glenn Miller"
+        ],
+        "album": "Pure Gold",
+        "albumReleaseDate": "1980-04-09",
+        "durationMs": 192026,
+        "isrc": "USBB10200164",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4Q5cK2G0oSTO8Col01lB54"
+      },
+      "note": "Try singing the repeating figure as quietly as you can. The restrained movement at the beginning makes the brass entrance seem larger. Follow Bobby Hackett’s cornet through that carefully arranged background.",
+      "status": "API"
+    },
+    {
+      "id": "1941-11-15-knock-me-a-kiss",
+      "date": "1941-11-15",
+      "edition": "Decca 8593 · 93786-A",
+      "ref": "rust",
+      "artist": "Louis Jordan and His Tympany Five",
+      "title": "Knock Me a Kiss",
+      "pass": 2,
+      "spotify": {
+        "uri": "spotify:track:1FGb0DYjruBN8RnVJRGHyf",
+        "title": "Knock Me A Kiss",
+        "artists": [
+          "Louis Jordan"
+        ],
+        "album": "Somebody Up There Digs Me",
+        "albumReleaseDate": "1956-01-01",
+        "durationMs": 172546,
+        "isrc": "USGR10201456",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1FGb0DYjruBN8RnVJRGHyf"
+      },
+      "note": "Jordan has a request to make, and he wants a reply. Hear how much of the backing band’s business takes place between the words. The joke would have a different tempo if he were telling it alone.",
+      "status": "API"
+    },
+    {
+      "id": "1941-11-17-harvard-blues",
+      "date": "1941-11-17",
+      "edition": "OKeh 6564 · 31768-1",
+      "ref": "rust",
+      "artist": "Count Basie with Jimmy Rushing",
+      "title": "Harvard Blues",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:3STduMPCY1YTBiDdpAZv3X",
+        "title": "Harvard Blues",
+        "artists": [
+          "Count Basie Orchestra"
+        ],
+        "album": "America's #1 Band",
+        "albumReleaseDate": "1936",
+        "durationMs": 200866,
+        "isrc": "USSM10102082",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3STduMPCY1YTBiDdpAZv3X"
+      },
+      "note": "Jimmy Rushing takes a collegiate subject into the blues. Follow the way he makes a string of conversational syllables fit a musical line. The very steady walk of the band makes room for an unruly storyteller.",
+      "status": "API"
+    },
+    {
+      "id": "1941-12-02-chelsea-bridge",
+      "date": "1941-12-02",
+      "edition": "Victor 27740 · 061687-2",
+      "ref": "rust",
+      "artist": "Duke Ellington and His Orchestra",
+      "title": "Chelsea Bridge",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:2DV4aoy4uNcezLwmQjcmHm",
+        "title": "Chelsea Bridge - 1999 Remastered",
+        "artists": [
+          "Duke Ellington",
+          "Billy Strayhorn"
+        ],
+        "album": "Never No Lament: The Blanton-Webster Band",
+        "albumReleaseDate": "2003-04-01",
+        "durationMs": 173666,
+        "isrc": "USBB14101050",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2DV4aoy4uNcezLwmQjcmHm"
+      },
+      "note": "Strayhorn sits at the piano. Let your ear rest on the moving inner voices as the melody holds a note. The colors seem to change before the tune has gone anywhere. How far can an arrangement move while its surface stays still?",
+      "status": "API",
+      "transferNote": "December Victor issue. The September take also circulates on reissues."
+    },
+    {
+      "id": "1941-12-02-raincheck",
+      "date": "1941-12-02",
+      "edition": "Victor 27880 · 061941-1",
+      "ref": "rust",
+      "artist": "Duke Ellington and His Orchestra",
+      "title": "Raincheck",
+      "pass": 1,
+      "spotify": {
+        "uri": "spotify:track:46a7l4ap0X6yMcCV0RPqAe",
+        "title": "Raincheck - 1999 Remasterd",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Never No Lament: The Blanton-Webster Band",
+        "albumReleaseDate": "2003-04-01",
+        "durationMs": 149160,
+        "isrc": "USBB14101046",
+        "playable": true,
+        "url": "https://open.spotify.com/track/46a7l4ap0X6yMcCV0RPqAe"
+      },
+      "note": "End the chapter with the same writer and a change in pace. Listen for an instrumental answer tucked into the tail of a phrase. The pianist who answered Hodges on Tired Socks has found a way to make an entire orchestra answer itself.",
+      "status": "API"
+    }
+  ],
+  "order": [
+    "1939-10-14-skunk-hollow-blues",
+    "1939-10-14-tired-socks",
+    "1939-10-20-i-thought-about-you",
+    "1939-10-25-yancey-stomp",
+    "1939-11-06-the-apple-jump",
+    "1939-11-06-i-left-my-baby",
+    "1939-11-22-plucked-again",
+    "1939-11-22-soft-winds",
+    "1939-11-22-seven-come-eleven",
+    "1939-11-22-darn-that-dream",
+    "1939-12-13-the-man-i-love",
+    "1939-12-14-wham-re-bop-boom-bam",
+    "1939-12-14-uptown-blues",
+    "1939-12-14-the-crave",
+    "1939-12-14-king-porter-stomp",
+    "1939-12-16-buddy-boldens-blues",
+    "1939-12-20-shivers",
+    "1940-01-15-wham-re-bop-boom-bam",
+    "1940-01-25-june-tenth-jamboree",
+    "1940-01-26-sugar-blues",
+    "1940-02-05-tuxedo-junction",
+    "1940-02-07-how-high-the-moon",
+    "1940-02-07-till-tom-special",
+    "1940-02-13-boogie-woogie-on-st-louis-blues",
+    "1940-02-29-body-and-soul",
+    "1940-03-03-frenesi",
+    "1940-03-06-jack-the-bear",
+    "1940-03-06-ko-ko",
+    "1940-03-15-conga-brava",
+    "1940-03-15-concerto-for-cootie",
+    "1940-03-19-i-never-knew",
+    "1940-03-19-tickle-toe",
+    "1940-03-20-easy-does-it",
+    "1940-04-16-new-san-antonio-rose",
+    "1940-04-28-pennsylvania-6-5000",
+    "1940-05-04-cotton-tail",
+    "1940-05-04-never-no-lament",
+    "1940-05-10-central-avenue-breakdown",
+    "1940-05-21-beat-me-daddy-eight-to-the-bar-parts-1-and-2",
+    "1940-05-23-ill-never-smile-again",
+    "1940-05-27-perdido-street-blues",
+    "1940-05-27-coal-cart-blues",
+    "1940-05-28-dusk",
+    "1940-05-28-bojangles-a-portrait-of-bill-robinson",
+    "1940-06-10-after-hours",
+    "1940-06-27-fifteen-minute-intermission",
+    "1940-06-27-a-ghost-of-a-chance",
+    "1940-07-19-pompton-turnpike",
+    "1940-07-22-harlem-air-shaft",
+    "1940-07-22-all-too-soon",
+    "1940-07-24-sepia-panorama",
+    "1940-08-08-moten-swing",
+    "1940-08-12-down-the-road-a-piece",
+    "1940-08-28-are-you-hep-to-the-jive",
+    "1940-09-03-special-delivery-stomp",
+    "1940-09-03-summit-ridge-drive",
+    "1940-09-05-in-a-mellotone",
+    "1940-09-05-five-oclock-whistle",
+    "1940-09-06-blues-in-thirds",
+    "1940-09-12-i-hear-music",
+    "1940-09-25-five-oclock-whistle",
+    "1940-09-30-pompton-turnpike",
+    "1940-10-01-rythme-futur",
+    "1940-10-01-pitter-panther-patter",
+    "1940-10-01-body-and-soul",
+    "1940-10-07-stardust",
+    "1940-10-17-warm-valley",
+    "1940-11-02-day-dream",
+    "1940-11-07-wholly-cats",
+    "1940-11-07-bennys-bugle",
+    "1940-11-11-piney-brown-blues",
+    "1940-11-13-walkin-by-the-river",
+    "1940-11-13-benny-rides-again",
+    "1940-11-19-broadway",
+    "1940-12-02-jelly-jelly",
+    "1940-12-06-sweet-lorraine",
+    "1940-12-13-nuages",
+    "1940-12-13-les-yeux-noirs",
+    "1940-12-28-flamingo",
+    "1941-01-02-boogie-woogie-bugle-boy",
+    "1941-01-06-oh-look-at-me-now",
+    "1941-01-08-egyptian-fantasy",
+    "1941-01-15-breakfast-feud",
+    "1941-01-15-i-found-a-new-baby",
+    "1941-01-17-drum-boogie",
+    "1941-02-15-take-the-a-train",
+    "1941-02-15-blue-serge",
+    "1941-03-04-solo-flight",
+    "1941-03-13-a-smooth-one",
+    "1941-03-13-good-enough-to-keep-air-mail-special",
+    "1941-03-21-georgia-on-my-mind",
+    "1941-03-21-all-of-me",
+    "1941-04-10-9-20-special",
+    "1941-04-10-goin-to-chicago-blues",
+    "1941-04-18-the-sheik-of-araby",
+    "1941-04-30-swingmatism",
+    "1941-04-30-hootie-blues",
+    "1941-04-30-confessin-the-blues",
+    "1941-05-07-chattanooga-choo-choo",
+    "1941-05-08-let-me-off-uptown",
+    "1941-05-09-god-bless-the-child",
+    "1941-05-12-swing-to-bop-topsy",
+    "1941-05-13-carolina-shout",
+    "1941-05-21-me-and-my-chauffeur-blues",
+    "1941-06-26-i-got-it-bad-and-that-aint-good",
+    "1941-07-02-rockin-chair",
+    "1941-07-02-jump-for-joy",
+    "1941-07-03-squaty-roo",
+    "1941-07-03-passion-flower",
+    "1941-07-03-things-aint-what-they-used-to-be",
+    "1941-07-17-47th-street-jive",
+    "1941-08-07-i-cover-the-waterfront",
+    "1941-08-07-gloomy-sunday",
+    "1941-08-26-yard-dog-mazurka",
+    "1941-09-05-shout-sister-shout",
+    "1941-09-24-fiesta-in-blue",
+    "1941-10-01-king-joe-parts-1-and-2",
+    "1941-11-03-a-string-of-pearls",
+    "1941-11-15-knock-me-a-kiss",
+    "1941-11-17-harvard-blues",
+    "1941-12-02-chelsea-bridge",
+    "1941-12-02-raincheck"
+  ]
+}

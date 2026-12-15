@@ -1,0 +1,1984 @@
+{
+  "state": "Reviewed preview",
+  "verification": {
+    "verifiedOn": "2026-12-15",
+    "playlistId": "4rcHUFmAT3XKHcQqWmmXvD",
+    "playlistUrl": "https://open.spotify.com/playlist/4rcHUFmAT3XKHcQqWmmXvD",
+    "snapshotId": "AAAAARiIqIa5PnQdfk92QLDgxmyfz851",
+    "matchedPositions": 120
+  },
+  "asOf": "2026-12-14",
+  "account": "nathan_rooney",
+  "name": "Jazz History Vol. 07 — 1939–1941",
+  "description": "From Johnny Hodges on October 14, 1939 to Billy Strayhorn’s Chelsea Bridge and Raincheck with Duke Ellington on December 2, 1941. Swing, blues and the changing sound of the rhythm section.",
+  "public": false,
+  "count": 120,
+  "durationMs": 22420678,
+  "recordings": [
+    {
+      "position": 1,
+      "guide": 2,
+      "id": "1939-10-14-tired-socks",
+      "uri": "spotify:track:24KoimOhNTNqfZtTResuoS",
+      "title": "Tired Socks - 78rpm Version",
+      "artists": [
+        "Johnny Hodges & His Orchestra"
+      ],
+      "album": "The Essential Duke Ellington",
+      "albumReleaseDate": "2007-09-04",
+      "durationMs": 168560,
+      "isrc": "USSM10502239",
+      "playable": true,
+      "url": "https://open.spotify.com/track/24KoimOhNTNqfZtTResuoS"
+    },
+    {
+      "position": 2,
+      "guide": 3,
+      "id": "1939-10-20-i-thought-about-you",
+      "uri": "spotify:track:4VNeXBtQrsPRwNB0bzofPT",
+      "title": "I Thought About You",
+      "artists": [
+        "Benny Goodman"
+      ],
+      "album": "The Essential Benny Goodman",
+      "albumReleaseDate": "2007-05-22",
+      "durationMs": 152080,
+      "isrc": "USSM13900141",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4VNeXBtQrsPRwNB0bzofPT"
+    },
+    {
+      "position": 3,
+      "guide": 4,
+      "id": "1939-10-25-yancey-stomp",
+      "uri": "spotify:track:2rQ7wBq2aglvwDgRS9mPmx",
+      "title": "Yancey Stomp",
+      "artists": [
+        "Jimmy Yancey"
+      ],
+      "album": "The Very Best Of Boogie Woogie",
+      "albumReleaseDate": "1937-01-01",
+      "durationMs": 172533,
+      "isrc": "USA560649289",
+      "playable": true,
+      "url": "https://open.spotify.com/track/2rQ7wBq2aglvwDgRS9mPmx"
+    },
+    {
+      "position": 4,
+      "guide": 5,
+      "id": "1939-11-06-the-apple-jump",
+      "uri": "spotify:track:2KnYcN2FPex5xPmT8ZvVGH",
+      "title": "The Apple Jump - 78rpm Version",
+      "artists": [
+        "Count Basie"
+      ],
+      "album": "The Essential Count Basie",
+      "albumReleaseDate": "2014-03-07",
+      "durationMs": 176480,
+      "isrc": "USSM10027024",
+      "playable": true,
+      "url": "https://open.spotify.com/track/2KnYcN2FPex5xPmT8ZvVGH"
+    },
+    {
+      "position": 5,
+      "guide": 6,
+      "id": "1939-11-06-i-left-my-baby",
+      "uri": "spotify:track:6gP2EqAIMTnal5SZ29eU6p",
+      "title": "I Left My Baby",
+      "artists": [
+        "Count Basie"
+      ],
+      "album": "The Real Kansas City Of The '20s, '30s & '40s",
+      "albumReleaseDate": "1996-05-28",
+      "durationMs": 192173,
+      "isrc": "USSM13900036",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6gP2EqAIMTnal5SZ29eU6p"
+    },
+    {
+      "position": 6,
+      "guide": 8,
+      "id": "1939-11-22-soft-winds",
+      "uri": "spotify:track:1fKzySsuhEyxxrCKEaZW6s",
+      "title": "Soft Winds (feat. Benny Goodman & Charlie Christian)",
+      "artists": [
+        "Benny Goodman Sextet",
+        "Benny Goodman",
+        "Charlie Christian"
+      ],
+      "album": "Benny Goodman Sextet Feat. Charlie Christian",
+      "albumReleaseDate": "1989-08-22",
+      "durationMs": 148200,
+      "isrc": "USSM10112750",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1fKzySsuhEyxxrCKEaZW6s"
+    },
+    {
+      "position": 7,
+      "guide": 9,
+      "id": "1939-11-22-seven-come-eleven",
+      "uri": "spotify:track:73aghDdr1zIXZNOXi1oUmR",
+      "title": "Seven Come Eleven (feat. Benny Goodman & Charlie Christian)",
+      "artists": [
+        "Benny Goodman Sextet",
+        "Benny Goodman",
+        "Charlie Christian"
+      ],
+      "album": "The Essential Charlie Christian",
+      "albumReleaseDate": "2017-11-03",
+      "durationMs": 166760,
+      "isrc": "USSM10102187",
+      "playable": true,
+      "url": "https://open.spotify.com/track/73aghDdr1zIXZNOXi1oUmR"
+    },
+    {
+      "position": 8,
+      "guide": 10,
+      "id": "1939-11-22-darn-that-dream",
+      "uri": "spotify:track:0IbWDJHyBgJ4PWikW7pAif",
+      "title": "Darn That Dream (feat. Mildred Bailey)",
+      "artists": [
+        "Benny Goodman",
+        "Mildred Bailey"
+      ],
+      "album": "The Complete Columbia Recording Sessions, Vol. 3 - 1938-1942",
+      "albumReleaseDate": "2017-04-14",
+      "durationMs": 176493,
+      "isrc": "USSM11102977",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0IbWDJHyBgJ4PWikW7pAif"
+    },
+    {
+      "position": 9,
+      "guide": 11,
+      "id": "1939-12-13-the-man-i-love",
+      "uri": "spotify:track:0ndEbK6LnERIPBG6t4gXDX",
+      "title": "The Man I Love",
+      "artists": [
+        "Billie Holiday"
+      ],
+      "album": "Lady Day: The Complete Billie Holiday On Columbia (1933-1944)",
+      "albumReleaseDate": "2001-10-01",
+      "durationMs": 184440,
+      "isrc": "USSM13900056",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0ndEbK6LnERIPBG6t4gXDX"
+    },
+    {
+      "position": 10,
+      "guide": 12,
+      "id": "1939-12-14-wham-re-bop-boom-bam",
+      "uri": "spotify:track:2koq4Qyludc3AxuREitqPX",
+      "title": "Wham! (Re-Bop-Boom-Bam)",
+      "artists": [
+        "Jimmie Lunceford"
+      ],
+      "album": "Lunceford Special",
+      "albumReleaseDate": "1939",
+      "durationMs": 171560,
+      "isrc": "USSM10102513",
+      "playable": true,
+      "url": "https://open.spotify.com/track/2koq4Qyludc3AxuREitqPX"
+    },
+    {
+      "position": 11,
+      "guide": 13,
+      "id": "1939-12-14-uptown-blues",
+      "uri": "spotify:track:7kK2GqB9SRw6PxuMHjOAU0",
+      "title": "Uptown Blues",
+      "artists": [
+        "Jimmie Lunceford"
+      ],
+      "album": "Lunceford Special",
+      "albumReleaseDate": "1939",
+      "durationMs": 175026,
+      "isrc": "USSM10102583",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7kK2GqB9SRw6PxuMHjOAU0"
+    },
+    {
+      "position": 12,
+      "guide": 14,
+      "id": "1939-12-14-the-crave",
+      "uri": "spotify:track:6dHiqX30vTcRAxfbwBiVdg",
+      "title": "The Crave",
+      "artists": [
+        "Jelly Roll Morton"
+      ],
+      "album": "Last Sessions: The Complete General Recordings",
+      "albumReleaseDate": "1997-01-01",
+      "durationMs": 187266,
+      "isrc": "USWWW0123358",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6dHiqX30vTcRAxfbwBiVdg"
+    },
+    {
+      "position": 13,
+      "guide": 15,
+      "id": "1939-12-14-king-porter-stomp",
+      "uri": "spotify:track:2dlPHT0QMqygQiD7YPijX9",
+      "title": "King Porter Stomp",
+      "artists": [
+        "Jelly Roll Morton"
+      ],
+      "album": "Last Sessions: The Complete General Recordings",
+      "albumReleaseDate": "1997-01-01",
+      "durationMs": 173360,
+      "isrc": "USWWW0123361",
+      "playable": true,
+      "url": "https://open.spotify.com/track/2dlPHT0QMqygQiD7YPijX9"
+    },
+    {
+      "position": 14,
+      "guide": 16,
+      "id": "1939-12-16-buddy-boldens-blues",
+      "uri": "spotify:track:3qbo8gHqMiE9MF3XuBPR8m",
+      "title": "Buddy Bolden's Blues (I Thought I Heard Buddy Bolden Say)",
+      "artists": [
+        "Jelly Roll Morton"
+      ],
+      "album": "Last Sessions: The Complete General Recordings",
+      "albumReleaseDate": "1997-01-01",
+      "durationMs": 168533,
+      "isrc": "USWWW0123364",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3qbo8gHqMiE9MF3XuBPR8m"
+    },
+    {
+      "position": 15,
+      "guide": 17,
+      "id": "1939-12-20-shivers",
+      "uri": "spotify:track:3oXR8vzcBY14ijeNo9OJQe",
+      "title": "Shivers (feat. Charlie Christian)",
+      "artists": [
+        "Benny Goodman Sextet",
+        "Charlie Christian"
+      ],
+      "album": "Benny Goodman Sextet Feat. Charlie Christian",
+      "albumReleaseDate": "1989-08-22",
+      "durationMs": 168973,
+      "isrc": "USSM10112751",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3oXR8vzcBY14ijeNo9OJQe"
+    },
+    {
+      "position": 16,
+      "guide": 18,
+      "id": "1940-01-15-wham-re-bop-boom-bam",
+      "uri": "spotify:track:695cslXM6PkfdxcFKv4Ots",
+      "title": "Wham (Re Bop Boom Bam)",
+      "artists": [
+        "Mildred Bailey"
+      ],
+      "album": "The Incomparable Mildred Bailey",
+      "albumReleaseDate": "1933",
+      "durationMs": 195360,
+      "isrc": "USSM10304060",
+      "playable": true,
+      "url": "https://open.spotify.com/track/695cslXM6PkfdxcFKv4Ots"
+    },
+    {
+      "position": 17,
+      "guide": 19,
+      "id": "1940-01-25-june-tenth-jamboree",
+      "uri": "spotify:track:0tUXMUNCcgapZZnJZwSJph",
+      "title": "June Tenth Jamboree",
+      "artists": [
+        "Louis Jordan & His Tympany Five"
+      ],
+      "album": "The Complete Decca Recordings 1940",
+      "albumReleaseDate": "2026-11-27",
+      "durationMs": 164800,
+      "isrc": "USMC14067111",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0tUXMUNCcgapZZnJZwSJph"
+    },
+    {
+      "position": 18,
+      "guide": 20,
+      "id": "1940-01-26-sugar-blues",
+      "uri": "spotify:track:0OkXnr18fdL8ihyvVu8WVx",
+      "title": "Sugar Blues",
+      "artists": [
+        "Ella Fitzgerald and Her Famous Orchestra"
+      ],
+      "album": "The Early Years - Part 2 (1939-1941)",
+      "albumReleaseDate": "1993-06-30",
+      "durationMs": 166360,
+      "isrc": "USMC14067120",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0OkXnr18fdL8ihyvVu8WVx"
+    },
+    {
+      "position": 19,
+      "guide": 21,
+      "id": "1940-02-05-tuxedo-junction",
+      "uri": "spotify:track:1GFBBzqU8trjyVgpLB6Acm",
+      "title": "Tuxedo Junction",
+      "artists": [
+        "Glenn Miller"
+      ],
+      "album": "Pure Gold",
+      "albumReleaseDate": "1980-04-09",
+      "durationMs": 205160,
+      "isrc": "USRC19901124",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1GFBBzqU8trjyVgpLB6Acm"
+    },
+    {
+      "position": 20,
+      "guide": 22,
+      "id": "1940-02-07-how-high-the-moon",
+      "uri": "spotify:track:13cuDMJlsgLRTvM1rIpcIK",
+      "title": "How High The Moon?",
+      "artists": [
+        "Benny Goodman"
+      ],
+      "album": "Best Of The Big Bands",
+      "albumReleaseDate": "1989",
+      "durationMs": 177133,
+      "isrc": "USSM10023693",
+      "playable": true,
+      "url": "https://open.spotify.com/track/13cuDMJlsgLRTvM1rIpcIK"
+    },
+    {
+      "position": 21,
+      "guide": 23,
+      "id": "1940-02-07-till-tom-special",
+      "uri": "spotify:track:4ybFe316TRY0txAasJXfGo",
+      "title": "Till Tom Special (feat. Benny Goodman & Charlie Christian)",
+      "artists": [
+        "Benny Goodman Sextet",
+        "Benny Goodman",
+        "Charlie Christian"
+      ],
+      "album": "The Genius Of The Electric Guitar",
+      "albumReleaseDate": "1987-09-15",
+      "durationMs": 179600,
+      "isrc": "USSM10102188",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4ybFe316TRY0txAasJXfGo"
+    },
+    {
+      "position": 22,
+      "guide": 24,
+      "id": "1940-02-13-boogie-woogie-on-st-louis-blues",
+      "uri": "spotify:track:46QPq9fkl4YkhkvlJoQiwS",
+      "title": "Boogie Woogie On St. Louis Blues",
+      "artists": [
+        "Earl Hines"
+      ],
+      "album": "The Ultimate Jazz Archive 20 - Piano Men (1 Of 4)",
+      "albumReleaseDate": "2007-02-18",
+      "durationMs": 172239,
+      "isrc": "US2Y30704093",
+      "playable": true,
+      "url": "https://open.spotify.com/track/46QPq9fkl4YkhkvlJoQiwS"
+    },
+    {
+      "position": 23,
+      "guide": 25,
+      "id": "1940-02-29-body-and-soul",
+      "uri": "spotify:track:4cBTO5GJqclDK2dzfUKChU",
+      "title": "Body and Soul",
+      "artists": [
+        "Billie Holiday"
+      ],
+      "album": "Lady Day: The Complete Billie Holiday On Columbia (1933-1944)",
+      "albumReleaseDate": "2001-10-01",
+      "durationMs": 177200,
+      "isrc": "USSM14000056",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4cBTO5GJqclDK2dzfUKChU"
+    },
+    {
+      "position": 24,
+      "guide": 26,
+      "id": "1940-03-03-frenesi",
+      "uri": "spotify:track:5Mt5Q5J5mDFIKs4r2HRQsT",
+      "title": "Frenesi",
+      "artists": [
+        "Artie Shaw"
+      ],
+      "album": "Begin The Beguine",
+      "albumReleaseDate": "1987-09-01",
+      "durationMs": 186506,
+      "isrc": "USBB14000743",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5Mt5Q5J5mDFIKs4r2HRQsT"
+    },
+    {
+      "position": 25,
+      "guide": 27,
+      "id": "1940-03-06-jack-the-bear",
+      "uri": "spotify:track:4IgrJy02lTzJh8iFF5xynz",
+      "title": "Jack The Bear - 1999 Remastered",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "album": "Never No Lament: The Blanton-Webster Band",
+      "albumReleaseDate": "2003-04-01",
+      "durationMs": 195066,
+      "isrc": "USBB14001008",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4IgrJy02lTzJh8iFF5xynz"
+    },
+    {
+      "position": 26,
+      "guide": 28,
+      "id": "1940-03-06-ko-ko",
+      "uri": "spotify:track:3Ons06W6kJez2pS4jL7C0L",
+      "title": "Ko-Ko - 1999 Remastered - Take 2",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "album": "Never No Lament: The Blanton-Webster Band",
+      "albumReleaseDate": "2003-04-01",
+      "durationMs": 160706,
+      "isrc": "USBB14001010",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3Ons06W6kJez2pS4jL7C0L"
+    },
+    {
+      "position": 27,
+      "guide": 29,
+      "id": "1940-03-15-conga-brava",
+      "uri": "spotify:track:0Usp2sU8LBGGhch4HNljMA",
+      "title": "Conga Brava - 1999 Remastered",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "album": "Never No Lament: The Blanton-Webster Band",
+      "albumReleaseDate": "2003-04-01",
+      "durationMs": 176933,
+      "isrc": "USBB14001013",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0Usp2sU8LBGGhch4HNljMA"
+    },
+    {
+      "position": 28,
+      "guide": 30,
+      "id": "1940-03-15-concerto-for-cootie",
+      "uri": "spotify:track:3H5J3ynlgbAErQTWBDMU2N",
+      "title": "Concerto for Cootie - 1999 Remastered",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "album": "Never No Lament: The Blanton-Webster Band",
+      "albumReleaseDate": "2003-04-01",
+      "durationMs": 198106,
+      "isrc": "USBB14001014",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3H5J3ynlgbAErQTWBDMU2N"
+    },
+    {
+      "position": 29,
+      "guide": 31,
+      "id": "1940-03-19-i-never-knew",
+      "uri": "spotify:track:3Sj0ul9eew1jKbfLuvCatF",
+      "title": "I Never Knew",
+      "artists": [
+        "Count Basie"
+      ],
+      "album": "The Essential Count Basie",
+      "albumReleaseDate": "2014-03-07",
+      "durationMs": 159026,
+      "isrc": "USSM10020409",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3Sj0ul9eew1jKbfLuvCatF"
+    },
+    {
+      "position": 30,
+      "guide": 32,
+      "id": "1940-03-19-tickle-toe",
+      "uri": "spotify:track:2Ifuc6daF8s3xzYcSTIzoM",
+      "title": "Tickle Toe",
+      "artists": [
+        "Count Basie Orchestra"
+      ],
+      "album": "America's #1 Band",
+      "albumReleaseDate": "1936",
+      "durationMs": 157560,
+      "isrc": "USSM10101807",
+      "playable": true,
+      "url": "https://open.spotify.com/track/2Ifuc6daF8s3xzYcSTIzoM"
+    },
+    {
+      "position": 31,
+      "guide": 33,
+      "id": "1940-03-20-easy-does-it",
+      "uri": "spotify:track:0YvlhJwAE08jrpXMNWnHyL",
+      "title": "Easy Does It",
+      "artists": [
+        "Count Basie"
+      ],
+      "album": "The Essential Count Basie",
+      "albumReleaseDate": "2014-03-07",
+      "durationMs": 205266,
+      "isrc": "USSM10025286",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0YvlhJwAE08jrpXMNWnHyL"
+    },
+    {
+      "position": 32,
+      "guide": 34,
+      "id": "1940-04-16-new-san-antonio-rose",
+      "uri": "spotify:track:3Wjssx9xBkQ1CWdlMmlbpY",
+      "title": "New San Antonio Rose",
+      "artists": [
+        "Bob Wills & His Texas Playboys"
+      ],
+      "album": "The Essential Bob Wills & His Texas Playboys",
+      "albumReleaseDate": "1992-10-13",
+      "durationMs": 157266,
+      "isrc": "USSM10026254",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3Wjssx9xBkQ1CWdlMmlbpY"
+    },
+    {
+      "position": 33,
+      "guide": 35,
+      "id": "1940-04-28-pennsylvania-6-5000",
+      "uri": "spotify:track:0H5dnOYw1mgdk7yhqpoVJh",
+      "title": "Pennsylvania 6-5000",
+      "artists": [
+        "Glenn Miller"
+      ],
+      "album": "Pure Gold",
+      "albumReleaseDate": "1980-04-09",
+      "durationMs": 192240,
+      "isrc": "USRC19901350",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0H5dnOYw1mgdk7yhqpoVJh"
+    },
+    {
+      "position": 34,
+      "guide": 36,
+      "id": "1940-05-04-cotton-tail",
+      "uri": "spotify:track:71DoOi4NyoQht1Pso0r05O",
+      "title": "Cotton Tail",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "album": "Never No Lament: The Blanton-Webster Band",
+      "albumReleaseDate": "2003-04-01",
+      "durationMs": 191133,
+      "isrc": "USBB14001017",
+      "playable": true,
+      "url": "https://open.spotify.com/track/71DoOi4NyoQht1Pso0r05O"
+    },
+    {
+      "position": 35,
+      "guide": 37,
+      "id": "1940-05-04-never-no-lament",
+      "uri": "spotify:track:0n5C3zilxS0nivrFxvWTUX",
+      "title": "Never No Lament - Remastered",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "album": "Never No Lament: The Blanton-Webster Band",
+      "albumReleaseDate": "2003-04-01",
+      "durationMs": 196800,
+      "isrc": "USBB14001018",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0n5C3zilxS0nivrFxvWTUX"
+    },
+    {
+      "position": 36,
+      "guide": 38,
+      "id": "1940-05-10-central-avenue-breakdown",
+      "uri": "spotify:track:4hcJpSqG8C60jclPMKzSjh",
+      "title": "Central Avenue Breakdown",
+      "artists": [
+        "Lionel Hampton"
+      ],
+      "album": "The Essential Lionel Hampton",
+      "albumReleaseDate": "2014-03-07",
+      "durationMs": 182013,
+      "isrc": "USBB10200415",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4hcJpSqG8C60jclPMKzSjh"
+    },
+    {
+      "position": 37,
+      "guide": 39,
+      "id": "1940-05-21-beat-me-daddy-eight-to-the-bar-parts-1-and-2",
+      "uri": "spotify:track:7GQkNfsz9tbv63IJhNUyl8",
+      "title": "Beat Me Daddy, Eight To The Bar",
+      "artists": [
+        "Will Bradley",
+        "Ray McKinley"
+      ],
+      "album": "It's Square, But It Rocks",
+      "albumReleaseDate": "2002-03-01",
+      "durationMs": 312866,
+      "isrc": "QM4TX2326607",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7GQkNfsz9tbv63IJhNUyl8"
+    },
+    {
+      "position": 38,
+      "guide": 40,
+      "id": "1940-05-23-ill-never-smile-again",
+      "uri": "spotify:track:2Pi0rY9FcbaecqO0AyhXbu",
+      "title": "I'll Never Smile Again",
+      "artists": [
+        "Tommy Dorsey",
+        "Frank Sinatra",
+        "The Pied Pipers"
+      ],
+      "album": "The Seventeen Number Ones",
+      "albumReleaseDate": "1990-07-17",
+      "durationMs": 189466,
+      "isrc": "USBB19001114",
+      "playable": true,
+      "url": "https://open.spotify.com/track/2Pi0rY9FcbaecqO0AyhXbu"
+    },
+    {
+      "position": 39,
+      "guide": 41,
+      "id": "1940-05-27-perdido-street-blues",
+      "uri": "spotify:track:05GWVocfAfUNFitDAZ5IKw",
+      "title": "Perdido Street Blues",
+      "artists": [
+        "Louis Armstrong"
+      ],
+      "album": "Louis Armstrong Of New Orleans",
+      "albumReleaseDate": "1989",
+      "durationMs": 180466,
+      "isrc": "USMC14067817",
+      "playable": true,
+      "url": "https://open.spotify.com/track/05GWVocfAfUNFitDAZ5IKw"
+    },
+    {
+      "position": 40,
+      "guide": 42,
+      "id": "1940-05-27-coal-cart-blues",
+      "uri": "spotify:track:722XOsIHnZA45obM7njYjM",
+      "title": "Coal Cart Blues",
+      "artists": [
+        "Louis Armstrong"
+      ],
+      "album": "Louis Armstrong Of New Orleans",
+      "albumReleaseDate": "1989",
+      "durationMs": 172213,
+      "isrc": "USMC14067820",
+      "playable": true,
+      "url": "https://open.spotify.com/track/722XOsIHnZA45obM7njYjM"
+    },
+    {
+      "position": 41,
+      "guide": 43,
+      "id": "1940-05-28-dusk",
+      "uri": "spotify:track:6Gj4bbUbOVfiV7heUWQqru",
+      "title": "Dusk - 1999 Remastered - Take 1",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "album": "Never No Lament: The Blanton-Webster Band",
+      "albumReleaseDate": "2003-04-01",
+      "durationMs": 198373,
+      "isrc": "USBB14001020",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6Gj4bbUbOVfiV7heUWQqru"
+    },
+    {
+      "position": 42,
+      "guide": 44,
+      "id": "1940-05-28-bojangles-a-portrait-of-bill-robinson",
+      "uri": "spotify:track:1WL22XroYP3p2hgYNMz9Gv",
+      "title": "Bojangles - 1999 Remastered",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "album": "Never No Lament: The Blanton-Webster Band",
+      "albumReleaseDate": "2003-04-01",
+      "durationMs": 163626,
+      "isrc": "USBB14001016",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1WL22XroYP3p2hgYNMz9Gv"
+    },
+    {
+      "position": 43,
+      "guide": 45,
+      "id": "1940-06-10-after-hours",
+      "uri": "spotify:track:3DazvBao04sbsPCIQyRYUJ",
+      "title": "After Hours",
+      "artists": [
+        "Erskine Hawkins & His Orchestra"
+      ],
+      "album": "The Original Tuxedo Junction",
+      "albumReleaseDate": "1989-03-01",
+      "durationMs": 202066,
+      "isrc": "USBB18901062",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3DazvBao04sbsPCIQyRYUJ"
+    },
+    {
+      "position": 44,
+      "guide": 46,
+      "id": "1940-06-27-fifteen-minute-intermission",
+      "uri": "spotify:track:7yl1eRHACcPbA7xC5KxtOr",
+      "title": "Fifteen Minute Intermission",
+      "artists": [
+        "Cab Calloway"
+      ],
+      "album": "Jukebox Hits 1930-1950",
+      "albumReleaseDate": "2005-03-29",
+      "durationMs": 173133,
+      "isrc": "USA560524638",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7yl1eRHACcPbA7xC5KxtOr"
+    },
+    {
+      "position": 45,
+      "guide": 47,
+      "id": "1940-06-27-a-ghost-of-a-chance",
+      "uri": "spotify:track:19TLT2YRJP1Bq2VZI1cWYd",
+      "title": "(I Don't Stand) A Ghost of a Chance (With You) - 78rpm Version",
+      "artists": [
+        "Cab Calloway & His Orchestra"
+      ],
+      "album": "The Columbia And Victor Sessions, Vol. 3",
+      "albumReleaseDate": "2019-07-05",
+      "durationMs": 182560,
+      "isrc": "USSM14000283",
+      "playable": true,
+      "url": "https://open.spotify.com/track/19TLT2YRJP1Bq2VZI1cWYd"
+    },
+    {
+      "position": 46,
+      "guide": 48,
+      "id": "1940-07-19-pompton-turnpike",
+      "uri": "spotify:track:0EB1b1drzNvKYmcfoe1UBR",
+      "title": "Pompton Turnpike",
+      "artists": [
+        "Charlie Barnet"
+      ],
+      "album": "The Indispensable Charlie Barnet, Vol. 3 & 4",
+      "albumReleaseDate": "2010-09-30",
+      "durationMs": 178416,
+      "isrc": "GBLGL0999505",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0EB1b1drzNvKYmcfoe1UBR"
+    },
+    {
+      "position": 47,
+      "guide": 49,
+      "id": "1940-07-22-harlem-air-shaft",
+      "uri": "spotify:track:7L1iuvro1pd499yb9lBhiW",
+      "title": "Harlem Air-Shaft",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "album": "Never No Lament: The Blanton-Webster Band",
+      "albumReleaseDate": "2003-04-01",
+      "durationMs": 177533,
+      "isrc": "USBB14001025",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7L1iuvro1pd499yb9lBhiW"
+    },
+    {
+      "position": 48,
+      "guide": 50,
+      "id": "1940-07-22-all-too-soon",
+      "uri": "spotify:track:26U7rwX4fDkde0tb5UXQNl",
+      "title": "All Too Soon - 1999 Remastered",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "album": "Never No Lament: The Blanton-Webster Band",
+      "albumReleaseDate": "2003-04-01",
+      "durationMs": 209133,
+      "isrc": "USBB14001027",
+      "playable": true,
+      "url": "https://open.spotify.com/track/26U7rwX4fDkde0tb5UXQNl"
+    },
+    {
+      "position": 49,
+      "guide": 51,
+      "id": "1940-07-24-sepia-panorama",
+      "uri": "spotify:track:6ATGA8xQf1VadDjLXSv014",
+      "title": "Sepia Panorama - Remastered - Take 1",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "album": "Never No Lament: The Blanton-Webster Band",
+      "albumReleaseDate": "2003-04-01",
+      "durationMs": 203066,
+      "isrc": "USBB14001030",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6ATGA8xQf1VadDjLXSv014"
+    },
+    {
+      "position": 50,
+      "guide": 52,
+      "id": "1940-08-08-moten-swing",
+      "uri": "spotify:track:7pmuE45g0X1aHMa21lBd6T",
+      "title": "Moten Swing (feat. Lester Young)",
+      "artists": [
+        "Count Basie",
+        "Lester Young"
+      ],
+      "album": "The Essential Count Basie, Volume Iii",
+      "albumReleaseDate": "1988-08-29",
+      "durationMs": 137373,
+      "isrc": "USSM10027182",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7pmuE45g0X1aHMa21lBd6T"
+    },
+    {
+      "position": 51,
+      "guide": 53,
+      "id": "1940-08-12-down-the-road-a-piece",
+      "uri": "spotify:track:5DVcee5Fd6U3GrMAxdBTSo",
+      "title": "Down The Road A Piece (with Will Bradley Trio)",
+      "artists": [
+        "Freddie Slack",
+        "Will Bradley Trio"
+      ],
+      "album": "Juke Joint Jump: A Boogie Woogie Celebration",
+      "albumReleaseDate": "1996-07-23",
+      "durationMs": 184626,
+      "isrc": "USSM14000011",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5DVcee5Fd6U3GrMAxdBTSo"
+    },
+    {
+      "position": 52,
+      "guide": 54,
+      "id": "1940-08-28-are-you-hep-to-the-jive",
+      "uri": "spotify:track:1c77fKsRXLfNsbW4rxvkis",
+      "title": "Are You Hep To The Jive",
+      "artists": [
+        "Cab Calloway"
+      ],
+      "album": "The Chu & Dizzy Years",
+      "albumReleaseDate": "2003-05-31",
+      "durationMs": 170640,
+      "isrc": "QM6P42382971",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1c77fKsRXLfNsbW4rxvkis"
+    },
+    {
+      "position": 53,
+      "guide": 55,
+      "id": "1940-09-03-special-delivery-stomp",
+      "uri": "spotify:track:4YxtmrqQxxkZ0dMf0QHDxQ",
+      "title": "Special Delivery Stomp",
+      "artists": [
+        "Artie Shaw",
+        "Artie Shaw & his Gramercy Five"
+      ],
+      "album": "Complete Gramercy 5 Sessions",
+      "albumReleaseDate": "1989-01-31",
+      "durationMs": 164293,
+      "isrc": "USBB10101039",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4YxtmrqQxxkZ0dMf0QHDxQ"
+    },
+    {
+      "position": 54,
+      "guide": 56,
+      "id": "1940-09-03-summit-ridge-drive",
+      "uri": "spotify:track:5vAC2tlLWPwAqUyS6n7PYM",
+      "title": "Summit Ridge Drive",
+      "artists": [
+        "Artie Shaw",
+        "Artie Shaw & his Gramercy Five"
+      ],
+      "album": "Complete Gramercy 5 Sessions",
+      "albumReleaseDate": "1989-01-31",
+      "durationMs": 198133,
+      "isrc": "USBB14001099",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5vAC2tlLWPwAqUyS6n7PYM"
+    },
+    {
+      "position": 55,
+      "guide": 57,
+      "id": "1940-09-05-in-a-mellotone",
+      "uri": "spotify:track:7e4xBouRCBOZ8TINWnDlzq",
+      "title": "In a Mellotone - Remastered",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "album": "Never No Lament: The Blanton-Webster Band",
+      "albumReleaseDate": "2003-04-01",
+      "durationMs": 195093,
+      "isrc": "USBB14001033",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7e4xBouRCBOZ8TINWnDlzq"
+    },
+    {
+      "position": 56,
+      "guide": 58,
+      "id": "1940-09-05-five-oclock-whistle",
+      "uri": "spotify:track:0ltRAFkc92fPUv67JB1y9O",
+      "title": "Five O'Clock Whistle - 1999 Remastered",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "album": "Never No Lament: The Blanton-Webster Band",
+      "albumReleaseDate": "2003-04-01",
+      "durationMs": 197293,
+      "isrc": "USBB14001034",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0ltRAFkc92fPUv67JB1y9O"
+    },
+    {
+      "position": 57,
+      "guide": 59,
+      "id": "1940-09-06-blues-in-thirds",
+      "uri": "spotify:track:6KSWQae88ZsKzFomWzxjvr",
+      "title": "Blues in Thirds - Take 2",
+      "artists": [
+        "Sidney Bechet and his New Orleans Feetwarmers"
+      ],
+      "album": "Classic Earl Hines Sessions (1928-1945) - Vol. 5 & 6",
+      "albumReleaseDate": "2014-02-28",
+      "durationMs": 173786,
+      "isrc": "USBB14001126",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6KSWQae88ZsKzFomWzxjvr"
+    },
+    {
+      "position": 58,
+      "guide": 60,
+      "id": "1940-09-12-i-hear-music",
+      "uri": "spotify:track:4MgPqxXAiDPi26JoKVD5B4",
+      "title": "I Hear Music - Take 1",
+      "artists": [
+        "Billie Holiday"
+      ],
+      "album": "Lady Day: The Complete Billie Holiday On Columbia (1933-1944)",
+      "albumReleaseDate": "2001-10-01",
+      "durationMs": 159973,
+      "isrc": "USSM10104286",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4MgPqxXAiDPi26JoKVD5B4"
+    },
+    {
+      "position": 59,
+      "guide": 61,
+      "id": "1940-09-25-five-oclock-whistle",
+      "uri": "spotify:track:68DGpfKO2RncMqzXQTfwl9",
+      "title": "Five O'Clock Whistle",
+      "artists": [
+        "Ella Fitzgerald and Her Famous Orchestra"
+      ],
+      "album": "The Early Years - Part 2 (1939-1941)",
+      "albumReleaseDate": "1993-06-30",
+      "durationMs": 189866,
+      "isrc": "USMC14068146",
+      "playable": true,
+      "url": "https://open.spotify.com/track/68DGpfKO2RncMqzXQTfwl9"
+    },
+    {
+      "position": 60,
+      "guide": 62,
+      "id": "1940-09-30-pompton-turnpike",
+      "uri": "spotify:track:03vTyP8kd8KQPe8sQZbcly",
+      "title": "Pompton Turnpike",
+      "artists": [
+        "Louis Jordan & His Tympany Five"
+      ],
+      "album": "The Complete Decca Recordings 1940",
+      "albumReleaseDate": "2026-11-27",
+      "durationMs": 190613,
+      "isrc": "USMC14068170",
+      "playable": true,
+      "url": "https://open.spotify.com/track/03vTyP8kd8KQPe8sQZbcly"
+    },
+    {
+      "position": 61,
+      "guide": 63,
+      "id": "1940-10-01-rythme-futur",
+      "uri": "spotify:track:01diCOX196M1eROeKOyMqA",
+      "title": "Rhythme Futur",
+      "artists": [
+        "Django Reinhardt"
+      ],
+      "album": "Djangologie Vol10 / 1940",
+      "albumReleaseDate": "1970",
+      "durationMs": 160373,
+      "isrc": "FRZ110701258",
+      "playable": true,
+      "url": "https://open.spotify.com/track/01diCOX196M1eROeKOyMqA"
+    },
+    {
+      "position": 62,
+      "guide": 64,
+      "id": "1940-10-01-pitter-panther-patter",
+      "uri": "spotify:track:3insNcmx7F9JTtEBSbByRf",
+      "title": "Pitter Panther Patter - 1999 Remastered - Take 2",
+      "artists": [
+        "Duke Ellington",
+        "Jimmie Blanton"
+      ],
+      "album": "Never No Lament: The Blanton-Webster Band",
+      "albumReleaseDate": "2003-04-01",
+      "durationMs": 181066,
+      "isrc": "USBB14001037",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3insNcmx7F9JTtEBSbByRf"
+    },
+    {
+      "position": 63,
+      "guide": 65,
+      "id": "1940-10-01-body-and-soul",
+      "uri": "spotify:track:6QZW0N2jDQuX8ii5oIymPB",
+      "title": "Body and Soul - 1999 Remastered - Take 3",
+      "artists": [
+        "Duke Ellington",
+        "Jimmie Blanton"
+      ],
+      "album": "Never No Lament: The Blanton-Webster Band",
+      "albumReleaseDate": "2003-04-01",
+      "durationMs": 188333,
+      "isrc": "USBB14001040",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6QZW0N2jDQuX8ii5oIymPB"
+    },
+    {
+      "position": 64,
+      "guide": 66,
+      "id": "1940-10-07-stardust",
+      "uri": "spotify:track:0rgrTA1Tbpz6K7CZpGBJHs",
+      "title": "Stardust",
+      "artists": [
+        "Artie Shaw"
+      ],
+      "album": "Begin The Beguine",
+      "albumReleaseDate": "1987-09-01",
+      "durationMs": 214666,
+      "isrc": "USBB14001001",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0rgrTA1Tbpz6K7CZpGBJHs"
+    },
+    {
+      "position": 65,
+      "guide": 67,
+      "id": "1940-10-17-warm-valley",
+      "uri": "spotify:track:0XI6AfUN3KX0DwjntdaubX",
+      "title": "Warm Valley - 1999 Remastered - Take 3",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "album": "Never No Lament: The Blanton-Webster Band",
+      "albumReleaseDate": "2003-04-01",
+      "durationMs": 201160,
+      "isrc": "USBB14001049",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0XI6AfUN3KX0DwjntdaubX"
+    },
+    {
+      "position": 66,
+      "guide": 68,
+      "id": "1940-11-02-day-dream",
+      "uri": "spotify:track:66vNamMy9ikLtfuQ0zRpuy",
+      "title": "Day Dream - Remastered - 1995",
+      "artists": [
+        "Johnny Hodges & His Orchestra"
+      ],
+      "album": "Passion Flower 1940-46",
+      "albumReleaseDate": "1940",
+      "durationMs": 176760,
+      "isrc": "USBB14000302",
+      "playable": true,
+      "url": "https://open.spotify.com/track/66vNamMy9ikLtfuQ0zRpuy"
+    },
+    {
+      "position": 67,
+      "guide": 69,
+      "id": "1940-11-07-wholly-cats",
+      "uri": "spotify:track:18t0ZjEhc707LUtDpiDzdp",
+      "title": "Wholly Cats",
+      "artists": [
+        "Benny Goodman",
+        "Charlie Christian",
+        "Benny Goodman Sextet"
+      ],
+      "album": "The Genius Of The Electric Guitar",
+      "albumReleaseDate": "1987-09-15",
+      "durationMs": 178760,
+      "isrc": "USSM10102192",
+      "playable": true,
+      "url": "https://open.spotify.com/track/18t0ZjEhc707LUtDpiDzdp"
+    },
+    {
+      "position": 68,
+      "guide": 70,
+      "id": "1940-11-07-bennys-bugle",
+      "uri": "spotify:track:79erTDJgCkUMQA0lA3hhUv",
+      "title": "Benny's Bugle (feat. Benny Goodman & Charlie Christian)",
+      "artists": [
+        "Benny Goodman Sextet",
+        "Benny Goodman",
+        "Charlie Christian"
+      ],
+      "album": "The Original Guitar Hero",
+      "albumReleaseDate": "1940",
+      "durationMs": 184800,
+      "isrc": "USSM10102195",
+      "playable": true,
+      "url": "https://open.spotify.com/track/79erTDJgCkUMQA0lA3hhUv"
+    },
+    {
+      "position": 69,
+      "guide": 71,
+      "id": "1940-11-11-piney-brown-blues",
+      "uri": "spotify:track:3hD0eQEvgYQv0vRJsTQoRp",
+      "title": "Piney Brown Blues",
+      "artists": [
+        "Pete Johnson"
+      ],
+      "album": "Boogie",
+      "albumReleaseDate": "2018-09-05",
+      "durationMs": 177133,
+      "isrc": "DEKB71649877",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3hD0eQEvgYQv0vRJsTQoRp"
+    },
+    {
+      "position": 70,
+      "guide": 72,
+      "id": "1940-11-13-walkin-by-the-river",
+      "uri": "spotify:track:4KxLNsxrh1DxwTLZ3xwFwl",
+      "title": "Walkin' By the River",
+      "artists": [
+        "Una Mae Carlisle"
+      ],
+      "album": "Out Your Mind",
+      "albumReleaseDate": "1939-01-09",
+      "durationMs": 184466,
+      "isrc": "DEUE12647725",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4KxLNsxrh1DxwTLZ3xwFwl"
+    },
+    {
+      "position": 71,
+      "guide": 73,
+      "id": "1940-11-13-benny-rides-again",
+      "uri": "spotify:track:30UGymI0dg6AKEgij6xRhn",
+      "title": "Benny Rides Again",
+      "artists": [
+        "Benny Goodman"
+      ],
+      "album": "Benny Goodman's Greatest Hits",
+      "albumReleaseDate": "1997-10-24",
+      "durationMs": 282773,
+      "isrc": "USSM14000055",
+      "playable": true,
+      "url": "https://open.spotify.com/track/30UGymI0dg6AKEgij6xRhn"
+    },
+    {
+      "position": 72,
+      "guide": 74,
+      "id": "1940-11-19-broadway",
+      "uri": "spotify:track:1TT1nCzOxNCXxedtjCoWiG",
+      "title": "Broadway - 78rpm Version",
+      "artists": [
+        "Count Basie"
+      ],
+      "album": "The Essential Count Basie",
+      "albumReleaseDate": "2014-03-07",
+      "durationMs": 177093,
+      "isrc": "USSM14000019",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1TT1nCzOxNCXxedtjCoWiG"
+    },
+    {
+      "position": 73,
+      "guide": 75,
+      "id": "1940-12-02-jelly-jelly",
+      "uri": "spotify:track:0O7YcBGwtfxC0AmwEEXF6s",
+      "title": "Jelly, Jelly",
+      "artists": [
+        "Earl Hines & His Orchestra"
+      ],
+      "album": "Classic Earl Hines Sessions (1928-1945) - Vol. 5 & 6",
+      "albumReleaseDate": "2014-02-28",
+      "durationMs": 207920,
+      "isrc": "USBB10000145",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0O7YcBGwtfxC0AmwEEXF6s"
+    },
+    {
+      "position": 74,
+      "guide": 76,
+      "id": "1940-12-06-sweet-lorraine",
+      "uri": "spotify:track:4uoZ9j5mkZPICenrxZLYsQ",
+      "title": "Sweet Lorraine",
+      "artists": [
+        "Nat King Cole Trio"
+      ],
+      "album": "Hit That Jive, Jack",
+      "albumReleaseDate": "1996-01-01",
+      "durationMs": 174266,
+      "isrc": "USWWW0124078",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4uoZ9j5mkZPICenrxZLYsQ"
+    },
+    {
+      "position": 75,
+      "guide": 77,
+      "id": "1940-12-13-nuages",
+      "uri": "spotify:track:4So363PZdsfRcMDYXedCF3",
+      "title": "Nuages - avec le Quintette Hot Club de France",
+      "artists": [
+        "Django Reinhardt",
+        "Quintette du Hot Club de France"
+      ],
+      "album": "Djangologie Vol11 / 1940",
+      "albumReleaseDate": "1970",
+      "durationMs": 197280,
+      "isrc": "FRZ114011730",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4So363PZdsfRcMDYXedCF3"
+    },
+    {
+      "position": 76,
+      "guide": 78,
+      "id": "1940-12-13-les-yeux-noirs",
+      "uri": "spotify:track:7yWaaLOaZBATcGKNvBxvkV",
+      "title": "Les Yeux noirs",
+      "artists": [
+        "Django Reinhardt",
+        "Quintette du Hot Club de France"
+      ],
+      "album": "Djangologie Vol11 / 1940",
+      "albumReleaseDate": "1970",
+      "durationMs": 134906,
+      "isrc": "FRZ110902565",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7yWaaLOaZBATcGKNvBxvkV"
+    },
+    {
+      "position": 77,
+      "guide": 79,
+      "id": "1940-12-28-flamingo",
+      "uri": "spotify:track:6XsOplIuJJf8xOUMgeEGg1",
+      "title": "Flamingo - 1999 Remastered",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "album": "Never No Lament: The Blanton-Webster Band",
+      "albumReleaseDate": "2003-04-01",
+      "durationMs": 202666,
+      "isrc": "USBB14001080",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6XsOplIuJJf8xOUMgeEGg1"
+    },
+    {
+      "position": 78,
+      "guide": 80,
+      "id": "1941-01-02-boogie-woogie-bugle-boy",
+      "uri": "spotify:track:7IP2Z5A2D7Yf0Vy23Hll44",
+      "title": "Boogie Woogie Bugle Boy - 1941 Single Version",
+      "artists": [
+        "The Andrews Sisters"
+      ],
+      "album": "20th Century Masters: Best Of The Andrews Sisters (The Millennium Collection)",
+      "albumReleaseDate": "2000-02-03",
+      "durationMs": 163866,
+      "isrc": "USMC14102326",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7IP2Z5A2D7Yf0Vy23Hll44"
+    },
+    {
+      "position": 79,
+      "guide": 81,
+      "id": "1941-01-06-oh-look-at-me-now",
+      "uri": "spotify:track:2Wnpr51tn2cBHbPSPhNM5n",
+      "title": "Oh! Look At Me Now",
+      "artists": [
+        "Frank Sinatra",
+        "Tommy Dorsey Orchestra"
+      ],
+      "album": "The Song Is You",
+      "albumReleaseDate": "1994-08-26",
+      "durationMs": 195826,
+      "isrc": "USBB14100672",
+      "playable": true,
+      "url": "https://open.spotify.com/track/2Wnpr51tn2cBHbPSPhNM5n"
+    },
+    {
+      "position": 80,
+      "guide": 82,
+      "id": "1941-01-08-egyptian-fantasy",
+      "uri": "spotify:track:2oyCW72TkneqYNaoOjGAm1",
+      "title": "Egyptian Fantasy",
+      "artists": [
+        "Sidney Bechet"
+      ],
+      "album": "Ken Burns Jazz-Sidney Bechet",
+      "albumReleaseDate": "2000-11-03",
+      "durationMs": 179533,
+      "isrc": "USLIC0601240",
+      "playable": true,
+      "url": "https://open.spotify.com/track/2oyCW72TkneqYNaoOjGAm1"
+    },
+    {
+      "position": 81,
+      "guide": 83,
+      "id": "1941-01-15-breakfast-feud",
+      "uri": "spotify:track:28RqPaD3vASHLuyiwBZDyb",
+      "title": "Breakfast Feud (feat. Benny Goodman & Charlie Christian)",
+      "artists": [
+        "Benny Goodman Sextet",
+        "Benny Goodman",
+        "Charlie Christian"
+      ],
+      "album": "The Original Guitar Hero",
+      "albumReleaseDate": "1940",
+      "durationMs": 183106,
+      "isrc": "USSM10203930",
+      "playable": true,
+      "url": "https://open.spotify.com/track/28RqPaD3vASHLuyiwBZDyb"
+    },
+    {
+      "position": 82,
+      "guide": 84,
+      "id": "1941-01-15-i-found-a-new-baby",
+      "uri": "spotify:track:651OpXqL6blBV0KOswQ2yh",
+      "title": "I Found a New Baby",
+      "artists": [
+        "Charlie Christian"
+      ],
+      "album": "The Genius Of The Electric Guitar",
+      "albumReleaseDate": "1987-09-15",
+      "durationMs": 174973,
+      "isrc": "USSM10102197",
+      "playable": true,
+      "url": "https://open.spotify.com/track/651OpXqL6blBV0KOswQ2yh"
+    },
+    {
+      "position": 83,
+      "guide": 85,
+      "id": "1941-01-17-drum-boogie",
+      "uri": "spotify:track:3D3SvOaOEYZKHuhHyEKb2C",
+      "title": "Drum Boogie",
+      "artists": [
+        "Gene Krupa",
+        "Irene Daye"
+      ],
+      "album": "Sing, Sing, Sing with Gene Krupa",
+      "albumReleaseDate": "1953-04-14",
+      "durationMs": 189560,
+      "isrc": "DEUD92335883",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3D3SvOaOEYZKHuhHyEKb2C"
+    },
+    {
+      "position": 84,
+      "guide": 86,
+      "id": "1941-02-15-take-the-a-train",
+      "uri": "spotify:track:4PSSl2dWKhnNKFM0hUfMVy",
+      "title": "Take the \"A\" Train",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "album": "Never No Lament: The Blanton-Webster Band",
+      "albumReleaseDate": "2003-04-01",
+      "durationMs": 174560,
+      "isrc": "USBB14101006",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4PSSl2dWKhnNKFM0hUfMVy"
+    },
+    {
+      "position": 85,
+      "guide": 87,
+      "id": "1941-02-15-blue-serge",
+      "uri": "spotify:track:2MTKUIrR25H1wMo0iW0ThE",
+      "title": "Blue Serge - 1999 Remastered",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "album": "Never No Lament: The Blanton-Webster Band",
+      "albumReleaseDate": "2003-04-01",
+      "durationMs": 200733,
+      "isrc": "USBB14101010",
+      "playable": true,
+      "url": "https://open.spotify.com/track/2MTKUIrR25H1wMo0iW0ThE"
+    },
+    {
+      "position": 86,
+      "guide": 88,
+      "id": "1941-03-04-solo-flight",
+      "uri": "spotify:track:3PGzIgN0KGbo1jzo8EviEs",
+      "title": "Solo Flight (feat. Charlie Christian) - 78 rpm Version",
+      "artists": [
+        "Benny Goodman",
+        "Charlie Christian"
+      ],
+      "album": "The Essential Charlie Christian",
+      "albumReleaseDate": "2017-11-03",
+      "durationMs": 167080,
+      "isrc": "USSM14100191",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3PGzIgN0KGbo1jzo8EviEs"
+    },
+    {
+      "position": 87,
+      "guide": 89,
+      "id": "1941-03-13-a-smooth-one",
+      "uri": "spotify:track:31dURQGPlGcipsjXBq1P4E",
+      "title": "A Smo-o-o-oth One (feat. Benny Goodman & Charlie Christian)",
+      "artists": [
+        "Benny Goodman Sextet",
+        "Benny Goodman",
+        "Charlie Christian"
+      ],
+      "album": "Benny Goodman Sextet Feat. Charlie Christian",
+      "albumReleaseDate": "1989-08-22",
+      "durationMs": 196960,
+      "isrc": "USSM10112764",
+      "playable": true,
+      "url": "https://open.spotify.com/track/31dURQGPlGcipsjXBq1P4E"
+    },
+    {
+      "position": 88,
+      "guide": 90,
+      "id": "1941-03-13-good-enough-to-keep-air-mail-special",
+      "uri": "spotify:track:45CAzHMaTyzyoGsqn4ywPk",
+      "title": "Good Enough to Keep (Air Mail Special) (feat. Benny Goodman & Charlie Christian)",
+      "artists": [
+        "Benny Goodman Sextet",
+        "Benny Goodman",
+        "Charlie Christian"
+      ],
+      "album": "The Essential Charlie Christian",
+      "albumReleaseDate": "2017-11-03",
+      "durationMs": 173360,
+      "isrc": "USSM10112758",
+      "playable": true,
+      "url": "https://open.spotify.com/track/45CAzHMaTyzyoGsqn4ywPk"
+    },
+    {
+      "position": 89,
+      "guide": 91,
+      "id": "1941-03-21-georgia-on-my-mind",
+      "uri": "spotify:track:2JrkYswtbsdxOATXvGTlNf",
+      "title": "Georgia On My Mind (with Eddie Heywood & His Orchestra) - Take 1",
+      "artists": [
+        "Billie Holiday",
+        "Eddie Heywood"
+      ],
+      "album": "Lady Day: The Complete Billie Holiday On Columbia (1933-1944)",
+      "albumReleaseDate": "2001-10-01",
+      "durationMs": 198560,
+      "isrc": "USSM10104290",
+      "playable": true,
+      "url": "https://open.spotify.com/track/2JrkYswtbsdxOATXvGTlNf"
+    },
+    {
+      "position": 90,
+      "guide": 92,
+      "id": "1941-03-21-all-of-me",
+      "uri": "spotify:track:1LGqJ3nvxpVXDWpEzq4DJD",
+      "title": "All of Me",
+      "artists": [
+        "Billie Holiday"
+      ],
+      "album": "Lady Day: The Complete Billie Holiday On Columbia (1933-1944)",
+      "albumReleaseDate": "2001-10-01",
+      "durationMs": 181440,
+      "isrc": "USSM10104292",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1LGqJ3nvxpVXDWpEzq4DJD"
+    },
+    {
+      "position": 91,
+      "guide": 93,
+      "id": "1941-04-10-9-20-special",
+      "uri": "spotify:track:1RjDcBgpR8pExhsXGtbbFF",
+      "title": "9:20 Special",
+      "artists": [
+        "Count Basie"
+      ],
+      "album": "This Is Jazz #11",
+      "albumReleaseDate": "1996-09-22",
+      "durationMs": 186840,
+      "isrc": "USSM14100015",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1RjDcBgpR8pExhsXGtbbFF"
+    },
+    {
+      "position": 92,
+      "guide": 94,
+      "id": "1941-04-10-goin-to-chicago-blues",
+      "uri": "spotify:track:63xTJPYaBQeRcM9L6A0PQS",
+      "title": "Goin' to Chicago Blues",
+      "artists": [
+        "Count Basie"
+      ],
+      "album": "The Essential Count Basie",
+      "albumReleaseDate": "2014-03-07",
+      "durationMs": 184560,
+      "isrc": "USSM10027028",
+      "playable": true,
+      "url": "https://open.spotify.com/track/63xTJPYaBQeRcM9L6A0PQS"
+    },
+    {
+      "position": 93,
+      "guide": 95,
+      "id": "1941-04-18-the-sheik-of-araby",
+      "uri": "spotify:track:7fUE1hJEVeeJZ0WsCXbjc9",
+      "title": "The Sheik of Araby",
+      "artists": [
+        "Sidney Bechet's One Man Band"
+      ],
+      "album": "The Legendary Sidney Bechet",
+      "albumReleaseDate": "1988-08-02",
+      "durationMs": 132293,
+      "isrc": "USBB14101073",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7fUE1hJEVeeJZ0WsCXbjc9"
+    },
+    {
+      "position": 94,
+      "guide": 96,
+      "id": "1941-04-30-swingmatism",
+      "uri": "spotify:track:0qoirxPp6rsdivaMyRgAn4",
+      "title": "Swingmatism",
+      "artists": [
+        "Jay McShann Orchestra"
+      ],
+      "album": "Blues From Kansas City",
+      "albumReleaseDate": "1992-07-21",
+      "durationMs": 159066,
+      "isrc": "USGR10300295",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0qoirxPp6rsdivaMyRgAn4"
+    },
+    {
+      "position": 95,
+      "guide": 97,
+      "id": "1941-04-30-hootie-blues",
+      "uri": "spotify:track:1QeprL94EGr7U2iZBpJ8a8",
+      "title": "Hootie Blues",
+      "artists": [
+        "Jay McShann Orchestra",
+        "Walter Brown"
+      ],
+      "album": "Blues From Kansas City",
+      "albumReleaseDate": "1992-07-21",
+      "durationMs": 176226,
+      "isrc": "USMC14193731",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1QeprL94EGr7U2iZBpJ8a8"
+    },
+    {
+      "position": 96,
+      "guide": 98,
+      "id": "1941-04-30-confessin-the-blues",
+      "uri": "spotify:track:67hG2ngr9b0ILalOYpFvd6",
+      "title": "Confessin' The Blues",
+      "artists": [
+        "Jay McShann",
+        "Walter Brown"
+      ],
+      "album": "Blues From Kansas City",
+      "albumReleaseDate": "1992-07-21",
+      "durationMs": 173426,
+      "isrc": "USMC14148775",
+      "playable": true,
+      "url": "https://open.spotify.com/track/67hG2ngr9b0ILalOYpFvd6"
+    },
+    {
+      "position": 97,
+      "guide": 99,
+      "id": "1941-05-07-chattanooga-choo-choo",
+      "uri": "spotify:track:1XogctkYSgvS6R4zSKRLkQ",
+      "title": "Chattanooga Choo Choo",
+      "artists": [
+        "Glenn Miller"
+      ],
+      "album": "The Essential Glenn Miller",
+      "albumReleaseDate": "2005-06-27",
+      "durationMs": 206213,
+      "isrc": "USBB10200838",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1XogctkYSgvS6R4zSKRLkQ"
+    },
+    {
+      "position": 98,
+      "guide": 100,
+      "id": "1941-05-08-let-me-off-uptown",
+      "uri": "spotify:track:1Xb3qIAl9NfGFGM99l0dte",
+      "title": "Let Me Off Uptown",
+      "artists": [
+        "Gene Krupa & His Orchestra"
+      ],
+      "album": "Let Me Off Uptown",
+      "albumReleaseDate": "1996",
+      "durationMs": 185212,
+      "isrc": "US2Y30738169",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1Xb3qIAl9NfGFGM99l0dte"
+    },
+    {
+      "position": 99,
+      "guide": 101,
+      "id": "1941-05-09-god-bless-the-child",
+      "uri": "spotify:track:2FXuh6ekocaGT7YubxgO4C",
+      "title": "God Bless the Child - Take 1",
+      "artists": [
+        "Billie Holiday"
+      ],
+      "album": "Lady Day: The Complete Billie Holiday On Columbia (1933-1944)",
+      "albumReleaseDate": "2001-10-01",
+      "durationMs": 174666,
+      "isrc": "USSM10104300",
+      "playable": true,
+      "url": "https://open.spotify.com/track/2FXuh6ekocaGT7YubxgO4C"
+    },
+    {
+      "position": 100,
+      "guide": 102,
+      "id": "1941-05-12-swing-to-bop-topsy",
+      "uri": "spotify:track:35JXg2vtBLnXjwnJKAWoWF",
+      "title": "Swing to Bop - Live",
+      "artists": [
+        "Charlie Christian",
+        "Dizzy Gillespie"
+      ],
+      "album": "Jazz Immortal: After Hours Monroe's Harlem Mintons - Live",
+      "albumReleaseDate": "1965",
+      "durationMs": 533391,
+      "isrc": "QMBZ91761731",
+      "playable": true,
+      "url": "https://open.spotify.com/track/35JXg2vtBLnXjwnJKAWoWF"
+    },
+    {
+      "position": 101,
+      "guide": 103,
+      "id": "1941-05-13-carolina-shout",
+      "uri": "spotify:track:7GUP6CQubCwyJdsUvO89jP",
+      "title": "Carolina Shout",
+      "artists": [
+        "Fats Waller"
+      ],
+      "album": "If You Got To Ask, You Ain't Got It!",
+      "albumReleaseDate": "1926",
+      "durationMs": 156320,
+      "isrc": "USBB10600066",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7GUP6CQubCwyJdsUvO89jP"
+    },
+    {
+      "position": 102,
+      "guide": 104,
+      "id": "1941-05-21-me-and-my-chauffeur-blues",
+      "uri": "spotify:track:061ECBK9FQKLIKsOEdr1tP",
+      "title": "Me And My Chauffeur Blues",
+      "artists": [
+        "Memphis Minnie"
+      ],
+      "album": "Memphis Minnie Vol. 5 (1940-1941)",
+      "albumReleaseDate": "1991",
+      "durationMs": 169404,
+      "isrc": "USA370501482",
+      "playable": true,
+      "url": "https://open.spotify.com/track/061ECBK9FQKLIKsOEdr1tP"
+    },
+    {
+      "position": 103,
+      "guide": 105,
+      "id": "1941-06-26-i-got-it-bad-and-that-aint-good",
+      "uri": "spotify:track:3vuBTN0znVm4fpnHzerkmr",
+      "title": "I Got It Bad (and That Ain't Good) - 1999 Remastered - Take 1",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "album": "Never No Lament: The Blanton-Webster Band",
+      "albumReleaseDate": "2003-04-01",
+      "durationMs": 198733,
+      "isrc": "USBB14101022",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3vuBTN0znVm4fpnHzerkmr"
+    },
+    {
+      "position": 104,
+      "guide": 106,
+      "id": "1941-07-02-rockin-chair",
+      "uri": "spotify:track:7CrSoUZrxeJRAxkdX4gODQ",
+      "title": "Rockin' Chair (with The Gene Krupa Orchestra feat. Anita O'Day)",
+      "artists": [
+        "Roy Eldridge",
+        "Anita O'Day",
+        "Gene Krupa Orchestra"
+      ],
+      "album": "Uptown (with The Gene Krupa Orchestra feat. Anita O'Day)",
+      "albumReleaseDate": "1990-01-30",
+      "durationMs": 181800,
+      "isrc": "USSM10027483",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7CrSoUZrxeJRAxkdX4gODQ"
+    },
+    {
+      "position": 105,
+      "guide": 107,
+      "id": "1941-07-02-jump-for-joy",
+      "uri": "spotify:track:5Y1rdiEXiUdHWd9acsIUTq",
+      "title": "Jump For Joy - 1999 Remastered - Take 1",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "album": "Never No Lament: The Blanton-Webster Band",
+      "albumReleaseDate": "2003-04-01",
+      "durationMs": 172200,
+      "isrc": "USBB14101026",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5Y1rdiEXiUdHWd9acsIUTq"
+    },
+    {
+      "position": 106,
+      "guide": 108,
+      "id": "1941-07-03-squaty-roo",
+      "uri": "spotify:track:66Zrz4B7CPbzOAdHC2nq65",
+      "title": "Squaty Roo - Remastered - 1995",
+      "artists": [
+        "Johnny Hodges & His Orchestra"
+      ],
+      "album": "Passion Flower 1940-46",
+      "albumReleaseDate": "1940",
+      "durationMs": 143666,
+      "isrc": "USBB14100314",
+      "playable": true,
+      "url": "https://open.spotify.com/track/66Zrz4B7CPbzOAdHC2nq65"
+    },
+    {
+      "position": 107,
+      "guide": 109,
+      "id": "1941-07-03-passion-flower",
+      "uri": "spotify:track:0se8hTKFJIKbvjNL5ggrpG",
+      "title": "Passion Flower - Remastered - 1995",
+      "artists": [
+        "Johnny Hodges & His Orchestra"
+      ],
+      "album": "Passion Flower 1940-46",
+      "albumReleaseDate": "1940",
+      "durationMs": 187426,
+      "isrc": "USBB14100315",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0se8hTKFJIKbvjNL5ggrpG"
+    },
+    {
+      "position": 108,
+      "guide": 110,
+      "id": "1941-07-03-things-aint-what-they-used-to-be",
+      "uri": "spotify:track:61HOxhLI26v49GePTFZ1pN",
+      "title": "Things Ain't What They Used To Be - 1995 Remastered",
+      "artists": [
+        "Johnny Hodges & His Orchestra"
+      ],
+      "album": "Passion Flower 1940-46",
+      "albumReleaseDate": "1940",
+      "durationMs": 217933,
+      "isrc": "USBB10500110",
+      "playable": true,
+      "url": "https://open.spotify.com/track/61HOxhLI26v49GePTFZ1pN"
+    },
+    {
+      "position": 109,
+      "guide": 111,
+      "id": "1941-07-17-47th-street-jive",
+      "uri": "spotify:track:5dg7eDVRihoSNilniWJhtM",
+      "title": "47th Street Jive",
+      "artists": [
+        "Andy Kirk & His Twelve Clouds Of Joy",
+        "Mary Lou Williams"
+      ],
+      "album": "1930-1941",
+      "albumReleaseDate": "2008-07-28",
+      "durationMs": 196546,
+      "isrc": "GBSUW0716816",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5dg7eDVRihoSNilniWJhtM"
+    },
+    {
+      "position": 110,
+      "guide": 112,
+      "id": "1941-08-07-i-cover-the-waterfront",
+      "uri": "spotify:track:3jo0ueWLfBnouRVKKZIHUw",
+      "title": "I Cover the Waterfront",
+      "artists": [
+        "Billie Holiday"
+      ],
+      "album": "Lady Day: The Complete Billie Holiday On Columbia (1933-1944)",
+      "albumReleaseDate": "2001-10-01",
+      "durationMs": 175560,
+      "isrc": "USSM10104308",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3jo0ueWLfBnouRVKKZIHUw"
+    },
+    {
+      "position": 111,
+      "guide": 113,
+      "id": "1941-08-07-gloomy-sunday",
+      "uri": "spotify:track:41CHb7F7SXcmkj0h8wekeF",
+      "title": "Gloomy Sunday (with Teddy Wilson & His Orchestra) - Take 1",
+      "artists": [
+        "Billie Holiday",
+        "Teddy Wilson"
+      ],
+      "album": "Lady Day: The Complete Billie Holiday On Columbia (1933-1944)",
+      "albumReleaseDate": "2001-10-01",
+      "durationMs": 190800,
+      "isrc": "USSM14100078",
+      "playable": true,
+      "url": "https://open.spotify.com/track/41CHb7F7SXcmkj0h8wekeF"
+    },
+    {
+      "position": 112,
+      "guide": 114,
+      "id": "1941-08-26-yard-dog-mazurka",
+      "uri": "spotify:track:6F6o6axN8ZzD3UjY39XYWR",
+      "title": "Yard Dog Mazurka",
+      "artists": [
+        "Jimmie Lunceford"
+      ],
+      "album": "The Decca Singles Vol. 4: 1941-1945",
+      "albumReleaseDate": "2017-11-10",
+      "durationMs": 194346,
+      "isrc": "USUM71107649",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6F6o6axN8ZzD3UjY39XYWR"
+    },
+    {
+      "position": 113,
+      "guide": 115,
+      "id": "1941-09-05-shout-sister-shout",
+      "uri": "spotify:track:52ppD2ntvCjr22dP17fuJ7",
+      "title": "Shout, Sister, Shout!",
+      "artists": [
+        "Lucky Millinder & His Orchestra",
+        "Sister Rosetta Tharpe"
+      ],
+      "album": "The Gospel Of The Blues",
+      "albumReleaseDate": "2003-01-01",
+      "durationMs": 160520,
+      "isrc": "USMC10345787",
+      "playable": true,
+      "url": "https://open.spotify.com/track/52ppD2ntvCjr22dP17fuJ7"
+    },
+    {
+      "position": 114,
+      "guide": 116,
+      "id": "1941-09-24-fiesta-in-blue",
+      "uri": "spotify:track:0XYVCAqALOCgKYF6SzIXmV",
+      "title": "Fiesta in Blue",
+      "artists": [
+        "Count Basie"
+      ],
+      "album": "Milestones of a Jazz Legend - Meets the Vocalists, Vol. 4",
+      "albumReleaseDate": "2019-05-03",
+      "durationMs": 196560,
+      "isrc": "DEU241801165",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0XYVCAqALOCgKYF6SzIXmV"
+    },
+    {
+      "position": 115,
+      "guide": 117,
+      "id": "1941-10-01-king-joe-parts-1-and-2",
+      "uri": "spotify:track:4e4yQYjE36yWR5RrxAm5sM",
+      "title": "King Joe, Parts 1- 2: King Joe, Parts 1 and 2",
+      "artists": [
+        "Richard Wright",
+        "Paul Robeson",
+        "Count Basie",
+        "Count Basie Orchestra"
+      ],
+      "album": "Basie, Count: Coming Out Party (1940 - 1942)",
+      "albumReleaseDate": "2005-12-13",
+      "durationMs": 391213,
+      "isrc": "HKI190540204",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4e4yQYjE36yWR5RrxAm5sM"
+    },
+    {
+      "position": 116,
+      "guide": 118,
+      "id": "1941-11-03-a-string-of-pearls",
+      "uri": "spotify:track:4Q5cK2G0oSTO8Col01lB54",
+      "title": "A String of Pearls",
+      "artists": [
+        "Glenn Miller"
+      ],
+      "album": "Pure Gold",
+      "albumReleaseDate": "1980-04-09",
+      "durationMs": 192026,
+      "isrc": "USBB10200164",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4Q5cK2G0oSTO8Col01lB54"
+    },
+    {
+      "position": 117,
+      "guide": 119,
+      "id": "1941-11-15-knock-me-a-kiss",
+      "uri": "spotify:track:1FGb0DYjruBN8RnVJRGHyf",
+      "title": "Knock Me A Kiss",
+      "artists": [
+        "Louis Jordan"
+      ],
+      "album": "Somebody Up There Digs Me",
+      "albumReleaseDate": "1956-01-01",
+      "durationMs": 172546,
+      "isrc": "USGR10201456",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1FGb0DYjruBN8RnVJRGHyf"
+    },
+    {
+      "position": 118,
+      "guide": 120,
+      "id": "1941-11-17-harvard-blues",
+      "uri": "spotify:track:3STduMPCY1YTBiDdpAZv3X",
+      "title": "Harvard Blues",
+      "artists": [
+        "Count Basie Orchestra"
+      ],
+      "album": "America's #1 Band",
+      "albumReleaseDate": "1936",
+      "durationMs": 200866,
+      "isrc": "USSM10102082",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3STduMPCY1YTBiDdpAZv3X"
+    },
+    {
+      "position": 119,
+      "guide": 121,
+      "id": "1941-12-02-chelsea-bridge",
+      "uri": "spotify:track:2DV4aoy4uNcezLwmQjcmHm",
+      "title": "Chelsea Bridge - 1999 Remastered",
+      "artists": [
+        "Duke Ellington",
+        "Billy Strayhorn"
+      ],
+      "album": "Never No Lament: The Blanton-Webster Band",
+      "albumReleaseDate": "2003-04-01",
+      "durationMs": 173666,
+      "isrc": "USBB14101050",
+      "playable": true,
+      "url": "https://open.spotify.com/track/2DV4aoy4uNcezLwmQjcmHm"
+    },
+    {
+      "position": 120,
+      "guide": 122,
+      "id": "1941-12-02-raincheck",
+      "uri": "spotify:track:46a7l4ap0X6yMcCV0RPqAe",
+      "title": "Raincheck - 1999 Remasterd",
+      "artists": [
+        "Duke Ellington"
+      ],
+      "album": "Never No Lament: The Blanton-Webster Band",
+      "albumReleaseDate": "2003-04-01",
+      "durationMs": 149160,
+      "isrc": "USBB14101046",
+      "playable": true,
+      "url": "https://open.spotify.com/track/46a7l4ap0X6yMcCV0RPqAe"
+    }
+  ]
+}

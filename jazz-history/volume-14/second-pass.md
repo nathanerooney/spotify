@@ -76,11 +76,9 @@ The [selection criteria](../RESEARCH.md#choose-the-music) give listening pleasur
 - **Other musical choices.** Skip “The Turkey Hop” after three Otis conversations. Give the attention a second Shearing side might have taken to the leader’s composition in Davis’s hands. Keep “Cheryl” and “Ko-Ko” from the Carnegie Hall concert in reserve. The alternate takes of “Tea for Two” make a useful classroom comparison without taking three places in the guide. Preserve the [Volume 13 “Picasso” question](../volume-13/second-pass.md) separately.
 - **Sound and picture.** Mili’s footage can support the film note. It cannot establish a spontaneous exchange on camera. Confirm the exact clip and source before adding a video link.
 
-## On the Spotify machine
+## Verified Spotify playlist
 
-Use the ordered IDs in [draft.json](draft.json). All 117 searches are pending. Check historical artist, personnel, title variants, issue, take, compilation, duration, ISRC and account availability. Audition the doubtful transfers. Compare repeated URIs and shared ISRCs. Keep gaps visible. Map split sides at 51, 69, 86 and 117 to their actual playback positions and compute duration only after matching.
-
-Reconcile Volumes 11–13 on the connected machine before extending the combined catalog. Follow [RESEARCH.md](../RESEARCH.md) for the private `plan_playlist` preview on `nathan_rooney`. Review the selections and gaps with Nathan before any Spotify write.
+All 105 positions were verified, including “Conception” at position 23. The [verified order](spotify-order.md) lists the 12 open performances. The historical guide retains all 117 entries.
 
 ## Where Volume 15 begins
 

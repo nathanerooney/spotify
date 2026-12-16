@@ -316,6 +316,25 @@ test('Volume 13 export preserves the verified Spotify sequence and open entries'
   assert.equal(current.durationMs,18519038);
 });
 
+test('Volume 14 includes the verified Birdland broadcast at Spotify position 23', () => {
+  const volume = volumes['14'];
+  const preview = JSON.parse(read('volume-14/spotify-preview.json'));
+  const exported = JSON.parse(read('Jazz-History-01-14.json'));
+  const current = exported.volumes[13];
+  const {payload, omitted} = prepare(volume);
+  assert.deepEqual(exported.volumes.slice(0,13), JSON.parse(read('Jazz-History-01-13.json')).volumes);
+  assert.deepEqual([exported.entryCount, exported.spotifyCount, exported.gapCount], [1544,1460,84]);
+  assert.equal(omitted.length,12);
+  assert.equal(payload.uris.length,105);
+  assert.deepEqual(payload.uris,preview.tracks.map(track=>track.uri));
+  assert.deepEqual(current.entries.map(row=>row.id),volume.order);
+  assert.deepEqual(current.entries.filter(row=>row.spotify).map(row=>row.spotify.uri),payload.uris);
+  assert.equal(current.entries[27].spotifyPosition,23);
+  assert.equal(current.entries[27].spotify.isrc,'USFB20600526');
+  assert.equal(current.playlistUrl,preview.verification.playlistUrl);
+  assert.equal(current.durationMs,22567721);
+});
+
 test('saved listening guides and source audit reflect current selections', () => {
   for (const key of ['01','02']) assert.equal(read('volume-'+key+'/listening.md'),review(key));
   assert.equal(read('volume-02/candidates.md'),poolReport('02'));

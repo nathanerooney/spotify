@@ -1,6 +1,6 @@
 # Volume 14 · Spotify recording review
 
-The research and workbook agree on 117 performances. The matched sequence contains 104 tracks (6:11:57). The 13 open entries include one exact public Spotify listing that still needs an account availability check. The data and order below reflect the search results. Account-level validation is pending.
+This is the recording review from before account validation. Its initial search matched 104 of the 117 performances. Spotify subsequently confirmed the 1950 Birdland “Conception.” The [verified playback order](spotify-order.md) includes that performance at position 23 and lists the 12 open entries.
 
 [Historical order](proposed-order.md) · [Workbook](Volume-14.xlsx) · [Matching data](spotify-matching.json)
 

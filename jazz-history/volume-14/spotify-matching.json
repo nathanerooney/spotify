@@ -1,12 +1,12 @@
 {
-  "state": "matched-awaiting-account-preview",
+  "state": "verified",
   "name": "Jazz History Vol. 14 — 1949–1950",
   "description": "From a three-minute argument to the Afro-Cuban Jazz Suite. Hear Little Esther and the Robins, Miles Davis’s nonet, Ella Fitzgerald with Ellis Larkins, Ellington and Machito.",
   "account": "nathan_rooney",
   "public": false,
   "guideCount": 117,
-  "count": 104,
-  "durationMs": 22316788,
+  "count": 105,
+  "durationMs": 22567721,
   "tracks": [
     {
       "position": 1,
@@ -365,7 +365,24 @@
       "url": "https://open.spotify.com/track/6uSBSTEnZJY0XI3IS69gBU"
     },
     {
-      "position": 23,
+      "guide": 28,
+      "id": "1950-02-18-conception",
+      "uri": "spotify:track:5oMRIg4kAqp2cJAXe3RcQf",
+      "title": "Conception - Original Broadcast (1950)",
+      "artists": [
+        "Miles Davis",
+        "Stan Getz"
+      ],
+      "album": "The Birdland Sessions",
+      "albumReleaseDate": "2006-03-28",
+      "durationMs": 250933,
+      "isrc": "USFB20600526",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5oMRIg4kAqp2cJAXe3RcQf",
+      "position": 23
+    },
+    {
+      "position": 24,
       "guide": 29,
       "id": "1950-02-27-it-isnt-fair",
       "uri": "spotify:track:4dV4vv8ZSOUPRkTPhxQAlS",
@@ -382,7 +399,7 @@
       "url": "https://open.spotify.com/track/4dV4vv8ZSOUPRkTPhxQAlS"
     },
     {
-      "position": 24,
+      "position": 25,
       "guide": 30,
       "id": "1950-02-27-liza",
       "uri": "spotify:track:3Vubarnn9bo8llovYyk82U",
@@ -399,7 +416,7 @@
       "url": "https://open.spotify.com/track/3Vubarnn9bo8llovYyk82U"
     },
     {
-      "position": 25,
+      "position": 26,
       "guide": 31,
       "id": "1950-02-27-mistrustin-blues",
       "uri": "spotify:track:4zgPu6YLTU0p3ul9iSbPT3",
@@ -417,7 +434,7 @@
       "url": "https://open.spotify.com/track/4zgPu6YLTU0p3ul9iSbPT3"
     },
     {
-      "position": 26,
+      "position": 27,
       "guide": 32,
       "id": "1950-02-27-cupids-boogie",
       "uri": "spotify:track:7fjcnJSpLh9e8tFRDSU5xL",
@@ -434,7 +451,7 @@
       "url": "https://open.spotify.com/track/7fjcnJSpLh9e8tFRDSU5xL"
     },
     {
-      "position": 27,
+      "position": 28,
       "guide": 33,
       "id": "1950-03-05-blues-up-and-down",
       "uri": "spotify:track:3qcVaMfr74ZJbfo7Bjl0zL",
@@ -451,7 +468,7 @@
       "url": "https://open.spotify.com/track/3qcVaMfr74ZJbfo7Bjl0zL"
     },
     {
-      "position": 28,
+      "position": 29,
       "guide": 34,
       "id": "1950-03-09-deception",
       "uri": "spotify:track:6Tq8Fj8jZQIO24XhXV5Dno",
@@ -467,7 +484,7 @@
       "url": "https://open.spotify.com/track/6Tq8Fj8jZQIO24XhXV5Dno"
     },
     {
-      "position": 29,
+      "position": 30,
       "guide": 35,
       "id": "1950-03-09-rocker",
       "uri": "spotify:track:1KakNYJMxHUeX0WxqRuUtS",
@@ -483,7 +500,7 @@
       "url": "https://open.spotify.com/track/1KakNYJMxHUeX0WxqRuUtS"
     },
     {
-      "position": 30,
+      "position": 31,
       "guide": 36,
       "id": "1950-03-09-moon-dreams",
       "uri": "spotify:track:3GRRmV65lSUxQ82GHyVAZO",
@@ -499,7 +516,7 @@
       "url": "https://open.spotify.com/track/3GRRmV65lSUxQ82GHyVAZO"
     },
     {
-      "position": 31,
+      "position": 32,
       "guide": 37,
       "id": "1950-03-09-darn-that-dream",
       "uri": "spotify:track:0tUVuokCjW4JuS5zemFHzz",
@@ -515,7 +532,7 @@
       "url": "https://open.spotify.com/track/0tUVuokCjW4JuS5zemFHzz"
     },
     {
-      "position": 32,
+      "position": 33,
       "guide": 38,
       "id": "1950-03-11-mona-lisa",
       "uri": "spotify:track:5dae01pKNjRQtgOeAkFzPY",
@@ -531,7 +548,7 @@
       "url": "https://open.spotify.com/track/5dae01pKNjRQtgOeAkFzPY"
     },
     {
-      "position": 33,
+      "position": 34,
       "guide": 39,
       "id": "1950-03-15-sax-appeal",
       "uri": "spotify:track:5pRR2BNZ2ypUPgQ2talYrR",
@@ -548,7 +565,7 @@
       "url": "https://open.spotify.com/track/5pRR2BNZ2ypUPgQ2talYrR"
     },
     {
-      "position": 34,
+      "position": 35,
       "guide": 40,
       "id": "1950-03-polka-dots-and-moonbeams",
       "uri": "spotify:track:0UFIV9HdXF5UrtvUbNz72S",
@@ -564,7 +581,7 @@
       "url": "https://open.spotify.com/track/0UFIV9HdXF5UrtvUbNz72S"
     },
     {
-      "position": 35,
+      "position": 36,
       "guide": 41,
       "id": "1950-03-tenderly",
       "uri": "spotify:track:5JDTghn0Cv8W2bojfSiKD3",
@@ -581,7 +598,7 @@
       "url": "https://open.spotify.com/track/5JDTghn0Cv8W2bojfSiKD3"
     },
     {
-      "position": 36,
+      "position": 37,
       "guide": 42,
       "id": "1950-03-singin-in-the-rain",
       "uri": "spotify:track:5Y31i0PXig21E0bZLp43Ts",
@@ -597,7 +614,7 @@
       "url": "https://open.spotify.com/track/5Y31i0PXig21E0bZLp43Ts"
     },
     {
-      "position": 37,
+      "position": 38,
       "guide": 43,
       "id": "1950-03-mother-earth",
       "uri": "spotify:track:2b1LoXb1JViadnGYNFyYFg",
@@ -613,7 +630,7 @@
       "url": "https://open.spotify.com/track/2b1LoXb1JViadnGYNFyYFg"
     },
     {
-      "position": 38,
+      "position": 39,
       "guide": 44,
       "id": "1950-03-27-sweet-georgia-brown",
       "uri": "spotify:track:6Svc98U6wX0SfBxt8xr4yo",
@@ -634,7 +651,7 @@
       "url": "https://open.spotify.com/track/6Svc98U6wX0SfBxt8xr4yo"
     },
     {
-      "position": 39,
+      "position": 40,
       "guide": 45,
       "id": "1950-04-07-you-go-to-my-head",
       "uri": "spotify:track:4GZWy0IIMYEoxHpjiFx11h",
@@ -650,7 +667,7 @@
       "url": "https://open.spotify.com/track/4GZWy0IIMYEoxHpjiFx11h"
     },
     {
-      "position": 40,
+      "position": 41,
       "guide": 46,
       "id": "1950-04-07-palo-alto",
       "uri": "spotify:track:03wfCjSYM33cNohhJZ69r6",
@@ -666,7 +683,7 @@
       "url": "https://open.spotify.com/track/03wfCjSYM33cNohhJZ69r6"
     },
     {
-      "position": 41,
+      "position": 42,
       "guide": 47,
       "id": "1950-04-19-copenhagen",
       "uri": "spotify:track:6jj6yfJtILGyfdYQPS0O0L",
@@ -682,7 +699,7 @@
       "url": "https://open.spotify.com/track/6jj6yfJtILGyfdYQPS0O0L"
     },
     {
-      "position": 42,
+      "position": 43,
       "guide": 48,
       "id": "1950-04-19-hard-luck-blues",
       "uri": "spotify:track:2lxayILwns2sgMBEIG9DqJ",
@@ -698,7 +715,7 @@
       "url": "https://open.spotify.com/track/2lxayILwns2sgMBEIG9DqJ"
     },
     {
-      "position": 43,
+      "position": 44,
       "guide": 49,
       "id": "1950-04-25-grayhound",
       "uri": "spotify:track:2QMYM62BnBJXW4WWhd484D",
@@ -714,7 +731,7 @@
       "url": "https://open.spotify.com/track/2QMYM62BnBJXW4WWhd484D"
     },
     {
-      "position": 44,
+      "position": 45,
       "guide": 50,
       "id": "1950-04-26-gravy",
       "uri": "spotify:track:0llaKrOXetvdtAgOJZw80L",
@@ -731,7 +748,7 @@
       "url": "https://open.spotify.com/track/0llaKrOXetvdtAgOJZw80L"
     },
     {
-      "position": 45,
+      "position": 46,
       "guide": 51,
       "id": "1950-04-26-new-orleans-function",
       "uri": "spotify:track:4QHc2K2Ws1AXhWrcLXctVB",
@@ -747,7 +764,7 @@
       "url": "https://open.spotify.com/track/4QHc2K2Ws1AXhWrcLXctVB"
     },
     {
-      "position": 46,
+      "position": 47,
       "guide": 53,
       "id": "1950-05-03-swedish-pastry",
       "uri": "spotify:track:12mQRIhYNOWjsX9hEVUFrO",
@@ -763,7 +780,7 @@
       "url": "https://open.spotify.com/track/12mQRIhYNOWjsX9hEVUFrO"
     },
     {
-      "position": 47,
+      "position": 48,
       "guide": 54,
       "id": "1950-05-03-cheek-to-cheek",
       "uri": "spotify:track:3r8zGhjosWUE8sN5XNqjLS",
@@ -779,7 +796,7 @@
       "url": "https://open.spotify.com/track/3r8zGhjosWUE8sN5XNqjLS"
     },
     {
-      "position": 48,
+      "position": 49,
       "guide": 55,
       "id": "1950-05-08-tico-tico",
       "uri": "spotify:track:7dBTxiHLJ5t9yvhraOmOdw",
@@ -795,7 +812,7 @@
       "url": "https://open.spotify.com/track/7dBTxiHLJ5t9yvhraOmOdw"
     },
     {
-      "position": 49,
+      "position": 50,
       "guide": 56,
       "id": "1950-05-09-i-wanna-be-loved",
       "uri": "spotify:track:0ycAv9vCP7H42aOtB12iLm",
@@ -812,7 +829,7 @@
       "url": "https://open.spotify.com/track/0ycAv9vCP7H42aOtB12iLm"
     },
     {
-      "position": 50,
+      "position": 51,
       "guide": 58,
       "id": "1950-05-16-indiana",
       "uri": "spotify:track:14HXc9UEH02c9IdjWQoroP",
@@ -830,7 +847,7 @@
       "url": "https://open.spotify.com/track/14HXc9UEH02c9IdjWQoroP"
     },
     {
-      "position": 51,
+      "position": 52,
       "guide": 59,
       "id": "1950-05-18-art-pepper",
       "uri": "spotify:track:6IHFEMp3zwneQJ4c3ESxPd",
@@ -846,7 +863,7 @@
       "url": "https://open.spotify.com/track/6IHFEMp3zwneQJ4c3ESxPd"
     },
     {
-      "position": 52,
+      "position": 53,
       "guide": 60,
       "id": "1950-05-18-it-might-as-well-be-spring",
       "uri": "spotify:track:77U7bajekLF6Warf6GrIGu",
@@ -862,7 +879,7 @@
       "url": "https://open.spotify.com/track/77U7bajekLF6Warf6GrIGu"
     },
     {
-      "position": 53,
+      "position": 54,
       "guide": 61,
       "id": "1950-05-19-mean-to-me",
       "uri": "spotify:track:161LIeruGYdT9Ni0rJbntN",
@@ -878,7 +895,7 @@
       "url": "https://open.spotify.com/track/161LIeruGYdT9Ni0rJbntN"
     },
     {
-      "position": 54,
+      "position": 55,
       "guide": 62,
       "id": "1950-06-06-bloomdido",
       "uri": "spotify:track:2qkDwUvGAQcxqHWsguEbXV",
@@ -895,7 +912,7 @@
       "url": "https://open.spotify.com/track/2qkDwUvGAQcxqHWsguEbXV"
     },
     {
-      "position": 55,
+      "position": 56,
       "guide": 63,
       "id": "1950-06-06-mohawk",
       "uri": "spotify:track:4N2xEm5Ziod1mfgmjchp3s",
@@ -912,7 +929,7 @@
       "url": "https://open.spotify.com/track/4N2xEm5Ziod1mfgmjchp3s"
     },
     {
-      "position": 56,
+      "position": 57,
       "guide": 64,
       "id": "1950-06-06-leap-frog",
       "uri": "spotify:track:1iihcOU55nuVthArrzb2Oh",
@@ -932,7 +949,7 @@
       "url": "https://open.spotify.com/track/1iihcOU55nuVthArrzb2Oh"
     },
     {
-      "position": 57,
+      "position": 58,
       "guide": 65,
       "id": "1950-06-undecided",
       "uri": "spotify:track:1nXGcNGVc7KNQO9NhKmRyN",
@@ -948,7 +965,7 @@
       "url": "https://open.spotify.com/track/1nXGcNGVc7KNQO9NhKmRyN"
     },
     {
-      "position": 58,
+      "position": 59,
       "guide": 66,
       "id": "1950-06-anytime-anyplace-anywhere",
       "uri": "spotify:track:4Jipjz8hK0DH0MEMxREXpj",
@@ -965,7 +982,7 @@
       "url": "https://open.spotify.com/track/4Jipjz8hK0DH0MEMxREXpj"
     },
     {
-      "position": 59,
+      "position": 60,
       "guide": 67,
       "id": "1950-06-mahogany-hall-stomp",
       "uri": "spotify:track:5pmEC6J5lk0HjhfSgW4kAb",
@@ -982,7 +999,7 @@
       "url": "https://open.spotify.com/track/5pmEC6J5lk0HjhfSgW4kAb"
     },
     {
-      "position": 60,
+      "position": 61,
       "guide": 68,
       "id": "1950-06-26-la-vie-en-rose",
       "uri": "spotify:track:1GJCQMFysvt2S9WXSBaWYP",
@@ -998,7 +1015,7 @@
       "url": "https://open.spotify.com/track/1GJCQMFysvt2S9WXSBaWYP"
     },
     {
-      "position": 61,
+      "position": 62,
       "guide": 69,
       "id": "1950-06-26-blue-light-boogie-parts-1-2",
       "uri": "spotify:track:60emakxnA5wHFDPGQoZRbF",
@@ -1014,7 +1031,7 @@
       "url": "https://open.spotify.com/track/60emakxnA5wHFDPGQoZRbF"
     },
     {
-      "position": 62,
+      "position": 63,
       "guide": 71,
       "id": "1950-06-28-count-every-star",
       "uri": "spotify:track:5i2HNaup7gCvCEI9xkGsXc",
@@ -1030,7 +1047,7 @@
       "url": "https://open.spotify.com/track/5i2HNaup7gCvCEI9xkGsXc"
     },
     {
-      "position": 63,
+      "position": 64,
       "guide": 72,
       "id": "1950-07-01-tea-for-two",
       "uri": "spotify:track:6LayRdxy6tpaRVxP86Si0P",
@@ -1046,7 +1063,7 @@
       "url": "https://open.spotify.com/track/6LayRdxy6tpaRVxP86Si0P"
     },
     {
-      "position": 64,
+      "position": 65,
       "guide": 73,
       "id": "1950-07-04-summertime",
       "uri": "spotify:track:0r2ACahZdPEBaqcGDKEVho",
@@ -1062,7 +1079,7 @@
       "url": "https://open.spotify.com/track/0r2ACahZdPEBaqcGDKEVho"
     },
     {
-      "position": 65,
+      "position": 66,
       "guide": 74,
       "id": "1950-07-05-dancing-in-the-dark",
       "uri": "spotify:track:2VYIQUH2q11945Czaoe56Z",
@@ -1078,7 +1095,7 @@
       "url": "https://open.spotify.com/track/2VYIQUH2q11945Czaoe56Z"
     },
     {
-      "position": 66,
+      "position": 67,
       "guide": 75,
       "id": "1950-07-05-im-in-the-mood-for-love",
       "uri": "spotify:track:3Lo5fXG9H6XRUJhajJm0Z4",
@@ -1094,7 +1111,7 @@
       "url": "https://open.spotify.com/track/3Lo5fXG9H6XRUJhajJm0Z4"
     },
     {
-      "position": 67,
+      "position": 68,
       "guide": 76,
       "id": "1950-07-count-every-star",
       "uri": "spotify:track:6BYHcW0NWD22Ra2YD2FBNm",
@@ -1110,7 +1127,7 @@
       "url": "https://open.spotify.com/track/6BYHcW0NWD22Ra2YD2FBNm"
     },
     {
-      "position": 68,
+      "position": 69,
       "guide": 79,
       "id": "1950-07-29-infinity",
       "uri": "spotify:track:5FY3sbMjANS8zb4OPUg6n8",
@@ -1126,7 +1143,7 @@
       "url": "https://open.spotify.com/track/5FY3sbMjANS8zb4OPUg6n8"
     },
     {
-      "position": 69,
+      "position": 70,
       "guide": 80,
       "id": "1950-08-mambo-is-here-to-stay",
       "uri": "spotify:track:4Wf1lrFWU8aWL659G7gVe2",
@@ -1142,7 +1159,7 @@
       "url": "https://open.spotify.com/track/4Wf1lrFWU8aWL659G7gVe2"
     },
     {
-      "position": 70,
+      "position": 71,
       "guide": 81,
       "id": "1950-08-salute-to-garner",
       "uri": "spotify:track:3Jw2vAel0W1sMhxRiZdUew",
@@ -1158,7 +1175,7 @@
       "url": "https://open.spotify.com/track/3Jw2vAel0W1sMhxRiZdUew"
     },
     {
-      "position": 71,
+      "position": 72,
       "guide": 82,
       "id": "1950-08-16-orange-colored-sky",
       "uri": "spotify:track:0IO24xWHoKvRDE7SLp7qFe",
@@ -1175,7 +1192,7 @@
       "url": "https://open.spotify.com/track/0IO24xWHoKvRDE7SLp7qFe"
     },
     {
-      "position": 72,
+      "position": 73,
       "guide": 83,
       "id": "1950-08-24-house-of-strings",
       "uri": "spotify:track:6lKbAz9tw3yVIRz0ZPibql",
@@ -1191,7 +1208,7 @@
       "url": "https://open.spotify.com/track/6lKbAz9tw3yVIRz0ZPibql"
     },
     {
-      "position": 73,
+      "position": 74,
       "guide": 84,
       "id": "1950-08-25-dream-a-little-dream-of-me",
       "uri": "spotify:track:4ps03HgH3kNBA91PjRQlkQ",
@@ -1208,7 +1225,7 @@
       "url": "https://open.spotify.com/track/4ps03HgH3kNBA91PjRQlkQ"
     },
     {
-      "position": 74,
+      "position": 75,
       "guide": 85,
       "id": "1950-08-26-tell-the-angels-im-on-my-way",
       "uri": "spotify:track:5zhhL6bQFlZg51PCXZHi8D",
@@ -1224,7 +1241,7 @@
       "url": "https://open.spotify.com/track/5zhhL6bQFlZg51PCXZHi8D"
     },
     {
-      "position": 75,
+      "position": 76,
       "guide": 86,
       "id": "1950-08-27-jazz-on-sunset-parts-1-4",
       "uri": "spotify:track:70kRRNlTDWg5EXhFCOS0nU",
@@ -1240,7 +1257,7 @@
       "url": "https://open.spotify.com/track/70kRRNlTDWg5EXhFCOS0nU"
     },
     {
-      "position": 76,
+      "position": 77,
       "guide": 87,
       "id": "1950-09-01-time-out-for-tears",
       "uri": "spotify:track:7Mc5YfXQuY4Axql08Nsp2O",
@@ -1257,7 +1274,7 @@
       "url": "https://open.spotify.com/track/7Mc5YfXQuY4Axql08Nsp2O"
     },
     {
-      "position": 77,
+      "position": 78,
       "guide": 88,
       "id": "1950-09-teardrops-from-my-eyes",
       "uri": "spotify:track:2102lBBn1EJc6PdnYLXG0X",
@@ -1273,7 +1290,7 @@
       "url": "https://open.spotify.com/track/2102lBBn1EJc6PdnYLXG0X"
     },
     {
-      "position": 78,
+      "position": 79,
       "guide": 89,
       "id": "1950-09-11-how-long-has-this-been-going-on",
       "uri": "spotify:track:0HEU3berJ5OBojU8XmEk1c",
@@ -1289,7 +1306,7 @@
       "url": "https://open.spotify.com/track/0HEU3berJ5OBojU8XmEk1c"
     },
     {
-      "position": 79,
+      "position": 80,
       "guide": 90,
       "id": "1950-09-12-someone-to-watch-over-me",
       "uri": "spotify:track:5RcvlmVx2xtFcp2Ta5pw7X",
@@ -1305,7 +1322,7 @@
       "url": "https://open.spotify.com/track/5RcvlmVx2xtFcp2Ta5pw7X"
     },
     {
-      "position": 80,
+      "position": 81,
       "guide": 91,
       "id": "1950-09-12-viva-prado",
       "uri": "spotify:track:3WWAK5HAz6LbGgNuWVNKBy",
@@ -1321,7 +1338,7 @@
       "url": "https://open.spotify.com/track/3WWAK5HAz6LbGgNuWVNKBy"
     },
     {
-      "position": 81,
+      "position": 82,
       "guide": 93,
       "id": "1950-09-13-oscalypso",
       "uri": "spotify:track:3MW2H0rIEBop9C4zJflRH6",
@@ -1338,7 +1355,7 @@
       "url": "https://open.spotify.com/track/3MW2H0rIEBop9C4zJflRH6"
     },
     {
-      "position": 82,
+      "position": 83,
       "guide": 94,
       "id": "1950-09-13-blues-for-blanton",
       "uri": "spotify:track:4wql6wBEn8qGmG011oYehj",
@@ -1355,7 +1372,7 @@
       "url": "https://open.spotify.com/track/4wql6wBEn8qGmG011oYehj"
     },
     {
-      "position": 83,
+      "position": 84,
       "guide": 95,
       "id": "1950-09-16-repetition",
       "uri": "spotify:track:0mW08aHDO3JfKLc9XWS3rb",
@@ -1371,7 +1388,7 @@
       "url": "https://open.spotify.com/track/0mW08aHDO3JfKLc9XWS3rb"
     },
     {
-      "position": 84,
+      "position": 85,
       "guide": 96,
       "id": "1950-09-16-tea-for-two",
       "uri": "spotify:track:0yk07mlH6WXVjzmVi9pkcA",
@@ -1387,7 +1404,7 @@
       "url": "https://open.spotify.com/track/0yk07mlH6WXVjzmVi9pkcA"
     },
     {
-      "position": 85,
+      "position": 86,
       "guide": 97,
       "id": "1950-10-03-cotton-tail",
       "uri": "spotify:track:3hfX9KyPUdI4cz0LW7IZdm",
@@ -1404,7 +1421,7 @@
       "url": "https://open.spotify.com/track/3hfX9KyPUdI4cz0LW7IZdm"
     },
     {
-      "position": 86,
+      "position": 87,
       "guide": 98,
       "id": "1950-10-09-st-louis-blues",
       "uri": "spotify:track:3UebBtbbXOSuytBU4LoYfM",
@@ -1420,7 +1437,7 @@
       "url": "https://open.spotify.com/track/3UebBtbbXOSuytBU4LoYfM"
     },
     {
-      "position": 87,
+      "position": 88,
       "guide": 99,
       "id": "1950-10-12-i-will-wait",
       "uri": "spotify:track:4Al3Ih5a30iIgEUXEymy6D",
@@ -1436,7 +1453,7 @@
       "url": "https://open.spotify.com/track/4Al3Ih5a30iIgEUXEymy6D"
     },
     {
-      "position": 88,
+      "position": 89,
       "guide": 100,
       "id": "1950-10-13-september-song",
       "uri": "spotify:track:4ZLR3vfg24Em3P41i3bQdS",
@@ -1452,7 +1469,7 @@
       "url": "https://open.spotify.com/track/4ZLR3vfg24Em3P41i3bQdS"
     },
     {
-      "position": 89,
+      "position": 90,
       "guide": 101,
       "id": "1950-10-13-move",
       "uri": "spotify:track:4ZynK6ka4SvI1Pwrv3C81U",
@@ -1468,7 +1485,7 @@
       "url": "https://open.spotify.com/track/4ZynK6ka4SvI1Pwrv3C81U"
     },
     {
-      "position": 90,
+      "position": 91,
       "guide": 102,
       "id": "1950-10-ballade",
       "uri": "spotify:track:3KbHOz20gdojwwZlVGf30b",
@@ -1485,7 +1502,7 @@
       "url": "https://open.spotify.com/track/3KbHOz20gdojwwZlVGf30b"
     },
     {
-      "position": 91,
+      "position": 92,
       "guide": 103,
       "id": "1950-10-25-old-folks",
       "uri": "spotify:track:5G98rIi4y8eDELXDini2wW",
@@ -1501,7 +1518,7 @@
       "url": "https://open.spotify.com/track/5G98rIi4y8eDELXDini2wW"
     },
     {
-      "position": 92,
+      "position": 93,
       "guide": 104,
       "id": "1950-10-31-lullaby-of-the-leaves",
       "uri": "spotify:track:6b3fcr7wVTsLUEk19nbEZA",
@@ -1517,7 +1534,7 @@
       "url": "https://open.spotify.com/track/6b3fcr7wVTsLUEk19nbEZA"
     },
     {
-      "position": 93,
+      "position": 94,
       "guide": 105,
       "id": "1950-11-01-tonk",
       "uri": "spotify:track:5Y47IixX18lmX3rfc9qZBT",
@@ -1534,7 +1551,7 @@
       "url": "https://open.spotify.com/track/5Y47IixX18lmX3rfc9qZBT"
     },
     {
-      "position": 94,
+      "position": 95,
       "guide": 106,
       "id": "1950-11-02-one-oclock-jump",
       "uri": "spotify:track:5HzQoHYLvFbqdaMesIkXnz",
@@ -1550,7 +1567,7 @@
       "url": "https://open.spotify.com/track/5HzQoHYLvFbqdaMesIkXnz"
     },
     {
-      "position": 95,
+      "position": 96,
       "guide": 107,
       "id": "1950-11-03-ill-remember-april",
       "uri": "spotify:track:5Zkl6ChuD4ivBepaFvQegs",
@@ -1566,7 +1583,7 @@
       "url": "https://open.spotify.com/track/5Zkl6ChuD4ivBepaFvQegs"
     },
     {
-      "position": 96,
+      "position": 97,
       "guide": 108,
       "id": "1950-11-14-do-something-for-me",
       "uri": "spotify:track:4tM4fpseBks7e0B6RDWetf",
@@ -1582,7 +1599,7 @@
       "url": "https://open.spotify.com/track/4tM4fpseBks7e0B6RDWetf"
     },
     {
-      "position": 97,
+      "position": 98,
       "guide": 109,
       "id": "1950-11-20-helens-advice",
       "uri": "spotify:track:680Ej03221ADuUY6CWxZuU",
@@ -1598,7 +1615,7 @@
       "url": "https://open.spotify.com/track/680Ej03221ADuUY6CWxZuU"
     },
     {
-      "position": 98,
+      "position": 99,
       "guide": 110,
       "id": "1950-12-10-tootsie-roll",
       "uri": "spotify:track:2j8Qt3PeIjX8E486NMKrHA",
@@ -1614,7 +1631,7 @@
       "url": "https://open.spotify.com/track/2j8Qt3PeIjX8E486NMKrHA"
     },
     {
-      "position": 99,
+      "position": 100,
       "guide": 111,
       "id": "1950-12-15-cherokee",
       "uri": "spotify:track:1W4JAJ1HQiOx5W7QrFJ3Br",
@@ -1630,7 +1647,7 @@
       "url": "https://open.spotify.com/track/1W4JAJ1HQiOx5W7QrFJ3Br"
     },
     {
-      "position": 100,
+      "position": 101,
       "guide": 112,
       "id": "1950-12-18-the-tattooed-bride",
       "uri": "spotify:track:4nTUzc0KVsowCbYM2pLkJK",
@@ -1646,7 +1663,7 @@
       "url": "https://open.spotify.com/track/4nTUzc0KVsowCbYM2pLkJK"
     },
     {
-      "position": 101,
+      "position": 102,
       "guide": 113,
       "id": "1950-12-18-mood-indigo",
       "uri": "spotify:track:06ZRWjFN3GQeMjCR8KCJ3a",
@@ -1662,7 +1679,7 @@
       "url": "https://open.spotify.com/track/06ZRWjFN3GQeMjCR8KCJ3a"
     },
     {
-      "position": 102,
+      "position": 103,
       "guide": 114,
       "id": "1950-12-18-sophisticated-lady",
       "uri": "spotify:track:3eG8AuxFhI2YP40lnUsaD4",
@@ -1678,7 +1695,7 @@
       "url": "https://open.spotify.com/track/3eG8AuxFhI2YP40lnUsaD4"
     },
     {
-      "position": 103,
+      "position": 104,
       "guide": 115,
       "id": "1950-12-18-solitude",
       "uri": "spotify:track:75SSwgtBqy5V0BaXDFKDrH",
@@ -1694,7 +1711,7 @@
       "url": "https://open.spotify.com/track/75SSwgtBqy5V0BaXDFKDrH"
     },
     {
-      "position": 104,
+      "position": 105,
       "guide": 117,
       "id": "1950-12-21-afro-cuban-jazz-suite",
       "uri": "spotify:track:6mmiBgFGKAxImhahApMGUh",
@@ -1739,11 +1756,6 @@
       "reason": "No Eddie Lockjaw Davis transfer was linked to Birdland BL1209."
     },
     {
-      "guide": 28,
-      "id": "1950-02-18-conception",
-      "reason": "Spotify has a public listing for the February 18, 1950 WNYC broadcast with Stan Getz. Search on the connected account surfaced the 1951 studio recording instead. Check availability of the exact public listing by URI before settling the account preview."
-    },
-    {
       "guide": 52,
       "id": "1950-04-minor-swing",
       "reason": "The label documents the Rome BL102 take at about 2:23. The Spotify candidates returned the 1937 original, other transfer dates or later recordings with Grappelli."
@@ -1779,19 +1791,6 @@
       "reason": "No candidate was tied to the December 21 Chicago sextet with Marian McPartland, Prestige MCP605."
     }
   ],
-  "accountCheckCandidate": {
-    "guide": 28,
-    "id": "1950-02-18-conception",
-    "title": "Conception - Original Broadcast (1950)",
-    "artists": [
-      "Miles Davis",
-      "Stan Getz"
-    ],
-    "album": "The Birdland Sessions",
-    "uri": "spotify:track:5oMRIg4kAqp2cJAXe3RcQf",
-    "url": "https://open.spotify.com/track/5oMRIg4kAqp2cJAXe3RcQf",
-    "source": "https://www.wnycstudios.org/podcasts/soundcheck/segments/wnyc-90-miles-davis"
-  },
   "recordingDecisions": [
     {
       "guide": 2,
@@ -2048,5 +2047,12 @@
       "reason": "Use the intact 17:12 Verve transfer. It is the complete Clef suite in one Spotify position. The guide retains the December 1950 attribution and the alternative is documented in the research.",
       "source": "https://www.plosin.com/milesahead/BirdSessions.aspx?s=501221"
     }
-  ]
+  ],
+  "verification": {
+    "verifiedOn": "2026-12-16",
+    "playlistId": "3A4NInORs5vJYON9pisMr2",
+    "playlistUrl": "https://open.spotify.com/playlist/3A4NInORs5vJYON9pisMr2",
+    "snapshotId": "AAAAAY9MWaCII/tfd0nCX+zAY+dxuGhD",
+    "matchedPositions": 105
+  }
 }

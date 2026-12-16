@@ -16,7 +16,7 @@ November 27 – December 31, 1945 | 6 | 3 | 9 | 8
 January 1 – November 25, 1946 | 87 | 6 | 93 | 64
 Total | 93 | 9 | 102 | 72
 
-The first window covers 35 days. The second covers nearly eleven months. Count a continuous performance spread across several sides once. Same-day sessions in different cities have no implied order within the day. The counts use the working date for Gaillard. Spotify track count and duration are unknown.
+The first window covers 35 days. The second covers nearly eleven months. Count a continuous performance spread across several sides once. Same-day sessions in different cities have no implied order within the day. The counts use the working date for Gaillard. See the [Spotify order](spotify-order.md) for runtime and coverage.
 
 ## What the second pass changed
 
@@ -48,9 +48,57 @@ The first window covers 35 days. The second covers nearly eleven months. Count a
 
 ## Account preview
 
-Use [draft.json](draft.json) in order. Search alternate artist credits and the issues above. Record candidate URIs, Spotify credits, album, ISRC, duration and account playability separately from the historical fields. Check shared identifiers, wrong takes and later remakes. Leave unsupported matches open. Reconcile any joined sides before counting tracks or calculating time.
+**100 tracks · 5 h 19 min 7 s** · 99 of 102 performances · 9 from 1945 and 90 from 1946. Spotify confirmed playability and order for **nathan_rooney** on December 15, 2026. This private playlist awaits approval. Exact takes and joins still need listening checks. No URI or ISRC repeats a selection in Volumes 1–10.
 
-On the connected machine, confirm the account and preview the private sequence with `plan_playlist` under the [research guide](../RESEARCH.md). Review the exact proposed order, gaps and runtime with Nathan before any playlist write. Keep the released catalog and combined exports through Volume 10 until approval and readback.
+[Playback order](spotify-order.md) · [Account preview](spotify-preview.json) · [Open entries and edition checks](second-pass.md#account-preview)
+
+### Open entries
+
+- **81 · 52nd Street Theme** — No secure match for Kenny Clarke’s Swing SW 244. The Navarro results feature Bud Powell’s Modernists or the Parker quintet.
+- **95 · Tupelo Junction** — No transfer of Savoy S3364 identified under the Beale Street Gang, Milt Buckner or the title.
+- **96 · The Spider and the Fly** — My Night to Dream is a later performance. Seek Mercury 8025 with Jimmy Keith’s orchestra.
+
+### What to listen for
+
+Play “Jumpin’ Jacquet” and “Minor Romp” back to back. Spotify gives Illinois Jacquet top billing both times. [Savoy put Emmett Berry’s name on the second record](https://www.jazzdisco.org/savoy-records/discography-1946/), with the same six players at work. Try the pair again with the trumpet in mind. Did the balance of the band change, or did you?
+
+### Edition evidence
+
+- **22 and 55.** The [Philharmonic discography](https://www.plosin.com/milesahead/BirdDisco.aspx?id=ParkerJATPDef) lists 11:16 for January’s “Lady Be Good” and 10:57 for April’s “JATP Blues.” The two Verve transfers run within three seconds of those times. Each has one playback position.
+- **27.** The [London reissue listing](https://musicbrainz.org/release/a358ba0a-3954-4900-b5b6-aade4cf1c83e) gives a useful comparison for the Grappelli and Reinhardt performance. Keep the two London takes open for comparison. The Paris recording already has a place in the series.
+- **35–37 and 45–48.** The RCA selections identify take 1, including “52nd Street Theme.” For Parker, four consecutive tracks on *The Complete Savoy & Dial Master Takes* run 3:04, 2:55, 3:02 and 3:04. The short alto break stays outside the sequence.
+- **52 and 54.** [Mercury](https://www.jazzdisco.org/mercury-records/discography-1946/) names Callender and Fatool on “Frantonality.” Both appear in the Spotify credits. The [Cole discography](https://patsyclinediscography.com/natkingcole/nat-king-cole-digital-compilations.php) times ET1040-1 at 3:57, close to the four-minute Capitol transfer.
+- **72–73 and 77.** The [July 29 session](https://www.plosin.com/milesahead/BirdSessions.aspx?s=460729) puts the short McGhee “Bebop” alongside “Lover Man.” Spotify files both under Parker. “Bebop in Pastel” appears under Kenny Dorham. The [Mosaic session listing](https://www.scribd.com/document/510959846/Mosaic-Records-Classic-Savoy-Be-Bop-Sessions-1945-49-264-info) identifies take 3 as the EP master.
+- **97 and 101–102.** The Chicago concert belongs at 97. The last three tracks come from [From the Archives 2](https://www.platekompaniet.no/musikk/cd/from-the-archives-2-usa-import-cd). Compare the [November studio timings](https://musicbrainz.org/release/1b6af702-7494-4876-a8a9-4b43e85cb1e4) with the closing pair at 2:58 and 2:45. [Ellingtonia](https://ellingtonia.com/discography/1940-1949/) lists the second part first in matrix order. The playlist lets the train leave before it arrives.
+
+### Listening checks by guide number
+
+- **3 · Upstairs** — Davis and the Pipers are credited. Compare the reissue with Savoy S5860.
+- **4 · Grab Your Axe Max** — Getz credit. Compare the 3:16 Genesis transfer with Savoy 590. The 3:25 Stan’s Mood version is marked alternate.
+- **5 · Dizzy Boogie** — Disputed date and take numbering. Compare the 3:12 performance with the issued Bel-Tone side.
+- **6 · Slim’s Jam** — 3:16 transfer. Check the ending against the full performance. Session date disputed.
+- **8 · Intermission Riff** — Compare this 3:17 Capitol transfer with 524-2. The longer Hi-Fi version was excluded.
+- **9 · High Society** — Jazz Four credit. Check BN274-2. The MX 852 version was excluded.
+- **14 · Minor Romp** — Jacquet and Coat is a second title for Berry’s Minor Romp. Check S5876-6.
+- **21 · Mr. Drum Meets Mr. Piano** — Indexed as Mr. Drums Meets Mr. Piano. Check NSC107.
+- **22 · Lady Be Good** — One 11:13 Los Angeles performance for both sides. Check the join and ending.
+- **27 · Nuages** — 3:05 with Grappelli fits London. Compare the two Decca takes before assigning a take.
+- **29 · Confirmation** — 2:56 studio candidate. Check Dial D1001-E against the other Gillespie recordings.
+- **30 · ’Round About Midnight** — Tempo Jazzmen appear among the credits. Check D1005-A.
+- **51 · Lady Be Good** — 2:33 candidate under Ammons. Verify Mercury 329-1 against other sessions.
+- **52 · Frantonality** — Callender and Fatool credited. Mercury lists 333-1/2. Take unresolved.
+- **54 · How High the Moon** — Use the 4:00 transfer marked 1946. Check ET1040-1 against the 2:42 version.
+- **55 · JATP Blues** — One 10:54 Embassy Auditorium transfer for four sides. Check all joins and the ending.
+- **65 · Let the Good Times Roll** — Tympany Five anthology transfer. Confirm the original Decca side against Jordan’s remake.
+- **73 · Bebop** — Parker receives the digital credit. Compare the 2:53 transfer with McGhee’s Dial D1024-A.
+- **77 · Bebop in Pastel** — Dorham credit. Take 3 corresponds to the Savoy EP. Check the take by ear.
+- **82 · Boppin’ a Riff** — One 5:32 transfer under Navarro. Check the join between the two Savoy sides.
+- **83 · Webb City** — One 5:39 transfer under Navarro. Check both sides and the ending.
+- **86 · Quiet, Two Gibsons at Work** — The compilation lists the Barnes Sextet. Check HL172-2.
+- **87 · Moody Speaks** — The digital credit includes Gillespie and the Be Bop Boys. Check S3357B.
+- **99 · Have You Ever Loved a Woman** — Compilation credits McShann. Check the Witherspoon vocal and Mercury 632-2.
+- **101 · Trumpet No End (Blue Skies)** — Indexed as Blue Skies. Compare with Musicraft 5815-1.
+- **102 · Happy Go Lucky Local** — Two tracks in musical order. Check 5816-2 then 5814-2 against the January 1947 transcriptions.
 
 ## Where Volume 12 begins
 

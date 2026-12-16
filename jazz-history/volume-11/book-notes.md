@@ -4,7 +4,7 @@
 
 December 1, 1945 – November 25, 1946 · 102 historical performances · 72 session dates
 
-Each edition links to the source for the performance. These are listening suggestions for the historical selections. Transfer and take checks remain open. \* The date of the two Slim Gaillard performances is disputed. See the [date and edition notes](second-pass.md#date-and-edition-notes).
+Each edition links to the source for the performance. These are listening suggestions for the historical selections. The [Spotify order](spotify-order.md) leaves guides 81, 95 and 96 open. Guide 102 spans two tracks. Confirm the takes by ear before publishing precise listening cues. \* The date of the two Slim Gaillard performances is disputed. See the [date and edition notes](second-pass.md#date-and-edition-notes).
 
 ## Who gets to answer?
 

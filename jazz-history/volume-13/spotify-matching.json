@@ -1,0 +1,1788 @@
+{
+  "state": "matched-awaiting-account-preview",
+  "name": "Jazz History Vol. 13 — 1947–1949",
+  "description": "From Wini Brown to Charlie Parker with strings. Follow a hit from the Orioles to Dinah Washington, hear Machito build “Tanga” and meet Brubeck in San Francisco and Peterson at Carnegie Hall.",
+  "public": false,
+  "account": "nathan_rooney",
+  "guideCount": 114,
+  "count": 92,
+  "durationMs": 18519038,
+  "tracks": [
+    {
+      "position": 1,
+      "guide": 3,
+      "id": "1948-01-04-ammons-stomp",
+      "uri": "spotify:track:5DfiPBzPoj5ccrpxzJH0Uo",
+      "title": "Ammon's Stomp",
+      "artists": [
+        "Albert Ammons"
+      ],
+      "album": "Giants Of Boogie Woogie",
+      "albumReleaseDate": "2015-06-18",
+      "durationMs": 167053,
+      "isrc": "ATW161501018",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5DfiPBzPoj5ccrpxzJH0Uo"
+    },
+    {
+      "position": 2,
+      "guide": 4,
+      "id": "1948-02-28-oop-pap-ada",
+      "uri": "spotify:track:7IF2mj01k1lVfTNIOCiQKv",
+      "title": "Oop-Pap-Ada - Live",
+      "artists": [
+        "Dizzy Gillespie"
+      ],
+      "album": "The Fabulous Dizzy Gillespie Pleyel Jazz Concert 1948 (Jazz Connoisseur - Live)",
+      "albumReleaseDate": "1948",
+      "durationMs": 293760,
+      "isrc": "FRZ190701294",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7IF2mj01k1lVfTNIOCiQKv"
+    },
+    {
+      "position": 3,
+      "guide": 5,
+      "id": "1948-02-28-two-bass-hit",
+      "uri": "spotify:track:04a4EprVwS04gq4CEnZcRE",
+      "title": "Two Bass Hit - Live",
+      "artists": [
+        "Dizzy Gillespie"
+      ],
+      "album": "The Fabulous Dizzy Gillespie Pleyel Jazz Concert 1948 (Jazz Connoisseur - Live)",
+      "albumReleaseDate": "1948",
+      "durationMs": 242160,
+      "isrc": "FRZ190701341",
+      "playable": true,
+      "url": "https://open.spotify.com/track/04a4EprVwS04gq4CEnZcRE"
+    },
+    {
+      "position": 4,
+      "guide": 6,
+      "id": "1948-03-02-the-twister-parts-1-2",
+      "uri": "spotify:track:5K7je4mWUY6QIdZETmX4Jn",
+      "title": "The Twister",
+      "artists": [
+        "Paul Williams"
+      ],
+      "album": "Do the Boogie Woogie",
+      "albumReleaseDate": "2021-04-09",
+      "durationMs": 289626,
+      "isrc": "AUXN22144675",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5K7je4mWUY6QIdZETmX4Jn"
+    },
+    {
+      "position": 5,
+      "guide": 7,
+      "id": "1948-03-23-senor-leo",
+      "uri": "spotify:track:7iDByyL9ww32TPT3xuDgmU",
+      "title": "Senor Leo",
+      "artists": [
+        "Leo Parker"
+      ],
+      "album": "Baritone Saxophone",
+      "albumReleaseDate": "2021-06-25",
+      "durationMs": 160053,
+      "isrc": "NLHR52104974",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7iDByyL9ww32TPT3xuDgmU"
+    },
+    {
+      "position": 6,
+      "guide": 9,
+      "id": "1948-06-corn-bread",
+      "uri": "spotify:track:3aAK1ixs4c81xnovPxD7CZ",
+      "title": "Corn Bread",
+      "artists": [
+        "Hal Singer Sextet"
+      ],
+      "album": "Stompin' At The Savoy: Red Hot Blues, 1948-1951",
+      "albumReleaseDate": "2004-01-01",
+      "durationMs": 180960,
+      "isrc": "USSJ10400898",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3aAK1ixs4c81xnovPxD7CZ"
+    },
+    {
+      "position": 7,
+      "guide": 12,
+      "id": "1948-07-01-long-john-blues",
+      "uri": "spotify:track:4NXljauPRkNbCko6k214x3",
+      "title": "Long John Blues",
+      "artists": [
+        "Dinah Washington"
+      ],
+      "album": "The Best In Blues",
+      "albumReleaseDate": "1957-01-01",
+      "durationMs": 192093,
+      "isrc": "USPR34700024",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4NXljauPRkNbCko6k214x3"
+    },
+    {
+      "position": 8,
+      "guide": 13,
+      "id": "1948-07-02-i-should-care",
+      "uri": "spotify:track:7DUqsZysI4MbWrYD28ylR3",
+      "title": "I Should Care - Rudy Van Gelder Edition",
+      "artists": [
+        "Thelonious Monk",
+        "Milt Jackson"
+      ],
+      "album": "’Round Midnight: The Complete Blue Note Singles 1947-1952",
+      "albumReleaseDate": "2014-01-01",
+      "durationMs": 182520,
+      "isrc": "USBN20100352",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7DUqsZysI4MbWrYD28ylR3"
+    },
+    {
+      "position": 9,
+      "guide": 14,
+      "id": "1948-07-02-evidence",
+      "uri": "spotify:track:1S4FlqgWHEZKmDpECbjWAp",
+      "title": "Evidence",
+      "artists": [
+        "Thelonious Monk Quintet"
+      ],
+      "album": "The Best Of Thelonious Monk",
+      "albumReleaseDate": "1991-01-01",
+      "durationMs": 154533,
+      "isrc": "USBN28800447",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1S4FlqgWHEZKmDpECbjWAp"
+    },
+    {
+      "position": 10,
+      "guide": 15,
+      "id": "1948-07-02-misterioso",
+      "uri": "spotify:track:6NSkgbaPwvLc3VGuW7JUKN",
+      "title": "Misterioso",
+      "artists": [
+        "Thelonious Monk"
+      ],
+      "album": "Genius Of Modern Music, Vol. 1",
+      "albumReleaseDate": "1951",
+      "durationMs": 200506,
+      "isrc": "USBN21300030",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6NSkgbaPwvLc3VGuW7JUKN"
+    },
+    {
+      "position": 11,
+      "guide": 16,
+      "id": "1948-07-02-epistrophy",
+      "uri": "spotify:track:0wum4PRBdmUBsPvoF26A8g",
+      "title": "Epistrophy",
+      "artists": [
+        "Thelonious Monk"
+      ],
+      "album": "Genius Of Modern Music, Vol. 1",
+      "albumReleaseDate": "1951",
+      "durationMs": 187393,
+      "isrc": "USBN21300029",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0wum4PRBdmUBsPvoF26A8g"
+    },
+    {
+      "position": 12,
+      "guide": 19,
+      "id": "1948-07-its-too-soon-to-know",
+      "uri": "spotify:track:3YdP82XA3ARj8uY1vwmxEk",
+      "title": "It's Too Soon to Know",
+      "artists": [
+        "The Orioles"
+      ],
+      "album": "Crying in the Chapel: The Best of The Orioles",
+      "albumReleaseDate": "2023-04-21",
+      "durationMs": 181106,
+      "isrc": "USRH10125838",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3YdP82XA3ARj8uY1vwmxEk"
+    },
+    {
+      "position": 13,
+      "guide": 20,
+      "id": "1948-08-25-its-too-soon-to-know",
+      "uri": "spotify:track:3t6qKPPupMghmBl1ntcxJ4",
+      "title": "It's Too Soon To Know - Single Version",
+      "artists": [
+        "Dinah Washington"
+      ],
+      "album": "The Complete Dinah Washington On Mercury, Vol.1 (1946 - 1949)",
+      "albumReleaseDate": "1987-09-05",
+      "durationMs": 164533,
+      "isrc": "USPR34800004",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3t6qKPPupMghmBl1ntcxJ4"
+    },
+    {
+      "position": 14,
+      "guide": 21,
+      "id": "1948-09-04-move",
+      "uri": "spotify:track:6u9OcgKKM2qbJBAyxfg2zP",
+      "title": "Move - Live At The Royal Rooster, New York, September 4, 1948 / Remastered",
+      "artists": [
+        "Miles Davis"
+      ],
+      "album": "The Complete Birth Of The Cool",
+      "albumReleaseDate": "1998-05-19",
+      "durationMs": 222333,
+      "isrc": "USBN29800135",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6u9OcgKKM2qbJBAyxfg2zP"
+    },
+    {
+      "position": 15,
+      "guide": 22,
+      "id": "1948-09-04-moon-dreams",
+      "uri": "spotify:track:4es97zXmv6Z22grSrGL1Gr",
+      "title": "Moon Dreams - Live At The Royal Rooster, New York, September 4, 1948 / Remastered",
+      "artists": [
+        "Miles Davis"
+      ],
+      "album": "The Complete Birth Of The Cool",
+      "albumReleaseDate": "1998-05-19",
+      "durationMs": 185866,
+      "isrc": "USBN29800140",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4es97zXmv6Z22grSrGL1Gr"
+    },
+    {
+      "position": 16,
+      "guide": 23,
+      "id": "1948-09-04-ko-ko",
+      "uri": "spotify:track:17BdaRkIJ2ose7wBymF3hd",
+      "title": "Koko - Live At The Royal Roost / 1948",
+      "artists": [
+        "Charlie Parker"
+      ],
+      "album": "The Complete Live Performances On Savoy",
+      "albumReleaseDate": "1998-09-06",
+      "durationMs": 151533,
+      "isrc": "USSJ10913181",
+      "playable": true,
+      "url": "https://open.spotify.com/track/17BdaRkIJ2ose7wBymF3hd"
+    },
+    {
+      "position": 17,
+      "guide": 24,
+      "id": "1948-09-13-jahbero",
+      "uri": "spotify:track:5KNWrUwAsNa7WgXdxYXdZC",
+      "title": "Jahbero",
+      "artists": [
+        "Tadd Dameron Septet"
+      ],
+      "album": "The Complete Blue Note and Capitol Recordings",
+      "albumReleaseDate": "1995-01-01",
+      "durationMs": 176106,
+      "isrc": "USBN29500473",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5KNWrUwAsNa7WgXdxYXdZC"
+    },
+    {
+      "position": 18,
+      "guide": 25,
+      "id": "1948-09-13-lady-bird",
+      "uri": "spotify:track:6N4rQ0OWFpyaz5ArPn7gbq",
+      "title": "Lady Bird - Remastered",
+      "artists": [
+        "Fats Navarro",
+        "Tadd Dameron"
+      ],
+      "album": "The Complete Blue Note and Capitol Recordings",
+      "albumReleaseDate": "1995-01-01",
+      "durationMs": 172960,
+      "isrc": "USBN28500142",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6N4rQ0OWFpyaz5ArPn7gbq"
+    },
+    {
+      "position": 19,
+      "guide": 26,
+      "id": "1948-09-13-symphonette",
+      "uri": "spotify:track:1yH9FwZ7Ccbdf5MDy5I9C8",
+      "title": "Symphonette - Remastered",
+      "artists": [
+        "Tadd Dameron Septet"
+      ],
+      "album": "The Complete Blue Note and Capitol Recordings",
+      "albumReleaseDate": "1995-01-01",
+      "durationMs": 189040,
+      "isrc": "USBN28500146",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1yH9FwZ7Ccbdf5MDy5I9C8"
+    },
+    {
+      "position": 20,
+      "guide": 27,
+      "id": "1948-09-18-barbados",
+      "uri": "spotify:track:6VCo5ZIKBPasAGyMJGzvMT",
+      "title": "Barbados",
+      "artists": [
+        "Charlie Parker"
+      ],
+      "album": "The Complete Savoy & Dial Master Takes",
+      "albumReleaseDate": "2002-09-10",
+      "durationMs": 148866,
+      "isrc": "USSJ10000880",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6VCo5ZIKBPasAGyMJGzvMT"
+    },
+    {
+      "position": 21,
+      "guide": 28,
+      "id": "1948-09-18-ah-leu-cha",
+      "uri": "spotify:track:3sWG9tHMzhLsxvI1u8HpBq",
+      "title": "Ah-Leu-Cha",
+      "artists": [
+        "Charlie Parker",
+        "Miles Davis"
+      ],
+      "album": "The Savoy 10-inch LP Collection",
+      "albumReleaseDate": "2020-02-28",
+      "durationMs": 173826,
+      "isrc": "USC4R1901383",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3sWG9tHMzhLsxvI1u8HpBq"
+    },
+    {
+      "position": 22,
+      "guide": 29,
+      "id": "1948-09-18-constellation",
+      "uri": "spotify:track:4WKNxY9BCteyVrkMlPgqzm",
+      "title": "Constellation",
+      "artists": [
+        "Charlie Parker"
+      ],
+      "album": "The Complete Savoy & Dial Master Takes",
+      "albumReleaseDate": "2002-09-10",
+      "durationMs": 149693,
+      "isrc": "USSJ10000882",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4WKNxY9BCteyVrkMlPgqzm"
+    },
+    {
+      "position": 23,
+      "guide": 30,
+      "id": "1948-09-18-parkers-mood",
+      "uri": "spotify:track:6JgDg3ogbN1VbV1w6Zpbhf",
+      "title": "Parker's Mood",
+      "artists": [
+        "Charlie Parker"
+      ],
+      "album": "The Complete Savoy & Dial Master Takes",
+      "albumReleaseDate": "2002-09-10",
+      "durationMs": 184333,
+      "isrc": "USSJ10000883",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6JgDg3ogbN1VbV1w6Zpbhf"
+    },
+    {
+      "position": 24,
+      "guide": 31,
+      "id": "1948-09-21-cooking-with-cookie",
+      "uri": "spotify:track:3X3nfwVHzqc4iAhxCeUOQ4",
+      "title": "Cooking with Cookie",
+      "artists": [
+        "Hal Singer"
+      ],
+      "album": "I Feel So Good - the Smooth Jazz of Hal Singer",
+      "albumReleaseDate": "2023-03-03",
+      "durationMs": 174262,
+      "isrc": "NLHR52138765",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3X3nfwVHzqc4iAhxCeUOQ4"
+    },
+    {
+      "position": 25,
+      "guide": 32,
+      "id": "1948-09-24-perhaps",
+      "uri": "spotify:track:2217jnj94wTrA6dPx4BnZ1",
+      "title": "Perhaps",
+      "artists": [
+        "Charlie Parker"
+      ],
+      "album": "The Complete Savoy & Dial Master Takes",
+      "albumReleaseDate": "2002-09-10",
+      "durationMs": 154400,
+      "isrc": "USSJ10000895",
+      "playable": true,
+      "url": "https://open.spotify.com/track/2217jnj94wTrA6dPx4BnZ1"
+    },
+    {
+      "position": 26,
+      "guide": 33,
+      "id": "1948-10-11-double-talk-parts-1-2",
+      "uri": "spotify:track:1xEPzzD5Xp4mv7hpFsTI0i",
+      "title": "Double Talk",
+      "artists": [
+        "The McGhee-Navarro Boptet"
+      ],
+      "album": "The Complete Blue Note and Capitol Recordings",
+      "albumReleaseDate": "1995-01-01",
+      "durationMs": 335466,
+      "isrc": "USBN20700018",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1xEPzzD5Xp4mv7hpFsTI0i"
+    },
+    {
+      "position": 27,
+      "guide": 35,
+      "id": "1948-10-19-the-fuller-bop-man",
+      "uri": "spotify:track:3Pk3A7EkbXwUcvQG73m8yp",
+      "title": "The Fuller Bop Man",
+      "artists": [
+        "James Moody & His Modernists"
+      ],
+      "album": "New Sounds",
+      "albumReleaseDate": "1991-01-01",
+      "durationMs": 179173,
+      "isrc": "USBN29100301",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3Pk3A7EkbXwUcvQG73m8yp"
+    },
+    {
+      "position": 28,
+      "guide": 37,
+      "id": "1948-10-25-tin-tin-deo",
+      "uri": "spotify:track:56rOnzAw4LNJdqgAKdav0C",
+      "title": "Tin Tin Deo",
+      "artists": [
+        "James Moody & His Modernists"
+      ],
+      "album": "New Sounds",
+      "albumReleaseDate": "1991-01-01",
+      "durationMs": 167893,
+      "isrc": "USBN28900040",
+      "playable": true,
+      "url": "https://open.spotify.com/track/56rOnzAw4LNJdqgAKdav0C"
+    },
+    {
+      "position": 29,
+      "guide": 43,
+      "id": "1948-12-10-porgy",
+      "uri": "spotify:track:5OR3GpzP8EANVwhODWcYGL",
+      "title": "Porgy",
+      "artists": [
+        "Billie Holiday"
+      ],
+      "album": "Billie Holiday's Greatest Hits",
+      "albumReleaseDate": "1995-02-03",
+      "durationMs": 176133,
+      "isrc": "USMC14874652",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5OR3GpzP8EANVwhODWcYGL"
+    },
+    {
+      "position": 30,
+      "guide": 44,
+      "id": "1948-12-11-groovin-high",
+      "uri": "spotify:track:5ukQAe256JFCL9yxZ3UbOC",
+      "title": "Groovin' High - Live At The Royal Roost / 1948",
+      "artists": [
+        "Charlie Parker"
+      ],
+      "album": "On Savoy: Charlie Parker",
+      "albumReleaseDate": "2022-09-30",
+      "durationMs": 302000,
+      "isrc": "USSJ10913182",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5ukQAe256JFCL9yxZ3UbOC"
+    },
+    {
+      "position": 31,
+      "guide": 45,
+      "id": "1948-12-13-the-deacons-hop",
+      "uri": "spotify:track:5YfzWewRfzQqlypEdQ9MdL",
+      "title": "The Deacon's Hop",
+      "artists": [
+        "Big Jay McNeely"
+      ],
+      "album": "Timeless: Savoy 60th Anniversary",
+      "albumReleaseDate": "2010-01-27",
+      "durationMs": 170333,
+      "isrc": "USSJ10200298",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5YfzWewRfzQqlypEdQ9MdL"
+    },
+    {
+      "position": 32,
+      "guide": 46,
+      "id": "1948-12-15-the-hucklebuck",
+      "uri": "spotify:track:0UXRDuYhl963Ifi8QwoXnI",
+      "title": "The Huckle-Buck",
+      "artists": [
+        "Paul Williams & His Hucklebuckers"
+      ],
+      "album": "Stompin' At The Savoy: Red Hot Blues, 1948-1951",
+      "albumReleaseDate": "2004-01-01",
+      "durationMs": 190333,
+      "isrc": "USSJ10400902",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0UXRDuYhl963Ifi8QwoXnI"
+    },
+    {
+      "position": 33,
+      "guide": 47,
+      "id": "1948-12-20-mango-mangue",
+      "uri": "spotify:track:35VFOQLkrmPYh7l5ecqAyC",
+      "title": "Mango Mangue",
+      "artists": [
+        "Charlie Parker"
+      ],
+      "album": "Bird: The Complete Charlie Parker On Verve",
+      "albumReleaseDate": "1990-10-25",
+      "durationMs": 173093,
+      "isrc": "USPR34800011",
+      "playable": true,
+      "url": "https://open.spotify.com/track/35VFOQLkrmPYh7l5ecqAyC"
+    },
+    {
+      "position": 34,
+      "guide": 48,
+      "id": "1948-12-21-a-portrait-of-jennie",
+      "uri": "spotify:track:2CMxytAtO1HSyeDnodgZBI",
+      "title": "A Portrait Of Jennie",
+      "artists": [
+        "Nat King Cole",
+        "Nat King Cole Trio"
+      ],
+      "album": "The Complete Capitol Recordings Of The Nat King Cole Trio",
+      "albumReleaseDate": "1993-01-01",
+      "durationMs": 180573,
+      "isrc": "USCA29300685",
+      "playable": true,
+      "url": "https://open.spotify.com/track/2CMxytAtO1HSyeDnodgZBI"
+    },
+    {
+      "position": 35,
+      "guide": 49,
+      "id": "1948-12-29-guarachi-guaro",
+      "uri": "spotify:track:0WrTQ7X6QWdCo8TtNNvsns",
+      "title": "Guarachi Guaro",
+      "artists": [
+        "Dizzy Gillespie"
+      ],
+      "album": "The Essential Dizzy Gillespie (Remastered)",
+      "albumReleaseDate": "2017-10-20",
+      "durationMs": 192866,
+      "isrc": "USBB14800068",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0WrTQ7X6QWdCo8TtNNvsns"
+    },
+    {
+      "position": 36,
+      "guide": 50,
+      "id": "1948-12-30-early-autumn",
+      "uri": "spotify:track:3RQumfX5nwEbb0WsHNHk0u",
+      "title": "Early Autumn",
+      "artists": [
+        "Woody Herman & His Orchestra"
+      ],
+      "album": "The Definitive Stan Getz",
+      "albumReleaseDate": "2002-09-24",
+      "durationMs": 190600,
+      "isrc": "USCA28800419",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3RQumfX5nwEbb0WsHNHk0u"
+    },
+    {
+      "position": 37,
+      "guide": 51,
+      "id": "1948-12-to-1949-01-tanga",
+      "uri": "spotify:track:615bMvFKZgWXBmgEDhz5bn",
+      "title": "Tanga",
+      "artists": [
+        "Machito & His Afro-Cuban Orchestra"
+      ],
+      "album": "The Jazz Scene",
+      "albumReleaseDate": "1949-11-11",
+      "durationMs": 310600,
+      "isrc": "USPR39400312",
+      "playable": true,
+      "url": "https://open.spotify.com/track/615bMvFKZgWXBmgEDhz5bn"
+    },
+    {
+      "position": 38,
+      "guide": 52,
+      "id": "1949-01-03-overtime",
+      "uri": "spotify:track:2ti7zTnMrPFYhlBAJuzOA7",
+      "title": "Overtime - Shorter Take - 1994 Remastered - Shorter Take",
+      "artists": [
+        "The Metronome All-Stars",
+        "Dizzy Gillespie"
+      ],
+      "album": "The Complete RCA Victor Recordings",
+      "albumReleaseDate": "1995-01-23",
+      "durationMs": 186733,
+      "isrc": "USBB14900084",
+      "playable": true,
+      "url": "https://open.spotify.com/track/2ti7zTnMrPFYhlBAJuzOA7"
+    },
+    {
+      "position": 39,
+      "guide": 53,
+      "id": "1949-01-05-what-is-this-thing-called-love",
+      "uri": "spotify:track:0MW60R4fnKvcLP37lqi0pD",
+      "title": "What Is This Thing Called Love?",
+      "artists": [
+        "Bill Coleman - Don Byas"
+      ],
+      "album": "american swinging in paris",
+      "albumReleaseDate": "2003-02-28",
+      "durationMs": 148200,
+      "isrc": "FRZ114903499",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0MW60R4fnKvcLP37lqi0pD"
+    },
+    {
+      "position": 40,
+      "guide": 54,
+      "id": "1949-01-10-black-coffee",
+      "uri": "spotify:track:56IQUfsUskt9VHe6YM6kue",
+      "title": "Black Coffee",
+      "artists": [
+        "Sarah Vaughan"
+      ],
+      "album": "After Hours",
+      "albumReleaseDate": "1955-04-12",
+      "durationMs": 200440,
+      "isrc": "USSM19303944",
+      "playable": true,
+      "url": "https://open.spotify.com/track/56IQUfsUskt9VHe6YM6kue"
+    },
+    {
+      "position": 41,
+      "guide": 55,
+      "id": "1949-01-11-subconscious-lee",
+      "uri": "spotify:track:4sjtlPTqNNE381vW5HPQ9A",
+      "title": "Subconscious-Lee",
+      "artists": [
+        "Lee Konitz"
+      ],
+      "album": "Subconscious-Lee",
+      "albumReleaseDate": "1992-01-01",
+      "durationMs": 167666,
+      "isrc": "USFI84900058",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4sjtlPTqNNE381vW5HPQ9A"
+    },
+    {
+      "position": 42,
+      "guide": 56,
+      "id": "1949-01-21-tiger-rag",
+      "uri": "spotify:track:03biOpGHakFYjviDL1mMEH",
+      "title": "Tiger Rag",
+      "artists": [
+        "Sidney Bechet"
+      ],
+      "album": "Runnin' Wild",
+      "albumReleaseDate": "1998-01-01",
+      "durationMs": 187040,
+      "isrc": "USBN29800425",
+      "playable": true,
+      "url": "https://open.spotify.com/track/03biOpGHakFYjviDL1mMEH"
+    },
+    {
+      "position": 43,
+      "guide": 57,
+      "id": "1949-01-21-jeru",
+      "uri": "spotify:track:7o3lr6ptQ4qAP4uUl81zG1",
+      "title": "Jeru",
+      "artists": [
+        "Miles Davis"
+      ],
+      "album": "Birth Of The Cool",
+      "albumReleaseDate": "1957",
+      "durationMs": 193546,
+      "isrc": "USCA28900530",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7o3lr6ptQ4qAP4uUl81zG1"
+    },
+    {
+      "position": 44,
+      "guide": 58,
+      "id": "1949-01-21-move",
+      "uri": "spotify:track:7nCdeDrv9Tu4nsT3K638em",
+      "title": "Move",
+      "artists": [
+        "Miles Davis"
+      ],
+      "album": "Birth Of The Cool",
+      "albumReleaseDate": "1957",
+      "durationMs": 154340,
+      "isrc": "USCA28900529",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7nCdeDrv9Tu4nsT3K638em"
+    },
+    {
+      "position": 45,
+      "guide": 59,
+      "id": "1949-01-21-godchild",
+      "uri": "spotify:track:4R7zWSh3kH7mAftCc1SUg1",
+      "title": "Godchild",
+      "artists": [
+        "Miles Davis"
+      ],
+      "album": "Birth Of The Cool",
+      "albumReleaseDate": "1957",
+      "durationMs": 189924,
+      "isrc": "USCA28900532",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4R7zWSh3kH7mAftCc1SUg1"
+    },
+    {
+      "position": 46,
+      "guide": 60,
+      "id": "1949-01-21-budo",
+      "uri": "spotify:track:1BKp2En4K35hf0KQ8oPAlZ",
+      "title": "Budo",
+      "artists": [
+        "Miles Davis"
+      ],
+      "album": "Birth Of The Cool",
+      "albumReleaseDate": "1957",
+      "durationMs": 155746,
+      "isrc": "USCA28900531",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1BKp2En4K35hf0KQ8oPAlZ"
+    },
+    {
+      "position": 47,
+      "guide": 62,
+      "id": "1949-01-27-deep-purple",
+      "uri": "spotify:track:7b2CVNFET3BO8hawymOtHp",
+      "title": "Deep Purple",
+      "artists": [
+        "The Ravens"
+      ],
+      "album": "The Ravens: The Greatest Group Of Them All",
+      "albumReleaseDate": "1978-01-01",
+      "durationMs": 167360,
+      "isrc": "USSJ19500080",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7b2CVNFET3BO8hawymOtHp"
+    },
+    {
+      "position": 48,
+      "guide": 63,
+      "id": "1949-01-31-cherokee",
+      "uri": "spotify:track:7EMdhEbk4YIJjwtF9wORoA",
+      "title": "Cherokee",
+      "artists": [
+        "George Shearing"
+      ],
+      "album": "Timeless: George Shearing",
+      "albumReleaseDate": "2002-06-04",
+      "durationMs": 164066,
+      "isrc": "USSJ10200120",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7EMdhEbk4YIJjwtF9wORoA"
+    },
+    {
+      "position": 49,
+      "guide": 64,
+      "id": "1949-01-31-midnight-on-cloud-69",
+      "uri": "spotify:track:08djpXHG0oLmphUqcEW1nf",
+      "title": "Midnight on Cloud 69",
+      "artists": [
+        "George Shearing Quintet",
+        "Red Norvo Trio"
+      ],
+      "album": "Midnight On Cloud 69",
+      "albumReleaseDate": "1956-01-01",
+      "durationMs": 190200,
+      "isrc": "JPCO04901570",
+      "playable": true,
+      "url": "https://open.spotify.com/track/08djpXHG0oLmphUqcEW1nf"
+    },
+    {
+      "position": 50,
+      "guide": 65,
+      "id": "1949-01-to-1949-02-tempus-fugit",
+      "uri": "spotify:track:0fz5AxutOtTKniaSIrWpBQ",
+      "title": "Tempus Fugit",
+      "artists": [
+        "Bud Powell"
+      ],
+      "album": "Jazz Giant",
+      "albumReleaseDate": "2001-01-01",
+      "durationMs": 146960,
+      "isrc": "USPR34900020",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0fz5AxutOtTKniaSIrWpBQ"
+    },
+    {
+      "position": 51,
+      "guide": 67,
+      "id": "1949-02-05-come-ye-disconsolate",
+      "uri": "spotify:track:4CaUXRHCx4BZDmtbDnW1kp",
+      "title": "Come Ye Disconsolate",
+      "artists": [
+        "Clara Ward And The Famous Ward Singers"
+      ],
+      "album": "In Memory Of Willa Ward-Royster",
+      "albumReleaseDate": "2022-02-18",
+      "durationMs": 162946,
+      "isrc": "QZDA42273486",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4CaUXRHCx4BZDmtbDnW1kp"
+    },
+    {
+      "position": 52,
+      "guide": 68,
+      "id": "1949-02-17-september-in-the-rain",
+      "uri": "spotify:track:1yFqpPQ3uT28gCxt2n3yxj",
+      "title": "September In The Rain",
+      "artists": [
+        "George Shearing"
+      ],
+      "album": "September In The Rain",
+      "albumReleaseDate": "1950-01-01",
+      "durationMs": 194880,
+      "isrc": "USPR34905276",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1yFqpPQ3uT28gCxt2n3yxj"
+    },
+    {
+      "position": 53,
+      "guide": 72,
+      "id": "1949-02-23-bluesology",
+      "uri": "spotify:track:3wR57kyN2mcSsgiSoFES4N",
+      "title": "Bluesology",
+      "artists": [
+        "Milt Jackson"
+      ],
+      "album": "Savoy Jazz Super EP: Milt Jackson",
+      "albumReleaseDate": "2007-08-29",
+      "durationMs": 168000,
+      "isrc": "USSJ10701599",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3wR57kyN2mcSsgiSoFES4N"
+    },
+    {
+      "position": 54,
+      "guide": 73,
+      "id": "1949-03-04-wow",
+      "uri": "spotify:track:29yGSQtgC3W9WAHm45S5Oc",
+      "title": "Wow",
+      "artists": [
+        "Lennie Tristano Sextet"
+      ],
+      "album": "Intuition",
+      "albumReleaseDate": "1996-01-01",
+      "durationMs": 202400,
+      "isrc": "USCA29600741",
+      "playable": true,
+      "url": "https://open.spotify.com/track/29yGSQtgC3W9WAHm45S5Oc"
+    },
+    {
+      "position": 55,
+      "guide": 74,
+      "id": "1949-03-04-crosscurrent",
+      "uri": "spotify:track:4WLnsLRT72LuMQKYcyiT57",
+      "title": "Crosscurrent",
+      "artists": [
+        "Lennie Tristano Sextet"
+      ],
+      "album": "Intuition",
+      "albumReleaseDate": "1996-01-01",
+      "durationMs": 170866,
+      "isrc": "USCA29600742",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4WLnsLRT72LuMQKYcyiT57"
+    },
+    {
+      "position": 56,
+      "guide": 75,
+      "id": "1949-03-04-baby-get-lost",
+      "uri": "spotify:track:4tQjEbWhRhSmhumjthFsH7",
+      "title": "Baby Get Lost",
+      "artists": [
+        "Dinah Washington",
+        "Teddy Stewart Orchestra"
+      ],
+      "album": "The Best In Blues",
+      "albumReleaseDate": "1957-01-01",
+      "durationMs": 173066,
+      "isrc": "USPR34900010",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4tQjEbWhRhSmhumjthFsH7"
+    },
+    {
+      "position": 57,
+      "guide": 77,
+      "id": "1949-03-23-cake-walking-babies",
+      "uri": "spotify:track:0TKkwzGWa3GTr3QW4LwoEW",
+      "title": "Cake Walking Babies From Home",
+      "artists": [
+        "Sidney Bechet"
+      ],
+      "album": "Runnin' Wild",
+      "albumReleaseDate": "1998-01-01",
+      "durationMs": 160066,
+      "isrc": "USBN29800430",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0TKkwzGWa3GTr3QW4LwoEW"
+    },
+    {
+      "position": 58,
+      "guide": 78,
+      "id": "1949-03-29-lush-life",
+      "uri": "spotify:track:36JWAhfM1Sebaqx6P9Yu0q",
+      "title": "Lush Life",
+      "artists": [
+        "Nat King Cole Trio"
+      ],
+      "album": "The Complete Capitol Recordings Of The Nat King Cole Trio",
+      "albumReleaseDate": "1993-01-01",
+      "durationMs": 198093,
+      "isrc": "USCA29200781",
+      "playable": true,
+      "url": "https://open.spotify.com/track/36JWAhfM1Sebaqx6P9Yu0q"
+    },
+    {
+      "position": 59,
+      "guide": 79,
+      "id": "1949-04-08-four-and-one-moore",
+      "uri": "spotify:track:1Au5KvdHyPWrbz3DchxlZR",
+      "title": "Four And One Moore",
+      "artists": [
+        "Stan Getz",
+        "Zoot Sims",
+        "Al Cohn",
+        "Allen Eager",
+        "Brew Moore"
+      ],
+      "album": "The Brothers",
+      "albumReleaseDate": "1989-01-01",
+      "durationMs": 201933,
+      "isrc": "USFI84900072",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1Au5KvdHyPWrbz3DchxlZR"
+    },
+    {
+      "position": 60,
+      "guide": 80,
+      "id": "1949-04-22-venus-de-milo",
+      "uri": "spotify:track:5e6IB3ls75JPn0tpXggs4W",
+      "title": "Venus De Milo",
+      "artists": [
+        "Miles Davis"
+      ],
+      "album": "Birth Of The Cool",
+      "albumReleaseDate": "1957",
+      "durationMs": 192992,
+      "isrc": "USCA28900926",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5e6IB3ls75JPn0tpXggs4W"
+    },
+    {
+      "position": 61,
+      "guide": 81,
+      "id": "1949-04-22-rouge",
+      "uri": "spotify:track:3AvqJzm3zQuRIpNXhdMaAN",
+      "title": "Rouge",
+      "artists": [
+        "Miles Davis"
+      ],
+      "album": "Birth Of The Cool",
+      "albumReleaseDate": "1957",
+      "durationMs": 195685,
+      "isrc": "USCA28900536",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3AvqJzm3zQuRIpNXhdMaAN"
+    },
+    {
+      "position": 62,
+      "guide": 82,
+      "id": "1949-04-22-boplicity",
+      "uri": "spotify:track:0Wz6DLq8NBoi1viEqrdH9B",
+      "title": "Boplicity",
+      "artists": [
+        "Miles Davis"
+      ],
+      "album": "Birth Of The Cool",
+      "albumReleaseDate": "1957",
+      "durationMs": 181988,
+      "isrc": "USCA28900533",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0Wz6DLq8NBoi1viEqrdH9B"
+    },
+    {
+      "position": 63,
+      "guide": 83,
+      "id": "1949-04-22-israel",
+      "uri": "spotify:track:6xdpwECaUdzv48eP9W9Urj",
+      "title": "Israel",
+      "artists": [
+        "Miles Davis"
+      ],
+      "album": "Birth Of The Cool",
+      "albumReleaseDate": "1957",
+      "durationMs": 138321,
+      "isrc": "USCA28900534",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6xdpwECaUdzv48eP9W9Urj"
+    },
+    {
+      "position": 64,
+      "guide": 84,
+      "id": "1949-04-30-stardust",
+      "uri": "spotify:track:6eEBAsxXEsdvfQOcqyssQR",
+      "title": "Star Dust",
+      "artists": [
+        "James Moody"
+      ],
+      "album": "In The Beginning",
+      "albumReleaseDate": "2016-07-08",
+      "durationMs": 192400,
+      "isrc": "USY251659685",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6eEBAsxXEsdvfQOcqyssQR"
+    },
+    {
+      "position": 65,
+      "guide": 85,
+      "id": "1949-05-08-rifftide",
+      "uri": "spotify:track:0c0sFl6874smezFwbIYpYB",
+      "title": "Rifftide - Live at Festival International de Jazz, Paris, France - May 1949",
+      "artists": [
+        "Miles Davis",
+        "Tadd Dameron",
+        "Tadd Dameron Quintet"
+      ],
+      "album": "In Paris Festival International de Jazz May, 1949",
+      "albumReleaseDate": "1977",
+      "durationMs": 274013,
+      "isrc": "USSM10019871",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0c0sFl6874smezFwbIYpYB"
+    },
+    {
+      "position": 66,
+      "guide": 86,
+      "id": "1949-05-08-good-bait",
+      "uri": "spotify:track:02WbCb266IppUehiA7OWRe",
+      "title": "Good Bait - Live at Festival International de Jazz, Paris, France - May 1949",
+      "artists": [
+        "The Miles Davis/Tadd Dameron Quintet"
+      ],
+      "album": "In Paris Festival International de Jazz May, 1949",
+      "albumReleaseDate": "1977",
+      "durationMs": 347653,
+      "isrc": "USSM10019872",
+      "playable": true,
+      "url": "https://open.spotify.com/track/02WbCb266IppUehiA7OWRe"
+    },
+    {
+      "position": 67,
+      "guide": 87,
+      "id": "1949-05-08-lady-bird",
+      "uri": "spotify:track:36m3I0k43odEUMvdytF1O2",
+      "title": "Lady Bird - Live at Festival International de Jazz, Paris, France - May 1949",
+      "artists": [
+        "Miles Davis",
+        "Tadd Dameron",
+        "Tadd Dameron Quintet"
+      ],
+      "album": "In Paris Festival International de Jazz May, 1949",
+      "albumReleaseDate": "1977",
+      "durationMs": 303800,
+      "isrc": "USSM10019874",
+      "playable": true,
+      "url": "https://open.spotify.com/track/36m3I0k43odEUMvdytF1O2"
+    },
+    {
+      "position": 68,
+      "guide": 88,
+      "id": "1949-05-15-prince-albert-parts-1-2",
+      "uri": "spotify:track:66hYqbLMpaqVVD4axDWNaP",
+      "title": "Prince Albert",
+      "artists": [
+        "James Moody"
+      ],
+      "album": "In The Beginning",
+      "albumReleaseDate": "2016-07-08",
+      "durationMs": 353346,
+      "isrc": "USY251659679",
+      "playable": true,
+      "url": "https://open.spotify.com/track/66hYqbLMpaqVVD4axDWNaP"
+    },
+    {
+      "position": 69,
+      "guide": 89,
+      "id": "1949-05-16-intuition",
+      "uri": "spotify:track:1oVjXnECqlEG9EhyuAmiGV",
+      "title": "Intuition",
+      "artists": [
+        "Lennie Tristano Sextet"
+      ],
+      "album": "Intuition",
+      "albumReleaseDate": "1996-01-01",
+      "durationMs": 149600,
+      "isrc": "USCA29200412",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1oVjXnECqlEG9EhyuAmiGV"
+    },
+    {
+      "position": 70,
+      "guide": 90,
+      "id": "1949-05-16-digression",
+      "uri": "spotify:track:5YOVOMVsXsWYyty6rS5XEt",
+      "title": "Digression",
+      "artists": [
+        "Lennie Tristano Sextet"
+      ],
+      "album": "Intuition",
+      "albumReleaseDate": "1996-01-01",
+      "durationMs": 184466,
+      "isrc": "USCA29600744",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5YOVOMVsXsWYyty6rS5XEt"
+    },
+    {
+      "position": 71,
+      "guide": 91,
+      "id": "1949-05-25-so-long",
+      "uri": "spotify:track:5npyCTlMpCXFGZDqdYOcEC",
+      "title": "So Long",
+      "artists": [
+        "Ruth Brown"
+      ],
+      "album": "Ruth Brown",
+      "albumReleaseDate": "1957",
+      "durationMs": 161266,
+      "isrc": "USAT20000133",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5npyCTlMpCXFGZDqdYOcEC"
+    },
+    {
+      "position": 72,
+      "guide": 92,
+      "id": "1949-05-26-opus-v",
+      "uri": "spotify:track:15TQ8a7pdJxMI97jra8mqp",
+      "title": "Opus V - Instrumental",
+      "artists": [
+        "J.J. Johnson"
+      ],
+      "album": "The Complete Prestige Recordings",
+      "albumReleaseDate": "1992-01-01",
+      "durationMs": 161266,
+      "isrc": "USFI84900023",
+      "playable": true,
+      "url": "https://open.spotify.com/track/15TQ8a7pdJxMI97jra8mqp"
+    },
+    {
+      "position": 73,
+      "guide": 93,
+      "id": "1949-06-21-long-island-sound",
+      "uri": "spotify:track:7ot56In7ccF23ebe1EAMsm",
+      "title": "Long Island Sound",
+      "artists": [
+        "Stan Getz"
+      ],
+      "album": "Stan Getz [2-fer]",
+      "albumReleaseDate": "2007-01-01",
+      "durationMs": 178373,
+      "isrc": "USFI84900001",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7ot56In7ccF23ebe1EAMsm"
+    },
+    {
+      "position": 74,
+      "guide": 94,
+      "id": "1949-06-28-marshmallow",
+      "uri": "spotify:track:4GsvjxmUodqm0UhRVowPR2",
+      "title": "Marshmallow",
+      "artists": [
+        "Lee Konitz"
+      ],
+      "album": "Subconscious-Lee",
+      "albumReleaseDate": "1992-01-01",
+      "durationMs": 173333,
+      "isrc": "USFI84900060",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4GsvjxmUodqm0UhRVowPR2"
+    },
+    {
+      "position": 75,
+      "guide": 95,
+      "id": "1949-07-06-in-the-land-of-oo-bla-dee",
+      "uri": "spotify:track:6ux8vcg906NfkZpakfIVdN",
+      "title": "In The Land Of Oo-Bla-Dee - 1994 Remastered",
+      "artists": [
+        "Dizzy Gillespie",
+        "Joe Carroll"
+      ],
+      "album": "The Complete RCA Victor Recordings",
+      "albumReleaseDate": "1995-01-23",
+      "durationMs": 156933,
+      "isrc": "USBB14900083",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6ux8vcg906NfkZpakfIVdN"
+    },
+    {
+      "position": 76,
+      "guide": 96,
+      "id": "1949-08-09-bouncing-with-bud",
+      "uri": "spotify:track:6GzIxYLosb0IlS1bNtu0lO",
+      "title": "Bouncin' With Bud",
+      "artists": [
+        "Bud Powell"
+      ],
+      "album": "The Amazing Bud Powell",
+      "albumReleaseDate": "1952-01-01",
+      "durationMs": 183148,
+      "isrc": "USBN29800305",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6GzIxYLosb0IlS1bNtu0lO"
+    },
+    {
+      "position": 77,
+      "guide": 97,
+      "id": "1949-08-09-dance-of-the-infidels",
+      "uri": "spotify:track:0b2Q7Hoef09E5nVGyCKzJn",
+      "title": "Dance Of The Infidels - Remastered 1998/Rudy Van Gelder Edition",
+      "artists": [
+        "Bud Powell"
+      ],
+      "album": "The Amazing Bud Powell: Vol. 1 (The Rudy Van Gelder Edition)",
+      "albumReleaseDate": "1952-04-01",
+      "durationMs": 173920,
+      "isrc": "USBN29800298",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0b2Q7Hoef09E5nVGyCKzJn"
+    },
+    {
+      "position": 78,
+      "guide": 98,
+      "id": "1949-08-09-you-go-to-my-head",
+      "uri": "spotify:track:5ik210SniDcr9HKBAf1MD8",
+      "title": "You Go To My Head",
+      "artists": [
+        "Bud Powell"
+      ],
+      "album": "The Amazing Bud Powell",
+      "albumReleaseDate": "1952-01-01",
+      "durationMs": 196353,
+      "isrc": "USBN29800507",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5ik210SniDcr9HKBAf1MD8"
+    },
+    {
+      "position": 79,
+      "guide": 99,
+      "id": "1949-08-09-ornithology",
+      "uri": "spotify:track:4T9Izk2X2PH4cjmSDNEPQ3",
+      "title": "Ornithology",
+      "artists": [
+        "Bud Powell"
+      ],
+      "album": "The Amazing Bud Powell",
+      "albumReleaseDate": "1952-01-01",
+      "durationMs": 142613,
+      "isrc": "USBN29800304",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4T9Izk2X2PH4cjmSDNEPQ3"
+    },
+    {
+      "position": 80,
+      "guide": 100,
+      "id": "1949-08-09-saturday-night-fish-fry-parts-1-2",
+      "uri": "spotify:track:7j91VLJ1ZYZmcs337MsY6a",
+      "title": "Saturday Night Fish Fry - Pts. 1 & 2",
+      "artists": [
+        "Louis Jordan & His Tympany Five"
+      ],
+      "album": "Swingsation: Louis Jordan",
+      "albumReleaseDate": "1999-06-01",
+      "durationMs": 324400,
+      "isrc": "USMC14958781",
+      "playable": true,
+      "url": "https://open.spotify.com/track/7j91VLJ1ZYZmcs337MsY6a"
+    },
+    {
+      "position": 81,
+      "guide": 101,
+      "id": "1949-08-17-aint-nobodys-business-if-i-do",
+      "uri": "spotify:track:0RNYEjx0Z0NiVqkEetbKhx",
+      "title": "Ain't Nobody's Business If I Do",
+      "artists": [
+        "Billie Holiday"
+      ],
+      "album": "Billie Holiday's Greatest Hits",
+      "albumReleaseDate": "1995-02-03",
+      "durationMs": 199640,
+      "isrc": "USMC14975147",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0RNYEjx0Z0NiVqkEetbKhx"
+    },
+    {
+      "position": 82,
+      "guide": 102,
+      "id": "1949-09-blue-moon",
+      "uri": "spotify:track:102oXzgPMgh7CBi2sCKS5X",
+      "title": "Blue Moon",
+      "artists": [
+        "Dave Brubeck Trio"
+      ],
+      "album": "24 Classic Original Recordings",
+      "albumReleaseDate": "1982-01-01",
+      "durationMs": 175933,
+      "isrc": "USFI85000136",
+      "playable": true,
+      "url": "https://open.spotify.com/track/102oXzgPMgh7CBi2sCKS5X"
+    },
+    {
+      "position": 83,
+      "guide": 103,
+      "id": "1949-09-01-maybe-its-because",
+      "uri": "spotify:track:0MW0eBDvTJhdQk4olLZsjQ",
+      "title": "Maybe It's Because",
+      "artists": [
+        "Louis Armstrong"
+      ],
+      "album": "The Decca Singles 1949-1958",
+      "albumReleaseDate": "2016-01-01",
+      "durationMs": 194773,
+      "isrc": "USMC14975221",
+      "playable": true,
+      "url": "https://open.spotify.com/track/0MW0eBDvTJhdQk4olLZsjQ"
+    },
+    {
+      "position": 84,
+      "guide": 104,
+      "id": "1949-09-06-blueberry-hill",
+      "uri": "spotify:track:1hSf4C7vWP5KSt1dswtzR7",
+      "title": "Blueberry Hill - Single Version",
+      "artists": [
+        "Louis Armstrong",
+        "Gordon Jenkins Orchestra And Choir"
+      ],
+      "album": "Satchmo In Style (Expanded Edition)",
+      "albumReleaseDate": "1959-05-14",
+      "durationMs": 171693,
+      "isrc": "USMC14975228",
+      "playable": true,
+      "url": "https://open.spotify.com/track/1hSf4C7vWP5KSt1dswtzR7"
+    },
+    {
+      "position": 85,
+      "guide": 106,
+      "id": "1949-09-18-lester-leaps-in-parts-1-3",
+      "uri": "spotify:track:6sWPEESxYfezqOL9KY5dUg",
+      "title": "Lester Leaps In - Live At Carnegie Hall, New York / 1949",
+      "artists": [
+        "Charlie Parker"
+      ],
+      "album": "Jazz At The Philharmonic 1949",
+      "albumReleaseDate": "1949",
+      "durationMs": 736333,
+      "isrc": "USPR34907254",
+      "playable": true,
+      "url": "https://open.spotify.com/track/6sWPEESxYfezqOL9KY5dUg"
+    },
+    {
+      "position": 86,
+      "guide": 107,
+      "id": "1949-09-18-how-high-the-moon",
+      "uri": "spotify:track:79MjknRnV1MLEFpkMnNZrL",
+      "title": "How High The Moon - Live At Carnegie Hall, New York / 1949",
+      "artists": [
+        "Charlie Parker",
+        "Ella Fitzgerald"
+      ],
+      "album": "Jazz At The Philharmonic 1949",
+      "albumReleaseDate": "1949",
+      "durationMs": 384200,
+      "isrc": "USPR34900031",
+      "playable": true,
+      "url": "https://open.spotify.com/track/79MjknRnV1MLEFpkMnNZrL"
+    },
+    {
+      "position": 87,
+      "guide": 108,
+      "id": "1949-09-18-fine-and-dandy",
+      "uri": "spotify:track:5t12C0QJXXI9Lv51xN3dBg",
+      "title": "Fine And Dandy - Live At Carnegie Hall, New York/1949",
+      "artists": [
+        "Oscar Peterson"
+      ],
+      "album": "Debut: The Clef/Mercury Duo Recordings 1949-1951",
+      "albumReleaseDate": "2009-01-01",
+      "durationMs": 226813,
+      "isrc": "USPR34907265",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5t12C0QJXXI9Lv51xN3dBg"
+    },
+    {
+      "position": 88,
+      "guide": 109,
+      "id": "1949-09-30-my-sweet-hunk-o-trash",
+      "uri": "spotify:track:5DFL0LW8sQatwuhxqx0Ej8",
+      "title": "My Sweet Hunk O' Trash",
+      "artists": [
+        "Louis Armstrong",
+        "Billie Holiday",
+        "Sy Oliver & His Orchestra"
+      ],
+      "album": "The Decca Singles Vol. 2: 1949-1951",
+      "albumReleaseDate": "2017-11-10",
+      "durationMs": 200466,
+      "isrc": "USMC14975343",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5DFL0LW8sQatwuhxqx0Ej8"
+    },
+    {
+      "position": 89,
+      "guide": 110,
+      "id": "1949-10-12-im-in-the-mood-for-love",
+      "uri": "spotify:track:4GFrDEcEZ0CLaM3VmvWuCn",
+      "title": "I'm in the Mood for Love",
+      "artists": [
+        "James Moody And His Swedish Crowns"
+      ],
+      "album": "Metronome Records 1949-2009",
+      "albumReleaseDate": "2009-12-14",
+      "durationMs": 172093,
+      "isrc": "SEPQD4921060",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4GFrDEcEZ0CLaM3VmvWuCn"
+    },
+    {
+      "position": 90,
+      "guide": 111,
+      "id": "1949-10-14-to-1949-10-15-les-oignons",
+      "uri": "spotify:track:5fz1eUs2smltzdzcJvYoKx",
+      "title": "Les oignons",
+      "artists": [
+        "Sidney Bechet"
+      ],
+      "album": "Les Années Bechet",
+      "albumReleaseDate": "1997-05-06",
+      "durationMs": 161773,
+      "isrc": "FRZ194900130",
+      "playable": true,
+      "url": "https://open.spotify.com/track/5fz1eUs2smltzdzcJvYoKx"
+    },
+    {
+      "position": 91,
+      "guide": 112,
+      "id": "1949-11-11-twisted",
+      "uri": "spotify:track:3uur489G7JzeRgI46DidfR",
+      "title": "Twisted",
+      "artists": [
+        "Wardell Gray"
+      ],
+      "album": "Wardell Gray Memorial, Vol. 1",
+      "albumReleaseDate": "1953-02-20",
+      "durationMs": 184533,
+      "isrc": "USFI85000179",
+      "playable": true,
+      "url": "https://open.spotify.com/track/3uur489G7JzeRgI46DidfR"
+    },
+    {
+      "position": 92,
+      "guide": 114,
+      "id": "1949-11-30-just-friends",
+      "uri": "spotify:track:4szMJBXAahLQ3yhLZhKOUE",
+      "title": "Just Friends",
+      "artists": [
+        "Charlie Parker"
+      ],
+      "album": "April In Paris: The Genius Of Charlie Parker #2",
+      "albumReleaseDate": "1957-08-08",
+      "durationMs": 211871,
+      "isrc": "USPR34900046",
+      "playable": true,
+      "url": "https://open.spotify.com/track/4szMJBXAahLQ3yhLZhKOUE"
+    }
+  ],
+  "openEntries": [
+    {
+      "guide": 1,
+      "id": "1947-12-31-bama-lama-lam",
+      "reason": "No candidate for Sunrise SU 2128-A under Wini Brown or the title spelling variants."
+    },
+    {
+      "guide": 2,
+      "id": "1947-12-31-spooky-boogie",
+      "reason": "No candidate for Curley Hamner’s reverse of Sunrise 2115, SU 2129-A."
+    },
+    {
+      "guide": 8,
+      "id": "1948-05-04-algerian-cynicism",
+      "reason": "The May 4 Kenny Clarke performance is documented on Chronological Classics 1946–1948. The Spotify results did not identify that transfer."
+    },
+    {
+      "guide": 10,
+      "id": "1948-06-23-pennies-from-heaven",
+      "reason": "The cached results were led by Louis Prima. No Earl Coleman candidate tied to Savoy S35-131 surfaced."
+    },
+    {
+      "guide": 11,
+      "id": "1948-06-30-killer-diller",
+      "reason": "No Gene Coy candidate tied to Savoy S35-137 surfaced."
+    },
+    {
+      "guide": 17,
+      "id": "1948-07-06-shaw-nuff",
+      "reason": "Bird On 52nd Street offers a 1:32 Onyx Club track. The guide specifies the 3:48 Benedetti disc 6 track 7. The shorter track remains a listening lead."
+    },
+    {
+      "guide": 18,
+      "id": "1948-07-19-good-bait",
+      "reason": "The results included Salle Pleyel and studio versions. No candidate identified the July 19 Pasadena performance."
+    },
+    {
+      "guide": 34,
+      "id": "1948-10-15-disgusted-blues",
+      "reason": "The Laura Smith recording is a different performance. No Billye Williams Acorn CP100 candidate surfaced."
+    },
+    {
+      "guide": 36,
+      "id": "1948-10-22-brew-blew",
+      "reason": "No Brew Moore and His Playboys candidate tied to Savoy S3913 surfaced."
+    },
+    {
+      "guide": 38,
+      "id": "1948-10-29-how-high-the-moon",
+      "reason": "The Pasadena tracks found point to 1951 and 1956. The requested October 29, 1948 performance is documented on AFRS acetates."
+    },
+    {
+      "guide": 39,
+      "id": "1948-10-29-velmas-blues",
+      "reason": "The Symphony Hall track is from Boston in 1947. The guide calls for Pasadena, October 29, 1948."
+    },
+    {
+      "guide": 40,
+      "id": "1948-11-13-lady-of-the-lavender-mist",
+      "reason": "The Columbia compilation and December 1948 Cornell recording point to other sessions. No DE4802c transfer surfaced."
+    },
+    {
+      "guide": 41,
+      "id": "1948-11-13-reminiscing-in-tempo",
+      "reason": "The four-part Ellington In Order recording is from the 1930s. No November 13, 1948 DE4802e transfer surfaced."
+    },
+    {
+      "guide": 42,
+      "id": "1948-11-13-the-tattooed-bride",
+      "reason": "The Masterpieces studio performance is from 1950. The Cornell and Love You Madly performances are also separate from the Carnegie premiere."
+    },
+    {
+      "guide": 61,
+      "id": "1949-01-25-conglomeration",
+      "reason": "No Kenny Clarke and Milt Jackson candidate tied to Savoy KC171C surfaced."
+    },
+    {
+      "guide": 66,
+      "id": "1949-02-05-brother-jugs-sermon",
+      "reason": "No candidate tied to Mercury 2504-1 surfaced, including under the Jug Sessions reissue title."
+    },
+    {
+      "guide": 69,
+      "id": "1949-02-18-dees-boogie",
+      "reason": "No Dee Williams Sextette candidate tied to Savoy SLA505-3 surfaced."
+    },
+    {
+      "guide": 70,
+      "id": "1949-02-21-my-brand-of-honey",
+      "reason": "No Wini Brown candidate tied to National NSC464-4 surfaced."
+    },
+    {
+      "guide": 71,
+      "id": "1949-02-23-little-wig",
+      "reason": "No Roy Porter candidate tied to Savoy SLA515-4 surfaced, including under the Black California reissue title."
+    },
+    {
+      "guide": 76,
+      "id": "1949-03-10-chasin-the-bass",
+      "reason": "No Serge Chaloff candidate tied to Futurama MS707 surfaced."
+    },
+    {
+      "guide": 105,
+      "id": "1949-09-08-deep-purple",
+      "reason": "The documented September 8, 1949 take appears on Garnering. No matching Spotify transfer surfaced."
+    },
+    {
+      "guide": 113,
+      "id": "1949-11-21-say-when",
+      "reason": "The Capitol discography identifies the issued performance as matrix 4316. No matched Spotify transfer surfaced."
+    }
+  ],
+  "recordingDecisions": [
+    {
+      "guide": 3,
+      "reason": "The 2:47 Giants of Boogie Woogie track is the Ammons Stomp selection. Avoid the separately recorded Boogie Woogie Stomp.",
+      "source": "https://www.allmusic.com/album/giants-of-boogie-woogie-riverside--mw0000077411"
+    },
+    {
+      "guide": 4,
+      "reason": "Use the concert release. The Jazz Moods result is the 1989 Dirty Dozen Brass Band collaboration, and the RCA result is a different recording.",
+      "source": "https://www.prestomusic.com/stream/album/8264846"
+    },
+    {
+      "guide": 5,
+      "reason": "Use the same February 28, 1948 Salle Pleyel release as guide 4.",
+      "source": "https://www.jazzdisco.org/dizzy-gillespie/discography/"
+    },
+    {
+      "guide": 6,
+      "reason": "The 4:50 transfer is long enough for both Savoy 665 sides. Listen for the join if continuity matters.",
+      "source": "https://bebopwinorip.blogspot.com/2017/04/"
+    },
+    {
+      "guide": 13,
+      "reason": "Use the Complete Blue Note Singles transfer of the issued Hagood vocal, BN327-2. The July 2 session also produced an alternate.",
+      "source": "https://guitardiscography.com/wp-content/include-me/thelonious-monk/thelonious-monk-discography.php"
+    },
+    {
+      "guide": 14,
+      "reason": "Select the 2:35 quartet performance associated with Blue Note 549. The later solo and live versions belong to different sessions.",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1945-1950/"
+    },
+    {
+      "guide": 20,
+      "reason": "Use the single version on the Mercury collection. The Birdland performances are later broadcasts.",
+      "source": "https://www.jazzdisco.org/mercury-records/discography-1948/"
+    },
+    {
+      "guide": 22,
+      "reason": "The September 4 and 18 broadcasts each include this title. The official release lists the September 4 performance as track 20.",
+      "source": "https://milesdavis.com/albums/the-complete-birth-of-the-cool/"
+    },
+    {
+      "guide": 23,
+      "reason": "Use the Savoy Royal Roost broadcast for September 4. The original take on The Charlie Parker Story is a studio version.",
+      "source": "https://www.jazzdisco.org/charlie-parker/discography/"
+    },
+    {
+      "guide": 25,
+      "reason": "Use the Blue Note collection’s main take for BN333-0. The May 1949 Paris concert is separately represented at guide 87.",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1945-1950/"
+    },
+    {
+      "guide": 31,
+      "reason": "The reissue credits tenor saxophonist Hal Singer. Savoy advertised the side under Singer and Sir Charles Thompson.",
+      "source": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/40s/1948/Billboard%201948-12-11.pdf#page=29"
+    },
+    {
+      "guide": 32,
+      "reason": "The master-takes release corresponds to the issued B908-7 rather than the separately labeled take 6.",
+      "source": "https://www.jazzdisco.org/savoy-records/discography-1948/"
+    },
+    {
+      "guide": 33,
+      "reason": "Blue Note’s 5:35 master transfer covers both sides of Blue Note 557. The 5:23 alternate is a separate take.",
+      "source": "https://www.jazzdisco.org/fats-navarro/discography/"
+    },
+    {
+      "guide": 35,
+      "reason": "Use the unmarked New Sounds take for BN340-4. The initial result was the BN340-0 alternate.",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1945-1950/"
+    },
+    {
+      "guide": 44,
+      "reason": "The Savoy 1948 live transfer runs 5:02 and corresponds to the two-sided Bop BP 3 issue. The results explicitly dated 1949 are different broadcasts.",
+      "source": "https://www.jazzdisco.org/charlie-parker/discography/"
+    },
+    {
+      "guide": 47,
+      "reason": "Use the Verve Parker and Machito transfer. The search also finds Machito-only reissues and shorter performances.",
+      "source": "https://musicbrainz.org/release/dcbbb1ed-c6ec-4b27-8296-e16d2da5e529"
+    },
+    {
+      "guide": 48,
+      "reason": "Use the 3:01 transfer from the complete Capitol collection, closest to the documented 2:58 Mosaic track and 3:00 Classics transfer of 3808-2. The longer Unforgettable recording is the January 1949 remake. Personnel for the December session vary across discographies, so the distinction rests on the matrix and session.",
+      "source": "https://musicbase.net/the-complete-capitol-recordings-of-the-nat-king-cole-trio"
+    },
+    {
+      "guide": 50,
+      "reason": "Use the 3:11 Capitol original on The Definitive Stan Getz. The Columbia Summer Sequence Part IV is an earlier recording.",
+      "source": "https://www.fremeaux.com/fr/2944-woody-herman-the-quintessence-1939-1962-3448960307024-fa3070.html"
+    },
+    {
+      "guide": 52,
+      "reason": "The RCA single used the shorter take D9VB0021-1. The Essential compilation uses the longer take.",
+      "source": "https://www.jazzdisco.org/dizzy-gillespie/discography/"
+    },
+    {
+      "guide": 53,
+      "reason": "The French compilation credits both Bill Coleman and Don Byas. Swing SW 295 identifies the January 5 master as OSW562-1.",
+      "source": "https://musicbase.net/what-is-this-thing-called-love-blues-at-noon"
+    },
+    {
+      "guide": 67,
+      "reason": "The archival CD credits the Famous Ward Singers and includes the original 1949–1958 recordings. Savoy identifies the original side as SP211.",
+      "source": "https://www.jazzdisco.org/savoy-records/discography-1949/"
+    },
+    {
+      "guide": 77,
+      "reason": "Use the Blue Note Runnin’ Wild transfer for the later Bechet performance. The Young Sidney Bechet result is from the 1920s.",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1945-1950/"
+    },
+    {
+      "guide": 78,
+      "reason": "Use the Capitol trio collection’s 1949 recording. The search also returns a remix, a stereo remake and a live Carnegie Hall performance.",
+      "source": "https://www.jazzdisco.org/nat-king-cole/discography/"
+    },
+    {
+      "guide": 84,
+      "reason": "The reissue spells the title Star Dust. In The Beginning identifies the Vogue St3005 performance recorded in Lausanne.",
+      "source": "https://www.jazzdisco.org/james-moody/catalog/"
+    },
+    {
+      "guide": 88,
+      "reason": "The same reissue credits James Moody for the Max Roach quintet performance. One 5:53 transfer covers both sides of Vogue V 5009.",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1949/"
+    },
+    {
+      "guide": 93,
+      "reason": "Use the Prestige studio transfer. The Carnegie Hall result is a different performance.",
+      "source": "https://www.jazzdisco.org/stan-getz/discography/"
+    },
+    {
+      "guide": 96,
+      "reason": "Select the main Blue Note recording. The popular six-minute matches are different performances.",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1945-1950/"
+    },
+    {
+      "guide": 97,
+      "reason": "Use the Blue Note recording with Navarro and Rollins. The shorter Verve performance is from a different session.",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1945-1950/"
+    },
+    {
+      "guide": 100,
+      "reason": "Use the Decca transfer labeled Pts. 1 & 2. The 2:37 result carries only one side.",
+      "source": "https://www.78discography.com/Dec24500.htm"
+    },
+    {
+      "guide": 102,
+      "reason": "The Fantasy compilation lists the Coronet COR-551 performance. Later Brubeck versions run longer.",
+      "source": "https://www.jazzdisco.org/fantasy-records/discography-1941-1950/"
+    },
+    {
+      "guide": 104,
+      "reason": "Use the Satchmo In Style single version, whose label identifier aligns with Decca 75228. The Hello, Dolly! track is a later version.",
+      "source": "https://www.78discography.com/Dec24500.htm"
+    },
+    {
+      "guide": 107,
+      "reason": "Use the 6:24 transfer in the Charlie Parker Verve set. The 3:15 studio version and the shorter Ella set transfer were left out of the order.",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1949/"
+    },
+    {
+      "guide": 110,
+      "reason": "Use the Metronome reissue billed to James Moody and His Swedish Crowns. This is the Swedish alto-sax performance that inspired the later vocal adaptation.",
+      "source": "https://www.arts.gov/sites/default/files/2012-JazzMasters.pdf#page=109"
+    },
+    {
+      "guide": 114,
+      "reason": "Use the issued 319-5 master from the Parker Verve collection.",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1949/"
+    }
+  ]
+}

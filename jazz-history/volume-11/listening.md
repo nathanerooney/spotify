@@ -1,6 +1,6 @@
 # Jazz History Vol. 11 — 1945–1946 · Listening guide
 
-[Proposed order](proposed-order.md) · [Book notes](book-notes.md) · [Review](second-pass.md) · [Workbook](Volume-11.xlsx) · [Session data](draft.json)
+[Spotify playlist](https://open.spotify.com/playlist/2APgQ0Uh3wqzsv8CchSV9w) · [Historical order](proposed-order.md) · [Book notes](book-notes.md) · [Review](second-pass.md) · [Workbook](Volume-11.xlsx) · [Session data](draft.json)
 
 December 1, 1945 – November 25, 1946 · 102 historical performances · 72 session dates
 

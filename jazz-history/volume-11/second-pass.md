@@ -46,11 +46,11 @@ The first window covers 35 days. The second covers nearly eleven months. Count a
 
 **Cole’s “The Christmas Song.”** [Jazz Discography Project](https://www.jazzdisco.org/nat-king-cole/discography/) and the [Capitol discography](https://www.patsyclinediscography.com/natkingcole/nat-king-cole-capitol-1943-1947.php) reverse the association of Capitol 311 with the June and August performances. Keep the Cole–Fitzgerald pairing in the main sequence and reserve the two Christmas arrangements for a comparison after checking the labels and audio.
 
-## Account preview
+## Verified sequence
 
-**100 tracks · 5 h 19 min 7 s** · 99 of 102 performances · 9 from 1945 and 90 from 1946. Spotify confirmed playability and order for **nathan_rooney** on December 15, 2026. This private playlist awaits approval. Exact takes and joins still need listening checks. No URI or ISRC repeats a selection in Volumes 1–10.
+**100 tracks · 5 h 19 min 7 s** · 99 of 102 performances · 9 from 1945 and 90 from 1946. Spotify confirmed playability and order for **nathan_rooney** on December 15, 2026. [Private playlist](https://open.spotify.com/playlist/2APgQ0Uh3wqzsv8CchSV9w) created and read back on December 15, 2026. All 100 positions matched. Exact takes and joins still need listening checks. No URI or ISRC repeats a selection in Volumes 1–10.
 
-[Playback order](spotify-order.md) · [Account preview](spotify-preview.json) · [Open entries and edition checks](second-pass.md#account-preview)
+[Playback order](spotify-order.md) · [Account preview](spotify-preview.json) · [Open entries and edition checks](second-pass.md#verified-sequence)
 
 ### Open entries
 

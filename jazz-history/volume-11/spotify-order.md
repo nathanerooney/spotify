@@ -1,10 +1,10 @@
-# Jazz History Vol. 11 — 1945–1946 · Spotify review
+# Jazz History Vol. 11 — 1945–1946 · Verified Spotify order
 
-**100 tracks · 5 h 19 min 7 s** · 99 of 102 performances · 9 from 1945 and 90 from 1946. Spotify confirmed playability and order for **nathan_rooney** on December 15, 2026. This private playlist awaits approval. Exact takes and joins still need listening checks.
+**100 tracks · 5 h 19 min 7 s** · 99 of 102 performances · 9 from 1945 and 90 from 1946. Spotify confirmed playability and order for **nathan_rooney** on December 15, 2026. [Private playlist](https://open.spotify.com/playlist/2APgQ0Uh3wqzsv8CchSV9w) created and read back on December 15, 2026. All 100 positions matched. Exact takes and joins still need listening checks.
 
 From Lionel Hampton’s Hey! Ba-Ba-Re-Bop to Duke Ellington’s Happy Go Lucky Local. Follow a year of jump blues, bebop, dance orchestras and popular song.
 
-[Historical order](proposed-order.md) · [Workbook](Volume-11.xlsx) · [Listening guide](listening.md) · [Edition checks](second-pass.md#account-preview) · [JSON](spotify-preview.json)
+[Historical order](proposed-order.md) · [Workbook](Volume-11.xlsx) · [Listening guide](listening.md) · [Edition checks](second-pass.md#verified-sequence) · [JSON](spotify-preview.json)
 
 ## Open entries
 

@@ -6,9 +6,9 @@ December 1, 1945 – November 25, 1946 · 102 historical performances · 72 sess
 
 **9 performances from 1945 and 93 from 1946.** The 93 first choices and 9 additions are interleaved in session order. Each multi-part performance occupies one guide number. The [editorial review](second-pass.md) explains the choices and exceptions.
 
-**100 tracks · 5 h 19 min 7 s** · 99 of 102 performances · 9 from 1945 and 90 from 1946. Spotify confirmed playability and order for **nathan_rooney** on December 15, 2026. This private playlist awaits approval. Exact takes and joins still need listening checks.
+**100 tracks · 5 h 19 min 7 s** · 99 of 102 performances · 9 from 1945 and 90 from 1946. Spotify confirmed playability and order for **nathan_rooney** on December 15, 2026. [Private playlist](https://open.spotify.com/playlist/2APgQ0Uh3wqzsv8CchSV9w) created and read back on December 15, 2026. All 100 positions matched. Exact takes and joins still need listening checks.
 
-[Playback order](spotify-order.md) · [Account preview](spotify-preview.json) · [Open entries and edition checks](second-pass.md#account-preview)
+[Playback order](spotify-order.md) · [Verified sequence](spotify-preview.json) · [Open entries and edition checks](second-pass.md#verified-sequence)
 
 Numbers in the Spotify column open the selected tracks. \* The date of the two Slim Gaillard performances is disputed. See the [date and edition notes](second-pass.md#date-and-edition-notes).
 

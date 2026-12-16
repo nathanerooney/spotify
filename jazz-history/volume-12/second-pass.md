@@ -45,6 +45,24 @@ The [candidate list](spotify-candidates.md) covers 95 guide entries. All 106 tit
 
 Use the saved candidates in [draft.json](draft.json). Confirm editions, joins and alternate credits, then check the exact private order under nathan_rooney with plan_playlist. Candidate availability comes from searches only. The released catalog ends at Volume 11.
 
+### Transfer checks for the next Spotify search
+
+These are discographic leads. Timings help distinguish performances, but small differences in mastering and silence can change the clock. Check guide 61 again even though it already has a candidate.
+
+Guide | What to look for
+---:|---
+4 | [Classics 1946–1947](https://musicbrainz.org/release/1b6af702-7494-4876-a8a9-4b43e85cb1e4) lists “Overture to a Jam Session” as tracks 9 and 10, 2:59 and 2:39. A single transfer should cover both parts. Exclude the Nutcracker overture.
+11 | [Basie’s January 3 session](https://musicbrainz.org/release/0ee4a254-b99b-4ac0-a320-68cb9633071b) gives a 2:42 “Open the Door, Richard” on track 13. Fletcher and Jordan already have their own places.
+45–47 | The [Town Hall concert](https://www.freshsoundrecords.com/louis-armstrong-albums/1926-the-complete-town-hall-concert-1947.html) runs 2:54, 3:38 and 5:05 for these selections. Try the listing’s spelling “Cornet Shop Suey” too. The Hot Five side runs almost exactly as long as the quartet. Check the live setting and personnel.
+51 | Search [Jug Sessions, EmArcy EMS-2-400](https://www.jazzdisco.org/gene-ammons/catalog/) for Mercury 849-1. The vocal overdub is 9677. Savoy’s S302 is a new performance from April 1953.
+58 | [Mercury 930-1](https://www.jazzdisco.org/mercury-records/discography-1947/) appears on both Albert Ammons’s *Boogie Woogie Piano* (MG-25012) and *Jug Sessions*. Search those titles alongside “Shufflin’ the Boogie.”
+59–61 | Look for the consecutive [Miles Davis All Stars transfers](https://musicbrainz.org/release/390e1342-2483-44a4-8605-a7006df618e0) on the Parker set already used for guide 60. “Milestones,” “Little Willie Leaps” and “Half Nelson” run 2:37, 2:52 and 2:45 there. The [session log](https://www.plosin.com/milesahead/BirdSessions.aspx?s=470814) times “Half Nelson” take 1 at 2:49 and the issued take 2 at 2:42. The current 2:52 lead could be take 1. Prefer a documented take 2 and leave the slot open if the evidence remains insufficient.
+66 | [Savoy SJL 2225](https://www.jazzdisco.org/savoy-records/discography-1947/) reissued Kenny Hagood’s S3450 on *The Be Bop Boys*. Try the anthology credit as well as John Lewis.
+67 | Try Paul Williams **Sextette** and [*Blowing the Fuse 1947*](https://wfmu.org/playlists/shows/142291) for “Hastings Street Bounce.”
+72 | Seek the [7:14 concert performance](https://www.plosin.com/milesahead/BirdSessions.aspx?s=470929) under “Cubano Be, Cubano Bop.” The December studio pair at 100–101 cannot fill this slot.
+85 | Search [*Jazz New Orleans Volume 2*](https://www.jazzdisco.org/savoy-records/catalog-12000-series/) under both Punch Miller and Mutt Carey. The MC101 performance belongs to Carey.
+91 | [The Eddie Johnson discography](https://campber.people.clemson.edu/johnson.html) traces Jordan’s DLA4594-A to Classics 1010 and Bear Family BCD15557. Cootie Williams recorded a different “Inflation Blues” with Bob Merrill.
+
 ## Where Volume 13 begins
 
 Check December 31, 1947. The [Mingus catalog](https://www.jazzdisco.org/charles-mingus/catalog/) places “Bama Lama Lam” and “Spooky Boogie” in Los Angeles that day, with Earl Hines and Charles Mingus in the personnel. Verify the leader and original issues before choosing either.

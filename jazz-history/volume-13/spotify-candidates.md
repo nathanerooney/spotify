@@ -1,6 +1,6 @@
 # Volume 13 · Spotify recording review
 
-The guide contains 114 performances. The proposed Spotify selection contains 92 tracks (5:08:39). 22 performances remain open. The cached results list all selected tracks as playable. Account-level validation and playlist creation are pending.
+The guide contains 114 performances. The proposed Spotify selection contains 92 tracks (5:08:39). 22 performances remain open. The cached results list all selected tracks as playable. [Private Spotify playlist](https://open.spotify.com/playlist/038Cp2UtgZMqZB3vb3ppoJ). All 92 positions were read back and verified.
 
 [Historical order](proposed-order.md) · [Listening guide](listening.md) · [Workbook](Volume-13.xlsx) · [Matching data](spotify-matching.json)
 
@@ -66,7 +66,7 @@ The guide contains 114 performances. The proposed Spotify selection contains 92 
 - **105 · Erroll Garner Trio, Deep Purple**. The documented September 8, 1949 take appears on Garnering. No matching Spotify transfer surfaced. [Historical source](https://www.jazzdisco.org/mercury-records/discography-1949/)
 - **113 · Dizzy Gillespie and His Orchestra, Say When**. The Capitol discography identifies the issued performance as matrix 4316. No matched Spotify transfer surfaced. [Historical source](https://www.jazzdisco.org/dizzy-gillespie/discography/)
 
-## Proposed Spotify order
+## Verified Spotify order
 
 | Position | Guide | Session | Guide artist and title | Spotify track | Release |
 |---:|---:|---|---|---|---|

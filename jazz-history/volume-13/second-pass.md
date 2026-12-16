@@ -79,11 +79,9 @@ The first two passes gave us a strong picture of how musicians learned from one 
 
 Save the vocal versions of the Moody and Gray solos for their own dates. Save the final Capitol nonet session for 1950. Keep a cross-reference to [Volume 12, numbers 104 and 106](../volume-12/book-notes.md) for Herman’s saxophones and Pozo with Gillespie.
 
-## On the Spotify machine
+## Verified Spotify playlist
 
-Use the ordered IDs in [draft.json](draft.json). All 114 rows are pending and each search is a starting point. Match artist, session, take, label, album, duration and ISRC where available. Audition doubtful transfers. Check availability on the intended account, duplicate URIs and shared ISRCs. Flag gaps explicitly. Check the joins at 6, 33, 44, 88, 100 and 106 and map separate sides to separate playback positions as needed. Calculate duration from the matched sequence.
-
-Reconcile the status of Volumes 11 and 12 on the connected machine before extending the combined catalog. Follow [RESEARCH.md](../RESEARCH.md) for a private `plan_playlist` preview on `nathan_rooney`. Review the exact selections, gaps and order with Nathan before any Spotify write. No existing playlist needs to change for this proposal.
+The [private playlist](https://open.spotify.com/playlist/038Cp2UtgZMqZB3vb3ppoJ) contains 92 tracks in the approved order. The [verified Spotify order](spotify-order.md) lists all positions, the 22 open performances and the evidence used to resolve recording variants. The [session data](draft.json) preserves the historical sequence of 114 performances.
 
 ## Where Volume 14 begins
 

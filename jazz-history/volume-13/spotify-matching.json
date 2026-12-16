@@ -1,5 +1,5 @@
 {
-  "state": "matched-awaiting-account-preview",
+  "state": "verified",
   "name": "Jazz History Vol. 13 — 1947–1949",
   "description": "From Wini Brown to Charlie Parker with strings. Follow a hit from the Orioles to Dinah Washington, hear Machito build “Tanga” and meet Brubeck in San Francisco and Peterson at Carnegie Hall.",
   "public": false,
@@ -1784,5 +1784,12 @@
       "reason": "Use the issued 319-5 master from the Parker Verve collection.",
       "source": "https://www.jazzdisco.org/verve-records/discography-1949/"
     }
-  ]
+  ],
+  "verification": {
+    "verifiedOn": "2026-12-16",
+    "playlistId": "038Cp2UtgZMqZB3vb3ppoJ",
+    "playlistUrl": "https://open.spotify.com/playlist/038Cp2UtgZMqZB3vb3ppoJ",
+    "snapshotId": "AAAAAWsg6MdUD/1cZb/7ONliJfe75c1K",
+    "matchedPositions": 92
+  }
 }

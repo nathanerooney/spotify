@@ -299,6 +299,23 @@ test('Volume 12 preserves both split recordings and all three research passes', 
   assert.equal(durationMs,preview.durationMs);
 });
 
+test('Volume 13 export preserves the verified Spotify sequence and open entries', () => {
+  const volume = volumes['13'];
+  const preview = JSON.parse(read('volume-13/spotify-preview.json'));
+  const exported = JSON.parse(read('Jazz-History-01-13.json'));
+  const current = exported.volumes[12];
+  const {payload, omitted} = prepare(volume);
+  assert.deepEqual(exported.volumes.slice(0,12), JSON.parse(read('Jazz-History-01-12.json')).volumes);
+  assert.deepEqual([exported.entryCount, exported.spotifyCount, exported.gapCount], [1427,1355,72]);
+  assert.equal(omitted.length,22);
+  assert.equal(payload.uris.length,92);
+  assert.deepEqual(payload.uris,preview.tracks.map(track=>track.uri));
+  assert.deepEqual(current.entries.map(row=>row.id),volume.order);
+  assert.deepEqual(current.entries.filter(row=>row.spotify).map(row=>row.spotify.uri),payload.uris);
+  assert.equal(current.playlistUrl,preview.verification.playlistUrl);
+  assert.equal(current.durationMs,18519038);
+});
+
 test('saved listening guides and source audit reflect current selections', () => {
   for (const key of ['01','02']) assert.equal(read('volume-'+key+'/listening.md'),review(key));
   assert.equal(read('volume-02/candidates.md'),poolReport('02'));

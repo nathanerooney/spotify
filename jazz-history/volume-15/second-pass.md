@@ -72,11 +72,9 @@ The [selection criteria](../RESEARCH.md#choose-the-music) weight listening pleas
 - Keep Brenston’s other Chess side, other complete Davis masters from the October session, and the other 1951 Clovers hits available for deeper listening. The three Clovers selections let the group change its approach without taking over the route through the year.
 - Keep “Wahoo” open with the Volume 14 date question and “Picasso” with the Volume 13 question. Spotify availability and auditions may help distinguish transfers. They cannot establish an uncertain recording day on their own.
 
-## On the Spotify machine
+## Verified Spotify playlist
 
-Use the ordered IDs in [draft.json](draft.json). Match the artist, label, issue, session, take, album, duration and ISRC. Check account availability and compare any repeated URIs or shared ISRCs. Audition questionable takes and speed. Keep gaps visible. Map the full performances at 16, 40, 101 and 103 to their playback positions. Check 42–44 one at a time. Calculate runtime from the matched sequence.
-
-The [research guide](../RESEARCH.md) describes the private `plan_playlist` preview for `nathan_rooney`. Reconcile the existing volumes on the connected machine and review the selection and gaps before writing the playlist.
+The [verified order](spotify-order.md) lists 100 tracks and the 14 open entries. The three “Un Poco Loco” takes occupy positions 40–42. City of Glass occupies four tracks and the Controversial Suite occupies two.
 
 ## Where Volume 16 begins
 

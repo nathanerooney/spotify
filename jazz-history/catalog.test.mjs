@@ -335,6 +335,26 @@ test('Volume 14 includes the verified Birdland broadcast at Spotify position 23'
   assert.equal(current.durationMs,22567721);
 });
 
+test('Volume 15 preserves the three Powell takes and both multi-track suites', () => {
+  const volume = volumes['15'];
+  const preview = JSON.parse(read('volume-15/spotify-preview.json'));
+  const exported = JSON.parse(read('Jazz-History-01-15.json'));
+  const current = exported.volumes[14];
+  const {payload, omitted} = prepare(volume);
+  assert.deepEqual(exported.volumes.slice(0,14), JSON.parse(read('Jazz-History-01-14.json')).volumes);
+  assert.deepEqual([exported.entryCount, exported.spotifyCount, exported.gapCount], [1654,1560,98]);
+  assert.equal(omitted.length,14);
+  assert.equal(payload.uris.length,100);
+  assert.deepEqual(payload.uris,preview.tracks.map(track=>track.uri));
+  assert.deepEqual(current.entries.map(row=>row.id),volume.order);
+  assert.deepEqual(current.entries.flatMap(row=>row.spotify?[row.spotify,...(row.additionalSpotify??[])]:[]).map(track=>track.uri),payload.uris);
+  assert.deepEqual(preview.tracks.slice(39,42).map(track=>track.isrc),['USBN29800295','USBN29800296','USBN29800297']);
+  assert.equal(current.entries[100].spotifyPositions.length,4);
+  assert.equal(current.entries[102].spotifyPositions.length,2);
+  assert.equal(current.playlistUrl,preview.verification.playlistUrl);
+  assert.equal(current.durationMs,20445571);
+});
+
 test('saved listening guides and source audit reflect current selections', () => {
   for (const key of ['01','02']) assert.equal(read('volume-'+key+'/listening.md'),review(key));
   assert.equal(read('volume-02/candidates.md'),poolReport('02'));

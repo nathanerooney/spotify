@@ -1,5 +1,5 @@
 {
-  "state": "matched-awaiting-account-preview",
+  "state": "verified",
   "name": "Jazz History Vol. 15 — 1950–1951",
   "description": "Who keeps the beat? From Bengt Hallberg and the Dominoes to Bud Powell’s three takes, the electric blues, and Ben Webster’s Old Folks.",
   "account": "nathan_rooney",
@@ -1930,5 +1930,12 @@
       "reason": "Use the unmarked EmArcy master for 4721-3. The EmArcy collection labels the other two takes explicitly.",
       "source": "https://www.universalmusic.it/musica-jazz/album/the-complete-ben-webster-on-emarcy_35961598304/"
     }
-  ]
+  ],
+  "verification": {
+    "verifiedOn": "2026-12-16",
+    "playlistId": "0g3QjOjv79ncL97POxBe4i",
+    "playlistUrl": "https://open.spotify.com/playlist/0g3QjOjv79ncL97POxBe4i",
+    "snapshotId": "AAAAAZA7y3pgcldVQr7Gy1uRPF4YvzXM",
+    "matchedPositions": 100
+  }
 }

@@ -1,6 +1,6 @@
 # Volume 15 · Spotify recording review
 
-The workbook and session data agree on 110 guide entries. This proposed sequence has 100 Spotify tracks across 96 historical entries, with a runtime of 5:40:46. The 14 remaining entries are listed below. Spotify account validation is pending.
+The workbook and session data agree on 110 guide entries. This proposed sequence has 100 Spotify tracks across 96 historical entries, with a runtime of 5:40:46. The 14 remaining entries are listed below. [Private Spotify playlist](https://open.spotify.com/playlist/0g3QjOjv79ncL97POxBe4i). All 100 positions were read back and verified.
 
 [Historical order](proposed-order.md) · [Workbook](Volume-15.xlsx) · [Matching data](spotify-matching.json)
 
@@ -70,7 +70,7 @@ The workbook and session data agree on 110 guide entries. This proposed sequence
 - **102 · Wild Bill Davison and His All Stars, Dippermouth Blues**. The known recordings on This Is Jazz and from Miami are different events. No Spotify candidate was tied to Ringside at Condon’s and Savoy XP 8129. [Source](https://www.jazzdisco.org/savoy-records/discography-1951/)
 - **104 · Duke Ellington and His Orchestra with Lloyd Oldham, Azalea**. The Spotify candidates were the 1961 Armstrong and Ellington versions. The guide seeks the 1951 Lloyd Oldham vocal on CO47270-6. [Source](https://ellingtonia.com/discography/1950-1959/)
 
-## Proposed Spotify order
+## Verified Spotify order
 
 | Position | Guide | Session | Historical artist | Spotify track | Release |
 |---:|---:|---|---|---|---|

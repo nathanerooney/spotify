@@ -1,10 +1,10 @@
-# Jazz History Vol. 12 — 1946–1947 · Spotify review
+# Jazz History Vol. 12 — 1946–1947 · Verified Spotify order
 
-**115 tracks · 6 h 22 min 22 s** · 113 of 124 performances, including 9 from 1946 and 104 from 1947. Spotify confirmed playability and order for **nathan_rooney** on December 16, 2026. This private playlist awaits approval. Exact takes and joins need listening checks.
+**115 tracks · 6 h 22 min 22 s** · 113 of 124 performances, including 9 from 1946 and 104 from 1947. Spotify confirmed playability and order for **nathan_rooney** on December 16, 2026. [Private playlist](https://open.spotify.com/playlist/0WUYyl9YHDuPxPOvB3zPGT) created and read back on December 16, 2026. All 115 positions matched. Exact takes and joins need listening checks.
 
 From Indiana Winter to Manteca. Hear Armstrong at Town Hall, Melba Liston with Dexter Gordon, Monk at the piano and Chano Pozo on both sides of the bandstand.
 
-[Historical order](proposed-order.md) · [Workbook](Volume-12.xlsx) · [Listening guide](listening.md) · [Edition checks](second-pass.md#account-preview) · [JSON](spotify-preview.json)
+[Historical order](proposed-order.md) · [Workbook](Volume-12.xlsx) · [Listening guide](listening.md) · [Edition checks](second-pass.md#verified-sequence) · [JSON](spotify-preview.json)
 
 ## Open entries
 

@@ -1,6 +1,6 @@
 # Jazz History Vol. 12 — 1946–1947 · Listening guide
 
-[Proposed order](proposed-order.md) · [Book notes](book-notes.md) · [Review](second-pass.md) · [Workbook](Volume-12.xlsx) · [Session data](draft.json)
+[Spotify playlist](https://open.spotify.com/playlist/0WUYyl9YHDuPxPOvB3zPGT) · [Historical order](proposed-order.md) · [Book notes](book-notes.md) · [Review](second-pass.md) · [Workbook](Volume-12.xlsx) · [Session data](draft.json)
 
 December 4, 1946 – December 30, 1947 · 124 historical performances · 84 date headings
 

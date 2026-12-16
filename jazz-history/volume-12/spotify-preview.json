@@ -1,5 +1,5 @@
 {
-  "state": "Spotify account preview. No playlist created. Take and join checks remain open.",
+  "state": "Approved and verified on Spotify. Exact takes and edits remain subject to listening checks.",
   "asOf": "2026-12-16",
   "account": "nathan_rooney",
   "name": "Jazz History Vol. 12 — 1946–1947",
@@ -1988,5 +1988,12 @@
       "playable": true,
       "url": "https://open.spotify.com/track/6p2n9sq4lErSv3YG9ce78y"
     }
-  ]
+  ],
+  "verification": {
+    "verifiedOn": "2026-12-16",
+    "playlistId": "0WUYyl9YHDuPxPOvB3zPGT",
+    "playlistUrl": "https://open.spotify.com/playlist/0WUYyl9YHDuPxPOvB3zPGT",
+    "snapshotId": "AAAAAV0gDE2PvLLKj95FdffC1VzakVW6",
+    "matchedPositions": 115
+  }
 }

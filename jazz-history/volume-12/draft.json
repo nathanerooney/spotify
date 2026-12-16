@@ -1,7 +1,7 @@
 {
   "name": "Jazz History Vol. 12 — 1946–1947",
   "description": "From Indiana Winter to Manteca. Hear Armstrong at Town Hall, Melba Liston with Dexter Gordon, Monk at the piano and Chano Pozo on both sides of the bandstand.",
-  "state": "Spotify account preview. No playlist created. Take and join checks remain open.",
+  "state": "Approved and verified on Spotify. Exact takes and edits remain subject to listening checks.",
   "sources": {
     "mosaic12": "https://www.mosaicrecords.com/coleman-hawkins-1922-1947-sessions-mosaic-records/",
     "duke12": "https://ellingtonia.com/discography/1940-1949/",
@@ -59,11 +59,7 @@
       "artist": "Esquire All-American Award Winners",
       "title": "Indiana Winter",
       "pass": 1,
-      "spotify": null,
-      "note": "An awards date can put Coleman Hawkins and Harry Carney in the same band. It takes a little more doing to find room for both those enormous sounds. Start low, where Carney’s baritone gives the tenor something substantial to lean against.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Esquire%20All-American%20Award%20Winners%20Indiana%20Winter",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:6VLGjZZsu0f8JljJ5Uw2AL",
         "title": "Indiana Winter - 1995 Remastered",
         "artists": [
@@ -76,9 +72,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/6VLGjZZsu0f8JljJ5Uw2AL"
       },
-      "previewPositions": [
+      "note": "An awards date can put Coleman Hawkins and Harry Carney in the same band. It takes a little more doing to find room for both those enormous sounds. Start low, where Carney’s baritone gives the tenor something substantial to lean against.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Esquire%20All-American%20Award%20Winners%20Indiana%20Winter",
+      "spotifyPositions": [
         1
-      ]
+      ],
+      "spotifyPosition": 1
     },
     {
       "id": "1946-12-05-golden-feather",
@@ -88,11 +88,7 @@
       "artist": "Duke Ellington and His Orchestra",
       "title": "Golden Feather",
       "pass": 1,
-      "spotify": null,
-      "note": "Yesterday Harry Carney was one of the attractions. Today he’s back at work for Duke Ellington. Try picking him out when the reeds move together. A good deal of the warmth we attribute to the section comes from the man at the bottom.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Duke%20Ellington%20and%20His%20Orchestra%20Golden%20Feather",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:65CwapTTQLlhm1yOnBZuSs",
         "title": "Golden Feather",
         "artists": [
@@ -105,10 +101,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/65CwapTTQLlhm1yOnBZuSs"
       },
-      "previewPositions": [
+      "note": "Yesterday Harry Carney was one of the attractions. Today he’s back at work for Duke Ellington. Try picking him out when the reeds move together. A good deal of the warmth we attribute to the section comes from the man at the bottom.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Duke%20Ellington%20and%20His%20Orchestra%20Golden%20Feather",
+      "review": "Check Musicraft against the Capitol transcription.",
+      "spotifyPositions": [
         2
       ],
-      "review": "Check Musicraft against the Capitol transcription."
+      "spotifyPosition": 2
     },
     {
       "id": "1946-12-10-woodchoppers-ball",
@@ -118,11 +118,7 @@
       "artist": "Woody Herman and His Orchestra",
       "title": "Woodchopper’s Ball",
       "pass": 1,
-      "spotify": null,
-      "note": "What can a band still find to do with its calling card? Once Herman gets the familiar figure going, count how many times you can repeat it before the musicians change something you’ve begun to count on.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Woody%20Herman%20and%20His%20Orchestra%20Woodchopper%E2%80%99s%20Ball",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:2JpChI15YbGPTPMnrhXPAW",
         "title": "Woodchopper's Ball",
         "artists": [
@@ -135,9 +131,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/2JpChI15YbGPTPMnrhXPAW"
       },
-      "previewPositions": [
+      "note": "What can a band still find to do with its calling card? Once Herman gets the familiar figure going, count how many times you can repeat it before the musicians change something you’ve begun to count on.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Woody%20Herman%20and%20His%20Orchestra%20Woodchopper%E2%80%99s%20Ball",
+      "spotifyPositions": [
         3
-      ]
+      ],
+      "spotifyPosition": 3
     },
     {
       "id": "1946-12-11-overture-to-a-jam-session",
@@ -149,11 +149,11 @@
       "pass": 1,
       "spotify": null,
       "note": "One of the pleasures of a jam session is wondering who will stand up next. Ellington has the considerable advantage of being able to write that suspense into the parts. See how early the band gives away the next entrance.",
-      "status": "pending",
+      "status": "gap",
       "search": "https://open.spotify.com/search/Duke%20Ellington%20and%20His%20Orchestra%20Overture%20to%20a%20Jam%20Session",
-      "candidate": null,
-      "previewPositions": [],
-      "review": "No complete Musicraft 463 pair. The Nutcracker overture and other ensembles do not match."
+      "review": "No complete Musicraft 463 pair. The Nutcracker overture and other ensembles do not match.",
+      "spotifyPositions": [],
+      "spotifyPosition": null
     },
     {
       "id": "1946-12-15-sweet-lorraine",
@@ -165,11 +165,7 @@
       "artist": "Metronome All Star Band with Frank Sinatra",
       "title": "Sweet Lorraine",
       "pass": 2,
-      "spotify": null,
-      "note": "The pianist is Nat King Cole. It takes a little adjustment to hear a song so closely associated with Cole in somebody else’s voice while he’s right there in the room. Follow the way Frank Sinatra stretches a line over the accompaniment.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Metronome%20All%20Star%20Band%20with%20Frank%20Sinatra%20Sweet%20Lorraine",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:7tqreB6KEStmkK5l8Vv2QZ",
         "title": "Sweet Lorraine",
         "artists": [
@@ -182,10 +178,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/7tqreB6KEStmkK5l8Vv2QZ"
       },
-      "previewPositions": [
+      "note": "The pianist is Nat King Cole. It takes a little adjustment to hear a song so closely associated with Cole in somebody else’s voice while he’s right there in the room. Follow the way Frank Sinatra stretches a line over the accompaniment.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Metronome%20All%20Star%20Band%20with%20Frank%20Sinatra%20Sweet%20Lorraine",
+      "review": "Confirm CO 37177-2. Session date disputed.",
+      "spotifyPositions": [
         4
       ],
-      "review": "Confirm CO 37177-2. Session date disputed."
+      "spotifyPosition": 4
     },
     {
       "id": "1946-12-18-calling-dr-jazz",
@@ -195,11 +195,7 @@
       "artist": "Eddie Davis and His Beboppers",
       "title": "Calling Dr. Jazz",
       "pass": 1,
-      "spotify": null,
-      "note": "Eddie Davis seems to have a little extra reed in his tenor sound. Put it next to the wonderfully definite center of a note from Fats Navarro’s trumpet. You could follow those two through a crowd.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Eddie%20Davis%20and%20His%20Beboppers%20Calling%20Dr.%20Jazz",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:2rVSRCpzt1QEm6juyuaqNR",
         "title": "Calling Dr. Jazz",
         "artists": [
@@ -214,9 +210,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/2rVSRCpzt1QEm6juyuaqNR"
       },
-      "previewPositions": [
+      "note": "Eddie Davis seems to have a little extra reed in his tenor sound. Put it next to the wonderfully definite center of a note from Fats Navarro’s trumpet. You could follow those two through a crowd.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Eddie%20Davis%20and%20His%20Beboppers%20Calling%20Dr.%20Jazz",
+      "spotifyPositions": [
         5
-      ]
+      ],
+      "spotifyPosition": 5
     },
     {
       "id": "1946-12-18-tulip-or-turnip",
@@ -226,11 +226,7 @@
       "artist": "Duke Ellington and His Orchestra with Ray Nance",
       "title": "Tulip or Turnip",
       "pass": 1,
-      "spotify": null,
-      "note": "Ray Nance plays trumpet and violin in this orchestra. Here he earns his keep with a question. Wait for the alternative to the tulip, and notice how much of the joke he can get across before he names the vegetable.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Duke%20Ellington%20and%20His%20Orchestra%20with%20Ray%20Nance%20Tulip%20or%20Turnip",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:545U3tE2v5mSxyqNgMwdRX",
         "title": "Tulip or Turnip",
         "artists": [
@@ -243,10 +239,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/545U3tE2v5mSxyqNgMwdRX"
       },
-      "previewPositions": [
+      "note": "Ray Nance plays trumpet and violin in this orchestra. Here he earns his keep with a question. Wait for the alternative to the tulip, and notice how much of the joke he can get across before he names the vegetable.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Duke%20Ellington%20and%20His%20Orchestra%20with%20Ray%20Nance%20Tulip%20or%20Turnip",
+      "review": "Check Musicraft 5841-2 against broadcasts.",
+      "spotifyPositions": [
         6
       ],
-      "review": "Check Musicraft 5841-2 against broadcasts."
+      "spotifyPosition": 6
     },
     {
       "id": "1946-12-20-spinal",
@@ -256,11 +256,7 @@
       "artist": "Eddie Davis and His Beboppers",
       "title": "Spinal",
       "pass": 1,
-      "spotify": null,
-      "note": "The same six men are back two days later. Grant the horns a little less attention this time and listen for Al Haig and Huey Long. A piano and a guitar have to make some accommodation when both can supply the chords.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Eddie%20Davis%20and%20His%20Beboppers%20Spinal",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:54fftEoPMqzUvwUlAD5cpZ",
         "title": "Spinal",
         "artists": [
@@ -273,9 +269,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/54fftEoPMqzUvwUlAD5cpZ"
       },
-      "previewPositions": [
+      "note": "The same six men are back two days later. Grant the horns a little less attention this time and listen for Al Haig and Huey Long. A piano and a guitar have to make some accommodation when both can supply the chords.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Eddie%20Davis%20and%20His%20Beboppers%20Spinal",
+      "spotifyPositions": [
         7
-      ]
+      ],
+      "spotifyPosition": 7
     },
     {
       "id": "1946-12-27-the-blues-are-brewin",
@@ -285,11 +285,7 @@
       "artist": "Billie Holiday with John Simmons and His Orchestra",
       "title": "The Blues Are Brewin’",
       "pass": 1,
-      "spotify": null,
-      "note": "Holiday has caught the blues in the act of arriving. She has the length of the song to tell us what’s coming. Pay particular attention to the ends of the lines, where her voice can seem to know a little more than the words let on.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Billie%20Holiday%20with%20John%20Simmons%20and%20His%20Orchestra%20The%20Blues%20Are%20Brewin%E2%80%99",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:7bPohRq20OgqzwMqaKBt2m",
         "title": "The Blues Are Brewin'",
         "artists": [
@@ -303,9 +299,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/7bPohRq20OgqzwMqaKBt2m"
       },
-      "previewPositions": [
+      "note": "Holiday has caught the blues in the act of arriving. She has the length of the song to tell us what’s coming. Pay particular attention to the ends of the lines, where her voice can seem to know a little more than the words let on.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Billie%20Holiday%20with%20John%20Simmons%20and%20His%20Orchestra%20The%20Blues%20Are%20Brewin%E2%80%99",
+      "spotifyPositions": [
         8
-      ]
+      ],
+      "spotifyPosition": 8
     },
     {
       "id": "1946-12-30-you-dont-learn-that-in-school",
@@ -315,11 +315,7 @@
       "artist": "The King Cole Trio",
       "title": "You Don’t Learn That in School",
       "pass": 1,
-      "spotify": null,
-      "note": "Nat Cole offers a short course in the limitations of an education. The trio has evidently spent some time on the subject. A guitar interjection can come so promptly on the heels of the vocal that you’d swear the two had rehearsed the conversation.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/The%20King%20Cole%20Trio%20You%20Don%E2%80%99t%20Learn%20That%20in%20School",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:5YW8HaqstWXRAHivrnC3Gq",
         "title": "You Don't Learn That In School",
         "artists": [
@@ -332,9 +328,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/5YW8HaqstWXRAHivrnC3Gq"
       },
-      "previewPositions": [
+      "note": "Nat Cole offers a short course in the limitations of an education. The trio has evidently spent some time on the subject. A guitar interjection can come so promptly on the heels of the vocal that you’d swear the two had rehearsed the conversation.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/The%20King%20Cole%20Trio%20You%20Don%E2%80%99t%20Learn%20That%20in%20School",
+      "spotifyPositions": [
         9
-      ]
+      ],
+      "spotifyPosition": 9
     },
     {
       "id": "1947-01-03-open-the-door-richard",
@@ -346,11 +346,11 @@
       "pass": 1,
       "spotify": null,
       "note": "Harry Edison and Bill Johnson have a difficulty that anybody who’s ever mislaid a key will appreciate. Basie’s band has the answer to the problem of timing a joke for dancers. Give them a beat they can trust while they wait for Richard.",
-      "status": "pending",
+      "status": "gap",
       "search": "https://open.spotify.com/search/Count%20Basie%20and%20His%20Orchestra%20Open%20the%20Door%2C%20Richard!",
-      "candidate": null,
-      "previewPositions": [],
-      "review": "No RCA Victor D7VB406 identified. Keep Fletcher and Jordan in their own places."
+      "review": "No RCA Victor D7VB406 identified. Keep Fletcher and Jordan in their own places.",
+      "spotifyPositions": [],
+      "spotifyPosition": null
     },
     {
       "id": "1947-01-04-open-the-door-richard",
@@ -360,11 +360,7 @@
       "artist": "Dusty Fletcher",
       "title": "Open the Door, Richard!",
       "pass": 1,
-      "spotify": null,
-      "note": "Fletcher has two sides of a record to get indoors. As the business at the door expands, the musicians have to reckon with the unpredictable length of a spoken sentence. Try deciding which of them is setting the pace.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Dusty%20Fletcher%20Open%20the%20Door%2C%20Richard!",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:4ibZDEo0rkxJDbk2dHK8qO",
         "title": "Open The Door, Richard",
         "artists": [
@@ -377,10 +373,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/4ibZDEo0rkxJDbk2dHK8qO"
       },
-      "previewPositions": [
+      "note": "Fletcher has two sides of a record to get indoors. As the business at the door expands, the musicians have to reckon with the unpredictable length of a spoken sentence. Try deciding which of them is setting the pace.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Dusty%20Fletcher%20Open%20the%20Door%2C%20Richard!",
+      "review": "6:01 transfer. Check both National sides.",
+      "spotifyPositions": [
         10
       ],
-      "review": "6:01 transfer. Check both National sides."
+      "spotifyPosition": 10
     },
     {
       "id": "1947-01-10-ill-remember-april",
@@ -390,11 +390,7 @@
       "artist": "Bud Powell Trio",
       "title": "I’ll Remember April",
       "pass": 1,
-      "spotify": null,
-      "note": "Bud Powell has a way of sending a line out so far ahead that you begin to worry about its return. Max Roach sounds quite untroubled by the distance. His punctuation makes an excellent guide to the pianist’s intentions.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Bud%20Powell%20Trio%20I%E2%80%99ll%20Remember%20April",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:31NvmndmcnDOUoDMHEyu6c",
         "title": "I'll Remember April - 1990 Remasterd Version",
         "artists": [
@@ -407,9 +403,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/31NvmndmcnDOUoDMHEyu6c"
       },
-      "previewPositions": [
+      "note": "Bud Powell has a way of sending a line out so far ahead that you begin to worry about its return. Max Roach sounds quite untroubled by the distance. His punctuation makes an excellent guide to the pianist’s intentions.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Bud%20Powell%20Trio%20I%E2%80%99ll%20Remember%20April",
+      "spotifyPositions": [
         11
-      ]
+      ],
+      "spotifyPosition": 11
     },
     {
       "id": "1947-01-10-indiana",
@@ -419,11 +419,7 @@
       "artist": "Bud Powell Trio",
       "title": "Indiana",
       "pass": 1,
-      "spotify": null,
-      "note": "A song about going home gives Powell a chance to roam. Get acquainted with the path the bass follows underneath him. By May we’ll be traveling much of this route again with an entirely different tune in our ears.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Bud%20Powell%20Trio%20Indiana",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:0qwgGGNVz0dlzCKzDHY9Ej",
         "title": "Indiana (Back Home Again in Indiana) - 1990 Remaster",
         "artists": [
@@ -436,9 +432,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/0qwgGGNVz0dlzCKzDHY9Ej"
       },
-      "previewPositions": [
+      "note": "A song about going home gives Powell a chance to roam. Get acquainted with the path the bass follows underneath him. By May we’ll be traveling much of this route again with an entirely different tune in our ears.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Bud%20Powell%20Trio%20Indiana",
+      "spotifyPositions": [
         12
-      ]
+      ],
+      "spotifyPosition": 12
     },
     {
       "id": "1947-01-10-off-minor",
@@ -448,11 +448,7 @@
       "artist": "Bud Powell Trio",
       "title": "Off Minor",
       "pass": 1,
-      "spotify": null,
-      "note": "One good way into Thelonious Monk’s music is to let somebody else introduce you. Powell has all the facility in the world. Here he has to decide what to do with the peculiar little interruptions Monk has built into the tune.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Bud%20Powell%20Trio%20Off%20Minor",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:3PzTphixQjqpahhxjGGo3M",
         "title": "Off Minor - 1990 Remaster",
         "artists": [
@@ -465,9 +461,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/3PzTphixQjqpahhxjGGo3M"
       },
-      "previewPositions": [
+      "note": "One good way into Thelonious Monk’s music is to let somebody else introduce you. Powell has all the facility in the world. Here he has to decide what to do with the peculiar little interruptions Monk has built into the tune.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Bud%20Powell%20Trio%20Off%20Minor",
+      "spotifyPositions": [
         13
-      ]
+      ],
+      "spotifyPosition": 13
     },
     {
       "id": "1947-01-21-meet-me-at-no-special-place-and-ill-be-there-at-no-particular-time",
@@ -477,11 +477,7 @@
       "artist": "The King Cole Trio",
       "title": "Meet Me at No Special Place (And I’ll Be There at No Particular Time)",
       "pass": 1,
-      "spotify": null,
-      "note": "It takes uncommon precision to sound this evasive. The title alone would overtax some singers. Cole has time to give each of its two absurd propositions due consideration, with Oscar Moore’s guitar close at hand in case he needs assistance.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/The%20King%20Cole%20Trio%20Meet%20Me%20at%20No%20Special%20Place%20(And%20I%E2%80%99ll%20Be%20There%20at%20No%20Particular%20Time)",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:3gEeKj3YKJCQYuV05icQlU",
         "title": "Meet Me At No Special Place (And I'll Be There At No Particular Time) - Remastered",
         "artists": [
@@ -494,9 +490,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/3gEeKj3YKJCQYuV05icQlU"
       },
-      "previewPositions": [
+      "note": "It takes uncommon precision to sound this evasive. The title alone would overtax some singers. Cole has time to give each of its two absurd propositions due consideration, with Oscar Moore’s guitar close at hand in case he needs assistance.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/The%20King%20Cole%20Trio%20Meet%20Me%20at%20No%20Special%20Place%20(And%20I%E2%80%99ll%20Be%20There%20at%20No%20Particular%20Time)",
+      "spotifyPositions": [
         14
-      ]
+      ],
+      "spotifyPosition": 14
     },
     {
       "id": "1947-01-23-open-the-door-richard",
@@ -506,11 +506,7 @@
       "artist": "Louis Jordan and His Tympany Five",
       "title": "Open the Door, Richard!",
       "pass": 1,
-      "spotify": null,
-      "note": "By the time the commotion reaches Louis Jordan in Los Angeles, we know the predicament well enough to help. Try coming in with Richard’s name. Jordan has a knack for letting an audience know just when its services are required.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Louis%20Jordan%20and%20His%20Tympany%20Five%20Open%20the%20Door%2C%20Richard!",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:2ZIllqntnHTv8YIrdRw1qT",
         "title": "Open The Door, Richard",
         "artists": [
@@ -523,10 +519,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/2ZIllqntnHTv8YIrdRw1qT"
       },
-      "previewPositions": [
+      "note": "By the time the commotion reaches Louis Jordan in Los Angeles, we know the predicament well enough to help. Try coming in with Richard’s name. Jordan has a knack for letting an audience know just when its services are required.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Louis%20Jordan%20and%20His%20Tympany%20Five%20Open%20the%20Door%2C%20Richard!",
+      "review": "Check the 3:03 transfer against the shorter anthology edit with the same ISRC.",
+      "spotifyPositions": [
         15
       ],
-      "review": "Check the 3:03 transfer against the shorter anthology edit with the same ISRC."
+      "spotifyPosition": 15
     },
     {
       "id": "1947-01-28-lonely-moments",
@@ -538,11 +538,11 @@
       "pass": 3,
       "spotify": null,
       "note": "We left Mary Lou Williams in the company of Duke Ellington’s trumpeters. Here she’s writing for Benny Goodman, who had a few suggestions of his own about the arrangement. Try humming the tune through a change of instrumental color. How much of the character of the line went with the men who just stopped playing?",
-      "status": "pending",
+      "status": "gap",
       "search": "https://open.spotify.com/search/Benny%20Goodman%20and%20His%20Orchestra%20Lonely%20Moments",
-      "candidate": null,
-      "previewPositions": [],
-      "review": "The Goodman result is live. Look for Capitol 1609, distinct from Williams’s own performance."
+      "review": "The Goodman result is live. Look for Capitol 1609, distinct from Williams’s own performance.",
+      "spotifyPositions": [],
+      "spotifyPosition": null
     },
     {
       "id": "1947-kool",
@@ -554,11 +554,7 @@
       "artist": "Mary Lou Williams",
       "title": "Kool",
       "pass": 3,
-      "spotify": null,
-      "note": "Give Williams a piano, a trumpet, a guitar and a bass, and see how much of an orchestra you miss. A drummer, perhaps? Stay with the guitar for a chorus. With the beat so well looked after, Williams can put a chord just where it will do the trumpeter the most good.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Mary%20Lou%20Williams%20Kool",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:2E7wGWDiQObeIpqPumIIUT",
         "title": "Kool",
         "artists": [
@@ -571,9 +567,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/2E7wGWDiQObeIpqPumIIUT"
       },
-      "previewPositions": [
+      "note": "Give Williams a piano, a trumpet, a guitar and a bass, and see how much of an orchestra you miss. A drummer, perhaps? Stay with the guitar for a chorus. With the beat so well looked after, Williams can put a chord just where it will do the trumpeter the most good.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Mary%20Lou%20Williams%20Kool",
+      "spotifyPositions": [
         16
-      ]
+      ],
+      "spotifyPosition": 16
     },
     {
       "id": "1947-01-29-ice-freezes-red",
@@ -583,11 +583,7 @@
       "artist": "Fats Navarro and His Thin Men",
       "title": "Ice Freezes Red",
       "pass": 1,
-      "spotify": null,
-      "note": "Navarro trades Eddie Davis’s tenor for the much lower voice of Leo Parker. That leaves quite a space between the horns. In it there’s room to hear the neatly placed chords of a pianist whose name will recur, Tadd Dameron.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Fats%20Navarro%20and%20His%20Thin%20Men%20Ice%20Freezes%20Red",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:2pseOvWI792fon4MjN10YF",
         "title": "Ice Freezes Red",
         "artists": [
@@ -600,9 +596,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/2pseOvWI792fon4MjN10YF"
       },
-      "previewPositions": [
+      "note": "Navarro trades Eddie Davis’s tenor for the much lower voice of Leo Parker. That leaves quite a space between the horns. In it there’s room to hear the neatly placed chords of a pianist whose name will recur, Tadd Dameron.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Fats%20Navarro%20and%20His%20Thin%20Men%20Ice%20Freezes%20Red",
+      "spotifyPositions": [
         17
-      ]
+      ],
+      "spotifyPosition": 17
     },
     {
       "id": "1947-01-29-goin-to-mintons",
@@ -612,11 +612,7 @@
       "artist": "Fats Navarro and His Thin Men",
       "title": "Goin’ to Minton’s",
       "pass": 1,
-      "spotify": null,
-      "note": "Gene Ramey and Denzil Best were behind Navarro on the December dates. Their steady company is worth noticing. The names on the labels can change several times in a month while the men responsible for the feel of a record keep coming back to work.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Fats%20Navarro%20and%20His%20Thin%20Men%20Goin%E2%80%99%20to%20Minton%E2%80%99s",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:2ErKPbDpfVIw9yLlGLNchJ",
         "title": "Goin' To Minton's",
         "artists": [
@@ -629,9 +625,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/2ErKPbDpfVIw9yLlGLNchJ"
       },
-      "previewPositions": [
+      "note": "Gene Ramey and Denzil Best were behind Navarro on the December dates. Their steady company is worth noticing. The names on the labels can change several times in a month while the men responsible for the feel of a record keep coming back to work.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Fats%20Navarro%20and%20His%20Thin%20Men%20Goin%E2%80%99%20to%20Minton%E2%80%99s",
+      "spotifyPositions": [
         18
-      ]
+      ],
+      "spotifyPosition": 18
     },
     {
       "id": "1947-02-03-have-you-met-miss-jones",
@@ -641,11 +641,7 @@
       "artist": "George Shearing Trio",
       "title": "Have You Met Miss Jones?",
       "pass": 1,
-      "spotify": null,
-      "note": "Five days later Ramey and Best have George Shearing to themselves. Follow the pianist into the middle of the song, where the harmony takes a series of unexpected turns. The rhythm section makes each new neighborhood feel briefly like home.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/George%20Shearing%20Trio%20Have%20You%20Met%20Miss%20Jones%3F",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:2m1cppiygCfKBPIDQyEoSv",
         "title": "Have You Met Miss Jones?",
         "artists": [
@@ -658,9 +654,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/2m1cppiygCfKBPIDQyEoSv"
       },
-      "previewPositions": [
+      "note": "Five days later Ramey and Best have George Shearing to themselves. Follow the pianist into the middle of the song, where the harmony takes a series of unexpected turns. The rhythm section makes each new neighborhood feel briefly like home.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/George%20Shearing%20Trio%20Have%20You%20Met%20Miss%20Jones%3F",
+      "spotifyPositions": [
         19
-      ]
+      ],
+      "spotifyPosition": 19
     },
     {
       "id": "1947-02-07-rumba-en-swing",
@@ -670,11 +670,7 @@
       "artist": "Chano Pozo with Machito and His Orchestra",
       "title": "Rumba en Swing",
       "pass": 1,
-      "spotify": null,
-      "note": "When a Cuban musician turns up in a history of bebop, it’s easy to suppose that his story begins at the door of a jazz club. Here’s Chano Pozo in New York with Machito’s orchestra. Listen for the several rhythms already keeping one another company.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Chano%20Pozo%20with%20Machito%20and%20His%20Orchestra%20Rumba%20en%20Swing",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:4zN99N6k8mxUlaIjNh19Pc",
         "title": "Rumba en Swing",
         "artists": [
@@ -689,10 +685,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/4zN99N6k8mxUlaIjNh19Pc"
       },
-      "previewPositions": [
+      "note": "When a Cuban musician turns up in a history of bebop, it’s easy to suppose that his story begins at the door of a jazz club. Here’s Chano Pozo in New York with Machito’s orchestra. Listen for the several rhythms already keeping one another company.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Chano%20Pozo%20with%20Machito%20and%20His%20Orchestra%20Rumba%20en%20Swing",
+      "review": "Keep ensemble credit while the lead vocal remains disputed.",
+      "spotifyPositions": [
         20
       ],
-      "review": "Keep ensemble credit while the lead vocal remains disputed."
+      "spotifyPosition": 20
     },
     {
       "id": "1947-02-10-seven-seven",
@@ -702,11 +702,7 @@
       "artist": "Chano Pozo y su Conjunto",
       "title": "Seven Seven",
       "pass": 1,
-      "spotify": null,
-      "note": "Pozo’s name now stands over a group of his own. Tap an answer to the voices on the table. There are several plausible places to put the beat, and the pleasure increases considerably once you decide to stick with one.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Chano%20Pozo%20y%20su%20Conjunto%20Seven%20Seven",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:33N84BkbFqabtTwpl47IyV",
         "title": "Seven Seven",
         "artists": [
@@ -721,9 +717,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/33N84BkbFqabtTwpl47IyV"
       },
-      "previewPositions": [
+      "note": "Pozo’s name now stands over a group of his own. Tap an answer to the voices on the table. There are several plausible places to put the beat, and the pleasure increases considerably once you decide to stick with one.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Chano%20Pozo%20y%20su%20Conjunto%20Seven%20Seven",
+      "spotifyPositions": [
         21
-      ]
+      ],
+      "spotifyPosition": 21
     },
     {
       "id": "1947-02-13-deep-song",
@@ -733,11 +733,7 @@
       "artist": "Billie Holiday with Bob Haggart and His Orchestra",
       "title": "Deep Song",
       "pass": 1,
-      "spotify": null,
-      "note": "A low note can make a singer sound confidential. Holiday sometimes gets the opposite effect. There’s a public gravity to the way she sets down the words here, as though a private sorrow had acquired a much larger constituency.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Billie%20Holiday%20with%20Bob%20Haggart%20and%20His%20Orchestra%20Deep%20Song",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:0vgSBF68AFhF0WLB6AyklP",
         "title": "Deep Song",
         "artists": [
@@ -750,9 +746,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/0vgSBF68AFhF0WLB6AyklP"
       },
-      "previewPositions": [
+      "note": "A low note can make a singer sound confidential. Holiday sometimes gets the opposite effect. There’s a public gravity to the way she sets down the words here, as though a private sorrow had acquired a much larger constituency.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Billie%20Holiday%20with%20Bob%20Haggart%20and%20His%20Orchestra%20Deep%20Song",
+      "spotifyPositions": [
         22
-      ]
+      ],
+      "spotifyPosition": 22
     },
     {
       "id": "1947-02-13-solitude",
@@ -762,11 +762,7 @@
       "artist": "Billie Holiday with Bob Haggart and His Orchestra",
       "title": "Solitude",
       "pass": 1,
-      "spotify": null,
-      "note": "Ellington’s melody gives Holiday a long stretch of open road. Notice where she chooses to stop. The silence between two thoughts can tell us nearly as much about the condition in the title as the sound she makes when she starts again.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Billie%20Holiday%20with%20Bob%20Haggart%20and%20His%20Orchestra%20Solitude",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:7sjHLdbcPZhPdU2RAHRRp1",
         "title": "Solitude",
         "artists": [
@@ -779,9 +775,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/7sjHLdbcPZhPdU2RAHRRp1"
       },
-      "previewPositions": [
+      "note": "Ellington’s melody gives Holiday a long stretch of open road. Notice where she chooses to stop. The silence between two thoughts can tell us nearly as much about the condition in the title as the sound she makes when she starts again.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Billie%20Holiday%20with%20Bob%20Haggart%20and%20His%20Orchestra%20Solitude",
+      "spotifyPositions": [
         23
-      ]
+      ],
+      "spotifyPosition": 23
     },
     {
       "id": "1947-02-19-dark-shadows",
@@ -791,11 +791,7 @@
       "artist": "Charlie Parker Quartet with Earl Coleman",
       "title": "Dark Shadows",
       "pass": 1,
-      "spotify": null,
-      "note": "Earl Coleman brings a singer’s sense of how long a phrase ought to be to a group that includes two very independent thinkers. Listen for the space Parker and pianist Erroll Garner can find around a single long note of Coleman’s.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Charlie%20Parker%20Quartet%20with%20Earl%20Coleman%20Dark%20Shadows",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:2fK6yb3GXGNjVMleTc9Gck",
         "title": "Dark Shadows",
         "artists": [
@@ -808,9 +804,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/2fK6yb3GXGNjVMleTc9Gck"
       },
-      "previewPositions": [
+      "note": "Earl Coleman brings a singer’s sense of how long a phrase ought to be to a group that includes two very independent thinkers. Listen for the space Parker and pianist Erroll Garner can find around a single long note of Coleman’s.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Charlie%20Parker%20Quartet%20with%20Earl%20Coleman%20Dark%20Shadows",
+      "spotifyPositions": [
         24
-      ]
+      ],
+      "spotifyPosition": 24
     },
     {
       "id": "1947-02-19-cool-blues",
@@ -820,11 +820,7 @@
       "artist": "Charlie Parker Quartet",
       "title": "Cool Blues",
       "pass": 1,
-      "spotify": null,
-      "note": "With the singer gone, the piano becomes much easier to follow. Garner can be positively stubborn about marking the beat with one hand while the other seems to share Parker’s conviction that a phrase can begin almost anywhere.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Charlie%20Parker%20Quartet%20Cool%20Blues",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:6h4gPB7uPnmRowr9chBnc4",
         "title": "Cool Blues",
         "artists": [
@@ -837,10 +833,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/6h4gPB7uPnmRowr9chBnc4"
       },
-      "previewPositions": [
+      "note": "With the singer gone, the piano becomes much easier to follow. Garner can be positively stubborn about marking the beat with one hand while the other seems to share Parker’s conviction that a phrase can begin almost anywhere.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Charlie%20Parker%20Quartet%20Cool%20Blues",
+      "review": "Confirm D1054-C against similarly named takes.",
+      "spotifyPositions": [
         25
       ],
-      "review": "Confirm D1054-C against similarly named takes."
+      "spotifyPosition": 25
     },
     {
       "id": "1947-02-24-oop-pop-a-da",
@@ -850,11 +850,7 @@
       "artist": "Babs’ 3 Bips and a Bop",
       "title": "Oop-Pop-A-Da",
       "pass": 1,
-      "spotify": null,
-      "note": "Babs Gonzales has a small treasury of syllables that do the work of a brass section. Say the title in time with him. Tadd Dameron is at the piano, and the discography gives him a share of the singing too.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Babs%E2%80%99%203%20Bips%20and%20a%20Bop%20Oop-Pop-A-Da",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:6bcNWtP5OH0wx6MHssLOFx",
         "title": "Oop-Pop-A-Da",
         "artists": [
@@ -867,9 +863,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/6bcNWtP5OH0wx6MHssLOFx"
       },
-      "previewPositions": [
+      "note": "Babs Gonzales has a small treasury of syllables that do the work of a brass section. Say the title in time with him. Tadd Dameron is at the piano, and the discography gives him a share of the singing too.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Babs%E2%80%99%203%20Bips%20and%20a%20Bop%20Oop-Pop-A-Da",
+      "spotifyPositions": [
         26
-      ]
+      ],
+      "spotifyPosition": 26
     },
     {
       "id": "1947-02-26-relaxin-at-camarillo",
@@ -879,11 +879,7 @@
       "artist": "Charlie Parker’s New Stars",
       "title": "Relaxin’ at Camarillo",
       "pass": 1,
-      "spotify": null,
-      "note": "Take the title at its word for a moment. There’s a remarkable ease to the way this tune fits the blues. You can keep your place by waiting for the same corners to come round while Parker takes a fresh line through each one.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Charlie%20Parker%E2%80%99s%20New%20Stars%20Relaxin%E2%80%99%20at%20Camarillo",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:7xEgqgBLGP3khD1ZAejFgl",
         "title": "Relaxin' At Camarillo",
         "artists": [
@@ -896,9 +892,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/7xEgqgBLGP3khD1ZAejFgl"
       },
-      "previewPositions": [
+      "note": "Take the title at its word for a moment. There’s a remarkable ease to the way this tune fits the blues. You can keep your place by waiting for the same corners to come round while Parker takes a fresh line through each one.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Charlie%20Parker%E2%80%99s%20New%20Stars%20Relaxin%E2%80%99%20at%20Camarillo",
+      "spotifyPositions": [
         27
-      ]
+      ],
+      "spotifyPosition": 27
     },
     {
       "id": "1947-02-26-cheers",
@@ -908,11 +908,7 @@
       "artist": "Charlie Parker’s New Stars",
       "title": "Cheers",
       "pass": 1,
-      "spotify": null,
-      "note": "Howard McGhee supplies the tune as well as the trumpet. A third voice has joined him and Parker out front. Give Wardell Gray’s tenor a good hearing here. In June he’ll have another tenor player to contend with.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Charlie%20Parker%E2%80%99s%20New%20Stars%20Cheers",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:5L59iwmuYwPB7vTCs6qsgk",
         "title": "Cheers",
         "artists": [
@@ -925,9 +921,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/5L59iwmuYwPB7vTCs6qsgk"
       },
-      "previewPositions": [
+      "note": "Howard McGhee supplies the tune as well as the trumpet. A third voice has joined him and Parker out front. Give Wardell Gray’s tenor a good hearing here. In June he’ll have another tenor player to contend with.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Charlie%20Parker%E2%80%99s%20New%20Stars%20Cheers",
+      "spotifyPositions": [
         28
-      ]
+      ],
+      "spotifyPosition": 28
     },
     {
       "id": "1947-03-05-gabardine-and-serge",
@@ -937,11 +937,7 @@
       "artist": "Serge Chaloff Sextet",
       "title": "Gabardine and Serge",
       "pass": 1,
-      "spotify": null,
-      "note": "Serge Chaloff takes the big saxophone we found anchoring Ellington’s reeds and heads a sextet with it. Listen for the lightness with which he can change direction and for the extra weight his sound gives the other horns when he rejoins them.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Serge%20Chaloff%20Sextet%20Gabardine%20and%20Serge",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:6qzC3pB0XuKemNx922ENaK",
         "title": "Gabardine and Serge",
         "artists": [
@@ -954,9 +950,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/6qzC3pB0XuKemNx922ENaK"
       },
-      "previewPositions": [
+      "note": "Serge Chaloff takes the big saxophone we found anchoring Ellington’s reeds and heads a sextet with it. Listen for the lightness with which he can change direction and for the extra weight his sound gives the other horns when he rejoins them.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Serge%20Chaloff%20Sextet%20Gabardine%20and%20Serge",
+      "spotifyPositions": [
         29
-      ]
+      ],
+      "spotifyPosition": 29
     },
     {
       "id": "1947-03-19-oh-lady-be-good",
@@ -966,11 +966,7 @@
       "artist": "Ella Fitzgerald with Bob Haggart’s Orchestra",
       "title": "Oh, Lady Be Good!",
       "pass": 1,
-      "spotify": null,
-      "note": "Fitzgerald starts with a Gershwin song and makes a second tune out of syllables of her own. Try repeating just one of her invented phrases, right down to the consonants.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Ella%20Fitzgerald%20with%20Bob%20Haggart%E2%80%99s%20Orchestra%20Oh%2C%20Lady%20Be%20Good!",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:4QfwBjaq7OprjSZss5Qle3",
         "title": "Oh Lady Be Good",
         "artists": [
@@ -983,9 +979,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/4QfwBjaq7OprjSZss5Qle3"
       },
-      "previewPositions": [
+      "note": "Fitzgerald starts with a Gershwin song and makes a second tune out of syllables of her own. Try repeating just one of her invented phrases, right down to the consonants.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Ella%20Fitzgerald%20with%20Bob%20Haggart%E2%80%99s%20Orchestra%20Oh%2C%20Lady%20Be%20Good!",
+      "spotifyPositions": [
         30
-      ]
+      ],
+      "spotifyPosition": 30
     },
     {
       "id": "1947-04-02-jet-propelled-papa",
@@ -995,11 +995,7 @@
       "artist": "Helen Humes with Buck Clayton’s Orchestra",
       "title": "Jet Propelled Papa",
       "pass": 1,
-      "spotify": null,
-      "note": "Helen Humes has a light, almost girlish sound and a very grown-up sense of humor. Buck Clayton’s trumpet makes an excellent accomplice. Pay attention to how long the musicians let one of her observations hang in the air.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Helen%20Humes%20with%20Buck%20Clayton%E2%80%99s%20Orchestra%20Jet%20Propelled%20Papa",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:766I2HSuIXBgCFBRrYMOpv",
         "title": "Jet Propelled Papa",
         "artists": [
@@ -1012,9 +1008,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/766I2HSuIXBgCFBRrYMOpv"
       },
-      "previewPositions": [
+      "note": "Helen Humes has a light, almost girlish sound and a very grown-up sense of humor. Buck Clayton’s trumpet makes an excellent accomplice. Pay attention to how long the musicians let one of her observations hang in the air.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Helen%20Humes%20with%20Buck%20Clayton%E2%80%99s%20Orchestra%20Jet%20Propelled%20Papa",
+      "spotifyPositions": [
         31
-      ]
+      ],
+      "spotifyPosition": 31
     },
     {
       "id": "1947-04-02-blue-and-sentimental",
@@ -1024,11 +1024,7 @@
       "artist": "Helen Humes with Buck Clayton’s Orchestra",
       "title": "Blue and Sentimental",
       "pass": 1,
-      "spotify": null,
-      "note": "Walter Page and Jo Jones give Humes an uncommonly comfortable place to sing a slow song. The trick is to keep it moving even when the singer seems inclined to stay a little longer on a favorite word.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Helen%20Humes%20with%20Buck%20Clayton%E2%80%99s%20Orchestra%20Blue%20and%20Sentimental",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:0uc6Bp8OZQDXaNR0U4HKMg",
         "title": "Blue and Sentimental",
         "artists": [
@@ -1041,9 +1037,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/0uc6Bp8OZQDXaNR0U4HKMg"
       },
-      "previewPositions": [
+      "note": "Walter Page and Jo Jones give Humes an uncommonly comfortable place to sing a slow song. The trick is to keep it moving even when the singer seems inclined to stay a little longer on a favorite word.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Helen%20Humes%20with%20Buck%20Clayton%E2%80%99s%20Orchestra%20Blue%20and%20Sentimental",
+      "spotifyPositions": [
         32
-      ]
+      ],
+      "spotifyPosition": 32
     },
     {
       "id": "1947-04-02-confessin",
@@ -1053,11 +1053,7 @@
       "artist": "Lester Young",
       "title": "Confessin’",
       "pass": 2,
-      "spotify": null,
-      "note": "The words of this song begin with a confession. Young can make the tenor sound almost as reluctant to get it out as a bashful singer might be. Count the spaces he allows himself in a single chorus.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Lester%20Young%20Confessin%E2%80%99",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:0x5aRZLmW64quXgFJ0IYvu",
         "title": "I'm Confessin' (That I Love Your) - Remastered 1995",
         "artists": [
@@ -1070,9 +1066,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/0x5aRZLmW64quXgFJ0IYvu"
       },
-      "previewPositions": [
+      "note": "The words of this song begin with a confession. Young can make the tenor sound almost as reluctant to get it out as a bashful singer might be. Count the spaces he allows himself in a single chorus.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Lester%20Young%20Confessin%E2%80%99",
+      "spotifyPositions": [
         33
-      ]
+      ],
+      "spotifyPosition": 33
     },
     {
       "id": "1947-04-10-hurry-on-down",
@@ -1082,11 +1082,7 @@
       "artist": "Nellie Lutcher and Her Rhythm",
       "title": "Hurry on Down",
       "pass": 1,
-      "spotify": null,
-      "note": "Nellie Lutcher wants company in a hurry. At the piano she seems quite prepared to wait. That small discrepancy between the urgency of her message and the ease of its delivery is a good reason to accept the invitation.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Nellie%20Lutcher%20and%20Her%20Rhythm%20Hurry%20on%20Down",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:7AEkLfvWlkDiOoHkjFJaCI",
         "title": "Hurry On Down",
         "artists": [
@@ -1099,9 +1095,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/7AEkLfvWlkDiOoHkjFJaCI"
       },
-      "previewPositions": [
+      "note": "Nellie Lutcher wants company in a hurry. At the piano she seems quite prepared to wait. That small discrepancy between the urgency of her message and the ease of its delivery is a good reason to accept the invitation.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Nellie%20Lutcher%20and%20Her%20Rhythm%20Hurry%20on%20Down",
+      "spotifyPositions": [
         34
-      ]
+      ],
+      "spotifyPosition": 34
     },
     {
       "id": "1947-04-21-prelude-to-a-kiss",
@@ -1111,11 +1111,7 @@
       "artist": "Billy Eckstine and His Octet",
       "title": "Prelude to a Kiss",
       "pass": 1,
-      "spotify": null,
-      "note": "A listener could get so comfortable in the sound of Billy Eckstine’s baritone as to miss the difficulty of the song. Try singing along quietly. Ellington keeps slipping in notes a shade away from the ones you’re expecting.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Billy%20Eckstine%20and%20His%20Octet%20Prelude%20to%20a%20Kiss",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:7oHbUpcRbYS1HExnj1KQQJ",
         "title": "Prelude To A Kiss",
         "artists": [
@@ -1128,9 +1124,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/7oHbUpcRbYS1HExnj1KQQJ"
       },
-      "previewPositions": [
+      "note": "A listener could get so comfortable in the sound of Billy Eckstine’s baritone as to miss the difficulty of the song. Try singing along quietly. Ellington keeps slipping in notes a shade away from the ones you’re expecting.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Billy%20Eckstine%20and%20His%20Octet%20Prelude%20to%20a%20Kiss",
+      "spotifyPositions": [
         35
-      ]
+      ],
+      "spotifyPosition": 35
     },
     {
       "id": "1947-04-23-boogie-woogie-blue-plate",
@@ -1140,11 +1140,7 @@
       "artist": "Louis Jordan and His Tympany Five",
       "title": "Boogie Woogie Blue Plate",
       "pass": 3,
-      "spotify": null,
-      "note": "A lunch counter at noon has a rhythm of its own. Jordan has only to get the orders to the kitchen on time and he’s halfway to a song. Try fitting an extra dish into one of those calls. You’ll appreciate how carefully he’s worked out the accents of what sounds like a man talking as fast as he can.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Louis%20Jordan%20and%20His%20Tympany%20Five%20Boogie%20Woogie%20Blue%20Plate",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:4fgGvnft9bCLocEg3tX687",
         "title": "Boogie Woogie Blue Plate",
         "artists": [
@@ -1157,9 +1153,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/4fgGvnft9bCLocEg3tX687"
       },
-      "previewPositions": [
+      "note": "A lunch counter at noon has a rhythm of its own. Jordan has only to get the orders to the kitchen on time and he’s halfway to a song. Try fitting an extra dish into one of those calls. You’ll appreciate how carefully he’s worked out the accents of what sounds like a man talking as fast as he can.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Louis%20Jordan%20and%20His%20Tympany%20Five%20Boogie%20Woogie%20Blue%20Plate",
+      "spotifyPositions": [
         36
-      ]
+      ],
+      "spotifyPosition": 36
     },
     {
       "id": "1947-04-23-early-in-the-mornin",
@@ -1169,11 +1169,7 @@
       "artist": "Louis Jordan and His Tympany Five",
       "title": "Early in the Mornin’",
       "pass": 1,
-      "spotify": null,
-      "note": "Jordan has a morning to account for and very little inclination to get on with it. The loping accompaniment gives him time to examine the evidence. A band that can make people dance can also make getting out of bed sound like an undertaking.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Louis%20Jordan%20and%20His%20Tympany%20Five%20Early%20in%20the%20Mornin%E2%80%99",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:1VI5G0I6Wm6Kmq2mChN5sy",
         "title": "Early In The Mornin'",
         "artists": [
@@ -1186,9 +1182,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/1VI5G0I6Wm6Kmq2mChN5sy"
       },
-      "previewPositions": [
+      "note": "Jordan has a morning to account for and very little inclination to get on with it. The loping accompaniment gives him time to examine the evidence. A band that can make people dance can also make getting out of bed sound like an undertaking.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Louis%20Jordan%20and%20His%20Tympany%20Five%20Early%20in%20the%20Mornin%E2%80%99",
+      "spotifyPositions": [
         37
-      ]
+      ],
+      "spotifyPosition": 37
     },
     {
       "id": "1947-04-24-ol-man-river",
@@ -1198,11 +1198,7 @@
       "artist": "The Ravens",
       "title": "Ol’ Man River",
       "pass": 1,
-      "spotify": null,
-      "note": "Jimmy Ricks has the enviable advantage of being able to put a floor under a vocal group simply by opening his mouth. Follow the lowest singing voice. How much of the tune can you hear down there?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/The%20Ravens%20Ol%E2%80%99%20Man%20River",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:48brr5tXw2Cn5FYBUbVbXv",
         "title": "Ol' Man River",
         "artists": [
@@ -1215,9 +1211,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/48brr5tXw2Cn5FYBUbVbXv"
       },
-      "previewPositions": [
+      "note": "Jimmy Ricks has the enviable advantage of being able to put a floor under a vocal group simply by opening his mouth. Follow the lowest singing voice. How much of the tune can you hear down there?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/The%20Ravens%20Ol%E2%80%99%20Man%20River",
+      "spotifyPositions": [
         38
-      ]
+      ],
+      "spotifyPosition": 38
     },
     {
       "id": "1947-04-29-railroad-porters-blues",
@@ -1227,11 +1227,7 @@
       "artist": "Eddie “Cleanhead” Vinson and His Orchestra",
       "title": "Railroad Porter’s Blues",
       "pass": 1,
-      "spotify": null,
-      "note": "Our last volume left two trains on the line, one carrying Louis Jordan and one assembled by Duke Ellington. In St. Louis, Vinson puts a railroad employee in the picture. The job lends a particular point to the complaint in his voice.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Eddie%20%E2%80%9CCleanhead%E2%80%9D%20Vinson%20and%20His%20Orchestra%20Railroad%20Porter%E2%80%99s%20Blues",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:1MgbvyalAay0MaOeP2wcN0",
         "title": "Railroad Porter's Blues",
         "artists": [
@@ -1244,10 +1240,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/1MgbvyalAay0MaOeP2wcN0"
       },
-      "previewPositions": [
+      "note": "Our last volume left two trains on the line, one carrying Louis Jordan and one assembled by Duke Ellington. In St. Louis, Vinson puts a railroad employee in the picture. The job lends a particular point to the complaint in his voice.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Eddie%20%E2%80%9CCleanhead%E2%80%9D%20Vinson%20and%20His%20Orchestra%20Railroad%20Porter%E2%80%99s%20Blues",
+      "review": "Check Mercury 922. Exclude the 1986 live performance.",
+      "spotifyPositions": [
         39
       ],
-      "review": "Check Mercury 922. Exclude the 1986 live performance."
+      "spotifyPosition": 39
     },
     {
       "id": "1947-04-30-hes-a-real-gone-guy",
@@ -1257,11 +1257,7 @@
       "artist": "Nellie Lutcher and Her Rhythm",
       "title": "He’s a Real Gone Guy",
       "pass": 1,
-      "spotify": null,
-      "note": "Lutcher’s subject has made quite an impression. See how much mileage she gets out of a few words of approval. Her way of stretching one syllable and clipping the next gives the piano a rhythm it can take up immediately.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Nellie%20Lutcher%20and%20Her%20Rhythm%20He%E2%80%99s%20a%20Real%20Gone%20Guy",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:043QzucEEVktfk3pD4pUwX",
         "title": "He's A Real Gone Guy",
         "artists": [
@@ -1274,9 +1270,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/043QzucEEVktfk3pD4pUwX"
       },
-      "previewPositions": [
+      "note": "Lutcher’s subject has made quite an impression. See how much mileage she gets out of a few words of approval. Her way of stretching one syllable and clipping the next gives the piano a rhythm it can take up immediately.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Nellie%20Lutcher%20and%20Her%20Rhythm%20He%E2%80%99s%20a%20Real%20Gone%20Guy",
+      "spotifyPositions": [
         40
-      ]
+      ],
+      "spotifyPosition": 40
     },
     {
       "id": "1947-05-08-donna-lee",
@@ -1286,11 +1286,7 @@
       "artist": "Charlie Parker All Stars",
       "title": "Donna Lee",
       "pass": 1,
-      "spotify": null,
-      "note": "In January Powell played “Indiana” with a trio. Now he’s at the piano as Miles Davis and Charlie Parker set a new tune over those chords. A familiar stretch of harmony has acquired so many small turns that it takes two exceptionally nimble guides to show us around.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Charlie%20Parker%20All%20Stars%20Donna%20Lee",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:2u9OxJTn3Of4aMYp9K71kE",
         "title": "Donna Lee",
         "artists": [
@@ -1303,9 +1299,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/2u9OxJTn3Of4aMYp9K71kE"
       },
-      "previewPositions": [
+      "note": "In January Powell played “Indiana” with a trio. Now he’s at the piano as Miles Davis and Charlie Parker set a new tune over those chords. A familiar stretch of harmony has acquired so many small turns that it takes two exceptionally nimble guides to show us around.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Charlie%20Parker%20All%20Stars%20Donna%20Lee",
+      "spotifyPositions": [
         41
-      ]
+      ],
+      "spotifyPosition": 41
     },
     {
       "id": "1947-05-08-chasin-the-bird",
@@ -1315,11 +1315,7 @@
       "artist": "Charlie Parker All Stars",
       "title": "Chasin’ the Bird",
       "pass": 1,
-      "spotify": null,
-      "note": "If you’ve been taking it for granted that the trumpet will go wherever the alto goes, here’s a delightful complication. Listen through once for Davis alone. Parker has a second melody in progress, and each of the two makes sense by itself.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Charlie%20Parker%20All%20Stars%20Chasin%E2%80%99%20the%20Bird",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:0zwhH0xfs9CawQmbqZekby",
         "title": "Chasin' The Bird",
         "artists": [
@@ -1332,9 +1328,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/0zwhH0xfs9CawQmbqZekby"
       },
-      "previewPositions": [
+      "note": "If you’ve been taking it for granted that the trumpet will go wherever the alto goes, here’s a delightful complication. Listen through once for Davis alone. Parker has a second melody in progress, and each of the two makes sense by itself.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Charlie%20Parker%20All%20Stars%20Chasin%E2%80%99%20the%20Bird",
+      "spotifyPositions": [
         42
-      ]
+      ],
+      "spotifyPosition": 42
     },
     {
       "id": "1947-05-08-cheryl",
@@ -1344,11 +1344,7 @@
       "artist": "Charlie Parker All Stars",
       "title": "Cheryl",
       "pass": 1,
-      "spotify": null,
-      "note": "The blues gives us a chance to catch our breath. Take one trip around with Tommy Potter’s bass. The ground under the soloist turns out to be moving pretty briskly even when Parker seems to have all the time he wants.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Charlie%20Parker%20All%20Stars%20Cheryl",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:1s4wQeIUfbPTfpX30KdK6F",
         "title": "Cheryl",
         "artists": [
@@ -1361,9 +1357,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/1s4wQeIUfbPTfpX30KdK6F"
       },
-      "previewPositions": [
+      "note": "The blues gives us a chance to catch our breath. Take one trip around with Tommy Potter’s bass. The ground under the soloist turns out to be moving pretty briskly even when Parker seems to have all the time he wants.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Charlie%20Parker%20All%20Stars%20Cheryl",
+      "spotifyPositions": [
         43
-      ]
+      ],
+      "spotifyPosition": 43
     },
     {
       "id": "1947-05-08-buzzy",
@@ -1373,11 +1373,7 @@
       "artist": "Charlie Parker All Stars",
       "title": "Buzzy",
       "pass": 1,
-      "spotify": null,
-      "note": "The pleasures of keeping two blues from a single session begin with the first few seconds. How soon can you tell this one from “Cheryl”? Try substituting the opening of one for the other without losing the beat.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Charlie%20Parker%20All%20Stars%20Buzzy",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:4CxWk5HcYU8n8sKgcZd3n8",
         "title": "Buzzy",
         "artists": [
@@ -1390,9 +1386,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/4CxWk5HcYU8n8sKgcZd3n8"
       },
-      "previewPositions": [
+      "note": "The pleasures of keeping two blues from a single session begin with the first few seconds. How soon can you tell this one from “Cheryl”? Try substituting the opening of one for the other without losing the beat.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Charlie%20Parker%20All%20Stars%20Buzzy",
+      "spotifyPositions": [
         44
-      ]
+      ],
+      "spotifyPosition": 44
     },
     {
       "id": "1947-05-17-cornet-chop-suey",
@@ -1402,11 +1402,7 @@
       "artist": "Louis Armstrong at Town Hall",
       "title": "Cornet Chop Suey",
       "pass": 1,
-      "spotify": null,
-      "note": "Nine days later a New York audience got to hear Louis Armstrong revisit a piece many listeners knew from his Hot Five. The other horns have yet to join him. In their absence it’s particularly easy to hear how much variety one trumpet can supply.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Louis%20Armstrong%20at%20Town%20Hall%20Cornet%20Chop%20Suey",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:3ImLT4g4mm0A1v9w2HBjQE",
         "title": "Cornet Shop Suey - Live at Town Hall",
         "artists": [
@@ -1419,10 +1415,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/3ImLT4g4mm0A1v9w2HBjQE"
       },
-      "previewPositions": [
+      "note": "Nine days later a New York audience got to hear Louis Armstrong revisit a piece many listeners knew from his Hot Five. The other horns have yet to join him. In their absence it’s particularly easy to hear how much variety one trumpet can supply.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Louis%20Armstrong%20at%20Town%20Hall%20Cornet%20Chop%20Suey",
+      "review": "Spotify lists Cornet Shop Suey. The Town Hall credit and 2:54 timing match the quartet.",
+      "spotifyPositions": [
         45
       ],
-      "review": "Spotify lists Cornet Shop Suey. The Town Hall credit and 2:54 timing match the quartet."
+      "spotifyPosition": 45
     },
     {
       "id": "1947-05-17-dear-old-southland",
@@ -1432,11 +1432,7 @@
       "artist": "Louis Armstrong with Dick Cary",
       "title": "Dear Old Southland",
       "pass": 1,
-      "spotify": null,
-      "note": "Dick Cary has the piano and Armstrong has the rest of the stage to himself. Try marking time with a foot. You may find that a held trumpet note makes as strong a suggestion about where to put it down as a whole rhythm section would.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Louis%20Armstrong%20with%20Dick%20Cary%20Dear%20Old%20Southland",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:262mfCKpV5n4sLjM45lx19",
         "title": "Dear Old Southland - Live at Town Hall",
         "artists": [
@@ -1449,9 +1445,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/262mfCKpV5n4sLjM45lx19"
       },
-      "previewPositions": [
+      "note": "Dick Cary has the piano and Armstrong has the rest of the stage to himself. Try marking time with a foot. You may find that a held trumpet note makes as strong a suggestion about where to put it down as a whole rhythm section would.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Louis%20Armstrong%20with%20Dick%20Cary%20Dear%20Old%20Southland",
+      "spotifyPositions": [
         46
-      ]
+      ],
+      "spotifyPosition": 46
     },
     {
       "id": "1947-05-17-rockin-chair",
@@ -1461,11 +1461,7 @@
       "artist": "Louis Armstrong and Jack Teagarden",
       "title": "Rockin’ Chair",
       "pass": 1,
-      "spotify": null,
-      "note": "An old man has a list of things his son ought to be doing for him. The son, unfortunately, has a considerable gift for answering back. Armstrong and Teagarden time their interruptions with the easy familiarity of relatives who have had this conversation before.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Louis%20Armstrong%20and%20Jack%20Teagarden%20Rockin%E2%80%99%20Chair",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:5gEd02tvFnm4y3DGqhel8O",
         "title": "Rockin' Chair",
         "artists": [
@@ -1478,10 +1474,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/5gEd02tvFnm4y3DGqhel8O"
       },
-      "previewPositions": [
+      "note": "An old man has a list of things his son ought to be doing for him. The son, unfortunately, has a considerable gift for answering back. Armstrong and Teagarden time their interruptions with the easy familiarity of relatives who have had this conversation before.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Louis%20Armstrong%20and%20Jack%20Teagarden%20Rockin%E2%80%99%20Chair",
+      "review": "5:08 matches the concert timing closely. Verify Town Hall provenance and Teagarden.",
+      "spotifyPositions": [
         47
       ],
-      "review": "5:08 matches the concert timing closely. Verify Town Hall provenance and Teagarden."
+      "spotifyPosition": 47
     },
     {
       "id": "1947-05-23-atonement",
@@ -1491,11 +1491,7 @@
       "artist": "Lennie Tristano Trio",
       "title": "Atonement",
       "pass": 1,
-      "spotify": null,
-      "note": "In six days we’ve gone from two men conducting a family dispute to a pianist and guitarist who seem quite happy to talk at once. Follow Billy Bauer’s line until you can anticipate its direction. Then check where Tristano has got to.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Lennie%20Tristano%20Trio%20Atonement",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:3qs6CHLEx8SnWZyrjJTyXw",
         "title": "Atonement",
         "artists": [
@@ -1508,9 +1504,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/3qs6CHLEx8SnWZyrjJTyXw"
       },
-      "previewPositions": [
+      "note": "In six days we’ve gone from two men conducting a family dispute to a pianist and guitarist who seem quite happy to talk at once. Follow Billy Bauer’s line until you can anticipate its direction. Then check where Tristano has got to.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Lennie%20Tristano%20Trio%20Atonement",
+      "spotifyPositions": [
         48
-      ]
+      ],
+      "spotifyPosition": 48
     },
     {
       "id": "1947-06-05-mischievous-lady",
@@ -1520,11 +1520,7 @@
       "artist": "Dexter Gordon Quintet",
       "title": "Mischievous Lady",
       "pass": 1,
-      "spotify": null,
-      "note": "Put a trombone next to Dexter Gordon and you have two instruments quite at home in the same register. Melba Liston gives the ear a way to tell them apart. Listen for the smooth connection she can make between two notes and the bite with which she can separate them.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Dexter%20Gordon%20Quintet%20Mischievous%20Lady",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:0XqmugdlnhW4jc3EAGiUyw",
         "title": "Mischievous Lady",
         "artists": [
@@ -1538,10 +1534,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/0XqmugdlnhW4jc3EAGiUyw"
       },
-      "previewPositions": [
+      "note": "Put a trombone next to Dexter Gordon and you have two instruments quite at home in the same register. Melba Liston gives the ear a way to tell them apart. Listen for the smooth connection she can make between two notes and the bite with which she can separate them.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Dexter%20Gordon%20Quintet%20Mischievous%20Lady",
+      "review": "Check the Liston date against later sessions.",
+      "spotifyPositions": [
         49
       ],
-      "review": "Check the Liston date against later sessions."
+      "spotifyPosition": 49
     },
     {
       "id": "1947-06-10-play-piano-play",
@@ -1553,11 +1553,11 @@
       "pass": 3,
       "spotify": null,
       "note": "In February Erroll Garner had Charlie Parker for company on “Cool Blues.” Here he has to keep the whole enterprise going himself. Tap along with the chords in his left hand. When the tune seems to be falling a little behind, the temptation to slow down and wait for it is considerable. Resist it.",
-      "status": "pending",
+      "status": "gap",
       "search": "https://open.spotify.com/search/Erroll%20Garner%20Play%20Piano%20Play",
-      "candidate": null,
-      "previewPositions": [],
-      "review": "Body & Soul contains the 1951 performance. The target is the 1947 Dial D1091-C solo."
+      "review": "Body & Soul contains the 1951 performance. The target is the 1947 Dial D1091-C solo.",
+      "spotifyPositions": [],
+      "spotifyPosition": null
     },
     {
       "id": "1947-06-11-snatch-and-grab-it",
@@ -1567,11 +1567,7 @@
       "artist": "Julia Lee and Her Boy Friends",
       "title": "Snatch and Grab It",
       "pass": 3,
-      "spotify": null,
-      "note": "The advice Julia Lee has to offer concerns the importance of acting promptly when opportunity knocks. A sound piece of business counsel, surely. The Kansas City singer and pianist can get a second meaning out of it simply by letting us wait a little for the end of the sentence.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Julia%20Lee%20and%20Her%20Boy%20Friends%20Snatch%20and%20Grab%20It",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:2rw2d9v72231fvG6yIhZKq",
         "title": "(Opportunity Knocks But Once) Snatch And Grab It",
         "artists": [
@@ -1584,9 +1580,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/2rw2d9v72231fvG6yIhZKq"
       },
-      "previewPositions": [
+      "note": "The advice Julia Lee has to offer concerns the importance of acting promptly when opportunity knocks. A sound piece of business counsel, surely. The Kansas City singer and pianist can get a second meaning out of it simply by letting us wait a little for the end of the sentence.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Julia%20Lee%20and%20Her%20Boy%20Friends%20Snatch%20and%20Grab%20It",
+      "spotifyPositions": [
         50
-      ]
+      ],
+      "spotifyPosition": 50
     },
     {
       "id": "1947-06-12-the-chase",
@@ -1596,11 +1596,7 @@
       "artist": "Dexter Gordon and Wardell Gray",
       "title": "The Chase",
       "pass": 1,
-      "spotify": null,
-      "note": "A week later Gordon has a partner who plays exactly the same instrument. Start by picking the tenor whose sound seems lighter to you. Keep track of him as the distance between replies shortens. It gets wonderfully easy to lose a man in a party of two.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Dexter%20Gordon%20and%20Wardell%20Gray%20The%20Chase",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:1YokKoVjxgXkuFaEA89b65",
         "title": "The Chase",
         "artists": [
@@ -1614,10 +1610,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/1YokKoVjxgXkuFaEA89b65"
       },
-      "previewPositions": [
+      "note": "A week later Gordon has a partner who plays exactly the same instrument. Start by picking the tenor whose sound seems lighter to you. Keep track of him as the distance between replies shortens. It gets wonderfully easy to lose a man in a party of two.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Dexter%20Gordon%20and%20Wardell%20Gray%20The%20Chase",
+      "review": "6:40 transfer. Verify both parts and exclude false start.",
+      "spotifyPositions": [
         51
       ],
-      "review": "6:40 transfer. Verify both parts and exclude false start."
+      "spotifyPosition": 51
     },
     {
       "id": "1947-06-19-red-top",
@@ -1629,11 +1629,11 @@
       "pass": 1,
       "spotify": null,
       "note": "There’s a good test for a piece of instrumental music with ambitions on the jukebox. Can you sing enough of it to tell a friend which record to play? Gene Ammons gives us a particularly good chance with this one.",
-      "status": "pending",
+      "status": "gap",
       "search": "https://open.spotify.com/search/Gene%20Ammons%20and%20His%20Sextet%20Red%20Top",
-      "candidate": null,
-      "previewPositions": [],
-      "review": "Savoy’s Red Top is a 1953 performance. Seek Mercury 849-1 without the later vocal overdub."
+      "review": "Savoy’s Red Top is a 1953 performance. Seek Mercury 849-1 without the later vocal overdub.",
+      "spotifyPositions": [],
+      "spotifyPosition": null
     },
     {
       "id": "1947-07-02-tenderly",
@@ -1643,11 +1643,7 @@
       "artist": "Sarah Vaughan with George Treadwell’s Orchestra",
       "title": "Tenderly",
       "pass": 2,
-      "spotify": null,
-      "note": "Walter Gross’s melody gives Vaughan plenty of time to consider how she wants a note to end. Follow a single vowel from its quiet beginning through the moment the sound blossoms. There’s a whole phrase to be heard inside it.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Sarah%20Vaughan%20with%20George%20Treadwell%E2%80%99s%20Orchestra%20Tenderly",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:6TMoKdGcSIHjLfyzINFB5X",
         "title": "Tenderly",
         "artists": [
@@ -1660,10 +1656,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/6TMoKdGcSIHjLfyzINFB5X"
       },
-      "previewPositions": [
+      "note": "Walter Gross’s melody gives Vaughan plenty of time to consider how she wants a note to end. Follow a single vowel from its quiet beginning through the moment the sound blossoms. There’s a whole phrase to be heard inside it.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Sarah%20Vaughan%20with%20George%20Treadwell%E2%80%99s%20Orchestra%20Tenderly",
+      "review": "Check Musicraft 5872 against remakes.",
+      "spotifyPositions": [
         52
       ],
-      "review": "Check Musicraft 5872 against remakes."
+      "spotifyPosition": 52
     },
     {
       "id": "1947-07-06-the-hunt",
@@ -1673,11 +1673,7 @@
       "artist": "The Bopland Boys",
       "title": "The Hunt",
       "pass": 1,
-      "spotify": null,
-      "note": "At the Elks Auditorium in Los Angeles, Gordon and Gray have company on the stand and a roomful of interested parties out front. The performance ran to eight record sides. Give the crowd a hearing too. Its responses tell you which gambles paid off on the spot.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/The%20Bopland%20Boys%20The%20Hunt",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:78OtIsqUbYETcsKZCjKLxW",
         "title": "The Hunt (Rocks 'N' Shoals) - Live",
         "artists": [
@@ -1690,10 +1686,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/78OtIsqUbYETcsKZCjKLxW"
       },
-      "previewPositions": [
+      "note": "At the Elks Auditorium in Los Angeles, Gordon and Gray have company on the stand and a roomful of interested parties out front. The performance ran to eight record sides. Give the crowd a hearing too. Its responses tell you which gambles paid off on the spot.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/The%20Bopland%20Boys%20The%20Hunt",
+      "review": "18:09 Elks Club performance. Confirm all eight sides and the joins.",
+      "spotifyPositions": [
         53
       ],
-      "review": "18:09 Elks Club performance. Confirm all eight sides and the joins."
+      "spotifyPosition": 53
     },
     {
       "id": "1947-07-good-rocking-tonight",
@@ -1705,11 +1705,7 @@
       "artist": "Roy Brown",
       "title": "Good Rocking Tonight",
       "pass": 3,
-      "spotify": null,
-      "note": "Roy Brown brings news of a party. He has a preacher’s way of making the announcement itself an occasion, stretching a vowel until you begin to wonder where he’s going to find room for the rest of the words. Remember how he sings the news. We’ll get a second invitation in December.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Roy%20Brown%20Good%20Rocking%20Tonight",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:6tTyoUKse9egtto8Ceim7S",
         "title": "Good Rockin' Tonight",
         "artists": [
@@ -1722,10 +1718,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/6tTyoUKse9egtto8Ceim7S"
       },
-      "previewPositions": [
+      "note": "Roy Brown brings news of a party. He has a preacher’s way of making the announcement itself an occasion, stretching a vowel until you begin to wonder where he’s going to find room for the rest of the words. Remember how he sings the news. We’ll get a second invitation in December.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Roy%20Brown%20Good%20Rocking%20Tonight",
+      "review": "Check the three-minute Brown transfer against De Luxe 1093 and later versions.",
+      "spotifyPositions": [
         54
       ],
-      "review": "Check the three-minute Brown transfer against De Luxe 1093 and later versions."
+      "spotifyPosition": 54
     },
     {
       "id": "1947-07-18-september-song",
@@ -1735,11 +1735,7 @@
       "artist": "Quintette du Hot Club de France",
       "title": "September Song",
       "pass": 1,
-      "spotify": null,
-      "note": "Back in Paris, Django Reinhardt has Hubert Rostaing’s clarinet for a partner. Remember the violin on last year’s London records and hear what a difference the need to take a breath makes to the shape of the line.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Quintette%20du%20Hot%20Club%20de%20France%20September%20Song",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:01V7UC6cDwJMtPpZIw0gXE",
         "title": "September song",
         "artists": [
@@ -1752,9 +1748,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/01V7UC6cDwJMtPpZIw0gXE"
       },
-      "previewPositions": [
+      "note": "Back in Paris, Django Reinhardt has Hubert Rostaing’s clarinet for a partner. Remember the violin on last year’s London records and hear what a difference the need to take a breath makes to the shape of the line.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Quintette%20du%20Hot%20Club%20de%20France%20September%20Song",
+      "spotifyPositions": [
         55
-      ]
+      ],
+      "spotifyPosition": 55
     },
     {
       "id": "1947-07-18-brazil",
@@ -1764,11 +1764,7 @@
       "artist": "Quintette du Hot Club de France",
       "title": "Brazil",
       "pass": 1,
-      "spotify": null,
-      "note": "The tune gives a guitarist a particularly inviting rhythm to play against. Try carrying it along unchanged while Reinhardt goes his own way above it. The moments when the two coincide have the satisfying effect of a good rhyme.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Quintette%20du%20Hot%20Club%20de%20France%20Brazil",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:11y9VWAilrKseRlgMH0aYI",
         "title": "Brazil",
         "artists": [
@@ -1781,9 +1777,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/11y9VWAilrKseRlgMH0aYI"
       },
-      "previewPositions": [
+      "note": "The tune gives a guitarist a particularly inviting rhythm to play against. Try carrying it along unchanged while Reinhardt goes his own way above it. The moments when the two coincide have the satisfying effect of a good rhyme.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Quintette%20du%20Hot%20Club%20de%20France%20Brazil",
+      "spotifyPositions": [
         56
-      ]
+      ],
+      "spotifyPosition": 56
     },
     {
       "id": "1947-06-23-star-dust",
@@ -1795,11 +1795,7 @@
       "artist": "Lionel Hampton and the Just Jazz All Stars",
       "title": "Star Dust",
       "pass": 3,
-      "spotify": null,
-      "note": "A long evening of improvisation in California can have a very different temper from “The Hunt.” Here the attraction is a ballad everybody knows. Hampton can send a note ringing out across the auditorium and take his time deciding how much of Hoagy Carmichael’s tune to let us hear next.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Lionel%20Hampton%20and%20the%20Just%20Jazz%20All%20Stars%20Star%20Dust",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:4lBxRaKfNEQrQ8hbZNibbz",
         "title": "Star Dust - Live In Pasadena / 1947",
         "artists": [
@@ -1812,10 +1808,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/4lBxRaKfNEQrQ8hbZNibbz"
       },
-      "previewPositions": [
+      "note": "A long evening of improvisation in California can have a very different temper from “The Hunt.” Here the attraction is a ballad everybody knows. Hampton can send a note ringing out across the auditorium and take his time deciding how much of Hoagy Carmichael’s tune to let us hear next.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Lionel%20Hampton%20and%20the%20Just%20Jazz%20All%20Stars%20Star%20Dust",
+      "review": "Full 15:14 Pasadena transfer. Check the concert date and opening against the source.",
+      "spotifyPositions": [
         57
       ],
-      "review": "Full 15:14 Pasadena transfer. Check the concert date and opening against the source."
+      "spotifyPosition": 57
     },
     {
       "id": "1947-08-05-fool-that-i-am",
@@ -1825,11 +1825,7 @@
       "artist": "Dinah Washington with Dave Young’s Orchestra",
       "title": "Fool That I Am",
       "pass": 1,
-      "spotify": null,
-      "note": "The words admit a mistake. The voice leaves some doubt about who ought to be feeling sorry. Washington can give an ordinary vowel a hard, bright edge and bring us up short in the middle of a very pretty melody.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Dinah%20Washington%20with%20Dave%20Young%E2%80%99s%20Orchestra%20Fool%20That%20I%20Am",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:6iu0VehQpQyqE3ZZXLhPKF",
         "title": "Fool That I Am",
         "artists": [
@@ -1843,9 +1839,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/6iu0VehQpQyqE3ZZXLhPKF"
       },
-      "previewPositions": [
+      "note": "The words admit a mistake. The voice leaves some doubt about who ought to be feeling sorry. Washington can give an ordinary vowel a hard, bright edge and bring us up short in the middle of a very pretty melody.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Dinah%20Washington%20with%20Dave%20Young%E2%80%99s%20Orchestra%20Fool%20That%20I%20Am",
+      "spotifyPositions": [
         58
-      ]
+      ],
+      "spotifyPosition": 58
     },
     {
       "id": "1947-08-05-mean-and-evil-blues",
@@ -1855,11 +1855,7 @@
       "artist": "Dinah Washington with Dave Young’s Orchestra",
       "title": "Mean and Evil Blues",
       "pass": 1,
-      "spotify": null,
-      "note": "On the other side of Mercury 8050 Washington gets to be much more specific about the source of the trouble. There’s a special satisfaction in the way a repeated blues line lets her reconsider just how forcefully she wants to put the case.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Dinah%20Washington%20with%20Dave%20Young%E2%80%99s%20Orchestra%20Mean%20and%20Evil%20Blues",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:5vMTT9p8MX3t8UmOlSZQ68",
         "title": "Mean And Evil Blues",
         "artists": [
@@ -1873,9 +1869,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/5vMTT9p8MX3t8UmOlSZQ68"
       },
-      "previewPositions": [
+      "note": "On the other side of Mercury 8050 Washington gets to be much more specific about the source of the trouble. There’s a special satisfaction in the way a repeated blues line lets her reconsider just how forcefully she wants to put the case.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Dinah%20Washington%20with%20Dave%20Young%E2%80%99s%20Orchestra%20Mean%20and%20Evil%20Blues",
+      "spotifyPositions": [
         59
-      ]
+      ],
+      "spotifyPosition": 59
     },
     {
       "id": "1947-08-06-shufflin-the-boogie",
@@ -1887,11 +1887,11 @@
       "pass": 1,
       "spotify": null,
       "note": "Gene Ammons turns up in Albert Ammons’s band in Chicago. Try listening to the father’s left hand through a phrase from the son’s tenor. Family resemblance is a tricky thing to establish by ear, but agreement about the beat is easy to check.",
-      "status": "pending",
+      "status": "gap",
       "search": "https://open.spotify.com/search/Albert%20Ammons%20and%20His%20Rhythm%20Kings%20Shufflin%E2%80%99%20the%20Boogie",
-      "candidate": null,
-      "previewPositions": [],
-      "review": "No secure transfer of Albert Ammons’s Mercury 930-1. Similar titles returned other pianists."
+      "review": "No secure transfer of Albert Ammons’s Mercury 930-1. Similar titles returned other pianists.",
+      "spotifyPositions": [],
+      "spotifyPosition": null
     },
     {
       "id": "1947-08-14-milestones",
@@ -1901,11 +1901,7 @@
       "artist": "Miles Davis’ All Stars",
       "title": "Milestones",
       "pass": 1,
-      "spotify": null,
-      "note": "Davis has his name on the date and Parker has brought a tenor saxophone. The darker sound puts a little more daylight around the trumpet. Listen to how clearly Davis can make a point without having to force a single note.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Miles%20Davis%E2%80%99%20All%20Stars%20Milestones",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:5PG5lodLi8cfLkgYiWTYFx",
         "title": "Milestones",
         "artists": [
@@ -1918,10 +1914,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/5PG5lodLi8cfLkgYiWTYFx"
       },
-      "previewPositions": [
+      "note": "Davis has his name on the date and Parker has brought a tenor saxophone. The darker sound puts a little more daylight around the trumpet. Listen to how clearly Davis can make a point without having to force a single note.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Miles%20Davis%E2%80%99%20All%20Stars%20Milestones",
+      "review": "Savoy 2:37 master-takes transfer. Distinguish from the 1958 composition.",
+      "spotifyPositions": [
         60
       ],
-      "review": "Savoy 2:37 master-takes transfer. Distinguish from the 1958 composition."
+      "spotifyPosition": 60
     },
     {
       "id": "1947-08-14-little-willie-leaps",
@@ -1931,11 +1931,7 @@
       "artist": "Miles Davis’ All Stars",
       "title": "Little Willie Leaps",
       "pass": 1,
-      "spotify": null,
-      "note": "In May Bud Powell had the piano chair behind these two men. Today it belongs to John Lewis. Keep an ear on the length of his comments and on the amount of a solo he’s prepared to let go by without one.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Miles%20Davis%E2%80%99%20All%20Stars%20Little%20Willie%20Leaps",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:0E1s6gVI38CVCUMEyQnpQF",
         "title": "Little Willie Leaps",
         "artists": [
@@ -1949,9 +1945,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/0E1s6gVI38CVCUMEyQnpQF"
       },
-      "previewPositions": [
+      "note": "In May Bud Powell had the piano chair behind these two men. Today it belongs to John Lewis. Keep an ear on the length of his comments and on the amount of a solo he’s prepared to let go by without one.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Miles%20Davis%E2%80%99%20All%20Stars%20Little%20Willie%20Leaps",
+      "spotifyPositions": [
         61
-      ]
+      ],
+      "spotifyPosition": 61
     },
     {
       "id": "1947-08-14-half-nelson",
@@ -1961,11 +1961,7 @@
       "artist": "Miles Davis’ All Stars",
       "title": "Half Nelson",
       "pass": 1,
-      "spotify": null,
-      "note": "The tune has a neat way of making the beat seem to arrive a fraction sooner than expected. Follow Nelson Boyd’s bass for a few bars and then turn back to the trumpet. Most of the mischief is happening upstairs.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Miles%20Davis%E2%80%99%20All%20Stars%20Half%20Nelson",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:4YcIgPE7NqfcfhVtE9bqoB",
         "title": "Half Nelson",
         "artists": [
@@ -1978,10 +1974,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/4YcIgPE7NqfcfhVtE9bqoB"
       },
-      "previewPositions": [
+      "note": "The tune has a neat way of making the beat seem to arrive a fraction sooner than expected. Follow Nelson Boyd’s bass for a few bars and then turn back to the trumpet. Most of the mischief is happening upstairs.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Miles%20Davis%E2%80%99%20All%20Stars%20Half%20Nelson",
+      "review": "2:45 transfer on the master-takes set replaces the 2:52 candidate. Confirm take 2 by ear.",
+      "spotifyPositions": [
         62
       ],
-      "review": "2:45 transfer on the master-takes set replaces the 2:52 candidate. Confirm take 2 by ear."
+      "spotifyPosition": 62
     },
     {
       "id": "1947-08-20-save-the-bones-for-henry-jones",
@@ -1991,11 +1991,7 @@
       "artist": "Johnny Mercer and the King Cole Trio",
       "title": "Save the Bones for Henry Jones",
       "pass": 1,
-      "spotify": null,
-      "note": "There’s a guest at dinner with an inconvenient dietary restriction. Mercer and Cole set about planning the meal with such courtesy that it takes a moment to register what they’re proposing to save for him. A straight face is a considerable musical asset.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Johnny%20Mercer%20and%20the%20King%20Cole%20Trio%20Save%20the%20Bones%20for%20Henry%20Jones",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:6t5aOpb994NkY436RjN7ei",
         "title": "Save The Bones For Henry Jones ('Cause Henry Don't Eat Meat)",
         "artists": [
@@ -2009,9 +2005,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/6t5aOpb994NkY436RjN7ei"
       },
-      "previewPositions": [
+      "note": "There’s a guest at dinner with an inconvenient dietary restriction. Mercer and Cole set about planning the meal with such courtesy that it takes a moment to register what they’re proposing to save for him. A straight face is a considerable musical asset.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Johnny%20Mercer%20and%20the%20King%20Cole%20Trio%20Save%20the%20Bones%20for%20Henry%20Jones",
+      "spotifyPositions": [
         63
-      ]
+      ],
+      "spotifyPosition": 63
     },
     {
       "id": "1947-08-22-nature-boy",
@@ -2021,11 +2021,7 @@
       "artist": "Nat King Cole",
       "title": "Nature Boy",
       "pass": 1,
-      "spotify": null,
-      "note": "In the space of two days Cole has gone from a dinner-table joke to a fable. Frank De Vol gives the story a strange, expansive setting. The voice at its center still sounds near enough to be addressing just one person.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Nat%20King%20Cole%20Nature%20Boy",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:3qvKGPeFL9DmGUpLNknUmk",
         "title": "Nature Boy - Remastered",
         "artists": [
@@ -2038,10 +2034,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/3qvKGPeFL9DmGUpLNknUmk"
       },
-      "previewPositions": [
+      "note": "In the space of two days Cole has gone from a dinner-table joke to a fable. Frank De Vol gives the story a strange, expansive setting. The voice at its center still sounds near enough to be addressing just one person.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Nat%20King%20Cole%20Nature%20Boy",
+      "review": "Keep the suffix of 2193 open.",
+      "spotifyPositions": [
         64
       ],
-      "review": "Keep the suffix of 2193 open."
+      "spotifyPosition": 64
     },
     {
       "id": "1947-08-22-oop-pop-a-da",
@@ -2051,11 +2051,7 @@
       "artist": "Dizzy Gillespie and His Orchestra",
       "title": "Oop-Pop-A-Da",
       "pass": 1,
-      "spotify": null,
-      "note": "Six months ago Babs Gonzales needed only a handful of musicians to put this across. Try singing his refrain against the weight of Gillespie’s orchestra. You may find yourself putting rather more effort into the last syllable.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Dizzy%20Gillespie%20and%20His%20Orchestra%20Oop-Pop-A-Da",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:1mSMUnhCJoJghh4Fblc5y5",
         "title": "Oop-Pop-A-Da - 1994 Remastered",
         "artists": [
@@ -2068,9 +2064,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/1mSMUnhCJoJghh4Fblc5y5"
       },
-      "previewPositions": [
+      "note": "Six months ago Babs Gonzales needed only a handful of musicians to put this across. Try singing his refrain against the weight of Gillespie’s orchestra. You may find yourself putting rather more effort into the last syllable.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Dizzy%20Gillespie%20and%20His%20Orchestra%20Oop-Pop-A-Da",
+      "spotifyPositions": [
         65
-      ]
+      ],
+      "spotifyPosition": 65
     },
     {
       "id": "1947-08-22-two-bass-hit",
@@ -2080,11 +2080,7 @@
       "artist": "Dizzy Gillespie and His Orchestra",
       "title": "Two Bass Hit",
       "pass": 1,
-      "spotify": null,
-      "note": "The name of the piece directs our attention to a man who can be hard to pick out in a band this size. Once you’ve found Ray Brown, count how many other parts seem to take their spring from the bass.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Dizzy%20Gillespie%20and%20His%20Orchestra%20Two%20Bass%20Hit",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:0z1REGxmhJZiwosWMltZMb",
         "title": "Two Bass Hit",
         "artists": [
@@ -2097,9 +2093,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/0z1REGxmhJZiwosWMltZMb"
       },
-      "previewPositions": [
+      "note": "The name of the piece directs our attention to a man who can be hard to pick out in a band this size. Once you’ve found Ray Brown, count how many other parts seem to take their spring from the bass.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Dizzy%20Gillespie%20and%20His%20Orchestra%20Two%20Bass%20Hit",
+      "spotifyPositions": [
         66
-      ]
+      ],
+      "spotifyPosition": 66
     },
     {
       "id": "1947-08-27-the-way-you-look-tonight",
@@ -2111,11 +2111,11 @@
       "pass": 2,
       "spotify": null,
       "note": "John Lewis has moved from the piano on Miles Davis’s date to the head of a band accompanying Kenny Hagood. A singer’s breath gives the horns a deadline. Listen for the way an answering figure clears just enough space for Hagood to begin again.",
-      "status": "pending",
+      "status": "gap",
       "search": "https://open.spotify.com/search/Kenny%20Hagood%20with%20John%20Lewis%E2%80%99s%20Orchestra%20The%20Way%20You%20Look%20Tonight",
-      "candidate": null,
-      "previewPositions": [],
-      "review": "No match for Hagood with the John Lewis orchestra under either credit or the Be Bop Boys anthology."
+      "review": "No match for Hagood with the John Lewis orchestra under either credit or the Be Bop Boys anthology.",
+      "spotifyPositions": [],
+      "spotifyPosition": null
     },
     {
       "id": "1947-09-05-hastings-street-bounce",
@@ -2127,11 +2127,11 @@
       "pass": 1,
       "spotify": null,
       "note": "A Detroit band gives a Detroit street a beat of its own. Start with the piano of T.J. Fowler and work your way out toward the horns. Try keeping Fowler’s pattern going when the saxophones take over.",
-      "status": "pending",
+      "status": "gap",
       "search": "https://open.spotify.com/search/Paul%20Williams%20Sextet%20Hastings%20Street%20Bounce",
-      "candidate": null,
-      "previewPositions": [],
-      "review": "No match for Savoy S3461. The Pepper Adams result belongs to a different session."
+      "review": "No match for Savoy S3461. The Pepper Adams result belongs to a different session.",
+      "spotifyPositions": [],
+      "spotifyPosition": null
     },
     {
       "id": "1947-09-12-move-on-up-a-little-higher",
@@ -2141,11 +2141,7 @@
       "artist": "Mahalia Jackson",
       "title": "Move On Up a Little Higher",
       "pass": 3,
-      "spotify": null,
-      "note": "It takes two sides of a record for Mahalia Jackson to make this ascent. Listen for a phrase you think she’s sung as fully as anyone could and wait for her to come round to it again. A little more weight on a syllable, a little less time between appeals, and the congregation has moved a step higher.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Mahalia%20Jackson%20Move%20On%20Up%20a%20Little%20Higher",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:1pZ09vPv0b3s4uAVCHbbIF",
         "title": "Move On Up a Little Higher, Pt. 1",
         "artists": [
@@ -2158,7 +2154,11 @@
         "playable": true,
         "url": "https://open.spotify.com/track/1pZ09vPv0b3s4uAVCHbbIF"
       },
-      "additionalCandidates": [
+      "note": "It takes two sides of a record for Mahalia Jackson to make this ascent. Listen for a phrase you think she’s sung as fully as anyone could and wait for her to come round to it again. A little more weight on a syllable, a little less time between appeals, and the congregation has moved a step higher.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Mahalia%20Jackson%20Move%20On%20Up%20a%20Little%20Higher",
+      "review": "The Original Apollo Sessions, parts 1 and 2. Exclude the two labeled alternates.",
+      "additionalSpotify": [
         {
           "uri": "spotify:track:1vTelYZLK2XAUaHMdIxs8J",
           "title": "Move On Up a Little Higher, Pt. 2",
@@ -2173,11 +2173,11 @@
           "url": "https://open.spotify.com/track/1vTelYZLK2XAUaHMdIxs8J"
         }
       ],
-      "previewPositions": [
+      "spotifyPositions": [
         67,
         68
       ],
-      "review": "The Original Apollo Sessions, parts 1 and 2. Exclude the two labeled alternates."
+      "spotifyPosition": 67
     },
     {
       "id": "1947-09-13-call-it-stormy-monday",
@@ -2189,11 +2189,7 @@
       "artist": "T-Bone Walker",
       "title": "Call It Stormy Monday (But Tuesday Is Just as Bad)",
       "pass": 3,
-      "spotify": null,
-      "note": "It’s going to be a long week. T-Bone Walker names a day and leaves his electric guitar to tell us how it went. Notice how a bent note can pick up the inflection of his voice. The two participants in this very civil exchange happen to be the same man.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/T-Bone%20Walker%20Call%20It%20Stormy%20Monday%20(But%20Tuesday%20Is%20Just%20as%20Bad)",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:7uMiAVsZy9Iash5gPsoTxe",
         "title": "Call It Stormy Monday But Tuesday Is Just As Bad",
         "artists": [
@@ -2206,10 +2202,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/7uMiAVsZy9Iash5gPsoTxe"
       },
-      "previewPositions": [
+      "note": "It’s going to be a long week. T-Bone Walker names a day and leaves his electric guitar to tell us how it went. Notice how a bent note can pick up the inflection of his voice. The two participants in this very civil exchange happen to be the same man.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/T-Bone%20Walker%20Call%20It%20Stormy%20Monday%20(But%20Tuesday%20Is%20Just%20as%20Bad)",
+      "review": "Check the Black & White master against Walker’s later Atlantic remake.",
+      "spotifyPositions": [
         69
       ],
-      "review": "Check the Black & White master against Walker’s later Atlantic remake."
+      "spotifyPosition": 69
     },
     {
       "id": "1947-09-23-czechoslovak-journey",
@@ -2219,11 +2219,7 @@
       "artist": "Graeme Bell and His Dixieland Jazz Band",
       "title": "Czechoslovak Journey",
       "pass": 3,
-      "spotify": null,
-      "note": "An Australian band went to Prague with a tune Graeme Bell had already been working on in Melbourne. The trip gave it a new name. Follow the trombone through the traffic of trumpet and clarinet and consider how far the musicians have carried a way of playing we first met in New Orleans.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Graeme%20Bell%20and%20His%20Dixieland%20Jazz%20Band%20Czechoslovak%20Journey",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:4x6Tpv30D0XAnEDxyMZsER",
         "title": "Czechoslovak Journey",
         "artists": [
@@ -2236,10 +2232,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/4x6Tpv30D0XAnEDxyMZsER"
       },
-      "previewPositions": [
+      "note": "An Australian band went to Prague with a tune Graeme Bell had already been working on in Melbourne. The trip gave it a new name. Follow the trombone through the traffic of trumpet and clarinet and consider how far the musicians have carried a way of playing we first met in New Orleans.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Graeme%20Bell%20and%20His%20Dixieland%20Jazz%20Band%20Czechoslovak%20Journey",
+      "review": "Prague and Paris collection. Check the Prague master against the later English version.",
+      "spotifyPositions": [
         70
       ],
-      "review": "Prague and Paris collection. Check the Prague master against the later English version."
+      "spotifyPosition": 70
     },
     {
       "id": "1947-09-26-the-squirrel",
@@ -2249,11 +2249,7 @@
       "artist": "Tadd Dameron Sextet featuring Fats Navarro",
       "title": "The Squirrel",
       "pass": 1,
-      "spotify": null,
-      "note": "Dameron can give three horns the fullness of a much larger group. Between Navarro’s trumpet and Charlie Rouse’s tenor, Ernie Henry’s alto has a particularly useful place. Try following the note in the middle of a chord as it moves to the next one.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Tadd%20Dameron%20Sextet%20featuring%20Fats%20Navarro%20The%20Squirrel",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:6dhRmAWuz4yzAos0bgjxIA",
         "title": "The Squirrel",
         "artists": [
@@ -2266,9 +2262,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/6dhRmAWuz4yzAos0bgjxIA"
       },
-      "previewPositions": [
+      "note": "Dameron can give three horns the fullness of a much larger group. Between Navarro’s trumpet and Charlie Rouse’s tenor, Ernie Henry’s alto has a particularly useful place. Try following the note in the middle of a chord as it moves to the next one.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Tadd%20Dameron%20Sextet%20featuring%20Fats%20Navarro%20The%20Squirrel",
+      "spotifyPositions": [
         71
-      ]
+      ],
+      "spotifyPosition": 71
     },
     {
       "id": "1947-09-26-our-delight",
@@ -2278,11 +2278,7 @@
       "artist": "Tadd Dameron Sextet featuring Fats Navarro",
       "title": "Our Delight",
       "pass": 1,
-      "spotify": null,
-      "note": "The first time we met this piece it took a substantial part of Gillespie’s orchestra to deliver it. Now the man who wrote it is at the piano. With only three horns to keep track of, the turns in the melody come into lovely focus.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Tadd%20Dameron%20Sextet%20featuring%20Fats%20Navarro%20Our%20Delight",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:4owb0Fjqod0dRhIB3clbpO",
         "title": "Our Delight",
         "artists": [
@@ -2295,9 +2291,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/4owb0Fjqod0dRhIB3clbpO"
       },
-      "previewPositions": [
+      "note": "The first time we met this piece it took a substantial part of Gillespie’s orchestra to deliver it. Now the man who wrote it is at the piano. With only three horns to keep track of, the turns in the melody come into lovely focus.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Tadd%20Dameron%20Sextet%20featuring%20Fats%20Navarro%20Our%20Delight",
+      "spotifyPositions": [
         72
-      ]
+      ],
+      "spotifyPosition": 72
     },
     {
       "id": "1947-09-26-dameronia",
@@ -2307,11 +2307,7 @@
       "artist": "Tadd Dameron Sextet featuring Fats Navarro",
       "title": "Dameronia",
       "pass": 1,
-      "spotify": null,
-      "note": "Some trumpeters announce a solo as a change of business. Navarro can make the first phrase of his own seem the most natural continuation of what the composer had in mind. See if you can put a finger on the dividing line.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Tadd%20Dameron%20Sextet%20featuring%20Fats%20Navarro%20Dameronia",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:7bITubUh6fzVPN4Hh9JUUM",
         "title": "Dameronia",
         "artists": [
@@ -2324,9 +2320,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/7bITubUh6fzVPN4Hh9JUUM"
       },
-      "previewPositions": [
+      "note": "Some trumpeters announce a solo as a change of business. Navarro can make the first phrase of his own seem the most natural continuation of what the composer had in mind. See if you can put a finger on the dividing line.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Tadd%20Dameron%20Sextet%20featuring%20Fats%20Navarro%20Dameronia",
+      "spotifyPositions": [
         73
-      ]
+      ],
+      "spotifyPosition": 73
     },
     {
       "id": "1947-09-29-confirmation",
@@ -2336,11 +2336,7 @@
       "artist": "Dizzy Gillespie Quintet with Charlie Parker",
       "title": "Confirmation",
       "pass": 1,
-      "spotify": null,
-      "note": "Last year we got to know “Confirmation” from a Gillespie record made in California without Parker. Here’s Parker at Carnegie Hall with the trumpeter. Once you recognize the tune, listen for the liberties its author allows himself in public.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Dizzy%20Gillespie%20Quintet%20with%20Charlie%20Parker%20Confirmation",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:2ZBbgCMwEcT32BbWnvp4vu",
         "title": "Confirmation",
         "artists": [
@@ -2354,10 +2350,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/2ZBbgCMwEcT32BbWnvp4vu"
       },
-      "previewPositions": [
+      "note": "Last year we got to know “Confirmation” from a Gillespie record made in California without Parker. Here’s Parker at Carnegie Hall with the trumpeter. Once you recognize the tune, listen for the liberties its author allows himself in public.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Dizzy%20Gillespie%20Quintet%20with%20Charlie%20Parker%20Confirmation",
+      "review": "5:35 concert candidate. Confirm Carnegie Hall.",
+      "spotifyPositions": [
         74
       ],
-      "review": "5:35 concert candidate. Confirm Carnegie Hall."
+      "spotifyPosition": 74
     },
     {
       "id": "1947-09-29-cubano-be-cubano-bop",
@@ -2369,11 +2369,11 @@
       "pass": 1,
       "spotify": null,
       "note": "It would be hard to guess from the quintet set how many different kinds of music Gillespie intended to put before this audience in one evening. Find the sound of Chano Pozo’s hands among the horns. Stay with it as the voices enter.",
-      "status": "pending",
+      "status": "gap",
       "search": "https://open.spotify.com/search/Dizzy%20Gillespie%20and%20His%20Orchestra%20Cubano%20Be%2C%20Cubano%20Bop",
-      "candidate": null,
-      "previewPositions": [],
-      "review": "No complete 7:14 Carnegie Hall performance identified. The two Victor studio recordings stay at guides 115–116."
+      "review": "No complete 7:14 Carnegie Hall performance identified. The two Victor studio recordings stay at guides 115–116.",
+      "spotifyPositions": [],
+      "spotifyPosition": null
     },
     {
       "id": "1947-10-10-nobody-loves-me",
@@ -2385,11 +2385,7 @@
       "artist": "Memphis Slim and His House Rockers",
       "title": "Nobody Loves Me",
       "pass": 3,
-      "spotify": null,
-      "note": "Memphis Slim has the whole day to feel sorry for himself. The piano is more economical. Listen to the little answers he can fit into the gaps in his own account of his troubles. If the song sounds familiar, try looking for it under the name “Every Day I Have the Blues.”",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Memphis%20Slim%20and%20His%20House%20Rockers%20Nobody%20Loves%20Me",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:7J9eDTwI3XKbLCBhdSD94q",
         "title": "Nobody Loves Me",
         "artists": [
@@ -2402,10 +2398,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/7J9eDTwI3XKbLCBhdSD94q"
       },
-      "previewPositions": [
+      "note": "Memphis Slim has the whole day to feel sorry for himself. The piano is more economical. Listen to the little answers he can fit into the gaps in his own account of his troubles. If the song sounds familiar, try looking for it under the name “Every Day I Have the Blues.”",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Memphis%20Slim%20and%20His%20House%20Rockers%20Nobody%20Loves%20Me",
+      "review": "Life Is Like That pairing points to the issued version. Compare UB21744 SS-2 against the alternate.",
+      "spotifyPositions": [
         75
       ],
-      "review": "Life Is Like That pairing points to the issued version. Compare UB21744 SS-2 against the alternate."
+      "spotifyPosition": 75
     },
     {
       "id": "1947-10-15-humph",
@@ -2415,11 +2415,7 @@
       "artist": "Thelonious Monk Sextet",
       "title": "Humph",
       "pass": 1,
-      "spotify": null,
-      "note": "It’s a good joke on anyone expecting an intimate introduction to a pianist that Monk should bring three horns to the occasion. Listen for the piano in the company of the band. A chord or two will often give away the author of the tune.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Thelonious%20Monk%20Sextet%20Humph",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:4GdTZYyOYcocYvaZL0WXEs",
         "title": "Humph",
         "artists": [
@@ -2432,9 +2428,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/4GdTZYyOYcocYvaZL0WXEs"
       },
-      "previewPositions": [
+      "note": "It’s a good joke on anyone expecting an intimate introduction to a pianist that Monk should bring three horns to the occasion. Listen for the piano in the company of the band. A chord or two will often give away the author of the tune.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Thelonious%20Monk%20Sextet%20Humph",
+      "spotifyPositions": [
         76
-      ]
+      ],
+      "spotifyPosition": 76
     },
     {
       "id": "1947-10-15-thelonious",
@@ -2444,11 +2444,7 @@
       "artist": "Thelonious Monk Sextet",
       "title": "Thelonious",
       "pass": 1,
-      "spotify": null,
-      "note": "How much tune can you make out of one pitch? Stay on that stubborn note while the other parts shift underneath. By the time you’ve heard it against several different chords you may have difficulty believing you’ve been singing the same note all along.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Thelonious%20Monk%20Sextet%20Thelonious",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:5sK4ge3kMCLBT4YTGrBRG4",
         "title": "Thelonious",
         "artists": [
@@ -2461,9 +2457,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/5sK4ge3kMCLBT4YTGrBRG4"
       },
-      "previewPositions": [
+      "note": "How much tune can you make out of one pitch? Stay on that stubborn note while the other parts shift underneath. By the time you’ve heard it against several different chords you may have difficulty believing you’ve been singing the same note all along.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Thelonious%20Monk%20Sextet%20Thelonious",
+      "spotifyPositions": [
         77
-      ]
+      ],
+      "spotifyPosition": 77
     },
     {
       "id": "1947-10-24-ruby-my-dear",
@@ -2473,11 +2473,7 @@
       "artist": "Thelonious Monk Trio",
       "title": "Ruby, My Dear",
       "pass": 1,
-      "spotify": null,
-      "note": "A pianist can decide how hard a note will strike the ear. What happens afterward is largely up to the instrument. Monk seems to have considered how long each of these sounds will last and just what company it ought to have as it fades.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Thelonious%20Monk%20Trio%20Ruby%2C%20My%20Dear",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:1PjvmeUrBN4mHw6LVTvkuz",
         "title": "Ruby, My Dear",
         "artists": [
@@ -2490,9 +2486,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/1PjvmeUrBN4mHw6LVTvkuz"
       },
-      "previewPositions": [
+      "note": "A pianist can decide how hard a note will strike the ear. What happens afterward is largely up to the instrument. Monk seems to have considered how long each of these sounds will last and just what company it ought to have as it fades.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Thelonious%20Monk%20Trio%20Ruby%2C%20My%20Dear",
+      "spotifyPositions": [
         78
-      ]
+      ],
+      "spotifyPosition": 78
     },
     {
       "id": "1947-10-24-well-you-neednt",
@@ -2502,11 +2502,7 @@
       "artist": "Thelonious Monk Trio",
       "title": "Well, You Needn’t",
       "pass": 1,
-      "spotify": null,
-      "note": "After a few trips through the opening you may begin to suspect that the musicians could keep the argument going indefinitely. Then the harmony starts climbing. Keep the old figure in mind until you hear how neatly Monk gets back down.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Thelonious%20Monk%20Trio%20Well%2C%20You%20Needn%E2%80%99t",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:2FTD2fNEz1anEwBzzV1bqt",
         "title": "Well You Needn't - Remastered",
         "artists": [
@@ -2519,9 +2515,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/2FTD2fNEz1anEwBzzV1bqt"
       },
-      "previewPositions": [
+      "note": "After a few trips through the opening you may begin to suspect that the musicians could keep the argument going indefinitely. Then the harmony starts climbing. Keep the old figure in mind until you hear how neatly Monk gets back down.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Thelonious%20Monk%20Trio%20Well%2C%20You%20Needn%E2%80%99t",
+      "spotifyPositions": [
         79
-      ]
+      ],
+      "spotifyPosition": 79
     },
     {
       "id": "1947-10-24-off-minor",
@@ -2531,11 +2531,7 @@
       "artist": "Thelonious Monk Trio",
       "title": "Off Minor",
       "pass": 1,
-      "spotify": null,
-      "note": "We’ve had most of a year to get used to Powell’s way with this tune. Now the composer has the piano, with Gene Ramey and Art Blakey. Decide which of the little catches in the music seem to belong to the piece itself.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Thelonious%20Monk%20Trio%20Off%20Minor",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:1xM2gUA52FCOdrk6T9eG3W",
         "title": "Off Minor - Rudy Van Gelder 24-Bit Mastering / 1998 Digital Remaster",
         "artists": [
@@ -2548,9 +2544,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/1xM2gUA52FCOdrk6T9eG3W"
       },
-      "previewPositions": [
+      "note": "We’ve had most of a year to get used to Powell’s way with this tune. Now the composer has the piano, with Gene Ramey and Art Blakey. Decide which of the little catches in the music seem to belong to the piece itself.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Thelonious%20Monk%20Trio%20Off%20Minor",
+      "spotifyPositions": [
         80
-      ]
+      ],
+      "spotifyPosition": 80
     },
     {
       "id": "1947-10-28-dewey-square",
@@ -2560,11 +2560,7 @@
       "artist": "Charlie Parker Quintet",
       "title": "Dewey Square",
       "pass": 1,
-      "spotify": null,
-      "note": "Back in New York, Parker has Duke Jordan at the piano. There’s a pleasure in listening to the way a pianist gets acquainted with a soloist’s habits. Where would you dare put a chord if you were waiting for that alto to take a breath?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Charlie%20Parker%20Quintet%20Dewey%20Square",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:1UfhFkRDh9TOAVJxtPlmvy",
         "title": "Dewey Square",
         "artists": [
@@ -2577,9 +2573,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/1UfhFkRDh9TOAVJxtPlmvy"
       },
-      "previewPositions": [
+      "note": "Back in New York, Parker has Duke Jordan at the piano. There’s a pleasure in listening to the way a pianist gets acquainted with a soloist’s habits. Where would you dare put a chord if you were waiting for that alto to take a breath?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Charlie%20Parker%20Quintet%20Dewey%20Square",
+      "spotifyPositions": [
         81
-      ]
+      ],
+      "spotifyPosition": 81
     },
     {
       "id": "1947-10-28-bird-of-paradise",
@@ -2589,11 +2589,7 @@
       "artist": "Charlie Parker Quintet",
       "title": "Bird of Paradise",
       "pass": 3,
-      "spotify": null,
-      "note": "In 1945 Gillespie and Parker gave us “All the Things You Are.” Go back to that record long enough to get the opening of the song into your head. Here you can follow the alto a considerable distance from the tune and still arrive with Parker at a chord you’ve been expecting all along.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Charlie%20Parker%20Quintet%20Bird%20of%20Paradise",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:6A1m6ZY73dfAHT5wd3GDoX",
         "title": "Bird Of Paradise",
         "artists": [
@@ -2606,10 +2602,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/6A1m6ZY73dfAHT5wd3GDoX"
       },
-      "previewPositions": [
+      "note": "In 1945 Gillespie and Parker gave us “All the Things You Are.” Go back to that record long enough to get the opening of the song into your head. Here you can follow the alto a considerable distance from the tune and still arrive with Parker at a chord you’ve been expecting all along.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Charlie%20Parker%20Quintet%20Bird%20of%20Paradise",
+      "review": "The 3:11 master-takes transfer fits take 3. Dial issued two different takes.",
+      "spotifyPositions": [
         82
       ],
-      "review": "The 3:11 master-takes transfer fits take 3. Dial issued two different takes."
+      "spotifyPosition": 82
     },
     {
       "id": "1947-10-28-embraceable-you",
@@ -2619,11 +2619,7 @@
       "artist": "Charlie Parker Quintet",
       "title": "Embraceable You",
       "pass": 1,
-      "spotify": null,
-      "note": "You may have to supply quite a bit of the Gershwin tune yourself. Parker begins with business of his own. The remarkable thing is how convincingly he can convey the tenderness of the song while leaving so much of its familiar melody to memory.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Charlie%20Parker%20Quintet%20Embraceable%20You",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:3eOW2XDq0glNCaZrFaQnr0",
         "title": "Embraceable You",
         "artists": [
@@ -2636,10 +2632,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/3eOW2XDq0glNCaZrFaQnr0"
       },
-      "previewPositions": [
+      "note": "You may have to supply quite a bit of the Gershwin tune yourself. Parker begins with business of his own. The remarkable thing is how convincingly he can convey the tenderness of the song while leaving so much of its familiar melody to memory.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Charlie%20Parker%20Quintet%20Embraceable%20You",
+      "review": "3:21. Compare the second take with the first.",
+      "spotifyPositions": [
         83
       ],
-      "review": "3:21. Compare the second take with the first."
+      "spotifyPosition": 83
     },
     {
       "id": "1947-10-28-the-tadd-walk",
@@ -2649,11 +2649,7 @@
       "artist": "Tadd Dameron Quintet",
       "title": "The Tadd Walk",
       "pass": 1,
-      "spotify": null,
-      "note": "The title offers a useful instruction. Walk a little way with the bass, then notice where the horns put their feet. That small difference in stride is part of what makes a Dameron tune stick.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Tadd%20Dameron%20Quintet%20The%20Tadd%20Walk",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:1CqRbTGQ5kUR3GrqFW0Bad",
         "title": "The Tadd Walk",
         "artists": [
@@ -2667,10 +2663,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/1CqRbTGQ5kUR3GrqFW0Bad"
       },
-      "previewPositions": [
+      "note": "The title offers a useful instruction. Walk a little way with the bass, then notice where the horns put their feet. That small difference in stride is part of what makes a Dameron tune stick.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Tadd%20Dameron%20Quintet%20The%20Tadd%20Walk",
+      "review": "Navarro credit. Confirm S3466-1 and ensemble.",
+      "spotifyPositions": [
         84
       ],
-      "review": "Navarro credit. Confirm S3466-1 and ensemble."
+      "spotifyPosition": 84
     },
     {
       "id": "1947-11-04-scrapple-from-the-apple",
@@ -2680,11 +2680,7 @@
       "artist": "Charlie Parker Quintet",
       "title": "Scrapple from the Apple",
       "pass": 1,
-      "spotify": null,
-      "note": "Fats Waller will get you a good way through this tune. At the middle you need a little help from George Gershwin. Try carrying “Honeysuckle Rose” under the first part and listen for the switch to the middle of “I Got Rhythm.”",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Charlie%20Parker%20Quintet%20Scrapple%20from%20the%20Apple",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:7ABLEsURi7u3TbL7t0wQ5m",
         "title": "Scrapple From The Apple",
         "artists": [
@@ -2697,9 +2693,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/7ABLEsURi7u3TbL7t0wQ5m"
       },
-      "previewPositions": [
+      "note": "Fats Waller will get you a good way through this tune. At the middle you need a little help from George Gershwin. Try carrying “Honeysuckle Rose” under the first part and listen for the switch to the middle of “I Got Rhythm.”",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Charlie%20Parker%20Quintet%20Scrapple%20from%20the%20Apple",
+      "spotifyPositions": [
         85
-      ]
+      ],
+      "spotifyPosition": 85
     },
     {
       "id": "1947-11-04-dont-blame-me",
@@ -2709,11 +2709,7 @@
       "artist": "Charlie Parker Quintet",
       "title": "Don’t Blame Me",
       "pass": 1,
-      "spotify": null,
-      "note": "For the price of a single record the buyer got a second look at Parker. On this side the question is how much can happen inside the span of one slow phrase. Give the notes he holds the same attention as the ones that flash by.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Charlie%20Parker%20Quintet%20Don%E2%80%99t%20Blame%20Me",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:2qcXlgk3onM6qzotLB6Sb4",
         "title": "Don't Blame Me",
         "artists": [
@@ -2726,9 +2722,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/2qcXlgk3onM6qzotLB6Sb4"
       },
-      "previewPositions": [
+      "note": "For the price of a single record the buyer got a second look at Parker. On this side the question is how much can happen inside the span of one slow phrase. Give the notes he holds the same attention as the ones that flash by.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Charlie%20Parker%20Quintet%20Don%E2%80%99t%20Blame%20Me",
+      "spotifyPositions": [
         86
-      ]
+      ],
+      "spotifyPosition": 86
     },
     {
       "id": "1947-11-05-long-gone",
@@ -2740,11 +2740,7 @@
       "artist": "Sonny Thompson with the Sharps and Flats",
       "title": "Long Gone",
       "pass": 3,
-      "spotify": null,
-      "note": "It takes only a few seconds to turn a record over. For Sonny Thompson and the Sharps and Flats the interval was closer to three weeks. Carry the beat from Arvid Garrett’s guitar on the first side over to Eddie Chamblee’s tenor on the second. Who would guess the musicians had gone home in between?",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Sonny%20Thompson%20with%20the%20Sharps%20and%20Flats%20Long%20Gone",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:1Dgp6YxfC0D23Zdew9fwZZ",
         "title": "Long Gone (Part 1)",
         "artists": [
@@ -2757,7 +2753,11 @@
         "playable": true,
         "url": "https://open.spotify.com/track/1Dgp6YxfC0D23Zdew9fwZZ"
       },
-      "additionalCandidates": [
+      "note": "It takes only a few seconds to turn a record over. For Sonny Thompson and the Sharps and Flats the interval was closer to three weeks. Carry the beat from Arvid Garrett’s guitar on the first side over to Eddie Chamblee’s tenor on the second. Who would guess the musicians had gone home in between?",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Sonny%20Thompson%20with%20the%20Sharps%20and%20Flats%20Long%20Gone",
+      "review": "Two transfers. Check the guitar side first and the tenor side second.",
+      "additionalSpotify": [
         {
           "uri": "spotify:track:2xqJN4OVfXbrIFESMiE21N",
           "title": "Long Gone (Part 2)",
@@ -2773,11 +2773,11 @@
           "url": "https://open.spotify.com/track/2xqJN4OVfXbrIFESMiE21N"
         }
       ],
-      "previewPositions": [
+      "spotifyPositions": [
         87,
         88
       ],
-      "review": "Two transfers. Check the guitar side first and the tenor side second."
+      "spotifyPosition": 87
     },
     {
       "id": "1947-11-10-midnight-sun",
@@ -2787,11 +2787,7 @@
       "artist": "Lionel Hampton and His Orchestra",
       "title": "Midnight Sun",
       "pass": 2,
-      "spotify": null,
-      "note": "The man who opened Volume 11 shouting “Hey! Ba-Ba-Re-Bop” has a quieter way of holding a room. The vibraphone lets Hampton leave a trail of sound behind a melody that keeps shifting the ground under our feet.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Lionel%20Hampton%20and%20His%20Orchestra%20Midnight%20Sun",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:6wWk9dwHh1qvvYpO3O0j2n",
         "title": "Midnight Sun",
         "artists": [
@@ -2804,9 +2800,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/6wWk9dwHh1qvvYpO3O0j2n"
       },
-      "previewPositions": [
+      "note": "The man who opened Volume 11 shouting “Hey! Ba-Ba-Re-Bop” has a quieter way of holding a room. The vibraphone lets Hampton leave a trail of sound behind a melody that keeps shifting the ground under our feet.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Lionel%20Hampton%20and%20His%20Orchestra%20Midnight%20Sun",
+      "spotifyPositions": [
         89
-      ]
+      ],
+      "spotifyPosition": 89
     },
     {
       "id": "1947-11-13-aint-misbehavin",
@@ -2816,11 +2816,7 @@
       "artist": "Dinah Washington",
       "title": "Ain’t Misbehavin’",
       "pass": 1,
-      "spotify": null,
-      "note": "Washington has very little company on this Chicago date. That makes it easier to attend to the evidence she offers in her own defense. A fraction of a beat’s hesitation can put a perfectly good alibi in doubt.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Dinah%20Washington%20Ain%E2%80%99t%20Misbehavin%E2%80%99",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:4MxMHGwV4KVAkqtH0JpXhC",
         "title": "Ain't Misbehavin'",
         "artists": [
@@ -2834,9 +2830,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/4MxMHGwV4KVAkqtH0JpXhC"
       },
-      "previewPositions": [
+      "note": "Washington has very little company on this Chicago date. That makes it easier to attend to the evidence she offers in her own defense. A fraction of a beat’s hesitation can put a perfectly good alibi in doubt.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Dinah%20Washington%20Ain%E2%80%99t%20Misbehavin%E2%80%99",
+      "spotifyPositions": [
         90
-      ]
+      ],
+      "spotifyPosition": 90
     },
     {
       "id": "1947-11-18-shimme-sha-wobble",
@@ -2848,11 +2848,11 @@
       "pass": 1,
       "spotify": null,
       "note": "Albert Nicholas and Baby Dodds were among the first people we heard in Volume 11. In New York nearly two years later they’re helping Mutt Carey keep several melodies aloft at once. Pick the clarinet and stay with it even when the trumpet insists on your attention.",
-      "status": "pending",
+      "status": "gap",
       "search": "https://open.spotify.com/search/Mutt%20Carey%20Shimme-Sha-Wobble",
-      "candidate": null,
-      "previewPositions": [],
-      "review": "No confirmed MC101 under Carey, Miller or the title variants. Keep the Savoy session open."
+      "review": "No confirmed MC101 under Carey, Miller or the title variants. Keep the Savoy session open.",
+      "spotifyPositions": [],
+      "spotifyPosition": null
     },
     {
       "id": "1947-11-19-chicken-shack-boogie",
@@ -2862,11 +2862,7 @@
       "artist": "Amos Milburn",
       "title": "Chicken Shack Boogie",
       "pass": 3,
-      "spotify": null,
-      "note": "Amos Milburn is giving directions to a place you might have some trouble finding on your own. While he tells you how to get there, his piano has already got you moving. Listen for the point at which Maxwell Davis’s tenor can take over the business of persuasion.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Amos%20Milburn%20Chicken%20Shack%20Boogie",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:0TXYf6MztvUCInMeNDm1f5",
         "title": "Chicken Shack Boogie",
         "artists": [
@@ -2879,10 +2875,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/0TXYf6MztvUCInMeNDm1f5"
       },
-      "previewPositions": [
+      "note": "Amos Milburn is giving directions to a place you might have some trouble finding on your own. While he tells you how to get there, his piano has already got you moving. Listen for the point at which Maxwell Davis’s tenor can take over the business of persuasion.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Amos%20Milburn%20Chicken%20Shack%20Boogie",
+      "review": "Check original Aladdin recording against Milburn’s later remakes.",
+      "spotifyPositions": [
         91
       ],
-      "review": "Check original Aladdin recording against Milburn’s later remakes."
+      "spotifyPosition": 91
     },
     {
       "id": "1947-11-21-in-walked-bud",
@@ -2892,11 +2892,7 @@
       "artist": "Thelonious Monk Quintet",
       "title": "In Walked Bud",
       "pass": 1,
-      "spotify": null,
-      "note": "In January Bud Powell sat down to play a piece by Monk. Now Bud gets to walk into one. Try fitting the title to the opening of the tune and notice how much extra lift Art Blakey can give it from the drums.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Thelonious%20Monk%20Quintet%20In%20Walked%20Bud",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:52JrOhDyRZHi7P6tVhSn0S",
         "title": "In Walked Bud",
         "artists": [
@@ -2909,9 +2905,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/52JrOhDyRZHi7P6tVhSn0S"
       },
-      "previewPositions": [
+      "note": "In January Bud Powell sat down to play a piece by Monk. Now Bud gets to walk into one. Try fitting the title to the opening of the tune and notice how much extra lift Art Blakey can give it from the drums.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Thelonious%20Monk%20Quintet%20In%20Walked%20Bud",
+      "spotifyPositions": [
         92
-      ]
+      ],
+      "spotifyPosition": 92
     },
     {
       "id": "1947-11-21-monks-mood",
@@ -2921,11 +2921,7 @@
       "artist": "Thelonious Monk Quintet",
       "title": "Monk’s Mood",
       "pass": 1,
-      "spotify": null,
-      "note": "The difficulty in humming this melody comes partly from having to wait. Monk gives a phrase time to make its full impression. When the next one arrives it can seem both a surprise and the only possible thing to follow.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Thelonious%20Monk%20Quintet%20Monk%E2%80%99s%20Mood",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:00hoJAeDBiFd9SPBfw6rqI",
         "title": "Monk's Mood - Rudy Van Gelder 24-Bit Mastering / 2001 Digital Remaster",
         "artists": [
@@ -2938,9 +2934,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/00hoJAeDBiFd9SPBfw6rqI"
       },
-      "previewPositions": [
+      "note": "The difficulty in humming this melody comes partly from having to wait. Monk gives a phrase time to make its full impression. When the next one arrives it can seem both a surprise and the only possible thing to follow.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Thelonious%20Monk%20Quintet%20Monk%E2%80%99s%20Mood",
+      "spotifyPositions": [
         93
-      ]
+      ],
+      "spotifyPosition": 93
     },
     {
       "id": "1947-11-21-round-about-midnight",
@@ -2950,11 +2950,7 @@
       "artist": "Thelonious Monk Quintet",
       "title": "’Round About Midnight",
       "pass": 1,
-      "spotify": null,
-      "note": "Gillespie had Milt Jackson’s vibraphone to keep a sound hanging in the air. Monk has a trumpet and an alto saxophone beside the piano. Compare the way the notes run into one another here with the little pools of ringing sound on the earlier record.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Thelonious%20Monk%20Quintet%20%E2%80%99Round%20About%20Midnight",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:1wl5b2lw3YagQtZiYZbQWP",
         "title": "'Round Midnight",
         "artists": [
@@ -2967,9 +2963,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/1wl5b2lw3YagQtZiYZbQWP"
       },
-      "previewPositions": [
+      "note": "Gillespie had Milt Jackson’s vibraphone to keep a sound hanging in the air. Monk has a trumpet and an alto saxophone beside the piano. Compare the way the notes run into one another here with the little pools of ringing sound on the earlier record.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Thelonious%20Monk%20Quintet%20%E2%80%99Round%20About%20Midnight",
+      "spotifyPositions": [
         94
-      ]
+      ],
+      "spotifyPosition": 94
     },
     {
       "id": "1947-11-24-up-above-my-head-i-hear-music-in-the-air",
@@ -2979,11 +2979,7 @@
       "artist": "Sister Rosetta Tharpe and Marie Knight with the Sam Price Trio",
       "title": "Up Above My Head I Hear Music in the Air",
       "pass": 1,
-      "spotify": null,
-      "note": "One voice reports hearing music overhead. The other has heard it too and seems unwilling to wait for the report to be completed. Try singing the answer. A fraction of a beat makes the difference between a polite acknowledgment and a delighted interruption.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Sister%20Rosetta%20Tharpe%20and%20Marie%20Knight%20with%20the%20Sam%20Price%20Trio%20Up%20Above%20My%20Head%20I%20Hear%20Music%20in%20the%20Air",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:6m9ZNpkKCQZVmXzC0R9iDd",
         "title": "Up Above My Head I Hear Music In The Air",
         "artists": [
@@ -2998,9 +2994,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/6m9ZNpkKCQZVmXzC0R9iDd"
       },
-      "previewPositions": [
+      "note": "One voice reports hearing music overhead. The other has heard it too and seems unwilling to wait for the report to be completed. Try singing the answer. A fraction of a beat makes the difference between a polite acknowledgment and a delighted interruption.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Sister%20Rosetta%20Tharpe%20and%20Marie%20Knight%20with%20the%20Sam%20Price%20Trio%20Up%20Above%20My%20Head%20I%20Hear%20Music%20in%20the%20Air",
+      "spotifyPositions": [
         95
-      ]
+      ],
+      "spotifyPosition": 95
     },
     {
       "id": "1947-11-25-manana",
@@ -3010,11 +3010,7 @@
       "artist": "Peggy Lee",
       "title": "Mañana",
       "pass": 3,
-      "spotify": null,
-      "note": "Peggy Lee and Dave Barbour wrote a very punctual refrain for a woman who can put off practically anything. Try anticipating the first syllable each time it comes around. There’s an uncomfortable bargain in the comedy. Lee’s assumed accent invites her audience to take a caricature of Mexican life as part of the joke.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Peggy%20Lee%20Ma%C3%B1ana",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:7pMP8U3zyxIqMHpN3WUjLl",
         "title": "Manana (Is Soon Enough For Me) - Remastered 1998",
         "artists": [
@@ -3027,9 +3023,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/7pMP8U3zyxIqMHpN3WUjLl"
       },
-      "previewPositions": [
+      "note": "Peggy Lee and Dave Barbour wrote a very punctual refrain for a woman who can put off practically anything. Try anticipating the first syllable each time it comes around. There’s an uncomfortable bargain in the comedy. Lee’s assumed accent invites her audience to take a caricature of Mexican life as part of the joke.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Peggy%20Lee%20Ma%C3%B1ana",
+      "spotifyPositions": [
         96
-      ]
+      ],
+      "spotifyPosition": 96
     },
     {
       "id": "1947-11-30-since-i-fell-for-you",
@@ -3039,11 +3039,7 @@
       "artist": "Louis Armstrong and His All Stars with Velma Middleton",
       "title": "Since I Fell for You",
       "pass": 2,
-      "spotify": null,
-      "note": "For the length of this song Velma Middleton has to make Symphony Hall hers. Listen to how comfortably she lets the band go on playing while she waits to come in with the next line.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Louis%20Armstrong%20and%20His%20All%20Stars%20with%20Velma%20Middleton%20Since%20I%20Fell%20for%20You",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:2Zhr8Fw5YWcEEiJtk8CAEX",
         "title": "Since I Fell For You - Live At Symphony Hall, Boston, MA/1947",
         "artists": [
@@ -3056,9 +3052,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/2Zhr8Fw5YWcEEiJtk8CAEX"
       },
-      "previewPositions": [
+      "note": "For the length of this song Velma Middleton has to make Symphony Hall hers. Listen to how comfortably she lets the band go on playing while she waits to come in with the next line.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Louis%20Armstrong%20and%20His%20All%20Stars%20with%20Velma%20Middleton%20Since%20I%20Fell%20for%20You",
+      "spotifyPositions": [
         97
-      ]
+      ],
+      "spotifyPosition": 97
     },
     {
       "id": "1947-12-01-inflation-blues",
@@ -3070,11 +3070,11 @@
       "pass": 1,
       "spotify": null,
       "note": "The man who was looking for work on “Choo Choo Ch’Boogie” could have found a job and still had plenty to complain about. Jordan has a gift for translating an economic abstraction into the contents of a shopping bag.",
-      "status": "pending",
+      "status": "gap",
       "search": "https://open.spotify.com/search/Louis%20Jordan%20and%20His%20Tympany%20Five%20Inflation%20Blues",
-      "candidate": null,
-      "previewPositions": [],
-      "review": "No match for Jordan’s Decca L4594. Ration Blues and the McVea and King recordings are different selections."
+      "review": "No match for Jordan’s Decca L4594. Ration Blues and the McVea and King recordings are different selections.",
+      "spotifyPositions": [],
+      "spotifyPosition": null
     },
     {
       "id": "1947-12-04-the-duel",
@@ -3084,11 +3084,7 @@
       "artist": "Dexter Gordon and Teddy Edwards",
       "title": "The Duel",
       "pass": 1,
-      "spotify": null,
-      "note": "Another pair of tenors and another two sides of a record. This time Teddy Edwards takes the other chair. If you thought you had Gordon identified in June, try finding him again with a new opponent and Jimmy Rowles at the piano.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Dexter%20Gordon%20and%20Teddy%20Edwards%20The%20Duel",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:5DZxpTIZcftkkhn1iuVaZ3",
         "title": "The Duel",
         "artists": [
@@ -3102,10 +3098,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/5DZxpTIZcftkkhn1iuVaZ3"
       },
-      "previewPositions": [
+      "note": "Another pair of tenors and another two sides of a record. This time Teddy Edwards takes the other chair. If you thought you had Gordon identified in June, try finding him again with a new opponent and Jimmy Rowles at the piano.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Dexter%20Gordon%20and%20Teddy%20Edwards%20The%20Duel",
+      "review": "7:26 transfer. Confirm DD and DF against Horning In.",
+      "spotifyPositions": [
         98
       ],
-      "review": "7:26 transfer. Confirm DD and DF against Horning In."
+      "spotifyPosition": 98
     },
     {
       "id": "1947-12-05-nostalgia",
@@ -3115,11 +3115,7 @@
       "artist": "Fats Navarro Quintet",
       "title": "Nostalgia",
       "pass": 1,
-      "spotify": null,
-      "note": "Navarro has Dameron back at the piano and Charlie Rouse beside him. Without the alto that filled out the September sextet, you can hear particularly well the way Rouse’s tenor lends substance to the lower edge of a trumpet phrase.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Fats%20Navarro%20Quintet%20Nostalgia",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:4RyS8hDgZJOf5jzJDwxZc6",
         "title": "Nostalgia",
         "artists": [
@@ -3132,9 +3128,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/4RyS8hDgZJOf5jzJDwxZc6"
       },
-      "previewPositions": [
+      "note": "Navarro has Dameron back at the piano and Charlie Rouse beside him. Without the alto that filled out the September sextet, you can hear particularly well the way Rouse’s tenor lends substance to the lower edge of a trumpet phrase.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Fats%20Navarro%20Quintet%20Nostalgia",
+      "spotifyPositions": [
         99
-      ]
+      ],
+      "spotifyPosition": 99
     },
     {
       "id": "1947-12-06-the-peanut-vendor",
@@ -3144,11 +3144,7 @@
       "artist": "Stan Kenton and His Orchestra",
       "title": "The Peanut Vendor",
       "pass": 1,
-      "spotify": null,
-      "note": "The street cry at the heart of this Cuban song has to carry a considerable distance in Kenton’s orchestra. Try keeping hold of its shape while the brass builds up around it. A tiny piece of melody can put a very large band to work.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Stan%20Kenton%20and%20His%20Orchestra%20The%20Peanut%20Vendor",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:4Bsym9x55B9lkzvmRIZzNc",
         "title": "The Peanut Vendor",
         "artists": [
@@ -3161,9 +3157,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/4Bsym9x55B9lkzvmRIZzNc"
       },
-      "previewPositions": [
+      "note": "The street cry at the heart of this Cuban song has to carry a considerable distance in Kenton’s orchestra. Try keeping hold of its shape while the brass builds up around it. A tiny piece of melody can put a very large band to work.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Stan%20Kenton%20and%20His%20Orchestra%20The%20Peanut%20Vendor",
+      "spotifyPositions": [
         100
-      ]
+      ],
+      "spotifyPosition": 100
     },
     {
       "id": "1947-12-11-half-step-down-please",
@@ -3173,11 +3173,7 @@
       "artist": "Coleman Hawkins and His Orchestra",
       "title": "Half Step Down, Please",
       "pass": 1,
-      "spotify": null,
-      "note": "At the beginning of this volume we heard Coleman Hawkins in an group assembled to honor established players. A year later Fats Navarro is among the men he’s recording with. Compare the way the two give a fast line a full, rounded sound.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Coleman%20Hawkins%20and%20His%20Orchestra%20Half%20Step%20Down%2C%20Please",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:6mSLyRQLxGtwnlsD6qtekf",
         "title": "Half Step Down, Please - 1996 Remastered",
         "artists": [
@@ -3190,9 +3186,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/6mSLyRQLxGtwnlsD6qtekf"
       },
-      "previewPositions": [
+      "note": "At the beginning of this volume we heard Coleman Hawkins in an group assembled to honor established players. A year later Fats Navarro is among the men he’s recording with. Compare the way the two give a fast line a full, rounded sound.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Coleman%20Hawkins%20and%20His%20Orchestra%20Half%20Step%20Down%2C%20Please",
+      "spotifyPositions": [
         101
-      ]
+      ],
+      "spotifyPosition": 101
     },
     {
       "id": "1947-12-17-crazeology",
@@ -3202,11 +3202,7 @@
       "artist": "Charlie Parker Sextet",
       "title": "Crazeology",
       "pass": 1,
-      "spotify": null,
-      "note": "J.J. Johnson has joined the front line. The trombone gives Parker and Davis a lower voice to reckon with on Benny Harris’s tune. Hear how cleanly Johnson can come through the turns in company with the trumpet and alto.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Charlie%20Parker%20Sextet%20Crazeology",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:2fTlon9pbeilRsZZMcLNec",
         "title": "Crazeology",
         "artists": [
@@ -3219,9 +3215,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/2fTlon9pbeilRsZZMcLNec"
       },
-      "previewPositions": [
+      "note": "J.J. Johnson has joined the front line. The trombone gives Parker and Davis a lower voice to reckon with on Benny Harris’s tune. Hear how cleanly Johnson can come through the turns in company with the trumpet and alto.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Charlie%20Parker%20Sextet%20Crazeology",
+      "spotifyPositions": [
         102
-      ]
+      ],
+      "spotifyPosition": 102
     },
     {
       "id": "1947-12-17-how-deep-is-the-ocean",
@@ -3231,11 +3231,7 @@
       "artist": "Charlie Parker Sextet",
       "title": "How Deep Is the Ocean?",
       "pass": 1,
-      "spotify": null,
-      "note": "Irving Berlin made a song almost entirely out of questions. Even without the words you can hear how the shape of one phrase invites another. Parker is particularly good at letting us wait a little for the reply.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Charlie%20Parker%20Sextet%20How%20Deep%20Is%20the%20Ocean%3F",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:4spgCUrX19xSo7ux3PYlqt",
         "title": "How Deep Is the Ocean?",
         "artists": [
@@ -3248,9 +3244,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/4spgCUrX19xSo7ux3PYlqt"
       },
-      "previewPositions": [
+      "note": "Irving Berlin made a song almost entirely out of questions. Even without the words you can hear how the shape of one phrase invites another. Parker is particularly good at letting us wait a little for the reply.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Charlie%20Parker%20Sextet%20How%20Deep%20Is%20the%20Ocean%3F",
+      "spotifyPositions": [
         103
-      ]
+      ],
+      "spotifyPosition": 103
     },
     {
       "id": "1947-12-20-how-high-the-moon",
@@ -3260,11 +3260,7 @@
       "artist": "Ella Fitzgerald and the Daydreamers",
       "title": "How High the Moon",
       "pass": 1,
-      "spotify": null,
-      "note": "Last time around we heard Mary Lou Williams and Nat Cole play this song and Parker put a new tune over its chords. Fitzgerald has the advantage of being able to move from words into instrumental company without changing the sound of her voice.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Ella%20Fitzgerald%20and%20the%20Daydreamers%20How%20High%20the%20Moon",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:2cvztQuBIxwV38kg1Ydaww",
         "title": "How High The Moon",
         "artists": [
@@ -3277,9 +3273,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/2cvztQuBIxwV38kg1Ydaww"
       },
-      "previewPositions": [
+      "note": "Last time around we heard Mary Lou Williams and Nat Cole play this song and Parker put a new tune over its chords. Fitzgerald has the advantage of being able to move from words into instrumental company without changing the sound of her voice.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Ella%20Fitzgerald%20and%20the%20Daydreamers%20How%20High%20the%20Moon",
+      "spotifyPositions": [
         104
-      ]
+      ],
+      "spotifyPosition": 104
     },
     {
       "id": "1947-12-22-the-bop-alley",
@@ -3289,11 +3289,7 @@
       "artist": "Art Blakey’s Messengers",
       "title": "The Bop Alley",
       "pass": 1,
-      "spotify": null,
-      "note": "Blakey spent much of the autumn helping us find our way through Monk’s music. Now he has a band of his own. Hear what happens to the force of an accent when five horns are waiting to take their cue from it.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Art%20Blakey%E2%80%99s%20Messengers%20The%20Bop%20Alley",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:6TRZUjNULoYe9ZekffbLv1",
         "title": "Bop Alley",
         "artists": [
@@ -3306,10 +3302,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/6TRZUjNULoYe9ZekffbLv1"
       },
-      "previewPositions": [
+      "note": "Blakey spent much of the autumn helping us find our way through Monk’s music. Now he has a band of his own. Hear what happens to the force of an accent when five horns are waiting to take their cue from it.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Art%20Blakey%E2%80%99s%20Messengers%20The%20Bop%20Alley",
+      "review": "Check BN323-1 under the later Jazz Messengers credit.",
+      "spotifyPositions": [
         105
       ],
-      "review": "Check BN323-1 under the later Jazz Messengers credit."
+      "spotifyPosition": 105
     },
     {
       "id": "1947-12-22-cubana-be",
@@ -3319,11 +3319,7 @@
       "artist": "Dizzy Gillespie and His Orchestra",
       "title": "Cubana Be",
       "pass": 1,
-      "spotify": null,
-      "note": "At Carnegie Hall in September we had the sweep of a whole performance. The studio version gives us a natural stopping place halfway through. Try to remember the color of the low instruments as the orchestra gathers strength around them.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Dizzy%20Gillespie%20and%20His%20Orchestra%20Cubana%20Be",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:0VW8fmbjHr5PvcXnCQxJDK",
         "title": "Cubana Be",
         "artists": [
@@ -3336,9 +3332,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/0VW8fmbjHr5PvcXnCQxJDK"
       },
-      "previewPositions": [
+      "note": "At Carnegie Hall in September we had the sweep of a whole performance. The studio version gives us a natural stopping place halfway through. Try to remember the color of the low instruments as the orchestra gathers strength around them.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Dizzy%20Gillespie%20and%20His%20Orchestra%20Cubana%20Be",
+      "spotifyPositions": [
         106
-      ]
+      ],
+      "spotifyPosition": 106
     },
     {
       "id": "1947-12-22-cubana-bop",
@@ -3348,11 +3348,7 @@
       "artist": "Dizzy Gillespie and His Orchestra",
       "title": "Cubana Bop",
       "pass": 1,
-      "spotify": null,
-      "note": "Here we get back something of the musician we met in February. Pozo can direct our attention with his voice while his hands keep another line in motion. Listen to how the sound of the orchestra changes when it has a human voice to answer.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Dizzy%20Gillespie%20and%20His%20Orchestra%20Cubana%20Bop",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:44RZcNQP5Exbl0vdWY0cEi",
         "title": "Cubana Bop",
         "artists": [
@@ -3365,9 +3361,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/44RZcNQP5Exbl0vdWY0cEi"
       },
-      "previewPositions": [
+      "note": "Here we get back something of the musician we met in February. Pozo can direct our attention with his voice while his hands keep another line in motion. Listen to how the sound of the orchestra changes when it has a human voice to answer.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Dizzy%20Gillespie%20and%20His%20Orchestra%20Cubana%20Bop",
+      "spotifyPositions": [
         107
-      ]
+      ],
+      "spotifyPosition": 107
     },
     {
       "id": "1947-12-24-boneology",
@@ -3377,11 +3377,7 @@
       "artist": "J.J. Johnson’s Bop Quintet",
       "title": "Boneology",
       "pass": 1,
-      "spotify": null,
-      "note": "A week ago Johnson was the low man among Parker’s horns. Now he’s got Leo Parker’s baritone saxophone for a companion. It’s a pleasure to hear two instruments of such substantial size make light work of a tricky passage together.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/J.J.%20Johnson%E2%80%99s%20Bop%20Quintet%20Boneology",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:4mD802S7l3ReLgJmATZXEl",
         "title": "Boneology",
         "artists": [
@@ -3394,9 +3390,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/4mD802S7l3ReLgJmATZXEl"
       },
-      "previewPositions": [
+      "note": "A week ago Johnson was the low man among Parker’s horns. Now he’s got Leo Parker’s baritone saxophone for a companion. It’s a pleasure to hear two instruments of such substantial size make light work of a tricky passage together.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/J.J.%20Johnson%E2%80%99s%20Bop%20Quintet%20Boneology",
+      "spotifyPositions": [
         108
-      ]
+      ],
+      "spotifyPosition": 108
     },
     {
       "id": "1947-12-24-i-like-the-sunrise",
@@ -3406,11 +3406,7 @@
       "artist": "Duke Ellington and His Orchestra with Al Hibbler",
       "title": "I Like the Sunrise",
       "pass": 2,
-      "spotify": null,
-      "note": "Al Hibbler gets the first word in Ellington’s Liberian Suite. Five dances will follow him. Hear how much room the orchestra gives the grain of a single human voice at the opening of a work conceived on that scale.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Duke%20Ellington%20and%20His%20Orchestra%20with%20Al%20Hibbler%20I%20Like%20the%20Sunrise",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:6c5ql7PsdYb3oPSOwsRPdn",
         "title": "I Like the Sunrise - from \"Liberian Suite\"",
         "artists": [
@@ -3423,10 +3419,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/6c5ql7PsdYb3oPSOwsRPdn"
       },
-      "previewPositions": [
+      "note": "Al Hibbler gets the first word in Ellington’s Liberian Suite. Five dances will follow him. Hear how much room the orchestra gives the grain of a single human voice at the opening of a work conceived on that scale.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Duke%20Ellington%20and%20His%20Orchestra%20with%20Al%20Hibbler%20I%20Like%20the%20Sunrise",
+      "review": "Check studio DE4735a and Hibbler against December concerts.",
+      "spotifyPositions": [
         109
       ],
-      "review": "Check studio DE4735a and Hibbler against December concerts."
+      "spotifyPosition": 109
     },
     {
       "id": "1947-12-24-hilarity-rag",
@@ -3436,11 +3436,7 @@
       "artist": "Bunk Johnson and His Band",
       "title": "Hilarity Rag",
       "pass": 3,
-      "spotify": null,
-      "note": "On the day Ellington recorded his Liberian Suite, Bunk Johnson was in New York playing a rag. Keep a place in your ear for the first strain while the band goes on to the next. Each little tune has a shape of its own, and the players have plenty to say about how the parts fit together.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Bunk%20Johnson%20and%20His%20Band%20Hilarity%20Rag",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:0xUvPOwqnGXXkeyTJeMoTW",
         "title": "Hilarity Rag",
         "artists": [
@@ -3453,9 +3449,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/0xUvPOwqnGXXkeyTJeMoTW"
       },
-      "previewPositions": [
+      "note": "On the day Ellington recorded his Liberian Suite, Bunk Johnson was in New York playing a rag. Keep a place in your ear for the first strain while the band goes on to the next. Each little tune has a shape of its own, and the players have plenty to say about how the parts fit together.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Bunk%20Johnson%20and%20His%20Band%20Hilarity%20Rag",
+      "spotifyPositions": [
         110
-      ]
+      ],
+      "spotifyPosition": 110
     },
     {
       "id": "1947-12-27-four-brothers",
@@ -3465,11 +3465,7 @@
       "artist": "Woody Herman and His Orchestra",
       "title": "Four Brothers",
       "pass": 1,
-      "spotify": null,
-      "note": "Jimmy Giuffre gives three tenors and a baritone a family sound so persuasive that the solos come as a small shock. Try remembering Zoot Sims’s first few notes by the time Stan Getz takes his turn. The brothers have decidedly different voices.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Woody%20Herman%20and%20His%20Orchestra%20Four%20Brothers",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:2HonZ7xVr2O4o6UQqBV18u",
         "title": "Four Brothers",
         "artists": [
@@ -3482,9 +3478,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/2HonZ7xVr2O4o6UQqBV18u"
       },
-      "previewPositions": [
+      "note": "Jimmy Giuffre gives three tenors and a baritone a family sound so persuasive that the solos come as a small shock. Try remembering Zoot Sims’s first few notes by the time Stan Getz takes his turn. The brothers have decidedly different voices.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Woody%20Herman%20and%20His%20Orchestra%20Four%20Brothers",
+      "spotifyPositions": [
         111
-      ]
+      ],
+      "spotifyPosition": 111
     },
     {
       "id": "1947-12-27-summer-sequence-part-4",
@@ -3494,11 +3494,7 @@
       "artist": "Woody Herman and His Orchestra",
       "title": "Summer Sequence, Part 4",
       "pass": 3,
-      "spotify": null,
-      "note": "Ralph Burns had written three parts of “Summer Sequence” for an earlier edition of Woody Herman’s band. In the fourth he gives Stan Getz eight bars that might easily claim all our attention. I’d hate to lose what follows. The saxophones have the beginnings of another tune.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Woody%20Herman%20and%20His%20Orchestra%20Summer%20Sequence%2C%20Part%204",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:7pON9kKBT8CdzMyXhXGi9J",
         "title": "Summer Sequence - Part 4",
         "artists": [
@@ -3511,10 +3507,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/7pON9kKBT8CdzMyXhXGi9J"
       },
-      "previewPositions": [
+      "note": "Ralph Burns had written three parts of “Summer Sequence” for an earlier edition of Woody Herman’s band. In the fourth he gives Stan Getz eight bars that might easily claim all our attention. I’d hate to lose what follows. The saxophones have the beginnings of another tune.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Woody%20Herman%20and%20His%20Orchestra%20Summer%20Sequence%2C%20Part%204",
+      "review": "Part 4 from the Columbia set. Exclude the alternate take 2 and complete suite.",
+      "spotifyPositions": [
         112
       ],
-      "review": "Part 4 from the Columbia set. Exclude the alternate take 2 and complete suite."
+      "spotifyPosition": 112
     },
     {
       "id": "1947-12-23-good-rockin-tonight",
@@ -3526,11 +3526,7 @@
       "artist": "Wynonie Harris",
       "title": "Good Rockin’ Tonight",
       "pass": 3,
-      "spotify": null,
-      "note": "The news hasn’t changed since July. What’s different is the company in which it travels. Clap along with the heavy accents on the second and fourth beats and hear how much of the excitement is already there before Wynonie Harris has had a chance to raise his voice.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Wynonie%20Harris%20Good%20Rockin%E2%80%99%20Tonight",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:4KkPswolFJD095NNLNP2AX",
         "title": "Good Rocking Tonight",
         "artists": [
@@ -3543,10 +3539,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/4KkPswolFJD095NNLNP2AX"
       },
-      "previewPositions": [
+      "note": "The news hasn’t changed since July. What’s different is the company in which it travels. Clap along with the heavy accents on the second and fourth beats and hear how much of the excitement is already there before Wynonie Harris has had a chance to raise his voice.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Wynonie%20Harris%20Good%20Rockin%E2%80%99%20Tonight",
+      "review": "Check King take 4. Recording day remains disputed.",
+      "spotifyPositions": [
         113
       ],
-      "review": "Check King take 4. Recording day remains disputed."
+      "spotifyPosition": 113
     },
     {
       "id": "1947-12-30-squeeze-me",
@@ -3556,11 +3556,7 @@
       "artist": "Punch Miller",
       "title": "Squeeze Me",
       "pass": 2,
-      "spotify": null,
-      "note": "On the very day Gillespie and Pozo recorded “Manteca,” Punch Miller had Edmond Hall and Ralph Sutton with him in a New York studio. Listen for the way the clarinet can keep up a running commentary without interfering with the trumpet’s account of the tune.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Punch%20Miller%20Squeeze%20Me",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:1foblTzp3ml9AExqn3VTOx",
         "title": "Squeeze Me",
         "artists": [
@@ -3578,10 +3574,14 @@
         "playable": true,
         "url": "https://open.spotify.com/track/1foblTzp3ml9AExqn3VTOx"
       },
-      "previewPositions": [
+      "note": "On the very day Gillespie and Pozo recorded “Manteca,” Punch Miller had Edmond Hall and Ralph Sutton with him in a New York studio. Listen for the way the clarinet can keep up a running commentary without interfering with the trumpet’s account of the tune.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Punch%20Miller%20Squeeze%20Me",
+      "review": "Hall and Miller both credited. Check PM131A.",
+      "spotifyPositions": [
         114
       ],
-      "review": "Hall and Miller both credited. Check PM131A."
+      "spotifyPosition": 114
     },
     {
       "id": "1947-12-30-manteca",
@@ -3591,11 +3591,7 @@
       "artist": "Dizzy Gillespie and His Orchestra",
       "title": "Manteca",
       "pass": 1,
-      "spotify": null,
-      "note": "Learn the bass part first. By the time the saxophones and trumpets have added their say, you may feel the band could keep this up all night. Then a longer melody sweeps in over a change of rhythm. The great pleasure is getting back to Pozo’s beginning.",
-      "status": "previewed",
-      "search": "https://open.spotify.com/search/Dizzy%20Gillespie%20and%20His%20Orchestra%20Manteca",
-      "candidate": {
+      "spotify": {
         "uri": "spotify:track:6p2n9sq4lErSv3YG9ce78y",
         "title": "Manteca",
         "artists": [
@@ -3608,9 +3604,13 @@
         "playable": true,
         "url": "https://open.spotify.com/track/6p2n9sq4lErSv3YG9ce78y"
       },
-      "previewPositions": [
+      "note": "Learn the bass part first. By the time the saxophones and trumpets have added their say, you may feel the band could keep this up all night. Then a longer melody sweeps in over a change of rhythm. The great pleasure is getting back to Pozo’s beginning.",
+      "status": "verified",
+      "search": "https://open.spotify.com/search/Dizzy%20Gillespie%20and%20His%20Orchestra%20Manteca",
+      "spotifyPositions": [
         115
-      ]
+      ],
+      "spotifyPosition": 115
     }
   ],
   "order": [
@@ -3745,5 +3745,12 @@
     "count": 115,
     "durationMs": 22942392,
     "public": false
+  },
+  "verification": {
+    "verifiedOn": "2026-12-16",
+    "playlistId": "0WUYyl9YHDuPxPOvB3zPGT",
+    "playlistUrl": "https://open.spotify.com/playlist/0WUYyl9YHDuPxPOvB3zPGT",
+    "snapshotId": "AAAAAV0gDE2PvLLKj95FdffC1VzakVW6",
+    "matchedPositions": 115
   }
 }

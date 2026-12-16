@@ -276,6 +276,29 @@ test('Volume 11 closes with both verified parts of Happy Go Lucky Local', () => 
   assert.equal(eleventh.durationMs,preview.durationMs);
 });
 
+test('Volume 12 preserves both split recordings and all three research passes', () => {
+  const volume = volumes['12'], {payload, omitted} = prepare(volume);
+  const preview = JSON.parse(read('volume-12/spotify-preview.json'));
+  const exported = JSON.parse(read('Jazz-History-01-12.json'));
+  const {entries, playlistUrl, durationMs} = exported.volumes[11];
+  assert.deepEqual(exported.volumes.slice(0,11), JSON.parse(read('Jazz-History-01-11.json')).volumes);
+  assert.deepEqual([exported.entryCount, exported.spotifyCount, exported.localOnlyCount,
+    exported.gapCount, exported.sharedSideCount, exported.additionalTrackCount], [1313,1263,2,50,2,4]);
+  assert.deepEqual(omitted,[4,11,18,53,56,65,73,74,82,98,106].map(n=>volume.order[n-1]));
+  assert.equal(volume.snapshotId,preview.verification.snapshotId);
+  assert.equal(playlistUrl,preview.verification.playlistUrl);
+  assert.equal(payload.uris.length,115);
+  assert.deepEqual(payload.uris,preview.tracks.map(t=>t.uri));
+  assert.deepEqual(entries.map(r=>r.id),volume.order);
+  assert.deepEqual(entries.flatMap(r=>r.spotify?[r.spotify,...(r.additionalSpotify??[])]:[])
+    .map(t=>t.uri),payload.uris);
+  assert.deepEqual(entries[74].spotifyPositions,[67,68]);
+  assert.deepEqual(entries[94].spotifyPositions,[87,88]);
+  assert.equal(entries.filter(r=>r.pass===3).length,18);
+  assert.equal(entries.reduce((sum,r)=>sum+(r.durationMs??0),0),22942392);
+  assert.equal(durationMs,preview.durationMs);
+});
+
 test('saved listening guides and source audit reflect current selections', () => {
   for (const key of ['01','02']) assert.equal(read('volume-'+key+'/listening.md'),review(key));
   assert.equal(read('volume-02/candidates.md'),poolReport('02'));

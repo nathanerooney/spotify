@@ -6,9 +6,9 @@ December 4, 1946 – December 30, 1947 · 124 historical performances · 84 date
 
 **10 performances from 1946 and 114 from 1947.** Pass 1 selected 98 performances, pass 2 added 8 and pass 3 added 18. Dates include estimates and alternatives. “Kool” sits beside “Lonely Moments” for comparison. Only the year is known. Each multi-part performance occupies one guide number. The [editorial review](second-pass.md) explains the choices and exceptions.
 
-**115 tracks · 6 h 22 min 22 s** · 113 of 124 performances, including 9 from 1946 and 104 from 1947. Spotify confirmed playability and order for **nathan_rooney** on December 16, 2026. This private playlist awaits approval. Exact takes and joins need listening checks.
+**115 tracks · 6 h 22 min 22 s** · 113 of 124 performances, including 9 from 1946 and 104 from 1947. Spotify confirmed playability and order for **nathan_rooney** on December 16, 2026. [Private playlist](https://open.spotify.com/playlist/0WUYyl9YHDuPxPOvB3zPGT) created and read back on December 16, 2026. All 115 positions matched. Exact takes and joins need listening checks.
 
-[Playback order](spotify-order.md) · [Account preview](spotify-preview.json) · [Open entries and edition checks](second-pass.md#account-preview)
+[Playback order](spotify-order.md) · [Verified sequence](spotify-preview.json) · [Open entries and edition checks](second-pass.md#verified-sequence)
 
 Numbers in the Spotify column open the selected tracks. \* An asterisk marks an uncertain date or a recording made at two sessions. See the [date and edition notes](second-pass.md#date-and-edition-notes).
 

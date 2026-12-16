@@ -16,7 +16,7 @@ Stop on December 30, 1947. From the February dates with Machito and Pozo’s con
 | January 1 – December 30, 1947 | 89 | 7 | 18 | 114 | 75 |
 | **Total** | **98** | **8** | **18** | **124** | **84** |
 
-The 84 date headings include estimates, alternatives and the two sessions for “Long Gone” under one heading. Several bands can share a date. Order within a day is editorial. A two-sided performance counts once. The separately titled pieces on Victor 20-3145 stay adjacent. Guide numbers belong to this draft. See the [account preview](#account-preview) for playback positions and runtime.
+The 84 date headings include estimates, alternatives and the two sessions for “Long Gone” under one heading. Several bands can share a date. Order within a day is editorial. A two-sided performance counts once. The separately titled pieces on Victor 20-3145 stay adjacent. Guide numbers belong to this draft. See the [account preview](#verified-sequence) for playback positions and runtime.
 
 ## What the second pass changed
 
@@ -82,11 +82,11 @@ The new records also give the question in the title a few more answers. Williams
 - **89, 91–94 and 111–113.** [October 28](https://www.plosin.com/milesahead/BirdSessions.aspx?s=471028) targets the second “Embraceable You,” about 3:22. Seek D1113-C for “Scrapple.” Use the full [December 17 “Crazeology”](https://www.plosin.com/milesahead/BirdSessions.aspx?s=471217) with J.J. Johnson, excluding the excerpt compilation. Fitzgerald’s [“How High the Moon”](https://www.78discography.com/Dec24000.htm) is the 1947 studio performance.
 - **115–116, 118, 120 and 124.** Keep [“Cubana Be” and “Cubana Bop”](https://www.jazzdisco.org/dizzy-gillespie/discography/) together. The [Ellington studio excerpt](https://ellingtonia.com/discography/1940-1949/) is DE4735a with Hibbler. Exclude the December 26 and 27 concerts. Check [“Four Brothers”](https://folkways-media.si.edu/docs/folkways/artwork/SFW40820.pdf#page=90) against HCO3061-1 and [“Manteca”](https://folkways-media.si.edu/docs/folkways/artwork/SFW40820.pdf#page=83) against D7VB3090-1. Both were remade.
 
-## Account preview
+## Verified sequence
 
-**115 tracks · 6 h 22 min 22 s** · 113 of 124 performances, including 9 from 1946 and 104 from 1947. Spotify confirmed playability and order for **nathan_rooney** on December 16, 2026. This private playlist awaits approval. Exact takes and joins need listening checks. No URI or ISRC repeats a selection in Volumes 1–11.
+**115 tracks · 6 h 22 min 22 s** · 113 of 124 performances, including 9 from 1946 and 104 from 1947. Spotify confirmed playability and order for **nathan_rooney** on December 16, 2026. [Private playlist](https://open.spotify.com/playlist/0WUYyl9YHDuPxPOvB3zPGT) created and read back on December 16, 2026. All 115 positions matched. Exact takes and joins need listening checks. No URI or ISRC repeats a selection in Volumes 1–11.
 
-[Playback order](spotify-order.md) · [Account preview](spotify-preview.json) · [Open entries and edition checks](second-pass.md#account-preview)
+[Playback order](spotify-order.md) · [Verified sequence](spotify-preview.json) · [Open entries and edition checks](second-pass.md#verified-sequence)
 
 ### Open entries
 

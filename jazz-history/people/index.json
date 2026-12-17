@@ -41,6 +41,8 @@
     "name": "Mary Lou Williams",
     "profile": "mary-lou-williams.md",
     "portraitDraft": "mary-lou-williams-portrait.md",
+    "facts": "mary-lou-williams-facts.json",
+    "listeningDrafts": "mary-lou-williams-listening.md",
     "status": "research-draft",
     "recordings": [
       { "volume": 3, "guide": "44", "title": "Night Life" },

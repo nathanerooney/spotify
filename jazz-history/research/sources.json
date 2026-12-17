@@ -179,5 +179,110 @@
     "url": "https://catalogue.bnf.fr/ark:/12148/cb38258135q",
     "notes": "people/sidney-bechet.md",
     "access": "Track subrecord supplies date and collaborator credit for the January 1952 Si tu vois ma mère. A reissue catalog entry cannot identify a Spotify transfer by itself."
+  },
+  "williams-rutgers": {
+    "author": "Institute of Jazz Studies, Rutgers",
+    "title": "Mary Lou Williams Collection",
+    "url": "https://archives.libraries.rutgers.edu/repositories/6/resources/1215",
+    "notes": "people/mary-lou-williams.md",
+    "access": "Finding aid and biographical note consulted. The score manuscripts and correspondence require item-level inspection."
+  },
+  "williams-melody-maker": {
+    "author": "Mary Lou Williams",
+    "title": "Melody Maker interview, April–June 1954",
+    "url": "https://www.ratical.org/ratville/MaryLouWilliams/MMiview1954.html",
+    "notes": "people/mary-lou-williams.md",
+    "access": "Online transcription consulted. Its editor flags the missing final installment. Check originals for quotations and use discography for dates."
+  },
+  "williams-dahl-night-life": {
+    "author": "Linda Dahl",
+    "title": "Night Life, National Recording Registry essay",
+    "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/mary-lou-williams.pdf",
+    "notes": "people/mary-lou-williams.md",
+    "access": "Essay on the Kirk years and early solos. Cross-check label and chronology against the UMKC account and recording data."
+  },
+  "williams-umkc-kirk": {
+    "author": "University of Missouri–Kansas City",
+    "title": "Andy Kirk and the Twelve Clouds of Joy",
+    "url": "https://libweb.umkc.edu/spec-col/local627/text/territorial/kirk.htm",
+    "notes": "people/mary-lou-williams.md",
+    "access": "Archive exhibit on the territory band and Brunswick audition."
+  },
+  "williams-smithsonian-anthology": {
+    "author": "Smithsonian Folkways",
+    "title": "Jazz: The Smithsonian Anthology, Virgo note",
+    "url": "https://folkways-media.si.edu/docs/folkways/artwork/SFW40820.pdf#page=84",
+    "notes": "people/mary-lou-williams.md",
+    "access": "Discusses Williams’s Kirk arrangements, Asch sessions, and the dedication of Virgo."
+  },
+  "williams-edition-roll-em": {
+    "author": "Mary Lou Williams Edition",
+    "title": "Roll ’Em",
+    "url": "https://www.marylouwilliamsmusic.com/roll-em",
+    "notes": "people/mary-lou-williams.md",
+    "access": "Edition research distinguishes the Goodman arrangement from the 1944 version and identifies Edgar Sampson’s contribution."
+  },
+  "williams-zodiac-liners": {
+    "author": "Dan Morgenstern",
+    "title": "Zodiac Suite reissue notes",
+    "url": "https://folkways-media.si.edu/docs/folkways/artwork/SFW40810.pdf",
+    "notes": "people/mary-lou-williams.md",
+    "access": "Studio personnel and variant takes, the 1945 Town Hall concert and three movements at Carnegie Hall in June 1946. The original concert programs remain a separate check."
+  },
+  "williams-oo-bla-dee-score": {
+    "author": "Jeffrey Sultanof (editor)",
+    "title": "In the Land of Oo-Bla-Dee, score edition",
+    "url": "https://www.ejazzlines.com/in-the-land-of-oo-bla-dee-composed-and-arranged-by-mary-lou-williams",
+    "notes": "people/mary-lou-williams.md",
+    "access": "Publisher’s edition note identifies Williams’s arranging credit, co-writer Milton Orent, and Joe Carroll. Full score requires separate consultation."
+  },
+  "williams-gillespie-discography": {
+    "author": "Jazz Discography Project",
+    "title": "Dizzy Gillespie Catalog",
+    "url": "https://www.jazzdisco.org/dizzy-gillespie/catalog/",
+    "notes": "people/mary-lou-williams.md",
+    "access": "July 6, 1949 New York session and matrix D9VB1796-1."
+  },
+  "williams-sacred-liners": {
+    "author": "Mary Records / Folkways",
+    "title": "Black Christ of the Andes, album notes",
+    "url": "https://folkways-media.si.edu/docs/folkways/artwork/FW02843.pdf#page=2",
+    "notes": "people/mary-lou-williams.md",
+    "access": "Original album notes identify Williams’s hymn and Father Anthony Woods’s words."
+  },
+  "williams-murchison": {
+    "author": "Gayle Murchison",
+    "title": "Black Christ of the Andes: Mary Lou Williams’s Hymn in Honor of St. Martin de Porres",
+    "url": "https://tools.bard.edu/wwwmedia/fisher-files/Murchison%20Mary%20Lou%20Williams.pdf",
+    "notes": "people/mary-lou-williams.md",
+    "access": "Published analysis, especially the table of form and vocal timbre chart. Distinguishes the unaccompanied chorus from the later piano entry."
+  },
+  "williams-history-folkways": {
+    "author": "Mary Lou Williams / Folkways",
+    "title": "The History of Jazz",
+    "url": "https://folkways-media.si.edu/docs/folkways/artwork/FW02860.pdf",
+    "notes": "people/mary-lou-williams.md",
+    "access": "Notes date the home recordings to late 1970. Copyright and issue details belong to the later release."
+  },
+  "williams-duke": {
+    "author": "Duke University",
+    "title": "Mary Lou Williams, Centennial profile",
+    "url": "https://100.duke.edu/story/mary-lou-williams/",
+    "notes": "people/mary-lou-williams.md",
+    "access": "Institutional account confirms the 1977 residency and jazz-ensemble appointment and includes a student’s recollection."
+  },
+  "williams-carnegie-1977": {
+    "author": "The New Yorker",
+    "title": "New York Notes, June 6, 1977",
+    "url": "https://www.newyorker.com/magazine/1977/06/06/new-york-notes-21",
+    "notes": "people/mary-lou-williams.md",
+    "access": "Contemporary report dates the Williams–Taylor concert to April 17 and provides one critic’s reaction. Audition Embraced before attributing particular passages."
+  },
+  "williams-mcpartland": {
+    "author": "South Carolina Public Radio",
+    "title": "Mary Lou Williams and Marian McPartland",
+    "url": "https://www.southcarolinapublicradio.org/the-arts/2018-07-17/mary-lou-williams-and-marian-mcpartland",
+    "notes": "people/mary-lou-williams.md",
+    "access": "Identifies the 1978 session and points to the full broadcast. Cue times and speech quotations require audition."
   }
 }

@@ -4,7 +4,7 @@
 
 - Louis Armstrong · [The solo Earl Hines wouldn’t play](louis-armstrong-portrait-expanded.md) · [When the band comes in (original)](louis-armstrong-portrait.md)
 - Sidney Bechet · [The price of the sheet music](sidney-bechet-portrait.md) · [Focused listening drafts](sidney-bechet-listening.md)
-- [A job for the saxophones](mary-lou-williams-portrait.md) · Mary Lou Williams
+- Mary Lou Williams · [A job for the saxophones](mary-lou-williams-portrait.md) · [Focused listening drafts](mary-lou-williams-listening.md)
 
 ## Research profiles
 

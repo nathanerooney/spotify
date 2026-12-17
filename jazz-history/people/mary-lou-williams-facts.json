@@ -1,0 +1,439 @@
+[
+  {
+    "id": "williams-pittsburgh",
+    "status": "recollection",
+    "claim": "Williams recalled that her stepfather Fletcher Burley taught her blues by singing them and that she played for money at Pittsburgh rent parties.",
+    "people": [
+      "mary-lou-williams",
+      "fletcher-burley"
+    ],
+    "places": [
+      "pittsburgh"
+    ],
+    "evidence": [
+      {
+        "source": "williams-melody-maker",
+        "locator": "Opening installments on her childhood"
+      }
+    ]
+  },
+  {
+    "id": "williams-kirk",
+    "date": "1929",
+    "status": "reported",
+    "claim": "After the band moved to Kansas City under Andy Kirk, Williams played and arranged for the Twelve Clouds of Joy.",
+    "people": [
+      "mary-lou-williams",
+      "andy-kirk",
+      "john-williams"
+    ],
+    "organizations": [
+      "twelve-clouds-of-joy"
+    ],
+    "places": [
+      "kansas-city"
+    ],
+    "evidence": [
+      {
+        "source": "williams-rutgers",
+        "locator": "Kirk period"
+      },
+      {
+        "source": "williams-umkc-kirk",
+        "locator": "Territory-band history and Brunswick audition"
+      }
+    ]
+  },
+  {
+    "id": "williams-first-solos",
+    "date": "1930-04-24",
+    "status": "documented",
+    "claim": "Williams recorded the solo piano sides Night Life and Drag ’Em in Chicago.",
+    "people": [
+      "mary-lou-williams"
+    ],
+    "organizations": [
+      "brunswick"
+    ],
+    "places": [
+      "chicago"
+    ],
+    "evidence": [
+      {
+        "source": "williams-dahl-night-life",
+        "locator": "First solo session"
+      },
+      {
+        "source": "williams-smithsonian-anthology",
+        "locator": "Virgo note, discussion of the two 1930 sides"
+      }
+    ],
+    "recordings": [
+      "1930-04-24-night-life",
+      "1930-04-24-drag-em"
+    ],
+    "qualification": "The project catalog supplies the day. Her later account is less certain about timing."
+  },
+  {
+    "id": "williams-first-solos-payment",
+    "date": "1954",
+    "status": "recollection",
+    "claim": "Williams told Melody Maker that she improvised her first two piano sides and received neither a session fee nor royalties for them.",
+    "people": [
+      "mary-lou-williams",
+      "jack-kapp"
+    ],
+    "organizations": [
+      "brunswick"
+    ],
+    "evidence": [
+      {
+        "source": "williams-melody-maker",
+        "locator": "Chicago solo session, professional name and payment"
+      }
+    ],
+    "qualification": "The date is the interview. The payment claim reflects her testimony."
+  },
+  {
+    "id": "williams-kirk-arranging",
+    "date": "1936",
+    "status": "documented",
+    "claim": "Williams wrote and arranged for Kirk’s band, including Walkin’ and Swingin’.",
+    "people": [
+      "mary-lou-williams",
+      "andy-kirk"
+    ],
+    "organizations": [
+      "twelve-clouds-of-joy"
+    ],
+    "evidence": [
+      {
+        "source": "williams-smithsonian-anthology",
+        "locator": "Virgo note, discussion of Kirk repertory"
+      }
+    ],
+    "recordings": [
+      "1936-03-02-walkin-and-swingin",
+      "1930-05-01-marys-idea",
+      "1938-12-06-marys-idea",
+      "1938-02-08-little-joe-from-chicago"
+    ]
+  },
+  {
+    "id": "williams-roll-em-goodman",
+    "date": "1937",
+    "status": "documented",
+    "claim": "Williams wrote Roll ’Em for Benny Goodman’s orchestra.",
+    "people": [
+      "mary-lou-williams",
+      "benny-goodman"
+    ],
+    "organizations": [
+      "benny-goodman-orchestra"
+    ],
+    "evidence": [
+      {
+        "source": "williams-edition-roll-em",
+        "locator": "Original Goodman version"
+      }
+    ]
+  },
+  {
+    "id": "williams-harlem",
+    "date": "1943",
+    "status": "reported",
+    "claim": "Williams moved to New York and her Harlem apartment became a meeting place for musicians including Monk, Powell, Gillespie and Dameron.",
+    "people": [
+      "mary-lou-williams",
+      "thelonious-monk",
+      "bud-powell",
+      "dizzy-gillespie",
+      "tadd-dameron"
+    ],
+    "places": [
+      "harlem"
+    ],
+    "evidence": [
+      {
+        "source": "williams-rutgers",
+        "locator": "New York move, Café Society and the Harlem circle"
+      }
+    ],
+    "qualification": "The year dates the move, rather than every visit. Specific influence claims need their own evidence."
+  },
+  {
+    "id": "williams-roll-em-asch",
+    "date": "1944-03-12",
+    "status": "documented",
+    "claim": "Williams recorded Roll ’Em with her Chosen Five, adapting an arrangement prepared by Edgar Sampson.",
+    "people": [
+      "mary-lou-williams",
+      "edgar-sampson"
+    ],
+    "organizations": [
+      "asch-records"
+    ],
+    "places": [
+      "new-york"
+    ],
+    "evidence": [
+      {
+        "source": "williams-edition-roll-em",
+        "locator": "1944 arrangement and session"
+      }
+    ],
+    "recordings": [
+      "1944-03-12-roll-em"
+    ]
+  },
+  {
+    "id": "williams-zodiac-asch",
+    "date": "1945",
+    "status": "documented",
+    "claim": "Williams developed the twelve-movement Zodiac Suite in her WNEW period and recorded it for Asch in 1945.",
+    "people": [
+      "mary-lou-williams",
+      "al-lucas",
+      "jack-parker"
+    ],
+    "organizations": [
+      "wnew",
+      "asch-records"
+    ],
+    "places": [
+      "new-york"
+    ],
+    "evidence": [
+      {
+        "source": "williams-rutgers",
+        "locator": "WNEW and Zodiac Suite"
+      },
+      {
+        "source": "williams-zodiac-liners",
+        "locator": "Session dates and personnel"
+      }
+    ],
+    "recordings": [
+      "1945-06-29-taurus",
+      "1945-06-29-gemini",
+      "1945-06-29-cancer",
+      "1945-06-29-sagittarius"
+    ]
+  },
+  {
+    "id": "williams-virgo",
+    "date": "1945",
+    "status": "documented",
+    "claim": "Williams dedicated Virgo to Leonard Feather and recorded studio takes with bassist Al Lucas as her only accompanist.",
+    "people": [
+      "mary-lou-williams",
+      "leonard-feather",
+      "al-lucas"
+    ],
+    "organizations": [
+      "asch-records"
+    ],
+    "places": [
+      "new-york"
+    ],
+    "evidence": [
+      {
+        "source": "williams-zodiac-liners",
+        "locator": "Virgo commentary and track listing"
+      },
+      {
+        "source": "williams-smithsonian-anthology",
+        "locator": "Virgo dedication"
+      }
+    ],
+    "qualification": "Use the two Folkways track pages. The two takes have no consolidated catalog IDs."
+  },
+  {
+    "id": "williams-town-hall",
+    "date": "1945-12-31",
+    "status": "documented",
+    "claim": "Williams presented an expanded concert version of the Zodiac Suite at Town Hall.",
+    "people": [
+      "mary-lou-williams",
+      "milton-orent"
+    ],
+    "organizations": [
+      "town-hall"
+    ],
+    "places": [
+      "new-york"
+    ],
+    "evidence": [
+      {
+        "source": "williams-rutgers",
+        "locator": "Concert chronology"
+      },
+      {
+        "source": "williams-zodiac-liners",
+        "locator": "Town Hall account"
+      }
+    ]
+  },
+  {
+    "id": "williams-carnegie-zodiac",
+    "date": "1946-06",
+    "status": "documented",
+    "claim": "A Carnegie Hall program presented three movements from Williams’s Zodiac Suite in orchestral form.",
+    "people": [
+      "mary-lou-williams"
+    ],
+    "organizations": [
+      "carnegie-hall"
+    ],
+    "places": [
+      "new-york"
+    ],
+    "evidence": [
+      {
+        "source": "williams-rutgers",
+        "locator": "Carnegie Hall date"
+      },
+      {
+        "source": "williams-zodiac-liners",
+        "locator": "Number of movements and description of orchestra"
+      }
+    ],
+    "qualification": "Use the original program to settle ensemble billing before writing the full scene."
+  },
+  {
+    "id": "williams-oo-bla-dee",
+    "date": "1949-07-06",
+    "status": "documented",
+    "claim": "Gillespie’s orchestra recorded In the Land of Oo-Bla-Dee with Joe Carroll. Williams co-wrote the tune with Milton Orent and arranged it for Gillespie.",
+    "people": [
+      "mary-lou-williams",
+      "dizzy-gillespie",
+      "milton-orent",
+      "joe-carroll"
+    ],
+    "organizations": [
+      "dizzy-gillespie-orchestra"
+    ],
+    "places": [
+      "new-york"
+    ],
+    "evidence": [
+      {
+        "source": "williams-oo-bla-dee-score",
+        "locator": "Edition notes on writers, arranger and singer"
+      },
+      {
+        "source": "williams-gillespie-discography",
+        "locator": "July 6 session, matrix D9VB1796-1"
+      }
+    ],
+    "recordings": [
+      "1949-07-06-in-the-land-of-oo-bla-dee"
+    ]
+  },
+  {
+    "id": "williams-st-martin",
+    "date": "1962",
+    "status": "documented",
+    "claim": "Williams composed the hymn honoring St. Martin de Porres with words by Father Anthony Woods.",
+    "people": [
+      "mary-lou-williams",
+      "anthony-woods"
+    ],
+    "evidence": [
+      {
+        "source": "williams-murchison",
+        "locator": "Work date and table of form"
+      },
+      {
+        "source": "williams-sacred-liners",
+        "locator": "Album notes, opening selection"
+      }
+    ],
+    "qualification": "1962 dates the composition. Keep the session and album issue dates separate."
+  },
+  {
+    "id": "williams-music-for-peace",
+    "date": "1970",
+    "status": "documented",
+    "claim": "Williams recorded Music for Peace, later expanded and released as Mary Lou’s Mass. The work was also used for Alvin Ailey’s choreography.",
+    "people": [
+      "mary-lou-williams",
+      "alvin-ailey"
+    ],
+    "evidence": [
+      {
+        "source": "williams-rutgers",
+        "locator": "Sacred music and Music for Peace"
+      }
+    ]
+  },
+  {
+    "id": "williams-history-of-jazz",
+    "date": "1970",
+    "status": "documented",
+    "claim": "Williams recorded a spoken and musical account of jazz history at home, including a later performance of Night Life.",
+    "people": [
+      "mary-lou-williams"
+    ],
+    "organizations": [
+      "folkways"
+    ],
+    "places": [
+      "new-york"
+    ],
+    "evidence": [
+      {
+        "source": "williams-history-folkways",
+        "locator": "Recording note and track sequence"
+      }
+    ],
+    "recordings": [
+      "1930-04-24-night-life"
+    ],
+    "qualification": "The catalog link identifies the 1930 comparison, while the source identifies the later performance."
+  },
+  {
+    "id": "williams-taylor",
+    "date": "1977-04-17",
+    "status": "documented",
+    "claim": "Williams and Cecil Taylor performed together at Carnegie Hall.",
+    "people": [
+      "mary-lou-williams",
+      "cecil-taylor"
+    ],
+    "organizations": [
+      "carnegie-hall"
+    ],
+    "places": [
+      "new-york"
+    ],
+    "evidence": [
+      {
+        "source": "williams-carnegie-1977",
+        "locator": "April 17 entry"
+      }
+    ]
+  },
+  {
+    "id": "williams-duke",
+    "date": "1977",
+    "status": "documented",
+    "claim": "Williams joined Duke as artist-in-residence and directed the jazz ensemble.",
+    "people": [
+      "mary-lou-williams"
+    ],
+    "organizations": [
+      "duke-university"
+    ],
+    "places": [
+      "durham"
+    ],
+    "evidence": [
+      {
+        "source": "williams-duke",
+        "locator": "Appointment and teaching recollections"
+      }
+    ]
+  }
+]

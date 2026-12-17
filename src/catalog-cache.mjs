@@ -21,12 +21,13 @@ function save(file, data) {
   renameSync(temp, file);
 }
 
-// Keep only fields used by trackSummary and the playlist eligibility checks.
+// Catalog candidates retain edition context and the fields needed for playlist eligibility.
 function compact(t) {
   return {
     id: t.id, uri: t.uri, name: t.name, type: t.type, duration_ms: t.duration_ms,
     artists: t.artists?.map(({ name }) => ({ name })),
-    album: { name: t.album?.name, release_date: t.album?.release_date },
+    album: { id: t.album?.id, name: t.album?.name, release_date: t.album?.release_date },
+    disc_number: t.disc_number, track_number: t.track_number,
     external_ids: { isrc: t.external_ids?.isrc }, external_urls: { spotify: t.external_urls?.spotify },
     is_playable: t.is_playable, is_local: t.is_local, linked_from: Boolean(t.linked_from),
     restrictions: t.restrictions && { reason: t.restrictions.reason },
@@ -35,18 +36,23 @@ function compact(t) {
 
 export class CatalogCache {
   #entries;
-  #retryAt = 0;
+  #cooldown = { retryAt: 0, kind: 'unknown', reason: null };
   constructor(file) {
     this.file = file;
   }
 
-  get retryAt() {
-    return this.file ? read(this.file + '.retry', 0) : this.#retryAt;
+  get cooldown() {
+    const state = this.file ? read(this.file + '.retry', this.#cooldown) : this.#cooldown;
+    // Earlier versions wrote only the absolute deadline.
+    return typeof state === 'number' ? { retryAt: state, kind: 'unknown', reason: null } : state;
   }
 
-  defer(seconds) {
-    this.#retryAt = Math.max(this.retryAt, Date.now() + seconds * 1000);
-    if (this.file) save(this.file + '.retry', this.#retryAt);
+  defer(seconds, kind, reason) {
+    const previous = this.cooldown;
+    const retryAt = seconds === null ? 0 : Date.now() + seconds * 1000;
+    if (previous.retryAt > Date.now() && previous.retryAt > retryAt) return;
+    this.#cooldown = { retryAt, kind, reason };
+    if (this.file) save(this.file + '.retry', this.#cooldown);
   }
 
   get(scope, path) {
@@ -55,23 +61,37 @@ export class CatalogCache {
     if (hit && hit.expires > Date.now()) return structuredClone(hit.value);
   }
 
-  remember(scope, path, result) {
+  rememberPage(scope, path, result) {
     const search = path.startsWith('search?');
-    if (search && !Array.isArray(result?.tracks?.items)) return;
+    const page = search ? result?.tracks : result;
+    if (!Array.isArray(page?.items)) return;
+    const { items, total, next } = page;
+    const value = { items: items.map(compact), total, ...(search ? {} : { next: Boolean(next) }) };
+    const now = Date.now();
+    const updates = new Map([[cacheKey(scope, path), { expires: now + searchTTL, value: search ? { tracks: value } : value }]]);
+    // Album pages can contain simplified tracks. Fresh playability comes from track results.
+    if (search) this.addTracks(updates, scope, items, now);
+    this.saveEntries(updates, now);
+  }
+
+  rememberTracks(scope, tracks) {
     const now = Date.now();
     const updates = new Map();
-    if (search) {
-      const { items, total } = result.tracks;
-      updates.set(cacheKey(scope, path), { expires: now + searchTTL, value: { tracks: { items: items.map(compact), total } } });
-    }
-    for (const track of search ? result.tracks.items : [result]) {
+    this.addTracks(updates, scope, tracks, now);
+    this.saveEntries(updates, now);
+  }
+
+  addTracks(updates, scope, tracks, now) {
+    for (const track of tracks) {
       if (track?.type !== 'track' || track.is_playable !== true || track.is_local || track.linked_from || track.restrictions) continue;
       if (!/^[a-zA-Z0-9]{22}$/.test(track.id) || track.uri !== 'spotify:track:' + track.id || !track.name || !track.artists?.length || !track.album?.name || !track.duration_ms) continue;
-      const target = 'tracks/' + track.id;
-      if (search || path === target) updates.set(cacheKey(scope, target), { expires: now + trackTTL, value: compact(track) });
+      updates.set(cacheKey(scope, 'tracks/' + track.id), { expires: now + trackTTL, value: compact(track) });
     }
+  }
+
+  saveEntries(updates, now) {
     if (!updates.size) return;
-    const entries = this.file ? read(this.file, []) : [...this.#entries];
+    const entries = this.file ? read(this.file, []) : [...(this.#entries ?? [])];
     const fresh = entries.filter(([key, item]) => item.expires > now && !updates.has(key));
     const next = fresh.concat([...updates]).slice(-1500);
     if (this.file) save(this.file, next);

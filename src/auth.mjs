@@ -63,14 +63,22 @@ export class Auth {
   async token(forceRefresh = false) {
     return (await this.session(forceRefresh)).token;
   }
-  async session(forceRefresh = false) {
+  async storedSession() {
     this.checkClient();
-    if (this.refreshing) return this.refreshing;
     const tokens = await this.store.load();
     if (!tokens || tokens.client_id !== this.clientId) throw new Error('Spotify is not connected for this Client ID. Run begin_login.');
     // Preserve the login boundary even when Spotify rotates both tokens.
     const scope = tokens.catalog_scope ?? createHash('sha256')
       .update(JSON.stringify([this.clientId, tokens.refresh_token || tokens.access_token])).digest('hex');
+    return { tokens, scope };
+  }
+  async catalogScope() {
+    return (await this.storedSession()).scope;
+  }
+  async session(forceRefresh = false) {
+    if (this.refreshing) return this.refreshing;
+    const { tokens, scope } = await this.storedSession();
+    if (this.refreshing) return this.refreshing;
     if (!forceRefresh && tokens.expires_at > Date.now() + 60000) return { token: tokens.access_token, scope };
     if (!tokens.refresh_token) throw new Error('No refresh token; run begin_login again.');
     this.refreshing = (async () => {

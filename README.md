@@ -33,7 +33,9 @@ Requested scopes: `playlist-read-private` and `playlist-modify-private`. Public 
 - “Check which Spotify account is connected.”
 - “List my playlists.” (50 per page; continue using `nextOffset`.)
 - “Search for King Oliver's Dipper Mouth Blues and show the candidates.”
+- For several entries from the same release, use the album ID from a search result or Spotify link with `get_album_tracks`. Compare the page against all relevant rows before starting individual searches. Use `isrc:`, `track:`, `artist:` or `album:` in `search_tracks` for unresolved entries where the research provides those details.
 - Select exact track URIs after reviewing artist, album, duration and recording evidence.
+- For Jazz History, resume from the volume's saved matches, recording evidence and order. Carry forward already selected URIs and search only for unresolved rows. Preview still checks the account and any track whose playability entry is missing or stale.
 - “Plan a new private playlist named … using these tracks in this exact order.”
 - Review the account, name, tracks and order. Explicitly approve creation.
 - `create_playlist` consumes the plan digest and reads back the resulting playlist to verify its exact URI sequence.
@@ -46,11 +48,13 @@ This initial implementation creates new private playlists. Editing, replacing or
 
 ## Persistent catalog cache
 
-Restart the Spotify MCP server to load the cache implementation. Each successful search saves its page locally for 24 hours. The query, limit and offset must match. A recent complete, playable track can also satisfy a playlist preview lookup for 15 minutes. Repeating an older search never extends that shorter window. A fresh login starts a separate cache scope. Routine token refresh preserves it.
+Each successful search or album track-list page is cached locally for 24 hours. For searches, the query, limit and offset must match. For album pages, use the same album ID and offset. A recent complete, playable track from search or batch validation can satisfy a playlist preview lookup for 15 minutes. Repeating a cached search does not extend that shorter window. Older cached search results may lack album IDs and disc positions. A fresh login starts a separate cache scope. Routine token refresh preserves it.
 
-The server keeps up to 1,500 entries in `.local/spotify-catalog-v1.json`. The file contains readable catalog metadata and hashed lookup keys. Expired entries are ignored and removed on the next catalog update. To clear it, stop the server and remove only that file. A separate `.retry` file preserves Spotify’s numeric Retry-After deadline across restarts. Requests are blocked during that interval. Both files stay out of Git.
+The server keeps up to 1,500 entries in `.local/spotify-catalog-v1.json`. The file contains readable catalog metadata and hashed lookup keys. Expired entries are ignored and removed on the next catalog update. To clear it, stop the server and remove only that file. A separate `.retry` file preserves Spotify’s deadline and 429 reason across restarts, including compatibility with older numeric deadlines. Live Web API requests wait for the cooldown to clear. Cached pages are available during the cooldown without a token refresh. Both files stay out of Git.
 
-Account checks, playlist reads and writes always require Spotify. Plans and approvals stay in memory. The cache cannot recover searches made before it was enabled.
+Account checks, playlist reads and writes always require Spotify. Preview deduplicates cache misses into batches of up to 100 track IDs and restores the supplied order, including intentional repeats. A bulk request still uses one Personal quota unit per ID. Playlist readback uses pages of up to 100 and checks the exact URI sequence against the approved plan. Plans and approvals stay in memory.
+
+`request_diagnostics` reports live requests and cache hits by endpoint since this server process started, plus the last cooldown and its reason. A track cache hit counts one unique selected ID served from cache. The counters make no Spotify requests and contain no query text, track IDs or credentials.
 
 ## Tools
 
@@ -60,6 +64,8 @@ Account checks, playlist reads and writes always require Spotify. Plans and appr
 | `begin_login` | Return a PKCE login URL; no automatic browser launch |
 | `current_account` | Verify account identity against Spotify |
 | `search_tracks` | Find catalog candidates, up to 10 per page |
+| `get_album_tracks` | Read one release's tracks, up to 50 per page |
+| `request_diagnostics` | Inspect request counts and the stored cooldown locally |
 | `list_playlists` | Read a page of the account's playlists |
 | `get_playlist` | Read all playlist items with a stable snapshot check |
 | `plan_playlist` | Resolve selected URIs and preview ordered creation |
@@ -87,3 +93,6 @@ Passing these checks is source and local test evidence only. Live acceptance req
 - Create playlist: https://developer.spotify.com/personal/documentation/web-api/reference/create-playlist
 - Add items: https://developer.spotify.com/personal/documentation/web-api/reference/add-items-to-playlist
 - Get items: https://developer.spotify.com/personal/documentation/web-api/reference/get-playlists-items
+- Get several tracks: https://developer.spotify.com/personal/documentation/web-api/reference/get-several-tracks
+- Get album tracks: https://developer.spotify.com/personal/documentation/web-api/reference/get-an-albums-tracks
+- Quotas and rate limits: https://developer.spotify.com/personal/documentation/web-api/concepts/rate-limits-personal

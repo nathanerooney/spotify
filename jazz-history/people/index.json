@@ -58,6 +58,24 @@
     ]
   },
   {
+    "id": "fletcher-henderson",
+    "name": "Fletcher Henderson",
+    "profile": "fletcher-henderson.md",
+    "facts": "fletcher-henderson-facts.json",
+    "sharedDraft": "armstrong-and-bechet.md",
+    "status": "research-draft",
+    "recordings": [
+      { "volume": 1, "guide": "82", "title": "Copenhagen" },
+      { "volume": 1, "guide": "83", "title": "See See Rider Blues (Ma Rainey with Henderson)" },
+      { "volume": 1, "guide": "85", "title": "Shanghai Shuffle" },
+      { "volume": 1, "guide": "99", "title": "Sugar Foot Stomp" },
+      { "volume": 2, "guide": "15", "title": "The Stampede" },
+      { "volume": 2, "guide": "76", "title": "King Porter Stomp" },
+      { "volume": 3, "guide": "118", "title": "New King Porter Stomp" },
+      { "volume": 4, "guide": "54", "title": "Wrappin’ It Up" }
+    ]
+  },
+  {
     "id": "sidney-bechet",
     "revisedDraft": "sidney-bechet-revised.md",
     "sharedDraft": "armstrong-and-bechet.md",

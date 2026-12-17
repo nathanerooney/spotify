@@ -382,5 +382,61 @@
     "url": "https://www.loc.gov/static/events/concerts-from-the-library-of-congress/documents/programs/2324-Rhapsody-In-Blue-Dinnerstein-Air-Force-Feb12-program.pdf#page=7",
     "notes": "people/clarence-williams.md",
     "access": "Program note credits the 1924 song to Spencer Williams and Jack Palmer."
+  },
+  "henderson-georgia": {
+    "author": "New Georgia Encyclopedia",
+    "title": "Fletcher Henderson",
+    "url": "https://www.georgiaencyclopedia.org/articles/arts-culture/fletcher-henderson-1897-1952",
+    "notes": "people/fletcher-henderson.md",
+    "access": "Career account consulted for Pace & Handy, Black Swan, Ethel Waters and Roseland."
+  },
+  "henderson-smithsonian": {
+    "author": "Smithsonian Institution",
+    "title": "Fletcher and Horace Henderson Music and Photographs, AC0797",
+    "url": "https://collections.si.edu/search/detail/ead_collection%3Asova-nmah-ac-0797?print=yes",
+    "notes": "people/fletcher-henderson.md",
+    "access": "Collection scope and institutional biography consulted. Scores, correspondence and interview manuscript need item-level inspection."
+  },
+  "magee-redman": {
+    "author": "Jeffrey Magee",
+    "title": "Inside the Strain: The Advent of Don Redman",
+    "url": "https://academic.oup.com/book/36390/chapter-abstract/320005633",
+    "notes": "people/fletcher-henderson.md",
+    "access": "Publisher’s abstract consulted. It identifies Redman’s role as principal arranger, 1923–27."
+  },
+  "magee-copenhagen": {
+    "author": "Jeffrey Magee",
+    "title": "Revisiting Fletcher Henderson’s Copenhagen",
+    "url": "https://online.ucpress.edu/jams/article-abstract/48/1/42/50204/Revisiting-Fletcher-Henderson-s-Copenhagen",
+    "notes": "people/fletcher-henderson.md",
+    "access": "Abstract and project bibliography consulted. Obtain the full analysis and compare the stock parts before assigning detailed differences."
+  },
+  "loc-bessie-henderson": {
+    "author": "Library of Congress",
+    "title": "Nobody in town can bake a sweet jelly roll like mine",
+    "url": "https://www.loc.gov/item/jukebox-671155/",
+    "notes": "people/fletcher-henderson.md",
+    "access": "National Jukebox record for Columbia A3942, matrix 81095, take 2. Credits Henderson on piano and Clarence and Spencer Williams as songwriters."
+  },
+  "mosaic-hawkins-sessions": {
+    "author": "Mosaic Records",
+    "title": "Coleman Hawkins 1922–1947 Sessions",
+    "url": "https://www.mosaicrecords.com/coleman-hawkins-1922-1947-sessions-mosaic-records/",
+    "notes": "people/fletcher-henderson.md",
+    "access": "Discography consulted for The Stampede, Columbia 654-D, master w142205-3 and Redman’s arrangement credit."
+  },
+  "magee-king-porter": {
+    "author": "Jeffrey Magee",
+    "title": "King Porter Stomp and the Jazz Tradition",
+    "url": "https://journals.library.columbia.edu/index.php/currentmusicology/article/download/4819/2168/8398#page=13",
+    "notes": "people/fletcher-henderson.md",
+    "access": "Project bibliography identifies the article for the trajectory from Morton to Henderson and Goodman."
+  },
+  "loc-goodman-king-porter": {
+    "author": "Library of Congress",
+    "title": "Rhapsody in Blue at 100, concert program",
+    "url": "https://www.loc.gov/static/events/concerts-from-the-library-of-congress/documents/programs/2324-Rhapsody-In-Blue-Dinnerstein-Air-Force-Feb12-program.pdf#page=7",
+    "notes": "people/fletcher-henderson.md",
+    "access": "Program note identifies Henderson’s arrangement on the July 1935 Goodman recording."
   }
 }

@@ -1,0 +1,288 @@
+[
+  {
+    "id": "henderson-pace-handy",
+    "status": "reported",
+    "claim": "Henderson worked as a song demonstrator for Pace & Handy.",
+    "people": [
+      "fletcher-henderson",
+      "harry-pace",
+      "wc-handy"
+    ],
+    "organizations": [
+      "pace-handy"
+    ],
+    "places": [
+      "new-york"
+    ],
+    "evidence": [
+      {
+        "source": "henderson-georgia",
+        "locator": "Early work in New York"
+      }
+    ]
+  },
+  {
+    "id": "henderson-black-swan",
+    "status": "reported",
+    "claim": "Henderson worked for Black Swan and toured as pianist and bandleader with Ethel Waters.",
+    "people": [
+      "fletcher-henderson",
+      "ethel-waters",
+      "harry-pace"
+    ],
+    "organizations": [
+      "black-swan-records"
+    ],
+    "evidence": [
+      {
+        "source": "henderson-georgia",
+        "locator": "Black Swan and touring work"
+      },
+      {
+        "source": "henderson-smithsonian",
+        "locator": "Biographical note on Black Swan"
+      }
+    ],
+    "qualification": "Check the pianist credit for individual Waters recordings separately."
+  },
+  {
+    "id": "henderson-bessie",
+    "date": "1923-06-22",
+    "status": "documented",
+    "claim": "Henderson accompanied Bessie Smith on the Columbia recording of Nobody in Town Can Bake a Sweet Jelly Roll Like Mine, credited to Clarence and Spencer Williams.",
+    "people": [
+      "fletcher-henderson",
+      "bessie-smith",
+      "clarence-williams",
+      "spencer-williams"
+    ],
+    "organizations": [
+      "columbia-records"
+    ],
+    "places": [
+      "new-york"
+    ],
+    "evidence": [
+      {
+        "source": "loc-bessie-henderson",
+        "locator": "Matrix 81095, take 2"
+      }
+    ]
+  },
+  {
+    "id": "henderson-redman",
+    "date": "1923",
+    "status": "reported",
+    "claim": "Don Redman served as Henderson’s principal arranger from 1923 to 1927.",
+    "people": [
+      "fletcher-henderson",
+      "don-redman"
+    ],
+    "organizations": [
+      "fletcher-henderson-orchestra"
+    ],
+    "places": [
+      "new-york"
+    ],
+    "evidence": [
+      {
+        "source": "magee-redman",
+        "locator": "Chapter abstract, years of Redman’s work"
+      }
+    ]
+  },
+  {
+    "id": "henderson-ma-rainey",
+    "date": "1924-10",
+    "status": "documented",
+    "claim": "Henderson and Armstrong accompanied Ma Rainey with a small group on the session that produced See See Rider Blues.",
+    "people": [
+      "fletcher-henderson",
+      "ma-rainey",
+      "louis-armstrong",
+      "buster-bailey",
+      "charlie-green",
+      "charlie-dixon"
+    ],
+    "organizations": [
+      "paramount-records"
+    ],
+    "places": [
+      "new-york"
+    ],
+    "evidence": [
+      {
+        "source": "mosaic-armstrong-ny",
+        "locator": "Session C, circa October 16, matrix 1925-1"
+      }
+    ],
+    "recordings": [
+      "jh-079"
+    ]
+  },
+  {
+    "id": "henderson-copenhagen",
+    "date": "1924-10-30",
+    "status": "documented",
+    "claim": "Henderson’s orchestra recorded Copenhagen with Armstrong, Redman and Hawkins. Magee traces the performance to previously published stock material.",
+    "people": [
+      "fletcher-henderson",
+      "louis-armstrong",
+      "don-redman",
+      "coleman-hawkins"
+    ],
+    "organizations": [
+      "fletcher-henderson-orchestra"
+    ],
+    "places": [
+      "new-york"
+    ],
+    "evidence": [
+      {
+        "source": "mosaic-armstrong-ny",
+        "locator": "Session E, Vocalion 14926, matrix 13928"
+      },
+      {
+        "source": "magee-copenhagen",
+        "locator": "Published arrangement and recorded treatment"
+      }
+    ],
+    "recordings": [
+      "jh-078"
+    ]
+  },
+  {
+    "id": "henderson-shanghai",
+    "date": "1924-11-07",
+    "status": "documented",
+    "claim": "Henderson’s November Vocalion Shanghai Shuffle uses a Redman chart incorporating parts of Clarence E. Wheeler’s stock arrangement.",
+    "people": [
+      "fletcher-henderson",
+      "louis-armstrong",
+      "don-redman",
+      "clarence-e-wheeler"
+    ],
+    "organizations": [
+      "fletcher-henderson-orchestra"
+    ],
+    "places": [
+      "new-york"
+    ],
+    "evidence": [
+      {
+        "source": "mosaic-armstrong-ny",
+        "locator": "Sessions B and H, matrices 105607-1 and 13950"
+      }
+    ],
+    "recordings": [
+      "jh-081"
+    ],
+    "qualification": "The October Pathé/Perfect recording is a separate performance."
+  },
+  {
+    "id": "henderson-sugar-foot",
+    "date": "1925-05-29",
+    "status": "reported",
+    "claim": "Magee identifies Redman’s clarinet trio in place of Dodds’s feature and Armstrong’s open-trumpet treatment of Oliver’s muted cornet solo on Sugar Foot Stomp.",
+    "people": [
+      "fletcher-henderson",
+      "joe-king-oliver",
+      "louis-armstrong",
+      "don-redman",
+      "johnny-dodds"
+    ],
+    "organizations": [
+      "fletcher-henderson-orchestra"
+    ],
+    "evidence": [
+      {
+        "source": "magee-sugar-foot",
+        "locator": "Clarinet trio and solo features"
+      }
+    ],
+    "recordings": [
+      "jh-042",
+      "jh-094"
+    ]
+  },
+  {
+    "id": "henderson-stampede",
+    "date": "1926-05-14",
+    "status": "documented",
+    "claim": "Henderson’s orchestra recorded Redman’s arrangement of The Stampede with Hawkins in the band.",
+    "people": [
+      "fletcher-henderson",
+      "don-redman",
+      "coleman-hawkins"
+    ],
+    "organizations": [
+      "fletcher-henderson-orchestra"
+    ],
+    "places": [
+      "new-york"
+    ],
+    "evidence": [
+      {
+        "source": "mosaic-hawkins-sessions",
+        "locator": "May 14 session, Columbia 654-D"
+      }
+    ],
+    "recordings": [
+      "1926-the-stampede"
+    ]
+  },
+  {
+    "id": "henderson-king-porter",
+    "date": "1935-07",
+    "status": "documented",
+    "claim": "Goodman recorded Henderson’s arrangement of Morton’s King Porter Stomp in July 1935, following Henderson’s earlier recordings of the piece.",
+    "people": [
+      "fletcher-henderson",
+      "jelly-roll-morton",
+      "benny-goodman"
+    ],
+    "organizations": [
+      "fletcher-henderson-orchestra",
+      "benny-goodman-orchestra"
+    ],
+    "evidence": [
+      {
+        "source": "loc-goodman-king-porter",
+        "locator": "Program note on Henderson and Goodman"
+      },
+      {
+        "source": "magee-king-porter",
+        "locator": "Recording and arrangement sequence"
+      }
+    ],
+    "recordings": [
+      "jh-047",
+      "1928-03-14-king-porter-stomp",
+      "1932-12-09-new-king-porter-stomp",
+      "1935-07-01-king-porter-stomp"
+    ]
+  },
+  {
+    "id": "henderson-goodman-staff",
+    "date": "1939",
+    "status": "reported",
+    "claim": "Henderson joined Goodman’s staff as an arranger in 1939 after writing for Goodman earlier in the decade.",
+    "people": [
+      "fletcher-henderson",
+      "benny-goodman"
+    ],
+    "organizations": [
+      "benny-goodman-orchestra"
+    ],
+    "evidence": [
+      {
+        "source": "henderson-smithsonian",
+        "locator": "Biographical note, Goodman appointment"
+      },
+      {
+        "source": "loc-goodman-king-porter",
+        "locator": "Earlier Goodman recording of Henderson’s work"
+      }
+    ]
+  }
+]

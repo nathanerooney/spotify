@@ -118,6 +118,26 @@ Continue building the recording notes, biographies, regional histories and evide
 
 Once the material reaches the later decades, read across the whole collection before drafting the continuous history. Decide where the story ends, which developments deserve a chapter and how much space each period needs. Write the chapters, then return to the prologue and introduction with the ending in hand.
 
+### Portraits and focused listening in the outline
+
+Build the chronological outline before drafting the continuous narrative. For each section, identify the historical change it needs to explain and the evidence that can make it audible or concrete. Keep a pointer to each portrait, scene, or focused listening passage that might belong there, with a note on what it contributes and whether it is drafted or proposed.
+
+Work through key figures one at a time. Begin with the local research library and pursue deeper sources where they can change or enrich the account. Save sourced biographical claims, first-person material, key contributions, and the relevant recordings. Use that evidence to draft the sketches and listening passages the book may need. Give each passage a purpose and a provisional place in the outline. Some musicians will have one such moment. Others will recur at several points because they help explain different developments.
+
+Use Armstrong, Sidney Bechet, and Mary Lou Williams as the first three trials. The entries below show how the same research can yield pieces of different lengths and how a returning figure can do different work at each point.
+
+| Historical point | Figure and piece | What it contributes | Material |
+| --- | --- | --- | --- |
+| Chapter 4, Oliver’s band in Chicago | Armstrong with Oliver and Henderson, focused comparison | Hear how Oliver’s cornet feature travels from a small ensemble to a New York dance orchestra. Place the Henderson comparison at the transition into the next part if it interrupts the Chicago scene. | [Henderson pilot](research/armstrong-henderson.md) |
+| Chapter 5, the recorded jazz age | Armstrong and Earl Hines, portrait and close listen | Follow the exchange between musicians in “West End Blues.” The retrospective account can anchor the portrait. | [Expanded portrait](people/louis-armstrong-portrait-expanded.md) |
+| Postwar chapters, international celebrity and Little Rock | Armstrong, proposed scene | Return to Armstrong in 1957 to examine how he used the public standing his earlier work had earned. | [First-person research](people/louis-armstrong-first-person-research.md) |
+| Chapter 4, the early recorded ensemble | Bechet, portrait and close listen | Use the portrait to introduce Bechet through Clarence Williams. Use “Wild Cat Blues” in the chapter to hear how the soprano changes the balance of the ensemble. | [Portrait](people/sidney-bechet-portrait.md) · [A soprano among the horns](people/sidney-bechet-listening.md#a-soprano-among-the-horns) |
+| Wartime recording and small groups | Bechet, close listen | Use “Blue Horizon” to show how Bechet shapes a slow blues on clarinet within the Blue Note small-band setting. | [What a clarinet can do with a single note](people/sidney-bechet-listening.md#what-a-clarinet-can-do-with-a-single-note) |
+| Postwar jazz across the Atlantic | Bechet and Claude Luter, paired listening | Follow the Paris festival into the Vogue sessions and hear two different sides of Bechet’s French repertory. | [Two tunes for a French band](people/sidney-bechet-listening.md#two-tunes-for-a-french-band) · [Research](people/sidney-bechet.md) |
+| Territory bands and the road into swing | Williams, portrait and “Night Life” close listen | Show how a working pianist’s job connects to what she could make on record. Keep a possible later return to her arranging and bebop connections in the outline. | [Portrait](people/mary-lou-williams-portrait.md) · [Research](people/mary-lou-williams.md) |
+
+When the continuous draft is written, read each piece with the paragraphs around it. Revise the entry and exit, trim background the reader already knows, and check that the passage carries the historical argument forward.
+
 ### Editorial passes
 
 1. **Historical argument.** Read for the changes the book explains. Where does the later evidence complicate a claim made early on? Look for missing people, places and competing accounts. Test the opening against the closing chapters.

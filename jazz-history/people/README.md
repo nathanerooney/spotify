@@ -3,7 +3,7 @@
 ## Portrait drafts
 
 - Louis Armstrong · [The solo Earl Hines wouldn’t play](louis-armstrong-portrait-expanded.md) · [When the band comes in (original)](louis-armstrong-portrait.md)
-- [The price of the sheet music](sidney-bechet-portrait.md) · Sidney Bechet
+- Sidney Bechet · [The price of the sheet music](sidney-bechet-portrait.md) · [Focused listening drafts](sidney-bechet-listening.md)
 - [A job for the saxophones](mary-lou-williams-portrait.md) · Mary Lou Williams
 
 ## Research profiles

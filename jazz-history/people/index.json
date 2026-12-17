@@ -27,6 +27,8 @@
     "name": "Sidney Bechet",
     "profile": "sidney-bechet.md",
     "portraitDraft": "sidney-bechet-portrait.md",
+    "facts": "sidney-bechet-facts.json",
+    "listeningDrafts": "sidney-bechet-listening.md",
     "status": "research-draft",
     "recordings": [
       { "volume": 1, "guide": "59", "title": "Wild Cat Blues" },

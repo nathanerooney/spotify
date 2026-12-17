@@ -109,5 +109,75 @@
     "url": "https://virtualexhibits.louisarmstronghouse.org/2026/01/07/hot-five-centennial-celebration-part-10-later-reissues-in-the-lp-and-cd-era/",
     "notes": "people/louis-armstrong-first-person-research.md",
     "access": "The museum traces Armstrong’s late dubbing of Hot Five reissues through his own catalog."
+  },
+  "tulane-bechet": {
+    "author": "Tulane Music Rising",
+    "title": "Sidney Bechet",
+    "url": "https://musicrising.tulane.edu/discover/people/sidney-bechet/",
+    "notes": "people/sidney-bechet.md",
+    "access": "Institutional career essay consulted. It excerpts Ansermet and identifies the oral history behind the memoir."
+  },
+  "loc-wild-cat": {
+    "author": "Thomas L. Morgan",
+    "title": "Wild Cat Blues",
+    "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/WildCatBlues.pdf",
+    "notes": "people/sidney-bechet.md",
+    "access": "National Recording Registry essay, pp. 1–2, consulted. Bechet’s sheet-music story is quoted secondhand."
+  },
+  "bechet-memoir": {
+    "author": "Sidney Bechet",
+    "title": "Treat It Gentle",
+    "url": "https://www.dacapopress.com/titles/sidney-bechet/treat-it-gentle/9780306811081/",
+    "notes": "people/sidney-bechet.md",
+    "access": "Publisher entry and Tulane account consulted. Check a print edition for exact quotations and page references."
+  },
+  "bechet-wildflower": {
+    "author": "MELUS",
+    "title": "A Story in Sound: The Unpublished Writings of Sidney Bechet",
+    "url": "https://academic.oup.com/melus/article/47/4/49/7111817",
+    "notes": "people/sidney-bechet.md",
+    "access": "Indexed abstract identifies the letter, manuscript and archive. Full article and archival originals need consultation."
+  },
+  "smithsonian-cake-walking": {
+    "author": "Smithsonian Institution",
+    "title": "Louis Armstrong Education Kit, Act 3",
+    "url": "https://amhistory.si.edu/jazz/education/Act3.pdf",
+    "notes": "people/sidney-bechet.md",
+    "access": "Lesson identifies Bechet’s soprano and Armstrong’s cornet on the 1924 recording."
+  },
+  "bechet-blue-note-summertime": {
+    "author": "Jazz Discography Project",
+    "title": "Blue Note Records Catalog, 1200 series",
+    "url": "https://www.jazzdisco.org/blue-note-records/catalog-1200-series/",
+    "notes": "people/sidney-bechet.md",
+    "access": "Session listing consulted for June 8, 1939 and GM533-14. Studio identification is qualified in the source."
+  },
+  "bechet-recorded-sound": {
+    "author": "Guy A. Marco (editor)",
+    "title": "Encyclopedia of Recorded Sound in the United States",
+    "url": "https://www.worldradiohistory.com/BOOKSHELF-ARH/Radio-Programming/Encyclopedia-of-Recorded-Sound-in-the-United-States-Marco.pdf#page=98",
+    "notes": "people/sidney-bechet.md",
+    "access": "Bechet entry identifies Victor 27485 and the layered instruments. Avoid a priority claim on this source alone."
+  },
+  "fremeaux-bechet-v2": {
+    "author": "Frémeaux & Associés",
+    "title": "Sidney Bechet — The Quintessence Vol. 2",
+    "url": "https://www.fremeaux.com/en/3003-sidney-bechet-the-quintessence-vol-2-3448960307123-fa3071.html",
+    "notes": "people/sidney-bechet.md",
+    "access": "Reissue liner notes and discography consulted for Blue Note, the 1949 festival, and the Vogue sessions. The festival account quotes André Hodeir’s contemporary review."
+  },
+  "bnf-bechet-1944": {
+    "author": "Bibliothèque nationale de France",
+    "title": "Sidney Bechet : 1944–1945",
+    "url": "https://catalogue.bnf.fr/ark:/12148/cb38332900k",
+    "notes": "people/sidney-bechet.md",
+    "access": "Subrecord 3 confirms the session date and band credit for Blue Horizon."
+  },
+  "bnf-bechet-vogue": {
+    "author": "Bibliothèque nationale de France",
+    "title": "Sidney Bechet. 3",
+    "url": "https://catalogue.bnf.fr/ark:/12148/cb38258135q",
+    "notes": "people/sidney-bechet.md",
+    "access": "Track subrecord supplies date and collaborator credit for the January 1952 Si tu vois ma mère. A reissue catalog entry cannot identify a Spotify transfer by itself."
   }
 }

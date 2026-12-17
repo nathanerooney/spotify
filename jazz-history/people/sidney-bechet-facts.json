@@ -1,0 +1,305 @@
+[
+  {
+    "id": "bechet-new-orleans",
+    "status": "reported",
+    "claim": "Bechet grew up in a New Orleans Creole family and played clarinet before his recorded work on soprano saxophone.",
+    "people": [
+      "sidney-bechet"
+    ],
+    "places": [
+      "new-orleans"
+    ],
+    "evidence": [
+      {
+        "source": "tulane-bechet",
+        "locator": "Early life and clarinet apprenticeship"
+      }
+    ]
+  },
+  {
+    "id": "bechet-sheet-music",
+    "status": "recollection",
+    "claim": "Bechet recalled traveling with Clarence Williams and Louis Wade to sell sheet music.",
+    "people": [
+      "sidney-bechet",
+      "clarence-williams",
+      "louis-wade"
+    ],
+    "places": [
+      "texas"
+    ],
+    "evidence": [
+      {
+        "source": "loc-wild-cat",
+        "locator": "Page 2, Bechet’s account of selling songs"
+      }
+    ],
+    "qualification": "Morgan reproduces the recollection. Its date is unspecified."
+  },
+  {
+    "id": "bechet-cook",
+    "date": "1919",
+    "status": "reported",
+    "claim": "Bechet traveled to Europe with Will Marion Cook’s Southern Syncopated Orchestra and drew attention for his clarinet playing in Ernest Ansermet’s account.",
+    "people": [
+      "sidney-bechet",
+      "will-marion-cook",
+      "ernest-ansermet"
+    ],
+    "organizations": [
+      "southern-syncopated-orchestra"
+    ],
+    "places": [
+      "london"
+    ],
+    "evidence": [
+      {
+        "source": "tulane-bechet",
+        "locator": "European tour and excerpt from Ansermet’s review"
+      }
+    ]
+  },
+  {
+    "id": "bechet-wild-cat",
+    "date": "1923-07",
+    "status": "documented",
+    "claim": "Bechet played soprano saxophone on Clarence Williams’ Blue Five recording of Wild Cat Blues with Thomas Morrison on cornet.",
+    "people": [
+      "sidney-bechet",
+      "clarence-williams",
+      "thomas-morrison"
+    ],
+    "organizations": [
+      "clarence-williams-blue-five"
+    ],
+    "places": [
+      "new-york"
+    ],
+    "evidence": [
+      {
+        "source": "loc-wild-cat",
+        "locator": "Page 2, session personnel and discussion of earlier reported sessions"
+      }
+    ],
+    "recordings": [
+      "jh-056"
+    ],
+    "qualification": "Use as surviving issued evidence. Earlier recordings have been reported."
+  },
+  {
+    "id": "bechet-cake-walking",
+    "date": "1924-12-22",
+    "status": "documented",
+    "claim": "Armstrong and Bechet played together on the Red Onion Jazz Babies recording of Cake Walking Babies from Home.",
+    "people": [
+      "sidney-bechet",
+      "louis-armstrong"
+    ],
+    "organizations": [
+      "red-onion-jazz-babies"
+    ],
+    "evidence": [
+      {
+        "source": "smithsonian-cake-walking",
+        "locator": "Act 3 lesson on the 1924 performance"
+      }
+    ],
+    "recordings": [
+      "jh-084"
+    ]
+  },
+  {
+    "id": "bechet-summertime",
+    "date": "1939-06-08",
+    "status": "documented",
+    "claim": "Bechet recorded Gershwin’s Summertime for Blue Note in 1939.",
+    "people": [
+      "sidney-bechet"
+    ],
+    "organizations": [
+      "blue-note"
+    ],
+    "places": [
+      "new-york"
+    ],
+    "evidence": [
+      {
+        "source": "bechet-blue-note-summertime",
+        "locator": "BLP 1201, matrix GM533-14"
+      }
+    ],
+    "recordings": [
+      "1939-06-08-summertime"
+    ]
+  },
+  {
+    "id": "bechet-sheik",
+    "date": "1941-04-18",
+    "status": "documented",
+    "claim": "Bechet layered his own instrumental parts for the Victor recording of The Sheik of Araby.",
+    "people": [
+      "sidney-bechet"
+    ],
+    "organizations": [
+      "victor"
+    ],
+    "evidence": [
+      {
+        "source": "bechet-recorded-sound",
+        "locator": "Bechet entry, Victor 27485"
+      }
+    ],
+    "recordings": [
+      "1941-04-18-the-sheik-of-araby"
+    ],
+    "qualification": "Treat as an early example of layered recording. Establish comparative priority separately."
+  },
+  {
+    "id": "bechet-blue-horizon",
+    "date": "1944-12-20",
+    "status": "documented",
+    "claim": "Bechet recorded his own Blue Horizon on clarinet with his Blue Note Jazz Men.",
+    "people": [
+      "sidney-bechet",
+      "art-hodes",
+      "pops-foster",
+      "manzie-johnson",
+      "sidney-de-paris",
+      "vic-dickenson"
+    ],
+    "organizations": [
+      "blue-note"
+    ],
+    "places": [
+      "new-york"
+    ],
+    "evidence": [
+      {
+        "source": "fremeaux-bechet-v2",
+        "locator": "CD 1, track 1, and performance discussion"
+      },
+      {
+        "source": "bnf-bechet-1944",
+        "locator": "Subrecord 3"
+      }
+    ],
+    "recordings": [
+      "1944-12-20-blue-horizon"
+    ]
+  },
+  {
+    "id": "bechet-pleyel",
+    "date": "1949-05-08",
+    "status": "reported",
+    "claim": "Bechet and Charlie Parker appeared in succession at the opening concert of the Paris jazz festival at Salle Pleyel.",
+    "people": [
+      "sidney-bechet",
+      "charlie-parker",
+      "charles-delaunay"
+    ],
+    "places": [
+      "paris"
+    ],
+    "evidence": [
+      {
+        "source": "fremeaux-bechet-v2",
+        "locator": "Discussion of opening night and André Hodeir’s review"
+      }
+    ],
+    "qualification": "The account describes successive appearances. Treat Hodeir as one contemporary observer."
+  },
+  {
+    "id": "bechet-luter-vogue",
+    "date": "1949-10",
+    "status": "documented",
+    "claim": "Bechet recorded Les Oignons with Claude Luter’s orchestra for Vogue in Paris.",
+    "people": [
+      "sidney-bechet",
+      "claude-luter"
+    ],
+    "organizations": [
+      "claude-luter-orchestra",
+      "vogue"
+    ],
+    "places": [
+      "paris"
+    ],
+    "evidence": [
+      {
+        "source": "fremeaux-bechet-v2",
+        "locator": "October Paris sessions and discography"
+      }
+    ],
+    "recordings": [
+      "1949-10-14-to-1949-10-15-les-oignons"
+    ],
+    "qualification": "The project recording record retains an October 14–15 session window."
+  },
+  {
+    "id": "bechet-si-tu-vois",
+    "date": "1952-01-18",
+    "status": "documented",
+    "claim": "Bechet recorded Si tu vois ma mère with Claude Luter’s orchestra in Paris on January 18, 1952.",
+    "people": [
+      "sidney-bechet",
+      "claude-luter"
+    ],
+    "organizations": [
+      "claude-luter-orchestra",
+      "vogue"
+    ],
+    "places": [
+      "paris"
+    ],
+    "evidence": [
+      {
+        "source": "bnf-bechet-vogue",
+        "locator": "Si tu vois ma mère track subrecord"
+      },
+      {
+        "source": "fremeaux-bechet-v2",
+        "locator": "Vogue 5076, V 4202-1"
+      }
+    ],
+    "qualification": "The Volume 16 transfer is provisional. The consolidated catalog’s May 1951 row has a separate unresolved session identity."
+  },
+  {
+    "id": "bechet-wildflower",
+    "date": "1952-04-22",
+    "status": "reported",
+    "claim": "Bechet sent John Ciardi a manuscript retelling Frankie and Johnny under the title Wildflower.",
+    "people": [
+      "sidney-bechet",
+      "john-ciardi"
+    ],
+    "evidence": [
+      {
+        "source": "bechet-wildflower",
+        "locator": "Indexed description of April 22, 1952 letter and enclosure"
+      }
+    ],
+    "qualification": "Check the full article and the original manuscript before describing its contents in detail."
+  },
+  {
+    "id": "bechet-memoir",
+    "status": "reported",
+    "claim": "Bechet’s oral accounts to Joan Reid and later interviews were edited into the posthumously published Treat It Gentle.",
+    "people": [
+      "sidney-bechet",
+      "joan-reid",
+      "desmond-flower",
+      "john-ciardi"
+    ],
+    "evidence": [
+      {
+        "source": "tulane-bechet",
+        "locator": "Oral history and bibliography"
+      },
+      {
+        "source": "bechet-memoir",
+        "locator": "Publisher’s edition listing"
+      }
+    ],
+    "qualification": "Attribute specific recollections to the published memoir or the relevant interview."
+  }
+]

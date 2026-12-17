@@ -1,0 +1,2125 @@
+{
+  "state": "recording-review",
+  "name": "Jazz History Vol. 17 — 1953",
+  "description": "A small band in a large room. Hear the quartet at a college, the quintet in Toronto and new work from Paris and Tokyo.",
+  "account": "nathan_rooney",
+  "researchCount": 89,
+  "matchedCount": 77,
+  "entries": [
+    {
+      "guide": 1,
+      "id": "1953-01-03-moonlight-in-vermont",
+      "date": "1953-01-03",
+      "title": "Moonlight in Vermont",
+      "artist": "Gerry Mulligan Quartet",
+      "edition": "Fantasy 529,  EP 4008 · 1327",
+      "source": "https://www.jazzdisco.org/fantasy-records/discography-1953-1954/",
+      "status": "matched",
+      "spotifyPosition": 1,
+      "spotify": {
+        "uri": "spotify:track:58cZZ7qDmM8OLghuqiymdd",
+        "title": "Moonlight in Vermont - Hollywood, CA., January 3rd. 1953 - Restauración 2024",
+        "artists": [
+          "Gerry Mulligan",
+          "Chet Baker"
+        ],
+        "album": "The Complete Gerry Mulligan Quartet with Chet Baker 1952-1957 (Restauración 2024)",
+        "albumReleaseDate": "2024-12-17",
+        "durationMs": 250666,
+        "isrc": "ARU8P2400426",
+        "playable": true,
+        "url": "https://open.spotify.com/track/58cZZ7qDmM8OLghuqiymdd"
+      },
+      "note": "Fantasy 529 matrix 1327. The Complete Gerry Mulligan Quartet transfer labels Hollywood, January 3, 1953."
+    },
+    {
+      "guide": 2,
+      "id": "1953-01-12-powder-puff",
+      "date": "1953-01-12",
+      "title": "Powder Puff",
+      "artist": "Shorty Rogers and His Giants",
+      "edition": "RCA Victor 20-5397,  LPM-3137 · E3VB0007",
+      "source": "https://www.jazzdisco.org/art-pepper/discography/",
+      "status": "matched",
+      "spotifyPosition": 2,
+      "spotify": {
+        "uri": "spotify:track:6Iid02XTLQX5OzEtIehj2q",
+        "title": "Powder Puff",
+        "artists": [
+          "Shorty Rogers"
+        ],
+        "album": "Shorty Rogers and His Giants",
+        "albumReleaseDate": "1953",
+        "durationMs": 173666,
+        "isrc": "USBB15301008",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6Iid02XTLQX5OzEtIehj2q"
+      },
+      "note": "Release selected: Shorty Rogers and His Giants. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 3,
+      "id": "1953-01-15-diablos-dance",
+      "date": "1953-01-15",
+      "title": "Diablo’s Dance",
+      "artist": "Shorty Rogers and His Giants",
+      "edition": "RCA Victor EPA-731,  LPM-3137 · E3VB0012",
+      "source": "https://www.jazzdisco.org/art-pepper/discography/",
+      "status": "matched",
+      "spotifyPosition": 3,
+      "spotify": {
+        "uri": "spotify:track:07PIEVQz5ty5uSSargnmqK",
+        "title": "Diablo's Dance",
+        "artists": [
+          "Shorty Rogers"
+        ],
+        "album": "Shorty Rogers and His Giants",
+        "albumReleaseDate": "1953",
+        "durationMs": 200533,
+        "isrc": "USBB15301013",
+        "playable": true,
+        "url": "https://open.spotify.com/track/07PIEVQz5ty5uSSargnmqK"
+      },
+      "note": "Release selected: Shorty Rogers and His Giants. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 4,
+      "id": "1953-01-19-mobiles",
+      "date": "1953-01-19",
+      "title": "Mobiles",
+      "artist": "Teddy Charles Trio",
+      "edition": "416",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 4,
+      "spotify": {
+        "uri": "spotify:track:37UXmPDw7SA39LgzZ8DMKJ",
+        "title": "Mobiles",
+        "artists": [
+          "Teddy Charles"
+        ],
+        "album": "New Directions",
+        "albumReleaseDate": "1999-11-30",
+        "durationMs": 240440,
+        "isrc": "USFI85300103",
+        "playable": true,
+        "url": "https://open.spotify.com/track/37UXmPDw7SA39LgzZ8DMKJ"
+      },
+      "note": "Release selected: New Directions. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 5,
+      "id": "1953-01-20-undercurrent-blues",
+      "date": "1953-01-20",
+      "title": "Undercurrent Blues",
+      "artist": "Sam Most Sextet",
+      "edition": "Prestige prEP 1322 · 419",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1953/",
+      "status": "edition-open",
+      "spotifyPosition": null,
+      "spotify": null,
+      "note": "Prestige prEP 1322 matrix 419 is documented. Spotify title and artist searches yielded no Sam Most transfer."
+    },
+    {
+      "guide": 6,
+      "id": "1953-01-23-too-marvelous-for-words",
+      "date": "1953-01-23",
+      "title": "Too Marvelous for Words",
+      "artist": "Lee Konitz with Gerry Mulligan Quartet",
+      "edition": "Pacific Jazz EP4-11,  PJ LP-10",
+      "source": "https://www.jazzdisco.org/pacific-jazz-records/discography-1952-1954/",
+      "status": "matched",
+      "spotifyPosition": 5,
+      "spotify": {
+        "uri": "spotify:track:5NuZC3EMYOwvrmMrc12SVv",
+        "title": "Too Marvelous For Words - Live At The Haig, Los Angeles / 1953",
+        "artists": [
+          "Lee Konitz",
+          "Gerry Mulligan Quartet"
+        ],
+        "album": "Konitz Meets Mulligan",
+        "albumReleaseDate": "1957-01-01",
+        "durationMs": 224093,
+        "isrc": "USBN28700401",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5NuZC3EMYOwvrmMrc12SVv"
+      },
+      "note": "Pacific Jazz Konitz Meets Mulligan live issue, the Haig period."
+    },
+    {
+      "guide": 7,
+      "id": "1953-01-23-bernies-tune",
+      "date": "1953-01-23",
+      "title": "Bernie’s Tune",
+      "artist": "Lee Konitz with Gerry Mulligan Quartet",
+      "edition": "Mosaic MR5-102",
+      "source": "https://www.jazzdisco.org/pacific-jazz-records/discography-1952-1954/",
+      "status": "matched",
+      "spotifyPosition": 6,
+      "spotify": {
+        "uri": "spotify:track:6OuF5yt7Mpi8UcTFTLMKNT",
+        "title": "Bernie's Tune - Live At The Haig, Los Angeles / 1953",
+        "artists": [
+          "Lee Konitz",
+          "Gerry Mulligan Quartet"
+        ],
+        "album": "Konitz Meets Mulligan",
+        "albumReleaseDate": "1957-01-01",
+        "durationMs": 214026,
+        "isrc": "USBN28700475",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6OuF5yt7Mpi8UcTFTLMKNT"
+      },
+      "note": "Saved cache, Konitz Meets Mulligan explicitly credits the 1953 Haig performance with Konitz."
+    },
+    {
+      "guide": 8,
+      "id": "1953-01-29-westwood-walk",
+      "date": "1953-01-29",
+      "title": "Westwood Walk",
+      "artist": "Gerry Mulligan and His Tentette",
+      "edition": "11114",
+      "source": "https://www.jazzdisco.org/chet-baker/discography/",
+      "status": "matched",
+      "spotifyPosition": 7,
+      "spotify": {
+        "uri": "spotify:track:08UbijHIUCS5QqWgh2rlJ7",
+        "title": "Westwood Walk",
+        "artists": [
+          "Gerry Mulligan",
+          "The Gerry Mulligan Tentette"
+        ],
+        "album": "Gerry Mulligan And His Ten-Tette",
+        "albumReleaseDate": "1953-01-01",
+        "durationMs": 153933,
+        "isrc": "USCA29200829",
+        "playable": true,
+        "url": "https://open.spotify.com/track/08UbijHIUCS5QqWgh2rlJ7"
+      },
+      "note": "Release selected: Gerry Mulligan And His Ten-Tette. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 9,
+      "id": "1953-01-29-rocker",
+      "date": "1953-01-29",
+      "title": "Rocker",
+      "artist": "Gerry Mulligan and His Tentette",
+      "edition": "11118",
+      "source": "https://www.jazzdisco.org/chet-baker/discography/",
+      "status": "matched",
+      "spotifyPosition": 8,
+      "spotify": {
+        "uri": "spotify:track:3qqojh28kpPOqNkBaoNxIv",
+        "title": "Rocker",
+        "artists": [
+          "Gerry Mulligan",
+          "The Gerry Mulligan Tentette"
+        ],
+        "album": "Gerry Mulligan And His Ten-Tette",
+        "albumReleaseDate": "1953-01-01",
+        "durationMs": 148173,
+        "isrc": "USCA29200830",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3qqojh28kpPOqNkBaoNxIv"
+      },
+      "note": "Release selected: Gerry Mulligan And His Ten-Tette. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 10,
+      "id": "1953-01-31-cyclotron",
+      "date": "1953-01-31",
+      "title": "Cyclotron",
+      "artist": "Gil Melle Quintet",
+      "edition": "Blue Note BLP 5020 · BN465-4 tk.5",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/",
+      "status": "matched",
+      "spotifyPosition": 9,
+      "spotify": {
+        "uri": "spotify:track:0K7Ds3icknRZO4EcG3zhy3",
+        "title": "Cyclotron",
+        "artists": [
+          "Gil Melle"
+        ],
+        "album": "New Faces - New Sounds",
+        "albumReleaseDate": "1953-01-01",
+        "durationMs": 194532,
+        "isrc": "USBN29800668",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0K7Ds3icknRZO4EcG3zhy3"
+      },
+      "note": "Release selected: New Faces - New Sounds. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 11,
+      "id": "1953-02-24-makin-whoopee",
+      "date": "1953-02-24",
+      "title": "Makin’ Whoopee",
+      "artist": "Gerry Mulligan Quartet",
+      "edition": "Pacific Jazz 604,  EP4-2 · PJ-242",
+      "source": "https://www.jazzdisco.org/pacific-jazz-records/discography-1952-1954/",
+      "status": "matched",
+      "spotifyPosition": 10,
+      "spotify": {
+        "uri": "spotify:track:1lw1wEjD3B2cyVeU7hnpKs",
+        "title": "Makin' Whoopee - 1998 Digital Remaster",
+        "artists": [
+          "Gerry Mulligan"
+        ],
+        "album": "The Original Quartet With Chet Baker",
+        "albumReleaseDate": "1998-01-01",
+        "durationMs": 208866,
+        "isrc": "USBN29800168",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1lw1wEjD3B2cyVeU7hnpKs"
+      },
+      "note": "The Original Quartet With Chet Baker carries the Pacific Jazz quartet cut, distinct from Mainstream of Jazz."
+    },
+    {
+      "guide": 12,
+      "id": "1953-03-02-the-way-you-look-tonight",
+      "date": "1953-03-02",
+      "title": "The Way You Look Tonight",
+      "artist": "The Dave Brubeck Quartet",
+      "edition": "Fantasy EP 4007,  LP 3-11 · 26582",
+      "source": "https://www.jazzdisco.org/atlantic-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 11,
+      "spotify": {
+        "uri": "spotify:track:7LoWspOI83nMluujrg4xOv",
+        "title": "The Way You Look Tonight - Live At Oberlin College / 1953",
+        "artists": [
+          "The Dave Brubeck Quartet"
+        ],
+        "album": "Jazz At Oberlin (Live At Oberlin College / 1953)",
+        "albumReleaseDate": "2023-11-10",
+        "durationMs": 465655,
+        "isrc": "USC4R2336828",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7LoWspOI83nMluujrg4xOv"
+      },
+      "note": "Release selected: Jazz At Oberlin (Live At Oberlin College / 1953). Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 13,
+      "id": "1953-03-02-perdido",
+      "date": "1953-03-02",
+      "title": "Perdido",
+      "artist": "The Dave Brubeck Quartet",
+      "edition": "Fantasy EP 4013,  LP 3-11 · 26585",
+      "source": "https://www.jazzdisco.org/atlantic-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 12,
+      "spotify": {
+        "uri": "spotify:track:4M9nCX7rlaHakfqLeRMDPF",
+        "title": "Perdido - Live At Oberlin College / 1953",
+        "artists": [
+          "The Dave Brubeck Quartet"
+        ],
+        "album": "Jazz At Oberlin (Live At Oberlin College / 1953)",
+        "albumReleaseDate": "2023-11-10",
+        "durationMs": 473334,
+        "isrc": "USC4R2336831",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4M9nCX7rlaHakfqLeRMDPF"
+      },
+      "note": "Release selected: Jazz At Oberlin (Live At Oberlin College / 1953). Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 14,
+      "id": "1953-03-04-good-lovin",
+      "date": "1953-03-04",
+      "title": "Good Lovin’",
+      "artist": "The Clovers",
+      "edition": "Atlantic 1000,  LP 1239 · 1017",
+      "source": "https://www.jazzdisco.org/atlantic-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 13,
+      "spotify": {
+        "uri": "spotify:track:5gH8pgGfLcsNCTFytB9a7O",
+        "title": "Good Lovin'",
+        "artists": [
+          "The Clovers"
+        ],
+        "album": "Down In The Alley: The Best Of The Clovers",
+        "albumReleaseDate": "2009-06-09",
+        "durationMs": 180040,
+        "isrc": "USAT20000670",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5gH8pgGfLcsNCTFytB9a7O"
+      },
+      "note": "Release selected: Down In The Alley: The Best Of The Clovers. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 15,
+      "id": "1953-03-10-nuages",
+      "date": "1953-03-10/1953-03-11",
+      "title": "Nuages",
+      "artist": "Django Reinhardt et ses Rythmes",
+      "edition": "Decca session · 17281",
+      "source": "https://www.jazzdisco.org/mercury-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 14,
+      "spotify": {
+        "uri": "spotify:track:064kx44eeHwjXLYo88wyeR",
+        "title": "Nuages",
+        "artists": [
+          "Django Reinhardt"
+        ],
+        "album": "Nuages",
+        "albumReleaseDate": "2001-01-01",
+        "durationMs": 196306,
+        "isrc": "FRZ015300010",
+        "playable": true,
+        "url": "https://open.spotify.com/track/064kx44eeHwjXLYo88wyeR"
+      },
+      "note": "Saga/Gitanes identifies matrix 17281 as the 3:14 1953 performance in the Great Artistry sequence. Selected the 1953 Vogue/Decca recording code on Nuages.",
+      "verificationSource": "https://sagajazz.com/the-great-artistry-of/"
+    },
+    {
+      "guide": 16,
+      "id": "1953-03-please-love-me",
+      "date": "1953-03",
+      "title": "Please Love Me",
+      "artist": "B.B. King",
+      "edition": "RPM 386 · 1960",
+      "source": "https://en.wikipedia.org/wiki/B._B._King_discography",
+      "status": "matched",
+      "spotifyPosition": 15,
+      "spotify": {
+        "uri": "spotify:track:1IJGqYDXJhIPQYa3z6LilA",
+        "title": "Please Love Me",
+        "artists": [
+          "B.B. King"
+        ],
+        "album": "Singin' The Blues",
+        "albumReleaseDate": "1957-01-01",
+        "durationMs": 171733,
+        "isrc": "USVI20600923",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1IJGqYDXJhIPQYa3z6LilA"
+      },
+      "note": "Release selected: Singin' The Blues. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 17,
+      "id": "1953-03-17-the-clock",
+      "date": "1953-03-17",
+      "title": "The Clock",
+      "artist": "Johnny Ace",
+      "edition": "Duke 112 · ACA 2463",
+      "source": "https://78discography.com/Duke.htm",
+      "status": "matched",
+      "spotifyPosition": 16,
+      "spotify": {
+        "uri": "spotify:track:5t8BR3cc60XXxiF2Iy3LAI",
+        "title": "The Clock",
+        "artists": [
+          "Johnny Ace",
+          "The Beale Streeters"
+        ],
+        "album": "The Complete Duke Recordings",
+        "albumReleaseDate": "2004-11-05",
+        "durationMs": 177640,
+        "isrc": "USWWW0202220",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5t8BR3cc60XXxiF2Iy3LAI"
+      },
+      "note": "Release selected: The Complete Duke Recordings. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 18,
+      "id": "1953-03-21-i-want-to-be-happy",
+      "date": "1953-03-21",
+      "title": "I Want to Be Happy",
+      "artist": "Bud Powell Trio",
+      "edition": "ESP-Disk' (J) SFX-10027",
+      "source": "https://www.jazzdisco.org/charles-mingus/discography/",
+      "status": "edition-open",
+      "spotifyPosition": null,
+      "spotify": null,
+      "note": "Target is Birdland, March 21, with Mingus and Haynes. Inner Fires is April 5 at Club Kavakos. The Amazing Bud Powell is an August studio take. No ESP Spring Broadcasts Spotify transfer surfaced.",
+      "verificationSource": "https://www.jazzdisco.org/bud-powell/catalog/"
+    },
+    {
+      "guide": 19,
+      "id": "1953-03-21-salt-peanuts",
+      "date": "1953-03-21",
+      "title": "Salt Peanuts",
+      "artist": "Bud Powell Trio",
+      "edition": "Documented session performance",
+      "source": "https://www.jazzdisco.org/charles-mingus/discography/",
+      "status": "edition-open",
+      "spotifyPosition": null,
+      "spotify": null,
+      "note": "Target is the same March 21 Birdland trio broadcast as guide 18. Exclude the Massey Hall, Inner Fires and Essen performances. No target transfer surfaced.",
+      "verificationSource": "https://www.jazzdisco.org/bud-powell/catalog/"
+    },
+    {
+      "guide": 20,
+      "id": "1953-03-29-chili-pepper-take-2",
+      "date": "1953-03-29",
+      "title": "Chili Pepper (take 2)",
+      "artist": "Art Pepper Quartet",
+      "edition": "Savoy SJL 2217 · D6058-2",
+      "source": "https://www.jazzdisco.org/art-pepper/discography/",
+      "status": "matched",
+      "spotifyPosition": 17,
+      "spotify": {
+        "uri": "spotify:track:5LBhVxWhar9jIeiqGJD9f6",
+        "title": "Chili Pepper - Take 2",
+        "artists": [
+          "Art Pepper"
+        ],
+        "album": "The Complete Surf Ride Plus",
+        "albumReleaseDate": "2002-03-30",
+        "durationMs": 186266,
+        "isrc": "USSJ19900227",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5LBhVxWhar9jIeiqGJD9f6"
+      },
+      "note": "Use the explicitly labeled Savoy take 2 on The Complete Surf Ride Plus. The standard remaster has a different take."
+    },
+    {
+      "guide": 21,
+      "id": "1953-03-30-these-foolish-things",
+      "date": "1953-03-30",
+      "title": "These Foolish Things",
+      "artist": "Art Pepper with the Sonny Clark Trio",
+      "edition": "2.",
+      "source": "https://www.jazzdisco.org/art-pepper/discography/",
+      "status": "edition-open",
+      "spotifyPosition": null,
+      "spotify": null,
+      "note": "The March 30 Lighthouse performance is on Vantage NOCD-5629 and Holiday Flight. Spotify results did not establish that concert. The cached Storyville medley is a different recording.",
+      "verificationSource": "https://www.jazzdisco.org/sonny-clark/catalog/"
+    },
+    {
+      "guide": 22,
+      "id": "1953-04-02-short-stop",
+      "date": "1953-04-02",
+      "title": "Short Stop",
+      "artist": "Shorty Rogers and His Giants",
+      "edition": "Documented session performance",
+      "source": "https://www.jazzdisco.org/art-pepper/discography/",
+      "status": "matched",
+      "spotifyPosition": 18,
+      "spotify": {
+        "uri": "spotify:track:5SCxVoSaaBXMVHGB1NwUKg",
+        "title": "Short Stop",
+        "artists": [
+          "Shorty Rogers"
+        ],
+        "album": "Cool and Crazy",
+        "albumReleaseDate": "1953-10-09",
+        "durationMs": 198066,
+        "isrc": "USRC10101134",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5SCxVoSaaBXMVHGB1NwUKg"
+      },
+      "note": "Cool and Crazy contains the RCA performance. The two session dates are March 26 and April 2. The guide retains April 2 pending a matrix-level date check.",
+      "verificationSource": "https://www.allmusic.com/album/short-stops-mw0000192401"
+    },
+    {
+      "guide": 23,
+      "id": "1953-04-10-wild-wild-young-men",
+      "date": "1953-04-10",
+      "title": "Wild Wild Young Men",
+      "artist": "Ruth Brown",
+      "edition": "Atlantic 993,  EP 45-535 · 1051",
+      "source": "https://www.jazzdisco.org/atlantic-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 19,
+      "spotify": {
+        "uri": "spotify:track:4lhwRnns5KEPd25HC6ilD1",
+        "title": "Wild Wild Young Men",
+        "artists": [
+          "Ruth Brown"
+        ],
+        "album": "Rockin' In Rhythm - The Best Of Ruth Brown",
+        "albumReleaseDate": "2005-03-29",
+        "durationMs": 151706,
+        "isrc": "USAT20000152",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4lhwRnns5KEPd25HC6ilD1"
+      },
+      "note": "Release selected: Rockin' In Rhythm - The Best Of Ruth Brown. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 24,
+      "id": "1953-04-16-yesterdays",
+      "date": "1953-04-16",
+      "title": "Yesterdays",
+      "artist": "Kenny Drew Trio",
+      "edition": "Blue Note BLP 5023 · BN470-2 tk.7",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/",
+      "status": "matched",
+      "spotifyPosition": 20,
+      "spotify": {
+        "uri": "spotify:track:7MtJAKgGASIY0QggbSkF0s",
+        "title": "Yesterdays",
+        "artists": [
+          "Kenny Drew Trio"
+        ],
+        "album": "New Faces - New Sounds, Introducing The Kenny Drew Trio",
+        "albumReleaseDate": "1953-01-01",
+        "durationMs": 320880,
+        "isrc": "USBN29800598",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7MtJAKgGASIY0QggbSkF0s"
+      },
+      "note": "Release selected: New Faces - New Sounds, Introducing The Kenny Drew Trio. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 25,
+      "id": "1953-04-20-kelo",
+      "date": "1953-04-20",
+      "title": "Kelo",
+      "artist": "Miles Davis Sextet",
+      "edition": "Blue Note 1620,  BLP 5022 · BN477-2 tk.3",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/",
+      "status": "matched",
+      "spotifyPosition": 21,
+      "spotify": {
+        "uri": "spotify:track:4Hr7O1ScCSDTe0NrVhaFa2",
+        "title": "Kelo",
+        "artists": [
+          "Miles Davis"
+        ],
+        "album": "Volume 1",
+        "albumReleaseDate": "1956",
+        "durationMs": 196191,
+        "isrc": "USBN29800322",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4Hr7O1ScCSDTe0NrVhaFa2"
+      },
+      "note": "Blue Note Volume 1 unmarked master matches BN477-2, take 3."
+    },
+    {
+      "guide": 26,
+      "id": "1953-04-20-enigma",
+      "date": "1953-04-20",
+      "title": "Enigma",
+      "artist": "Miles Davis Sextet",
+      "edition": "Blue Note 1618,  BLP 5022 · BN478-2 tk.6",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/",
+      "status": "matched",
+      "spotifyPosition": 22,
+      "spotify": {
+        "uri": "spotify:track:58dwFfURSCcuBsyRP4u1CE",
+        "title": "Enigma",
+        "artists": [
+          "Miles Davis"
+        ],
+        "album": "Volume 1",
+        "albumReleaseDate": "1956",
+        "durationMs": 201044,
+        "isrc": "USBN29800323",
+        "playable": true,
+        "url": "https://open.spotify.com/track/58dwFfURSCcuBsyRP4u1CE"
+      },
+      "note": "Blue Note Volume 1 unmarked master matches BN478-2, take 6."
+    },
+    {
+      "guide": 27,
+      "id": "1953-04-20-tempus-fugit",
+      "date": "1953-04-20",
+      "title": "Tempus Fugit",
+      "artist": "Miles Davis Sextet",
+      "edition": "Blue Note 1618,  45-1649 · BN480-0 tk.10",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/",
+      "status": "matched",
+      "spotifyPosition": 23,
+      "spotify": {
+        "uri": "spotify:track:3eYtOkC8VpkowQy1nWDvr9",
+        "title": "Tempus Fugit",
+        "artists": [
+          "Miles Davis"
+        ],
+        "album": "Volume 1",
+        "albumReleaseDate": "1956",
+        "durationMs": 228692,
+        "isrc": "USBN29800321",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3eYtOkC8VpkowQy1nWDvr9"
+      },
+      "note": "Blue Note unmarked single master matches BN480-0, take 10. Excludes the alternate."
+    },
+    {
+      "guide": 28,
+      "id": "1953-04-21-danny-boy-londonderry-air",
+      "date": "1953-04-21",
+      "title": "Danny Boy (Londonderry Air)",
+      "artist": "Ben Webster Quintet",
+      "edition": "1228-4",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 24,
+      "spotify": {
+        "uri": "spotify:track:7pxtO7YUR65XtVGw4urlhL",
+        "title": "Danny Boy",
+        "artists": [
+          "Ben Webster"
+        ],
+        "album": "King Of The Tenors",
+        "albumReleaseDate": "1957",
+        "durationMs": 217283,
+        "isrc": "USGR19905647",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7pxtO7YUR65XtVGw4urlhL"
+      },
+      "note": "Release selected: King Of The Tenors. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 29,
+      "id": "1953-04-27-my-old-flame",
+      "date": "1953-04-27",
+      "title": "My Old Flame",
+      "artist": "Gerry Mulligan Quartet",
+      "edition": "Pacific Jazz EP4-21,  PJ LP-10",
+      "source": "https://www.jazzdisco.org/pacific-jazz-records/discography-1952-1954/",
+      "status": "matched",
+      "spotifyPosition": 25,
+      "spotify": {
+        "uri": "spotify:track:0DM8CNYg3WGgyi4dLZRITm",
+        "title": "My Old Flame - Remastered 1998",
+        "artists": [
+          "Gerry Mulligan Quartet"
+        ],
+        "album": "The Original Quartet With Chet Baker",
+        "albumReleaseDate": "1998-01-01",
+        "durationMs": 193760,
+        "isrc": "USBN29800172",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0DM8CNYg3WGgyi4dLZRITm"
+      },
+      "note": "Release selected: The Original Quartet With Chet Baker. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 30,
+      "id": "1953-04-30-ive-got-the-world-on-a-string",
+      "date": "1953-04-30",
+      "title": "I’ve Got the World on a String",
+      "artist": "Frank Sinatra with Nelson Riddle’s Orchestra",
+      "edition": "Capitol 2505 · 11504-10",
+      "source": "https://jazzdiscography.com/Artists/Sinatra/SinatraCD.php",
+      "status": "matched",
+      "spotifyPosition": 26,
+      "spotify": {
+        "uri": "spotify:track:24C5ft0x93vqND1buSn8ZL",
+        "title": "I've Got The World On A String - Remastered 2000",
+        "artists": [
+          "Frank Sinatra"
+        ],
+        "album": "Classic Sinatra - His Great Performances 1953-1960",
+        "albumReleaseDate": "2000-01-01",
+        "durationMs": 130600,
+        "isrc": "USCA29901318",
+        "playable": true,
+        "url": "https://open.spotify.com/track/24C5ft0x93vqND1buSn8ZL"
+      },
+      "note": "Release selected: Classic Sinatra - His Great Performances 1953-1960. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 31,
+      "id": "1953-05-07-early-morning-mambo",
+      "date": "1953-05-07",
+      "title": "Early Morning Mambo",
+      "artist": "Billy Taylor Trio with Machito’s Rhythm Section",
+      "edition": "Prestige 869,  prEP 1327 · 477",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 27,
+      "spotify": {
+        "uri": "spotify:track:3oUS11AYUFDxKr57ED4i13",
+        "title": "Early Morning Mambo",
+        "artists": [
+          "Billy Taylor"
+        ],
+        "album": "Cross Section",
+        "albumReleaseDate": "1956-01-01",
+        "durationMs": 175506,
+        "isrc": "USFI85300195",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3oUS11AYUFDxKr57ED4i13"
+      },
+      "note": "Release selected: Cross Section. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 32,
+      "id": "1953-05-12-honey-hush",
+      "date": "1953-05-12",
+      "title": "Honey Hush",
+      "artist": "Joe Turner with Pluma Davis’ Orchestra",
+      "edition": "Atlantic 1001,  EP 45-536 · 1073",
+      "source": "https://www.jazzdisco.org/atlantic-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 28,
+      "spotify": {
+        "uri": "spotify:track:5ssXU6u9HqUW87W2gglY7F",
+        "title": "Honey Hush",
+        "artists": [
+          "Big Joe Turner"
+        ],
+        "album": "Big Joe Turner: The Rhythm & Blues Years",
+        "albumReleaseDate": "2005-04-19",
+        "durationMs": 162946,
+        "isrc": "USAT20000678",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5ssXU6u9HqUW87W2gglY7F"
+      },
+      "note": "Release selected: Big Joe Turner: The Rhythm & Blues Years. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 33,
+      "id": "1953-05-15-perdido",
+      "date": "1953-05-15",
+      "title": "Perdido",
+      "artist": "The Quintet at Massey Hall",
+      "edition": "Debut 12DCD-4402-2 · undubbed",
+      "source": "https://www.jazzdisco.org/debut-records/discography-1948-1965/",
+      "status": "matched",
+      "spotifyPosition": 29,
+      "spotify": {
+        "uri": "spotify:track:5S9CpDGRnURSQpAqxHymri",
+        "title": "Perdido - Undubbed - Live / Massey Hall / Toronto, Canada / May 15, 1953",
+        "artists": [
+          "Bud Powell Trio",
+          "Charlie Parker",
+          "Dizzy Gillespie"
+        ],
+        "album": "The Complete Debut Recordings",
+        "albumReleaseDate": "1990-09-14",
+        "durationMs": 494400,
+        "isrc": "USFI89000314",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5S9CpDGRnURSQpAqxHymri"
+      },
+      "note": "Explicitly undubbed live track on The Complete Debut Recordings."
+    },
+    {
+      "guide": 34,
+      "id": "1953-05-15-salt-peanuts",
+      "date": "1953-05-15",
+      "title": "Salt Peanuts",
+      "artist": "The Quintet at Massey Hall",
+      "edition": "Debut 12DCD-4402-2 · undubbed",
+      "source": "https://www.jazzdisco.org/debut-records/discography-1948-1965/",
+      "status": "matched",
+      "spotifyPosition": 30,
+      "spotify": {
+        "uri": "spotify:track:31XXggVJHd2AX4uwiaYrpO",
+        "title": "Salt Peanuts - Undubbed - Live / Massey Hall / Toronto, Canada / May 15, 1953",
+        "artists": [
+          "Bud Powell Trio",
+          "Charlie Parker",
+          "Dizzy Gillespie"
+        ],
+        "album": "The Complete Debut Recordings",
+        "albumReleaseDate": "1990-09-14",
+        "durationMs": 455533,
+        "isrc": "USFI89000315",
+        "playable": true,
+        "url": "https://open.spotify.com/track/31XXggVJHd2AX4uwiaYrpO"
+      },
+      "note": "Explicitly undubbed live track on The Complete Debut Recordings."
+    },
+    {
+      "guide": 35,
+      "id": "1953-05-15-all-the-things-you-are",
+      "date": "1953-05-15",
+      "title": "All the Things You Are",
+      "artist": "The Quintet at Massey Hall",
+      "edition": "Debut DLP-2 · undubbed",
+      "source": "https://www.jazzdisco.org/debut-records/discography-1948-1965/",
+      "status": "matched",
+      "spotifyPosition": 31,
+      "spotify": {
+        "uri": "spotify:track:0P7GeYthixuxCIyxULvz44",
+        "title": "All The Things You Are - Undubbed - Live / Massey Hall / Toronto, Canada / May 15, 1953",
+        "artists": [
+          "Bud Powell Trio",
+          "Charlie Parker",
+          "Dizzy Gillespie"
+        ],
+        "album": "The Complete Debut Recordings",
+        "albumReleaseDate": "1990-09-14",
+        "durationMs": 433826,
+        "isrc": "USFI89000316",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0P7GeYthixuxCIyxULvz44"
+      },
+      "note": "Explicitly undubbed individual song on The Complete Debut Recordings, which lists the following 52nd Street Theme separately."
+    },
+    {
+      "guide": 36,
+      "id": "1953-05-15-a-night-in-tunisia",
+      "date": "1953-05-15",
+      "title": "A Night in Tunisia",
+      "artist": "The Quintet at Massey Hall",
+      "edition": "Debut live quintet performance",
+      "source": "https://www.jazzdisco.org/debut-records/discography-1948-1965/",
+      "status": "matched",
+      "spotifyPosition": 32,
+      "spotify": {
+        "uri": "spotify:track:1RVaGNX3r6IJrHNkDk6dKj",
+        "title": "A Night In Tunisia - Undubbed - Live / Massey Hall / Toronto, Canada / May 15, 1953",
+        "artists": [
+          "Bud Powell Trio",
+          "Charlie Parker",
+          "Dizzy Gillespie"
+        ],
+        "album": "The Complete Debut Recordings",
+        "albumReleaseDate": "1990-09-14",
+        "durationMs": 490293,
+        "isrc": "USFI89000313",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1RVaGNX3r6IJrHNkDk6dKj"
+      },
+      "note": "Explicitly undubbed live quintet track from the same Debut box."
+    },
+    {
+      "guide": 37,
+      "id": "1953-05-17-mess-around",
+      "date": "1953-05-17",
+      "title": "Mess Around",
+      "artist": "Ray Charles",
+      "edition": "Atlantic 999,  LP 8006 · 1069",
+      "source": "https://www.jazzdisco.org/atlantic-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 33,
+      "spotify": {
+        "uri": "spotify:track:7DJsL4jyXA39GDiHFQYQ0t",
+        "title": "Mess Around",
+        "artists": [
+          "Ray Charles"
+        ],
+        "album": "Ray Charles (aka: Hallelujah, I Love Her So)",
+        "albumReleaseDate": "1957-01-01",
+        "durationMs": 160226,
+        "isrc": "USAT20000332",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7DJsL4jyXA39GDiHFQYQ0t"
+      },
+      "note": "Release selected: Ray Charles (aka: Hallelujah, I Love Her So). Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 38,
+      "id": "1953-05-17-losing-hand",
+      "date": "1953-05-17",
+      "title": "Losing Hand",
+      "artist": "Ray Charles",
+      "edition": "Atlantic 1037,  LP 8006 · 1066",
+      "source": "https://www.jazzdisco.org/atlantic-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 34,
+      "spotify": {
+        "uri": "spotify:track:5JNfwF7ZoOkXJWZgcWEnQL",
+        "title": "Losing Hand",
+        "artists": [
+          "Ray Charles"
+        ],
+        "album": "Ray Charles (aka: Hallelujah, I Love Her So)",
+        "albumReleaseDate": "1957-01-01",
+        "durationMs": 191413,
+        "isrc": "USAT20103949",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5JNfwF7ZoOkXJWZgcWEnQL"
+      },
+      "note": "Release selected: Ray Charles (aka: Hallelujah, I Love Her So). Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 39,
+      "id": "1953-05-25-in-the-still-of-the-night",
+      "date": "1953-05-25",
+      "title": "In the Still of the Night",
+      "artist": "Charlie Parker Quartet with Gil Evans Orchestra",
+      "edition": "Verve (J) J00J 29001/10 · 1238-1",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1953/",
+      "status": "edition-open",
+      "spotifyPosition": null,
+      "spotify": null,
+      "note": "Verve labels the specified 1238-1 a false start. Take 7 is the full Mercury/Clef master and would be a change of take.",
+      "verificationSource": "https://music.apple.com/us/album/bird-the-complete-charlie-parker-on-verve/1427831174"
+    },
+    {
+      "guide": 40,
+      "id": "1953-06-09-bellarosa",
+      "date": "1953-06-09",
+      "title": "Bellarosa",
+      "artist": "Lou Donaldson - Clifford Brown Quintet",
+      "edition": "Blue Note 1623,  BLP 5030 · BN489-1 tk.2",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/",
+      "status": "matched",
+      "spotifyPosition": 35,
+      "spotify": {
+        "uri": "spotify:track:1zbdkRBL0sRLUbykAxAhhC",
+        "title": "Bellarosa",
+        "artists": [
+          "Clifford Brown"
+        ],
+        "album": "New Faces - New Sounds",
+        "albumReleaseDate": "1953-01-01",
+        "durationMs": 253636,
+        "isrc": "USBN28400118",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1zbdkRBL0sRLUbykAxAhhC"
+      },
+      "note": "The contemporary Blue Note New Faces – New Sounds issue carries the master BN489-1, take 2."
+    },
+    {
+      "guide": 41,
+      "id": "1953-06-09-brownie-speaks",
+      "date": "1953-06-09",
+      "title": "Brownie Speaks",
+      "artist": "Lou Donaldson - Clifford Brown Quintet",
+      "edition": "Blue Note 1622,  45-1647 · BN492-0 tk.9",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/",
+      "status": "matched",
+      "spotifyPosition": 36,
+      "spotify": {
+        "uri": "spotify:track:5bSgKGVTfVVvZYMAmmz1ds",
+        "title": "Brownie Speaks",
+        "artists": [
+          "Clifford Brown"
+        ],
+        "album": "New Faces - New Sounds",
+        "albumReleaseDate": "1953-01-01",
+        "durationMs": 226553,
+        "isrc": "USBN29500496",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5bSgKGVTfVVvZYMAmmz1ds"
+      },
+      "note": "The contemporary Blue Note New Faces – New Sounds issue carries master BN492-0, take 9."
+    },
+    {
+      "guide": 42,
+      "id": "1953-06-16-the-way-you-look-tonight",
+      "date": "1953-06-16",
+      "title": "The Way You Look Tonight",
+      "artist": "Stan Getz - Chet Baker Quartet",
+      "edition": "Documented session performance",
+      "source": "https://www.jazzdisco.org/chet-baker/discography/",
+      "status": "edition-open",
+      "spotifyPosition": null,
+      "spotify": null,
+      "note": "The Spotify West Coast Live track is June 12. The June 16 session appears separately in the discography and on the Fresh Sound release. No confirmed June 16 Spotify URI was found.",
+      "verificationSource": "https://www.freshsoundrecords.com/stan-getz-chet-baker-albums/6307-live-at-the-haig-1953.html"
+    },
+    {
+      "guide": 43,
+      "id": "1953-06-22-lover-man",
+      "date": "1953-06-22",
+      "title": "Lover Man",
+      "artist": "Jay Jay Johnson Sextet",
+      "edition": "Blue Note BLP 5028,  BLP 1505 · BN504-0 tk.5",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/",
+      "status": "matched",
+      "spotifyPosition": 37,
+      "spotify": {
+        "uri": "spotify:track:54wh7Eme9lk3LCCS68y5z4",
+        "title": "Lover Man - Remastered 2001/Rudy Van Gelder Edition",
+        "artists": [
+          "J.J. Johnson"
+        ],
+        "album": "The Eminent J.J. Johnson",
+        "albumReleaseDate": "1953-01-01",
+        "durationMs": 234840,
+        "isrc": "USBN20000224",
+        "playable": true,
+        "url": "https://open.spotify.com/track/54wh7Eme9lk3LCCS68y5z4"
+      },
+      "note": "Release selected: The Eminent J.J. Johnson. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 44,
+      "id": "1953-06-22-turnpike",
+      "date": "1953-06-22",
+      "title": "Turnpike",
+      "artist": "Jay Jay Johnson Sextet",
+      "edition": "Blue Note 1621,  BLP 5028 · BN505-0 tk.6",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/",
+      "status": "matched",
+      "spotifyPosition": 38,
+      "spotify": {
+        "uri": "spotify:track:3Dc3Mgpd1dUQXc4FWJZJcV",
+        "title": "Turnpike - Remastered 2001/Rudy Van Gelder Edition",
+        "artists": [
+          "J.J. Johnson"
+        ],
+        "album": "The Eminent J.J. Johnson",
+        "albumReleaseDate": "1953-01-01",
+        "durationMs": 258680,
+        "isrc": "USBN20000222",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3Dc3Mgpd1dUQXc4FWJZJcV"
+      },
+      "note": "Blue Note Eminent J.J. Johnson unmarked performance is the standard master, distinct from the explicitly labeled alternate."
+    },
+    {
+      "guide": 45,
+      "id": "1953-06-25-the-queens-fancy",
+      "date": "1953-06-25",
+      "title": "The Queen’s Fancy",
+      "artist": "The Modern Jazz Quartet",
+      "edition": "Prestige 873,  45-174 · 499",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 39,
+      "spotify": {
+        "uri": "spotify:track:3olBE3CiZfxTxNFd2YXOt8",
+        "title": "The Queen's Fancy",
+        "artists": [
+          "The Modern Jazz Quartet"
+        ],
+        "album": "The Complete Modern Jazz Quartet Prestige & Pablo Recordings",
+        "albumReleaseDate": "2003-09-16",
+        "durationMs": 193226,
+        "isrc": "USFI85300137",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3olBE3CiZfxTxNFd2YXOt8"
+      },
+      "note": "Release selected: The Complete Modern Jazz Quartet Prestige & Pablo Recordings. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 46,
+      "id": "1953-06-25-delaunays-dilemma",
+      "date": "1953-06-25",
+      "title": "Delaunay’s Dilemma",
+      "artist": "The Modern Jazz Quartet",
+      "edition": "Prestige 882,  prEP 1325 · 500",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 40,
+      "spotify": {
+        "uri": "spotify:track:2kKQv6ohP4VQPTH5f7idx9",
+        "title": "Delaunay's Dilemma",
+        "artists": [
+          "The Modern Jazz Quartet"
+        ],
+        "album": "The Complete Modern Jazz Quartet Prestige & Pablo Recordings",
+        "albumReleaseDate": "2003-09-16",
+        "durationMs": 238266,
+        "isrc": "USFI85300138",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2kKQv6ohP4VQPTH5f7idx9"
+      },
+      "note": "Release selected: The Complete Modern Jazz Quartet Prestige & Pablo Recordings. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 47,
+      "id": "1953-06-25-autumn-in-new-york",
+      "date": "1953-06-25",
+      "title": "Autumn in New York",
+      "artist": "The Modern Jazz Quartet",
+      "edition": "Prestige 882,  45-174 · 501",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 41,
+      "spotify": {
+        "uri": "spotify:track:26ChYjh51u5WcbkloYRlUv",
+        "title": "Autumn In New York",
+        "artists": [
+          "The Modern Jazz Quartet"
+        ],
+        "album": "The Complete Modern Jazz Quartet Prestige & Pablo Recordings",
+        "albumReleaseDate": "2003-09-16",
+        "durationMs": 220000,
+        "isrc": "USFI85300139",
+        "playable": true,
+        "url": "https://open.spotify.com/track/26ChYjh51u5WcbkloYRlUv"
+      },
+      "note": "Release selected: The Complete Modern Jazz Quartet Prestige & Pablo Recordings. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 48,
+      "id": "1953-06-28-lucille",
+      "date": "1953-06-28",
+      "title": "Lucille",
+      "artist": "Clyde McPhatter & the Drifters",
+      "edition": "Atlantic 1019,  EP 45-534 · 1087",
+      "source": "https://www.jazzdisco.org/atlantic-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 42,
+      "spotify": {
+        "uri": "spotify:track:3I9bIBpfNWdCy0dlY8bj1C",
+        "title": "Lucille (with Clyde McPhatter)",
+        "artists": [
+          "The Drifters",
+          "Clyde McPhatter"
+        ],
+        "album": "Let the Boogie-Woogie Roll: Greatest Hits 1953-1958",
+        "albumReleaseDate": "2005-04-26",
+        "durationMs": 186040,
+        "isrc": "USAT20105080",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3I9bIBpfNWdCy0dlY8bj1C"
+      },
+      "note": "Release selected: Let the Boogie-Woogie Roll: Greatest Hits 1953-1958. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 49,
+      "id": "1953-06-30-crying-in-the-chapel",
+      "date": "1953-06-30",
+      "title": "Crying in the Chapel",
+      "artist": "The Orioles",
+      "edition": "Jubilee 5122 · New York master",
+      "source": "https://vocalgroup.org/inductees/sonny-til-and-the-orioles/",
+      "status": "matched",
+      "spotifyPosition": 43,
+      "spotify": {
+        "uri": "spotify:track:0dbVxuUG4Mit3N8qKIF7zY",
+        "title": "Crying in the Chapel",
+        "artists": [
+          "The Orioles"
+        ],
+        "album": "Crying in the Chapel: The Best of The Orioles",
+        "albumReleaseDate": "2023-04-21",
+        "durationMs": 181706,
+        "isrc": "USRH10110268",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0dbVxuUG4Mit3N8qKIF7zY"
+      },
+      "note": "Release selected: Crying in the Chapel: The Best of The Orioles. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 50,
+      "id": "1953-01-shake-a-hand",
+      "date": "1953-01/1953-07",
+      "title": "Shake a Hand",
+      "artist": "Faye Adams with Joe Morris’s Orchestra",
+      "edition": "Herald 416 · original hit",
+      "source": "https://www.uncamarvy.com/FayeAdams/fayeadams.html",
+      "status": "matched",
+      "spotifyPosition": 44,
+      "spotify": {
+        "uri": "spotify:track:7mpJejP0BloOC9WocyKtfb",
+        "title": "Shake a Hand",
+        "artists": [
+          "Faye Adams"
+        ],
+        "album": "Shake a Hand / It Hurts Me to My Heart",
+        "albumReleaseDate": "1960-04-15",
+        "durationMs": 172956,
+        "isrc": "QM6MZ2198937",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7mpJejP0BloOC9WocyKtfb"
+      },
+      "note": "Release selected: Shake a Hand / It Hurts Me to My Heart. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 51,
+      "id": "1953-07-13-plymouth-rock",
+      "date": "1953-07-13",
+      "title": "Plymouth Rock",
+      "artist": "Count Basie and His Orchestra",
+      "edition": "Clef MGC-626,  MGC-724 · 1256-7",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 45,
+      "spotify": {
+        "uri": "spotify:track:0Ea2VQU9OnGRaFEe5M9299",
+        "title": "Plymouth Rock",
+        "artists": [
+          "Count Basie"
+        ],
+        "album": "The Complete Clef & Verve Fifties Studio Recordings",
+        "albumReleaseDate": "2005-06-27",
+        "durationMs": 224386,
+        "isrc": "USGR10200004",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0Ea2VQU9OnGRaFEe5M9299"
+      },
+      "note": "Release selected: The Complete Clef & Verve Fifties Studio Recordings. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 52,
+      "id": "1953-07-23-blues-with-a-feeling",
+      "date": "1953-07-23",
+      "title": "Blues with a Feeling",
+      "artist": "Little Walter and His Jukes",
+      "edition": "Checker 780 · U-4394",
+      "source": "https://www.78discography.com/Checker.htm",
+      "status": "matched",
+      "spotifyPosition": 46,
+      "spotify": {
+        "uri": "spotify:track:7gJ3JAoMSpIA68Ngn10DIt",
+        "title": "Blues With A Feeling",
+        "artists": [
+          "Little Walter"
+        ],
+        "album": "The Complete Chess Masters (1950 - 1967)",
+        "albumReleaseDate": "2009-03-10",
+        "durationMs": 185773,
+        "isrc": "USMC15351855",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7gJ3JAoMSpIA68Ngn10DIt"
+      },
+      "note": "Release selected: The Complete Chess Masters (1950 - 1967). Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 53,
+      "id": "1953-07-28-chi-chi",
+      "date": "1953-07-28",
+      "title": "Chi-Chi",
+      "artist": "Charlie Parker Quartet",
+      "edition": "Verve MGV-8005,  825 671-2 · 1246-1",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 47,
+      "spotify": {
+        "uri": "spotify:track:5ODmgLPqhLqUiw7SdnejJ1",
+        "title": "Chi-Chi - Take 1 / Alternate",
+        "artists": [
+          "Charlie Parker Quartet"
+        ],
+        "album": "Now’s The Time: The Genius Of Charlie Parker #3",
+        "albumReleaseDate": "1952-12-12",
+        "durationMs": 187506,
+        "isrc": "USPR35312039",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5ODmgLPqhLqUiw7SdnejJ1"
+      },
+      "note": "Verve labels the selection Take 1 / Alternate. It runs about 3:08 and corresponds to 1246-1. The issued Clef single is take 6."
+    },
+    {
+      "guide": 54,
+      "id": "1953-07-28-confirmation",
+      "date": "1953-07-28",
+      "title": "Confirmation",
+      "artist": "Charlie Parker Quartet",
+      "edition": "Verve (J) J00J 29001/10,  825 671-2 · 1249-1",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1953/",
+      "status": "edition-open",
+      "spotifyPosition": null,
+      "spotify": null,
+      "note": "Verve indexes 1249-1 as a 14-second false start. The third take is the full Clef master. The listening notes describe a complete performance.",
+      "verificationSource": "https://music.apple.com/us/album/bird-the-complete-charlie-parker-on-verve/1427831174"
+    },
+    {
+      "guide": 55,
+      "id": "1953-07-30-spring-is-here",
+      "date": "1953-07-30",
+      "title": "Spring Is Here",
+      "artist": "The Stan Getz Quintet",
+      "edition": "Norgran MGN-1000,  MGN-1087 · 1243-4",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 48,
+      "spotify": {
+        "uri": "spotify:track:7yFlpbkMRGJB8d40jkg89C",
+        "title": "Spring Is Here",
+        "artists": [
+          "Stan Getz Quintet"
+        ],
+        "album": "Quintets: The Clef & Norgran Studio Albums",
+        "albumReleaseDate": "2011-01-01",
+        "durationMs": 366973,
+        "isrc": "USUM71029972",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7yFlpbkMRGJB8d40jkg89C"
+      },
+      "note": "The Clef & Norgran studio set includes the Brookmeyer quintet performance at 6:07. The 7:08 Blue Skies recording is from 1982. The Verve sessionography dates 1243-4 July 30."
+    },
+    {
+      "guide": 56,
+      "id": "1953-08-09-money-honey",
+      "date": "1953-08-09",
+      "title": "Money Honey",
+      "artist": "Clyde McPhatter & the Drifters",
+      "edition": "Atlantic 1006,  EP 45-534 · 1105",
+      "source": "https://www.jazzdisco.org/atlantic-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 49,
+      "spotify": {
+        "uri": "spotify:track:4cOXb4P2Ri6AMVQqfICPRY",
+        "title": "Money Honey",
+        "artists": [
+          "Clyde McPhatter & The Drifters"
+        ],
+        "album": "Clyde McPhatter & The Drifters",
+        "albumReleaseDate": "2005-04-26",
+        "durationMs": 179400,
+        "isrc": "USAT20000691",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4cOXb4P2Ri6AMVQqfICPRY"
+      },
+      "note": "Release selected: Clyde McPhatter & The Drifters. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 57,
+      "id": "1953-08-14-reets-and-i",
+      "date": "1953-08-14",
+      "title": "Reets and I",
+      "artist": "Bud Powell Trio",
+      "edition": "BN509-1 tk.9",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/",
+      "status": "edition-open",
+      "spotifyPosition": null,
+      "spotify": null,
+      "note": "Blue Note lists BN509-1 take 9 without an issue. Spotify has the unmarked recording and two alternates, but no matrix link to take 9 was established."
+    },
+    {
+      "guide": 58,
+      "id": "1953-08-14-the-glass-enclosure",
+      "date": "1953-08-14",
+      "title": "The Glass Enclosure",
+      "artist": "Bud Powell Trio",
+      "edition": "Blue Note 1628,  BLP 5041 · BN516-0 tk.27",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/",
+      "status": "matched",
+      "spotifyPosition": 50,
+      "spotify": {
+        "uri": "spotify:track:5rpBl3Tc0sFU3DG7W6NseT",
+        "title": "Glass Enclosure - Rudy Van Gelder/24 Bit Mastering/1998 Digital Remaster",
+        "artists": [
+          "Bud Powell"
+        ],
+        "album": "The Amazing Bud Powell, Vol. 2 (2001 RVG Edition)",
+        "albumReleaseDate": "2001-01-01",
+        "durationMs": 145493,
+        "isrc": "USBN29800503",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5rpBl3Tc0sFU3DG7W6NseT"
+      },
+      "note": "Blue Note’s unmarked Glass Enclosure is the issued BN516-0, take 27."
+    },
+    {
+      "guide": 59,
+      "id": "1953-08-21-variations-on-a-motive-by-bud",
+      "date": "1953-08-21",
+      "title": "Variations On A Motive by Bud",
+      "artist": "Teddy Charles Quartet",
+      "edition": "516",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 51,
+      "spotify": {
+        "uri": "spotify:track:3e7P6sc3Lh26YpEVq4uh9A",
+        "title": "Variations on a Motive by Bud",
+        "artists": [
+          "Teddy Charles"
+        ],
+        "album": "Jazz Loft Man",
+        "albumReleaseDate": "2022-04-29",
+        "durationMs": 256532,
+        "isrc": "AUXN22241299",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3e7P6sc3Lh26YpEVq4uh9A"
+      },
+      "note": "Release selected: Jazz Loft Man. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 60,
+      "id": "1953-08-25-black-and-blue",
+      "date": "1953-08-25",
+      "title": "Black and Blue",
+      "artist": "Sidney Bechet’s Blue Note Jazz Men",
+      "edition": "Blue Note BLP 7026,  BLP 1207 · BN520-1 tk.8",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/",
+      "status": "matched",
+      "spotifyPosition": 52,
+      "spotify": {
+        "uri": "spotify:track:4wKBgfRjc3KRfb2iC7sfb9",
+        "title": "Black And Blue",
+        "artists": [
+          "Sidney Bechet"
+        ],
+        "album": "The Fabulous Sidney Bechet",
+        "albumReleaseDate": "2000-01-01",
+        "durationMs": 216826,
+        "isrc": "USBN20000757",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4wKBgfRjc3KRfb2iC7sfb9"
+      },
+      "note": "Blue Note Fabulous Sidney Bechet unmarked master. Excluded the separately labeled alternate BN520-0."
+    },
+    {
+      "guide": 61,
+      "id": "1953-08-28-hymn-of-the-orient",
+      "date": "1953-08-28",
+      "title": "Hymn of the Orient",
+      "artist": "Clifford Brown Sextet",
+      "edition": "Blue Note 45-1648,  BLP 5032 · BN525-1 tk.9",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/",
+      "status": "matched",
+      "spotifyPosition": 53,
+      "spotify": {
+        "uri": "spotify:track:6ABclPmvU5IqnCceELtu0C",
+        "title": "Hymn Of The Orient - Remastered",
+        "artists": [
+          "Clifford Brown"
+        ],
+        "album": "Memorial Album (Remastered / Rudy Van Gelder Edition)",
+        "albumReleaseDate": "2001-01-01",
+        "durationMs": 247146,
+        "isrc": "USBN29800277",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6ABclPmvU5IqnCceELtu0C"
+      },
+      "note": "Blue Note Memorial Album master, distinct from the explicitly labeled alternate."
+    },
+    {
+      "guide": 62,
+      "id": "1953-08-28-cherokee",
+      "date": "1953-08-28",
+      "title": "Cherokee",
+      "artist": "Clifford Brown Sextet",
+      "edition": "Blue Note BLP 5032,  BLP 1526 · BN527-1 tk.21",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/",
+      "status": "matched",
+      "spotifyPosition": 54,
+      "spotify": {
+        "uri": "spotify:track:5NcV6aPpb26J2oz66sFF06",
+        "title": "Cherokee",
+        "artists": [
+          "Clifford Brown"
+        ],
+        "album": "Brownie Speaks: The Complete Blue Note Recordings",
+        "albumReleaseDate": "2014-01-01",
+        "durationMs": 207053,
+        "isrc": "USBN29500499",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5NcV6aPpb26J2oz66sFF06"
+      },
+      "note": "Blue Note master from Brownie Speaks, distinct from the longer Study In Brown remake."
+    },
+    {
+      "guide": 63,
+      "id": "1953-08-28-easy-living",
+      "date": "1953-08-28",
+      "title": "Easy Living",
+      "artist": "Clifford Brown Sextet",
+      "edition": "Blue Note 45-1648,  BLP 5032 · BN528-0 tk.23",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/",
+      "status": "matched",
+      "spotifyPosition": 55,
+      "spotify": {
+        "uri": "spotify:track:5yiImOvhyoK3QXUHVWcUUl",
+        "title": "Easy Living",
+        "artists": [
+          "Clifford Brown"
+        ],
+        "album": "Memorial Album (Remastered / Rudy Van Gelder Edition)",
+        "albumReleaseDate": "2001-01-01",
+        "durationMs": 224053,
+        "isrc": "USBN29800280",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5yiImOvhyoK3QXUHVWcUUl"
+      },
+      "note": "Blue Note Memorial Album master, BN528-0, take 23."
+    },
+    {
+      "guide": 64,
+      "id": "1953-09-02-airmail-special",
+      "date": "1953-09-02",
+      "title": "Airmail Special",
+      "artist": "The Lionel Hampton Quartet",
+      "edition": "Clef MGC-611,  MGC-727 · 1288-7",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 56,
+      "spotify": {
+        "uri": "spotify:track:7IDh1EW64Vp7WOiOCrkGqd",
+        "title": "Air Mail Special",
+        "artists": [
+          "Lionel Hampton"
+        ],
+        "album": "The Complete Lionel Hampton Quartets And Quintets With Oscar Peterson",
+        "albumReleaseDate": "1999-01-01",
+        "durationMs": 454733,
+        "isrc": "USPR35312064",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7IDh1EW64Vp7WOiOCrkGqd"
+      },
+      "note": "Release selected: The Complete Lionel Hampton Quartets And Quintets With Oscar Peterson. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 65,
+      "id": "1953-09-14-jackie",
+      "date": "1953-09-14",
+      "title": "Jackie",
+      "artist": "Annie Ross",
+      "edition": "mr517",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1953/",
+      "status": "edition-open",
+      "spotifyPosition": null,
+      "spotify": null,
+      "note": "The September 14 Stockholm vocal is mr517, released on The Bebop Singers. Several Spotify results lack that session credit or credit a different orchestra.",
+      "verificationSource": "https://www.jazzdisco.org/annie-ross/catalog/"
+    },
+    {
+      "guide": 66,
+      "id": "1953-09-17-johnnys-blues-parts-1-2",
+      "date": "1953-09-17",
+      "title": "Johnny’s Blues Parts 1 & 2",
+      "artist": "Johnny Hodges and His Orchestra",
+      "edition": "Clef 89098 · 1318-4",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1953/",
+      "status": "edition-open",
+      "spotifyPosition": null,
+      "spotify": null,
+      "note": "A single-title Spotify lead exists, but no confirmation that it contains both sides from C1318-4. Keep the complete performance together.",
+      "verificationSource": "https://jazzcodex.com/albums/johnny-hodges-and-his-orchestra-johnnys-blues/"
+    },
+    {
+      "guide": 67,
+      "id": "1953-09-28-blue-panassie",
+      "date": "1953-09-28",
+      "title": "Blue Panassie",
+      "artist": "Lionel Hampton and His Paris All Stars",
+      "edition": "Vogue (F) V 5181,  LD 166 · 53V4745",
+      "source": "https://www.jazzdisco.org/contemporary-records/discography-1953-1954/",
+      "status": "edition-open",
+      "spotifyPosition": null,
+      "spotify": null,
+      "note": "Vogue matrix 53V4745 is documented on the Paris release. No matching Spotify transfer surfaced under either spelling."
+    },
+    {
+      "guide": 68,
+      "id": "1953-09-29-conception",
+      "date": "1953-09-29",
+      "title": "Conception",
+      "artist": "Gigi Gryce - Clifford Brown Sextet",
+      "edition": "Vogue (F) EPL 7062 · 53V4659-1",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 57,
+      "spotify": {
+        "uri": "spotify:track:0tW9SB3m3b4kgQgF9tahJv",
+        "title": "Conception - Master take",
+        "artists": [
+          "Gigi Gryce - Clifford Brown Sextet"
+        ],
+        "album": "The Complete Paris Sessions, Vol. 1",
+        "albumReleaseDate": "1953-09-01",
+        "durationMs": 199266,
+        "isrc": "FRZ195300580",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0tW9SB3m3b4kgQgF9tahJv"
+      },
+      "note": "The Complete Paris Sessions labels this the master, 53V4659-1. The adjacent alternate is separately available."
+    },
+    {
+      "guide": 69,
+      "id": "1953-09-29-this-is-always",
+      "date": "1953-09-29",
+      "title": "This Is Always",
+      "artist": "King Pleasure",
+      "edition": "514",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 58,
+      "spotify": {
+        "uri": "spotify:track:04wZpTU8154SvlEPSCaOa2",
+        "title": "This Is Always",
+        "artists": [
+          "King Pleasure"
+        ],
+        "album": "King Pleasure Sings / Annie Ross Sings",
+        "albumReleaseDate": "1958-01-01",
+        "durationMs": 197573,
+        "isrc": "USFI85300048",
+        "playable": true,
+        "url": "https://open.spotify.com/track/04wZpTU8154SvlEPSCaOa2"
+      },
+      "note": "Release selected: King Pleasure Sings / Annie Ross Sings. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 70,
+      "id": "1953-10-07-the-stopper",
+      "date": "1953-10-07",
+      "title": "The Stopper",
+      "artist": "Sonny Rollins with the Modern Jazz Quartet",
+      "edition": "Prestige 874,  45-173 · 510",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 59,
+      "spotify": {
+        "uri": "spotify:track:5oxFlYbDqXE7wGZ2y1Ojbq",
+        "title": "The Stopper",
+        "artists": [
+          "Sonny Rollins",
+          "The Modern Jazz Quartet"
+        ],
+        "album": "The Complete Prestige Recordings",
+        "albumReleaseDate": "1992-01-01",
+        "durationMs": 178306,
+        "isrc": "USFI85300142",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5oxFlYbDqXE7wGZ2y1Ojbq"
+      },
+      "note": "Release selected: The Complete Prestige Recordings. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 71,
+      "id": "1953-10-07-no-moe",
+      "date": "1953-10-07",
+      "title": "No Moe",
+      "artist": "Sonny Rollins with the Modern Jazz Quartet",
+      "edition": "Prestige prEP 1337,  PRLP 7029 · 512",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 60,
+      "spotify": {
+        "uri": "spotify:track:7EY3dq49tlAwipl6zGIiQa",
+        "title": "No Moe",
+        "artists": [
+          "Sonny Rollins",
+          "The Modern Jazz Quartet"
+        ],
+        "album": "The Complete Prestige Recordings",
+        "albumReleaseDate": "1992-01-01",
+        "durationMs": 210760,
+        "isrc": "USFI85400179",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7EY3dq49tlAwipl6zGIiQa"
+      },
+      "note": "Release selected: The Complete Prestige Recordings. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 72,
+      "id": "1953-10-08-minority",
+      "date": "1953-10-08",
+      "title": "Minority",
+      "artist": "Gigi Gryce - Clifford Brown Sextet",
+      "edition": "Vogue (F) LD 175 · (tk.1)",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 61,
+      "spotify": {
+        "uri": "spotify:track:2ayL2AoOJK0jAc3NX6f5Z0",
+        "title": "Minority - Master Take",
+        "artists": [
+          "Clifford Brown",
+          "Gigi Gryce"
+        ],
+        "album": "Gigi Gryce - Clifford Brown Sextet (Jazz Connoisseur)",
+        "albumReleaseDate": "2016-09-30",
+        "durationMs": 325840,
+        "isrc": "FRZ195301150",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2ayL2AoOJK0jAc3NX6f5Z0"
+      },
+      "note": "The Vogue master runs 5:26, matching the BnF description of take 1. Takes 2 and 3 run 5:29 and 5:33."
+    },
+    {
+      "guide": 73,
+      "id": "1953-10-25-timepiece",
+      "date": "1953-10-25",
+      "title": "Timepiece",
+      "artist": "Gil Melle Quintet",
+      "edition": "BN531-2 tk.19",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/",
+      "status": "matched",
+      "spotifyPosition": 62,
+      "spotify": {
+        "uri": "spotify:track:1l2wHVYdXJIa16nbco9RFg",
+        "title": "Timepiece",
+        "artists": [
+          "Gil Melle"
+        ],
+        "album": "The Complete Blue Note Fifties Sessions",
+        "albumReleaseDate": "1998-10-20",
+        "durationMs": 193933,
+        "isrc": "USBN29800676",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1l2wHVYdXJIa16nbco9RFg"
+      },
+      "note": "Release selected: The Complete Blue Note Fifties Sessions. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 74,
+      "id": "1953-10-27-the-things-that-i-used-to-do",
+      "date": "1953-10-27",
+      "title": "The Things That I Used to Do",
+      "artist": "Guitar Slim",
+      "edition": "Specialty 482 · New Orleans",
+      "source": "https://www.blues.org/award-search/-em-the-things-that-i-used-to-do",
+      "status": "matched",
+      "spotifyPosition": 63,
+      "spotify": {
+        "uri": "spotify:track:3asn7uekg5NhvnjYH3c9PE",
+        "title": "The Things That I Used To Do",
+        "artists": [
+          "Guitar Slim"
+        ],
+        "album": "The Specialty Story",
+        "albumReleaseDate": "1994-03-24",
+        "durationMs": 182133,
+        "isrc": "USSPI5300021",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3asn7uekg5NhvnjYH3c9PE"
+      },
+      "note": "Release selected: The Specialty Story. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 75,
+      "id": "1953-11-02-my-one-and-only-love",
+      "date": "1953-11-02",
+      "title": "My One and Only Love",
+      "artist": "The Billy Taylor Trio",
+      "edition": "525",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 64,
+      "spotify": {
+        "uri": "spotify:track:2HhpH5rwL0xNdKt4SJnQ4Q",
+        "title": "My One And Only Love",
+        "artists": [
+          "Billy Taylor Trio"
+        ],
+        "album": "Billy Taylor Trio, Vol. 2",
+        "albumReleaseDate": "1955-01-01",
+        "durationMs": 195293,
+        "isrc": "USFI85600394",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2HhpH5rwL0xNdKt4SJnQ4Q"
+      },
+      "note": "Release selected: Billy Taylor Trio, Vol. 2. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 76,
+      "id": "1953-11-05-cool-blues",
+      "date": "1953-11-05",
+      "title": "Cool Blues",
+      "artist": "Charlie Parker with the Chet Baker Quartet",
+      "edition": "Documented session performance",
+      "source": "https://www.jazzdisco.org/chet-baker/discography/",
+      "status": "edition-open",
+      "spotifyPosition": null,
+      "spotify": null,
+      "note": "Target is November 5 in Eugene with Chet Baker. The cached Dial/Spotify Cool Blues is the 1947 studio performance. The Baker title also appears in later European sessions.",
+      "verificationSource": "https://www.jazzdisco.org/chet-baker/discography/"
+    },
+    {
+      "guide": 77,
+      "id": "1953-11-06-i-get-a-kick-out-of-you",
+      "date": "1953-11-06",
+      "title": "I Get a Kick Out of You",
+      "artist": "Frank Sinatra with George Siravo’s Orchestra",
+      "edition": "Capitol · 11859-12",
+      "source": "https://jazzdiscography.com/Artists/Sinatra/SinatraCD.php",
+      "status": "matched",
+      "spotifyPosition": 65,
+      "spotify": {
+        "uri": "spotify:track:0UgJXbeHm3KBKRaRyh7Tc2",
+        "title": "I Get A Kick Out Of You",
+        "artists": [
+          "Frank Sinatra"
+        ],
+        "album": "Songs For Young Lovers",
+        "albumReleaseDate": "1954-01-01",
+        "durationMs": 172560,
+        "isrc": "USCA29800475",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0UgJXbeHm3KBKRaRyh7Tc2"
+      },
+      "note": "Release selected: Songs For Young Lovers. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 78,
+      "id": "1953-11-13-what-is-this-thing-called-love",
+      "date": "1953-11-13/1953-11-14",
+      "title": "What Is This Thing Called Love?",
+      "artist": "Toshiko Akiyoshi Trio",
+      "edition": "Norgran MGN-22 · Radio Tokyo",
+      "source": "https://www.jazzdisco.org/toshiko-akiyoshi/discography/",
+      "status": "matched",
+      "spotifyPosition": 66,
+      "spotify": {
+        "uri": "spotify:track:5bDXbl0MDmrXkGOgVDOXzK",
+        "title": "What Is This Thing Called Love?",
+        "artists": [
+          "Toshiko Akiyoshi"
+        ],
+        "album": "Toshiko's Piano",
+        "albumReleaseDate": "1958-01-01",
+        "durationMs": 167600,
+        "isrc": "USUM71911002",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5bDXbl0MDmrXkGOgVDOXzK"
+      },
+      "note": "Toshiko’s Piano is the Norgran MGN-22 debut session from Radio Tokyo, November 13–14, 1953."
+    },
+    {
+      "guide": 79,
+      "id": "1953-11-23-message-from-kenya",
+      "date": "1953-11-23",
+      "title": "Message From Kenya",
+      "artist": "Horace Silver Trio / Art Blakey-Sabu",
+      "edition": "Blue Note 1626,  BLP 5034 · BN533-0 tk.1",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/",
+      "status": "matched",
+      "spotifyPosition": 67,
+      "spotify": {
+        "uri": "spotify:track:3eP4tzzR5OIO15XzdTo6Fh",
+        "title": "Message From Kenya - Remastered",
+        "artists": [
+          "Art Blakey"
+        ],
+        "album": "Horace Silver Trio",
+        "albumReleaseDate": "1956",
+        "durationMs": 273280,
+        "isrc": "USBN29900316",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3eP4tzzR5OIO15XzdTo6Fh"
+      },
+      "note": "Release selected: Horace Silver Trio. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 80,
+      "id": "1953-11-23-opus-de-funk",
+      "date": "1953-11-23",
+      "title": "Opus De Funk",
+      "artist": "Horace Silver Trio / Art Blakey-Sabu",
+      "edition": "Blue Note 1625,  BLP 5034 · BN534-2 tk.6",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/",
+      "status": "matched",
+      "spotifyPosition": 68,
+      "spotify": {
+        "uri": "spotify:track:59SgNbsj3NHKPjMApBmWHU",
+        "title": "Opus De Funk - Remastered",
+        "artists": [
+          "Horace Silver"
+        ],
+        "album": "Horace Silver Trio",
+        "albumReleaseDate": "1956",
+        "durationMs": 205333,
+        "isrc": "USBN29900307",
+        "playable": true,
+        "url": "https://open.spotify.com/track/59SgNbsj3NHKPjMApBmWHU"
+      },
+      "note": "Release selected: Horace Silver Trio. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 81,
+      "id": "1953-12-08-tenderly",
+      "date": "1953-12-08",
+      "title": "Tenderly",
+      "artist": "Ben Webster and His Orchestra",
+      "edition": "Norgran 115,  MGN-1001 · 1364-3",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 69,
+      "spotify": {
+        "uri": "spotify:track:4GexggWZGdd0ER5wBAtuwF",
+        "title": "Tenderly",
+        "artists": [
+          "Ben Webster"
+        ],
+        "album": "King Of The Tenors (Expanded Edition)",
+        "albumReleaseDate": "1954-01-01",
+        "durationMs": 181826,
+        "isrc": "USF095325350",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4GexggWZGdd0ER5wBAtuwF"
+      },
+      "note": "Release selected: King Of The Tenors (Expanded Edition). Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 82,
+      "id": "1953-12-08-jive-at-six",
+      "date": "1953-12-08",
+      "title": "Jive At Six",
+      "artist": "Ben Webster and His Orchestra",
+      "edition": "Norgran 103 · 1365-1",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 70,
+      "spotify": {
+        "uri": "spotify:track:21UJyo1YGUlm0G8BpaljTf",
+        "title": "Jive At Six",
+        "artists": [
+          "Ben Webster"
+        ],
+        "album": "King Of The Tenors (Expanded Edition)",
+        "albumReleaseDate": "1954-01-01",
+        "durationMs": 251093,
+        "isrc": "USGR10200211",
+        "playable": true,
+        "url": "https://open.spotify.com/track/21UJyo1YGUlm0G8BpaljTf"
+      },
+      "note": "Release selected: King Of The Tenors (Expanded Edition). Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 83,
+      "id": "1953-12-09-it-dont-mean-a-thing",
+      "date": "1953-12-09",
+      "title": "It Don’t Mean A Thing",
+      "artist": "The Dizzy Gillespie - Stan Getz Sextet",
+      "edition": "Norgran MGN-2,  MGN-1050 · 1368-7 / 63VK624",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 71,
+      "spotify": {
+        "uri": "spotify:track:6nxeNIU4meNfpJe9120CjL",
+        "title": "It Don't Mean A Thing (If It Ain't Got That Swing)",
+        "artists": [
+          "Dizzy Gillespie",
+          "Stan Getz"
+        ],
+        "album": "Diz And Getz",
+        "albumReleaseDate": "1955-05-08",
+        "durationMs": 400840,
+        "isrc": "USPR35312059",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6nxeNIU4meNfpJe9120CjL"
+      },
+      "note": "Release selected: Diz And Getz. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 84,
+      "id": "1953-12-12-cherry-point",
+      "date": "1953-12-12",
+      "title": "Cherry Point",
+      "artist": "Count Basie and His Orchestra",
+      "edition": "Clef 89120,  MGC-626 · 1407-6",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 72,
+      "spotify": {
+        "uri": "spotify:track:1oOtyv8EtOxCo0uvaiKadT",
+        "title": "Cherry Point",
+        "artists": [
+          "Count Basie"
+        ],
+        "album": "Dance Session",
+        "albumReleaseDate": "1953-01-01",
+        "durationMs": 200266,
+        "isrc": "USGR10111101",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1oOtyv8EtOxCo0uvaiKadT"
+      },
+      "note": "Release selected: Dance Session. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 85,
+      "id": "1953-12-12-softly-with-feeling",
+      "date": "1953-12-12",
+      "title": "Softly with Feeling",
+      "artist": "Count Basie and His Orchestra",
+      "edition": "Clef 89112,  MGC-626 · 1406-2",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 73,
+      "spotify": {
+        "uri": "spotify:track:1W1KhKsNjWqlhvxPW1FbQM",
+        "title": "Softly, With Feeling",
+        "artists": [
+          "Count Basie"
+        ],
+        "album": "Dance Session",
+        "albumReleaseDate": "1953-01-01",
+        "durationMs": 185000,
+        "isrc": "USPR35300021",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1W1KhKsNjWqlhvxPW1FbQM"
+      },
+      "note": "Release selected: Dance Session. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 86,
+      "id": "1953-12-14-laura",
+      "date": "1953-12-14",
+      "title": "Laura",
+      "artist": "The Dave Brubeck Quartet",
+      "edition": "Fantasy EP 4055,  LP 3-13 · 26588",
+      "source": "https://www.jazzdisco.org/atlantic-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 74,
+      "spotify": {
+        "uri": "spotify:track:2dbg6fioacguRJj53d8bms",
+        "title": "Laura - Live",
+        "artists": [
+          "The Dave Brubeck Quartet",
+          "Paul Desmond",
+          "Ron Crotty",
+          "Joe Dodge"
+        ],
+        "album": "Jazz At The College Of The Pacific",
+        "albumReleaseDate": "1987-01-01",
+        "durationMs": 192293,
+        "isrc": "USFI85400032",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2dbg6fioacguRJj53d8bms"
+      },
+      "note": "Fantasy Jazz At The College Of The Pacific live performance. The shorter Definitive Dave Brubeck entry credits an earlier trio."
+    },
+    {
+      "guide": 87,
+      "id": "1953-12-24-parkers-mood",
+      "date": "1953-12-24",
+      "title": "Parker’s Mood",
+      "artist": "King Pleasure",
+      "edition": "Prestige 880,  45-182 · 538",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 75,
+      "spotify": {
+        "uri": "spotify:track:7ER9udeS50HoDaUU8Q9ZqJ",
+        "title": "Parker's Mood - Remastered 2015",
+        "artists": [
+          "King Pleasure"
+        ],
+        "album": "King Pleasure Sings / Annie Ross Sings",
+        "albumReleaseDate": "1958-01-01",
+        "durationMs": 182200,
+        "isrc": "USFI85400030",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7ER9udeS50HoDaUU8Q9ZqJ"
+      },
+      "note": "Release selected: King Pleasure Sings / Annie Ross Sings. Compare the issue and matrix in the session source."
+    },
+    {
+      "guide": 88,
+      "id": "1953-12-27-skylark",
+      "date": "1953-12-27",
+      "title": "Skylark",
+      "artist": "Urbie Green Septet",
+      "edition": "Blue Note 1627,  BLP 5036 · BN543-0 (tk.1)",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/",
+      "status": "matched",
+      "spotifyPosition": 76,
+      "spotify": {
+        "uri": "spotify:track:2bRslYNDsp94ttQdZuFiHB",
+        "title": "Skylark",
+        "artists": [
+          "Urbie Green Septet"
+        ],
+        "album": "Milestones of Jazz Legends: More Blue Notes, Vol. 1",
+        "albumReleaseDate": "2017",
+        "durationMs": 206546,
+        "isrc": "DEU241707720",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2bRslYNDsp94ttQdZuFiHB"
+      },
+      "note": "The More Blue Notes reissue groups the 3:27 Skylark with Incubator, La Salle and Dansero by the Urbie Green Septet. The session index confirms those companion cuts and identifies Skylark as BN543-0 take 1.",
+      "verificationSource": "https://www.musik-sammler.de/release/more-blue-notes-milestones-of-jazz-legends-10-cd-1387174/"
+    },
+    {
+      "guide": 89,
+      "id": "1953-12-29-the-surrey-with-the-fringe-on-top",
+      "date": "1953-12-29",
+      "title": "The Surrey with the Fringe On Top",
+      "artist": "The Billy Taylor Trio",
+      "edition": "Prestige prEP 1351,  PRLP-168 · 543",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1953/",
+      "status": "matched",
+      "spotifyPosition": 77,
+      "spotify": {
+        "uri": "spotify:track:1vhacwDWeD92i8pDJ7Y5i1",
+        "title": "Surrey With The Fringe On Top",
+        "artists": [
+          "Billy Taylor Trio"
+        ],
+        "album": "Billy Taylor Trio, Vol. 2",
+        "albumReleaseDate": "1955-01-01",
+        "durationMs": 171813,
+        "isrc": "USFI85600403",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1vhacwDWeD92i8pDJ7Y5i1"
+      },
+      "note": "Release selected: Billy Taylor Trio, Vol. 2. Compare the issue and matrix in the session source."
+    }
+  ]
+}

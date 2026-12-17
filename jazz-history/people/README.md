@@ -1,0 +1,19 @@
+# People in Jazz History
+
+## Portrait drafts
+
+- [When the band comes in](louis-armstrong-portrait.md) · Louis Armstrong
+- [The price of the sheet music](sidney-bechet-portrait.md) · Sidney Bechet
+- [A job for the saxophones](mary-lou-williams-portrait.md) · Mary Lou Williams
+
+## Research profiles
+
+These research profiles support the book and the style playlists. Each begins with a question the manuscript could answer through the music. Dated claims link to sources. Listening notes use guide positions, which identify the historical selections even when playlist positions shift.
+
+| Person | Starting point |
+| --- | --- |
+| [Louis Armstrong](louis-armstrong.md) | How Armstrong changed a band's use of musical time, from King Oliver to the Hot Seven and Hot Five |
+| [Sidney Bechet](sidney-bechet.md) | How a distinctive lead voice traveled from New Orleans through New York and Paris |
+| [Mary Lou Williams](mary-lou-williams.md) | How an arranger's choices connect territory-band swing, bebop and the concert hall |
+
+The [JSON index](index.json) identifies the profiles and their project listening references. The [book plan](../BOOK-PLAN.md) and [voice guide](../BOOK-VOICE.md) govern how the research becomes manuscript prose.

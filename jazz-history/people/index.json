@@ -1,0 +1,40 @@
+[
+  {
+    "id": "louis-armstrong",
+    "name": "Louis Armstrong",
+    "profile": "louis-armstrong.md",
+    "portraitDraft": "louis-armstrong-portrait.md",
+    "status": "research-draft",
+    "recordings": [
+      { "volume": 1, "guide": "45", "title": "Dipper Mouth Blues" },
+      { "volume": 2, "guide": "51", "title": "Potato Head Blues" },
+      { "volume": 2, "guide": "85", "title": "West End Blues (King Oliver comparison)" },
+      { "volume": 2, "guide": "88", "title": "West End Blues" }
+    ]
+  },
+  {
+    "id": "sidney-bechet",
+    "name": "Sidney Bechet",
+    "profile": "sidney-bechet.md",
+    "portraitDraft": "sidney-bechet-portrait.md",
+    "status": "research-draft",
+    "recordings": [
+      { "volume": 1, "guide": "59", "title": "Wild Cat Blues" },
+      { "volume": 9, "guide": "103", "title": "Blue Horizon" },
+      { "volume": 16, "guide": "8a", "title": "Si tu vois ma mère", "status": "proposed" }
+    ]
+  },
+  {
+    "id": "mary-lou-williams",
+    "name": "Mary Lou Williams",
+    "profile": "mary-lou-williams.md",
+    "portraitDraft": "mary-lou-williams-portrait.md",
+    "status": "research-draft",
+    "recordings": [
+      { "volume": 3, "guide": "44", "title": "Night Life" },
+      { "volume": 3, "guide": "46", "title": "Mary’s Idea" },
+      { "volume": 5, "guide": "13", "title": "Walkin’ and Swingin’" },
+      { "volume": 6, "guide": "60", "title": "Mary’s Idea" }
+    ]
+  }
+]

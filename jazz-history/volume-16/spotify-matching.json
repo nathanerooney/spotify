@@ -1,5 +1,5 @@
 {
-  "state": "matching-in-progress",
+  "state": "recording-review-complete",
   "name": "Jazz History Vol. 16 — 1952",
   "description": "Who owns the tune?. Hear a tenor solo acquire words and a small group make harmony without a piano.",
   "account": "nathan_rooney",
@@ -7,7 +7,7 @@
   "retryAfter": null,
   "researchCount": 94,
   "proposedGuideCount": 95,
-  "matchedCount": 84,
+  "matchedCount": 85,
   "entries": [
     {
       "guide": "1",
@@ -18,7 +18,8 @@
       "edition": "Par Presentation PAR 1301 · 285",
       "source": "https://www.jazzdisco.org/prestige-records/discography-1952/",
       "status": "edition-open",
-      "note": "Folkways links are the 1958 performances. Seek Par Presentation PAR 1301, matrix 285. Only Folkways-family transfers found again. No PAR 1301 evidence."
+      "note": "Par Presentation 1301 confirms matrix 285 and solo guitar and voice. The Spotify hits with Sonny Terry or from the Folkways reissues do not establish that master.",
+      "verificationSource": "https://www.jazzdisco.org/brownie-mcghee/catalog/"
     },
     {
       "guide": "2",
@@ -53,7 +54,8 @@
       "edition": "Documented session performance",
       "source": "https://www.jazzdisco.org/art-pepper/discography/",
       "status": "edition-open",
-      "note": "The January 6 performance is documented on Live At The Lighthouse ’52, Vantage NOCD-5630. The initial search yielded no match. The Rumsey search did not locate the Vantage performance either."
+      "note": "The 2008 King Records CD ABCJ-514 confirms the title as track 2 of Live At The Lighthouse ’52. No Spotify transfer from that January 6 session surfaced.",
+      "verificationSource": "https://www.cdjapan.co.jp/product/ABCJ-514"
     },
     {
       "guide": "4",
@@ -110,7 +112,8 @@
       "edition": "Norgran MGN-1004 · 661-2",
       "source": "https://www.jazzdisco.org/verve-records/discography-1952/",
       "status": "edition-open",
-      "note": "Seek the 1952 Day Dream on Memories of Ellington or In a Mellow Tone, matrix 661-2. The Passion Flower result is the earlier 1941 recording, and the Johnny Hodges With Billy Strayhorn result is later. The filtered 1952 search returned no result."
+      "note": "Chronological Classics 1389 track 14 runs 3:21, and Acrobat ADDCD3534 includes the Norgran performance. The Spotify title search returned the 1941 and later Strayhorn recordings and a compilation with no 661-2 evidence.",
+      "verificationSource": "https://www.acrobatmusic.net/?AlbumId=971&cid=5"
     },
     {
       "guide": "7",
@@ -263,9 +266,10 @@
       "title": "Petite Fleur",
       "edition": "Vogue 5119 · V 4176",
       "source": "https://www.fremeaux.com/img/cms/Livret%2028P%20Sidney%20Bechet%20V2%20FA3071.pdf#page=4",
-      "status": "edition-open",
-      "note": "The 3:18 Vogue compilation performance credits Claude Luter, which differs from the January 21 All Stars. Seek the roughly 3:11 V 4176 first version on the Frémeaux or equivalent transfer. Do not settle it on duration alone. The cached Planet Jazz/Sampler transfer FRZ195200010 is the strongest lead. The companion Planet Jazz disc credits the All-Stars at 3:10, but the sampler does not name them. Confirm the sampler master against V 4176.",
-      "candidate": {
+      "status": "matched",
+      "note": "BMG/RCA Victor Planet Jazz sampler 74321 52326 2 credits the Sidney Bechet All Stars on the CD. The corresponding digital sampler carries FRZ195200010 at 3:10. Frémeaux identifies the All-Stars performance as January 21, Vogue 5119 matrix V 4176.",
+      "verificationSource": "https://deploy.musik-sammler.de/release/planet-jazz-cd-570040/",
+      "spotify": {
         "uri": "spotify:track:3u1LosC9i6YapAclWPMx5g",
         "title": "Petite fleur",
         "artists": [
@@ -334,7 +338,8 @@
       "edition": "Alto AL 711",
       "source": "https://www.jazzdisco.org/dave-brubeck/discography/",
       "status": "edition-open",
-      "note": "Use the January 24 Birdland aircheck on Modern Complex Dialogues. A 4:39 track on a broad compilation lacks a documented link to that date. The Fantasy trio recording is separate. The Birdland search yielded no dated quartet transfer."
+      "note": "Alto AL 711 closes with the January 24 Birdland broadcast. No Spotify result tied to Alto AL 711, Sandy Hook SH 2064, or the dated broadcast was found.",
+      "verificationSource": "https://www.jazzdisco.org/dave-brubeck/catalog/"
     },
     {
       "guide": "16",
@@ -772,7 +777,8 @@
       "edition": "Blue Star (F) BLP 6807 · 15176",
       "source": "https://www.jazzdisco.org/atlantic-records/discography-1952/",
       "status": "edition-open",
-      "note": "No Blue Marine or Bleue Marine result establishes Paris, April 6, Blue Star 15176. Reject Blue ’n’ Boogie."
+      "note": "The release index shows Blue Star BLP 6807 for matrix 15176. The Great Blue Star Sessions CD reissues neighboring matrices and has no entry for 15176 in the session discography. No Spotify transfer was identified.",
+      "verificationSource": "https://www.jazzdisco.org/dizzy-gillespie/catalog/"
     },
     {
       "guide": "35",
@@ -978,7 +984,7 @@
         "note": "The original-era Atlantic collection has Gator’s Groove under Willis Jackson. Confirm the Atlantic 844 transfer.",
         "url": "https://open.spotify.com/playlist/5Z6CnSNG7jmDkJ0K3Qvw3f"
       },
-      "note": "The Atlantic playlist leads to Lovin’ & Rockin’, GBGN39373011. Spotify marks that URI market-restricted and the ISRC search returned no substitute. Still need Atlantic 844.",
+      "note": "Fresh Sound’s reissue lists the 2:39 recording. The existing 2:38 Spotify lead from Lovin’ & Rockin’ is market-restricted, and the label and matrix connection for that URI remains unconfirmed.",
       "candidate": {
         "uri": "spotify:track:7mEwGdrkrM6aOUZWKqDzDN",
         "title": "Gator's Groove",
@@ -991,7 +997,8 @@
         "isrc": "GBGN39373011",
         "playable": false,
         "url": "https://open.spotify.com/track/7mEwGdrkrM6aOUZWKqDzDN"
-      }
+      },
+      "verificationSource": "https://www.freshsoundrecords.com/willis-jackson-albums/4033-the-remaining-willis-jackson-1951-1959.html"
     },
     {
       "guide": "44",
@@ -1146,7 +1153,8 @@
       "edition": "Norgran MGN-1004 · 800-1",
       "source": "https://www.jazzdisco.org/verve-records/discography-1952/",
       "status": "edition-open",
-      "note": "The Strayhorn album and concert versions do not establish Norgran 800-1. No match on the 1952 filter."
+      "note": "Acrobat ADDCD3534 disc 2 track 4 and AVID’s In A Mellow Tone reissue provide release leads for 800-1. No Spotify transfer tied to them surfaced.",
+      "verificationSource": "https://www.acrobatmusic.net/?AlbumId=971&cid=5"
     },
     {
       "guide": "51",
@@ -1157,7 +1165,8 @@
       "edition": "Norgran MGN-1024 · 798-4",
       "source": "https://www.jazzdisco.org/verve-records/discography-1952/",
       "status": "edition-open",
-      "note": "No identified transfer of Norgran 798-4 under the full or shortened title."
+      "note": "The Norgran index locates 798-4 on Dance Bash, reissued as Perdido. Chronological Classics also lists it as This Is My Night to Love. Searches for both titles and for vocalist Al Hibbler yielded no verified Spotify transfer.",
+      "verificationSource": "https://www.jazzdisco.org/verve-records/norgran-records-catalog-1000-series/"
     },
     {
       "guide": "52",
@@ -1484,7 +1493,8 @@
       "edition": "Documented session performance",
       "source": "https://www.jazzdisco.org/verve-records/discography-1952/",
       "status": "edition-open",
-      "note": "The guide specifies September 12, 1952. Avoid the more familiar July 1951 Columbia master. The session index marks the Shrine concert unissued by Clef. No documented September 12 transfer surfaced."
+      "note": "Available Little Pony results include the 1951 Columbia and 1961 Birdland performances. The discography and Eddie Davis session study describe the September 12 Shrine Auditorium Clef concert as unissued.",
+      "verificationSource": "https://www.jazzarcheology.com/artists/eddie_davis.pdf#page=11"
     },
     {
       "guide": "66",
@@ -1953,7 +1963,8 @@
       "edition": "Clef (J) JP 1013 · 962-2",
       "source": "https://www.jazzdisco.org/verve-records/discography-1952/",
       "status": "edition-open",
-      "note": "Stan Getz Plays is 962-6. The required 962-2 is the Japanese Clef JP 1013 issue. Exclude the Roost performance as well."
+      "note": "The Showa-kan archive confirms Japanese JP 1013 and a listening-room-only transfer. The Spotify album Stan Getz Plays is 962-6. No Spotify transfer of 962-2 was verified.",
+      "verificationSource": "https://search.showakan.go.jp/search/record/detail.php?id=90314375"
     },
     {
       "guide": "86",

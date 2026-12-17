@@ -1,6 +1,8 @@
 [
   {
     "id": "louis-armstrong",
+    "revisedDraft": "louis-armstrong-revised.md",
+    "sharedDraft": "armstrong-and-bechet.md",
     "name": "Louis Armstrong",
     "profile": "louis-armstrong.md",
     "portraitDraft": "louis-armstrong-portrait.md",
@@ -24,6 +26,8 @@
   },
   {
     "id": "sidney-bechet",
+    "revisedDraft": "sidney-bechet-revised.md",
+    "sharedDraft": "armstrong-and-bechet.md",
     "name": "Sidney Bechet",
     "profile": "sidney-bechet.md",
     "portraitDraft": "sidney-bechet-portrait.md",
@@ -38,6 +42,7 @@
   },
   {
     "id": "mary-lou-williams",
+    "revisedDraft": "mary-lou-williams-revised.md",
     "name": "Mary Lou Williams",
     "profile": "mary-lou-williams.md",
     "portraitDraft": "mary-lou-williams-portrait.md",

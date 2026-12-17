@@ -1,5 +1,9 @@
 # People in Jazz History
 
+## Revised pilots
+
+[Reading order and editorial forms](../BOOK-OUTLINE.md) · [Armstrong](louis-armstrong-revised.md) · [Bechet](sidney-bechet-revised.md) · [Williams](mary-lou-williams-revised.md) · [Armstrong and Bechet in New York](armstrong-and-bechet.md)
+
 ## Portrait drafts
 
 - Louis Armstrong · [The solo Earl Hines wouldn’t play](louis-armstrong-portrait-expanded.md) · [When the band comes in (original)](louis-armstrong-portrait.md)

@@ -1,5 +1,5 @@
 {
-  "state": "recording-review-complete",
+  "state": "verified",
   "name": "Jazz History Vol. 18 — 1954",
   "description": "How a small band fills a room. Hear the club, the studio, and the way five people can give a long blues its shape.",
   "account": "nathan_rooney",
@@ -2389,5 +2389,8 @@
       },
       "note": "Explicitly labeled Prestige The Man I Love take 2, corresponding to 679-2."
     }
-  ]
+  ],
+  "playlistId": "2NaXGC5ShluOwrByJm2ZIL",
+  "snapshotId": "AAAAArfUDoQunjmNiv5Mcb/DzFUQ1ji3",
+  "verifiedOn": "2026-12-17"
 }

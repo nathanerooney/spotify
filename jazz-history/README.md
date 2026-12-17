@@ -2,7 +2,7 @@
 
 [Research approach and copy-ready continuation prompt](RESEARCH.md)
 
-[Excel workbook](Jazz-History-01-17.xlsx) · [JSON catalog in listening order](Jazz-History-01-17.json) · 1,838 guide entries across seventeen volumes, including 1,725 Spotify tracks, two local-only recordings and 117 gaps. Volumes 8 and 10 each share one track across two sides. Six performances in Volumes 9, 11, 12 and 15 span multiple tracks.
+[Excel workbook](Jazz-History-01-18.xlsx) · [JSON catalog in listening order](Jazz-History-01-18.json) · 1,933 guide entries across eighteen volumes, including 1,816 Spotify tracks, two local-only recordings and 121 gaps. Volumes 8 and 10 each share one track across two sides. Six performances in Volumes 9, 11, 12 and 15 span multiple tracks.
 
 ## Listen and compare
 
@@ -37,6 +37,7 @@
 | 15 · 1950–1951 | [Listen on Spotify](https://open.spotify.com/playlist/0g3QjOjv79ncL97POxBe4i) · [Verified order](volume-15/spotify-order.md) · [Listening guide](volume-15/listening.md) · [Book notes](volume-15/book-notes.md) | 100 tracks, 5 h 40 min 46 s. December 30, 1950 through December 27, 1951. Fourteen entries remain open. |
 | 16 · 1952 | [Listen on Spotify](https://open.spotify.com/playlist/6nKQiRrPRmleVoo2ybtUrl) · [Verified order](volume-16/spotify-order.md) · [Recording notes](volume-16/spotify-candidates.md) | 85 tracks across 95 guide entries. January 3 through December 30, 1952. Ten entries remain outside Spotify. |
 | 17 · 1953 | [Listen on Spotify](https://open.spotify.com/playlist/0PgdCNM6phxyYeY5rb3nTp) · [Verified order](volume-17/spotify-order.md) · [Recording notes](volume-17/spotify-candidates.md) | 80 tracks across 89 guide entries. January 3 through December 29, 1953. Nine entries remain outside Spotify. |
+| 18 · 1954 | [Listen on Spotify](https://open.spotify.com/playlist/2NaXGC5ShluOwrByJm2ZIL) · [Verified order](volume-18/spotify-order.md) · [Recording notes](volume-18/spotify-candidates.md) | 91 tracks across 95 guide entries. January 6 through December 24, 1954. Four entries remain outside Spotify. |
 
 Volume 6 keeps four recordings in the guide without a Spotify match. They are Jeep’s Blues (19), the Johnny Hodges vocal version of Prelude to a Kiss with Mary McHugh (37), Yacht Club Swing (48) and Boy Meets Horn (62).
 

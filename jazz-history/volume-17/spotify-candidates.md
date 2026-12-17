@@ -1,6 +1,6 @@
 # Jazz History Vol. 17 — 1953 · Spotify matching
 
-80 selections across 89 guide entries. The numbered Spotify links show the provisional playback order. Separate account validation is pending. All 89 workbook rows agree with the research draft in guide order, title and artist.
+80 selections across 89 guide entries. The numbered Spotify links match the [verified playlist](https://open.spotify.com/playlist/0PgdCNM6phxyYeY5rb3nTp). All 89 workbook rows agree with the research draft in guide order, title and artist.
 
 [Research order](proposed-order.md) · [Workbook](Volume-17.xlsx) · [Matching JSON](spotify-matching.json)
 

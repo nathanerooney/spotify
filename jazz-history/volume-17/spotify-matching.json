@@ -1,5 +1,5 @@
 {
-  "state": "recording-review-complete",
+  "state": "verified",
   "name": "Jazz History Vol. 17 — 1953",
   "description": "A small band in a large room. Hear the quartet at a college, the quintet in Toronto and new work from Paris and Tokyo.",
   "account": "nathan_rooney",
@@ -2162,5 +2162,8 @@
       },
       "note": "Release selected: Billy Taylor Trio, Vol. 2. Compare the issue and matrix in the session source."
     }
-  ]
+  ],
+  "playlistId": "0PgdCNM6phxyYeY5rb3nTp",
+  "snapshotId": "AAAAAlGTXCnWH+5STJwM2Oob/kjzICqj",
+  "verifiedOn": "2026-12-17"
 }

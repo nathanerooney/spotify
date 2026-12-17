@@ -4,12 +4,21 @@
     "name": "Louis Armstrong",
     "profile": "louis-armstrong.md",
     "portraitDraft": "louis-armstrong-portrait.md",
+    "expandedPortraitDraft": "louis-armstrong-portrait-expanded.md",
+    "firstPersonResearch": "louis-armstrong-first-person-research.md",
     "status": "research-draft",
     "recordings": [
+      { "volume": 1, "guide": "44", "title": "Weather Bird Rag" },
       { "volume": 1, "guide": "45", "title": "Dipper Mouth Blues" },
+      { "volume": 1, "guide": "99", "title": "Sugar Foot Stomp" },
+      { "volume": 2, "guide": "8", "title": "Cornet Chop Suey" },
       { "volume": 2, "guide": "51", "title": "Potato Head Blues" },
       { "volume": 2, "guide": "85", "title": "West End Blues (King Oliver comparison)" },
-      { "volume": 2, "guide": "88", "title": "West End Blues" }
+      { "volume": 2, "guide": "87", "title": "A Monday Date" },
+      { "volume": 2, "guide": "88", "title": "West End Blues" },
+      { "volume": 2, "guide": "102", "title": "Weather Bird" },
+      { "volume": 3, "guide": "8", "title": "I Can’t Give You Anything but Love" },
+      { "volume": 3, "guide": "89", "title": "Lazy River" }
     ]
   },
   {

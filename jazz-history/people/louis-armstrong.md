@@ -2,6 +2,8 @@
 
 Trumpeter, cornetist and singer, 1901–1971. Research draft.
 
+Armstrong’s memoir, letters and recorded recollections are collected in the [expanded research notes](louis-armstrong-first-person-research.md).
+
 **Book question.** What changed in a band when Armstrong took the lead? Begin with a comparison between a two-cornet front line and a recording whose opening lets Armstrong establish the pace before the band enters.
 
 ## Biographical evidence

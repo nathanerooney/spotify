@@ -6,8 +6,10 @@ Start with the [people index](../people/index.json), the [source registry](sourc
 
 1. Find the claim in the relevant person's facts file. Follow its evidence to a specific source and locator, then read the local notes for context and limitations.
 2. Check the scope of the claim before reusing it. A memoir can establish what a musician remembered. A newspaper can establish what it printed. An institutional biography may summarize an underlying document we still need to inspect.
-3. Record new findings with a stable claim ID and evidence references. Use the [book bibliography](../BOOK-SOURCES.md) for fuller publication details and the relevant Markdown research note for findings, conflicts, and the portion consulted. Search externally when that local evidence leaves a material question unanswered.
+3. Use the local collection as a starting point. Search for deeper evidence when it could improve the account, even when a claim already has a citation. This includes consulting an original interview or document, looking for another participant’s perspective, and checking newer scholarship. Record new findings with a stable claim ID and evidence references. Use the [book bibliography](../BOOK-SOURCES.md) for publication details and the relevant Markdown research note for findings, conflicts, and the portion consulted.
 4. Cite the relevant source and locator in the manuscript. Record significant uses in the local research notes when another writer would benefit from seeing where the book has already covered the subject.
+
+For a manuscript passage, record open questions and listening evidence with the relevant source or session notes. Update its [outline entry](../BOOK-OUTLINE.md#reading-the-status-columns) using the [four editorial checks](../BOOK-VOICE.md#passage-status). A verified recording match may still need close listening for the passage.
 
 ## File conventions
 

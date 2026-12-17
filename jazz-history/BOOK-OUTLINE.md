@@ -18,6 +18,12 @@ Lengths guide pacing. Shorter drafts can carry the argument on their own. A main
 
 ## Reading the status columns
 
+The [continuous Chicago–New York–Chicago draft](chicago-new-york-chicago.md) runs from Oliver’s Lincoln Gardens band through the first Hot Five session. Use it across the end of Part I and the opening of Part II. The rows below retain links to the [earlier shared passages](people/armstrong-and-bechet.md) and the [Bechet sketch](people/sidney-bechet-revised.md#the-price-of-the-sheet-music) for comparison. The separate 1928 “West End Blues” material follows this draft in the outline.
+
+| Passage | Research | Prose | Listening | Publication |
+| --- | --- | --- | --- | --- |
+| Chicago–New York–Chicago, 1922–25 | Sourced | Draft | Pending | Hold |
+
 The four columns record independent judgments about each linked passage. [Editorial criteria and evidence](BOOK-VOICE.md#passage-status) govern changes. Research covers the claims the passage needs. The open questions below often reach beyond that scope. “Sourced” points to existing evidence awaiting a final check, “Open” calls for a source or a scope check, “Pending” calls for an audition, and “Hold” means the piece still needs work before publication. A draft can exist while any of these questions is open.
 
 Follow two questions through the outline. How did musicians earn the opportunity to play the music we hear? Who decided which part of that music survived for us to hear? At each meeting between musicians, look for a decision one of them could make because the other was there.
@@ -100,5 +106,7 @@ The prologue and [introduction](opening.md) establish the question of who gets t
 [King Oliver’s profile](people/joe-king-oliver.md) supplies the Lincoln Gardens evidence. [Clarence Williams’s profile](people/clarence-williams.md) supplies publication and session evidence for the Blue Five. [Fletcher Henderson’s profile](people/fletcher-henderson.md) follows Redman’s work with Armstrong and the charts that traveled to Goodman’s band. [Lil Hardin Armstrong’s profile](people/lil-hardin-armstrong.md) connects the Dreamland job to the OKeh negotiations and “My Heart.” Use these profiles to turn the shared passages from Chicago to New York and back into a continuous chapter.
 
 ## Assembly and verification
+
+For the continuous draft, audition the first cornet exchange on “Canal Street Blues,” the vocal handoffs on both “Cake Walking Babies” sides, the clarinet and trumpet changes on “Sugar Foot Stomp,” and the introduction and stop-time passage on “My Heart.” Check transitions into the preceding New Orleans material and into the recorded jazz age before marking prose Integrated.
 
 Read the adjacent paragraphs before inserting a piece. Remove a second introduction, move any displaced source notes with the text, and retain the moment that advances the chapter. The [earlier drafts](people/README.md#portrait-drafts) remain available for comparison. The listening observations are working interpretations. Audition the exact transfers before publication, particularly the vocal handoffs on the two “Cake Walking Babies” sides, the reed lines, the two “Virgo” takes and the 1952 Vogue candidate. Confirm the spoken sequence on *The History of Jazz* before assigning cues.

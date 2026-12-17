@@ -1,6 +1,6 @@
 # Jazz History Vol. 19 · Spotify matching
 
-The provisional order contains 87 Spotify tracks across 91 guide entries. Four editions remain outside the proposed order. All workbook rows agree with the session draft in guide number, title and artist. Account playability validation is pending.
+The [verified Spotify playlist](https://open.spotify.com/playlist/6MOGjNkzX31hAXRSEHNy7a) contains 87 Spotify tracks across 91 guide entries. Four editions remain outside the proposed order. All workbook rows agree with the session draft in guide number, title and artist. All 87 positions matched the approved order on 2026-12-17.
 
 [Workbook](Volume-19.xlsx) · [Historical order](proposed-order.md) · [Matching JSON](spotify-matching.json)
 

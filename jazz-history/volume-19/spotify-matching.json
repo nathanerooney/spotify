@@ -1,5 +1,5 @@
 {
-  "state": "recording-review-complete",
+  "state": "verified",
   "name": "Jazz History Vol. 19 — Four instruments in conversation, or a singer and a single guitar",
   "description": "Room for another voice. The Modern Jazz Quartet makes a suite out of passing responsibility among four players. Brown and Roach, Basie, the new Miles Davis Quintet and the singers in this volume find other ways to place a voice in an ensemble. Alongside them, the Chicago and New Orleans singles show how much could happen on one short side.",
   "account": "nathan_rooney",
@@ -2260,5 +2260,9 @@
       "note": "Chet In Paris Volume 3 carries the December 26 Pathe-Maggelan quintet performance with Bobby Jaspar. Spotify labels this the complete first take.",
       "verificationSource": "https://www.jazzdisco.org/chet-baker/catalog/"
     }
-  ]
+  ],
+  "playlistDescription": "Room for another voice. The Modern Jazz Quartet, Brown and Roach, Basie, the new Miles Davis Quintet and the singers find different ways to place a voice in an ensemble. Chicago and New Orleans singles show how much could happen on one short side.",
+  "playlistId": "6MOGjNkzX31hAXRSEHNy7a",
+  "snapshotId": "AAAAAYIZymg719U7UUrcs2D1+lonnMJY",
+  "verifiedOn": "2026-12-17"
 }

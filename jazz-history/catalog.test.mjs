@@ -408,3 +408,20 @@ test('Volume 18 preserves the approved alternates and four gaps', () => {
   assert.match(current.entries.find(row => row.position === 87).spotify.title, /Alternate Take/);
   assert.equal(current.playlistUrl, 'https://open.spotify.com/playlist/' + volume.playlistId);
 });
+
+test('Volume 19 preserves the original My Babe and four open editions', () => {
+  const volume = volumes['19'];
+  const exported = JSON.parse(read('Jazz-History-01-19.json'));
+  const previous = JSON.parse(read('Jazz-History-01-18.json'));
+  const current = exported.volumes.at(-1);
+  const {payload, omitted} = prepare(volume);
+  assert.deepEqual(exported.volumes.slice(0, -1), previous.volumes);
+  assert.deepEqual([exported.entryCount, exported.spotifyCount, exported.gapCount], [2024, 1903, 125]);
+  assert.deepEqual([current.count, payload.uris.length, omitted.length], [91, 87, 4]);
+  assert.deepEqual(current.entries.map(row => row.id), volume.order);
+  assert.deepEqual(current.entries.filter(row => row.spotify).map(row => row.spotify.uri), payload.uris);
+  assert.equal(payload.uris[5], 'spotify:track:2ZCQoIJW9Urato1nPIjJc9');
+  assert.match(current.entries.at(-1).spotify.title, /Complete Take 1/);
+  assert.ok(volume.description.length <= 300);
+  assert.equal(current.playlistUrl, 'https://open.spotify.com/playlist/' + volume.playlistId);
+});

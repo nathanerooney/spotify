@@ -1,6 +1,6 @@
 # Jazz History Vol. 16 — 1952 · Spotify matching checkpoint
 
-The supplied workbook and session file agree on 94 entries. This proposed guide includes a 95th entry, Sidney Bechet’s January 18 “Si tu vois ma mère,” as 8a. Recording review yielded 85 proposed Spotify tracks. The 10 remaining guide entries are excluded from this provisional order, including one market-restricted lead. Account playability validation remains pending.
+The supplied workbook and session file agree on 94 entries. This proposed guide includes a 95th entry, Sidney Bechet’s January 18 “Si tu vois ma mère,” as 8a. Recording review yielded 85 proposed Spotify tracks. The 10 remaining guide entries are excluded from this provisional order, including one market-restricted lead. The 85 selected tracks were created and verified in the [Spotify playlist](https://open.spotify.com/playlist/6nKQiRrPRmleVoo2ybtUrl).
 
 [Supplied historical order](proposed-order.md) · [Supplied workbook](Volume-16.xlsx) · [Matching state](spotify-matching.json)
 

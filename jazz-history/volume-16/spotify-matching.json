@@ -1,5 +1,5 @@
 {
-  "state": "recording-review-complete",
+  "state": "verified",
   "name": "Jazz History Vol. 16 — 1952",
   "description": "Who owns the tune?. Hear a tenor solo acquire words and a small group make harmony without a piano.",
   "account": "nathan_rooney",
@@ -2182,5 +2182,8 @@
         "url": "https://open.spotify.com/track/0zPePnCjLaZXWYQgJkXt2r"
       }
     }
-  ]
+  ],
+  "playlistId": "6nKQiRrPRmleVoo2ybtUrl",
+  "snapshotId": "AAAAAvu7Xr3hlytKERPFANjAPOMhUtEF",
+  "verifiedOn": "2026-12-17"
 }

@@ -359,3 +359,19 @@ test('saved listening guides and source audit reflect current selections', () =>
   for (const key of ['01','02']) assert.equal(read('volume-'+key+'/listening.md'),review(key));
   assert.equal(read('volume-02/candidates.md'),poolReport('02'));
 });
+
+test('Volume 16 preserves the approved order, guide 8a and ten gaps', () => {
+  const volume = volumes['16'];
+  const exported = JSON.parse(read('Jazz-History-01-16.json'));
+  const previous = JSON.parse(read('Jazz-History-01-15.json'));
+  const current = exported.volumes.at(-1);
+  const {payload, omitted} = prepare(volume);
+  assert.deepEqual(exported.volumes.slice(0, -1), previous.volumes);
+  assert.deepEqual([exported.entryCount, exported.spotifyCount, exported.gapCount], [1749, 1645, 108]);
+  assert.deepEqual([current.count, payload.uris.length, omitted.length], [95, 85, 10]);
+  assert.deepEqual(current.entries.map(row => row.id), volume.order);
+  assert.deepEqual(current.entries.filter(row => row.spotify).map(row => row.spotify.uri), payload.uris);
+  assert.equal(current.entries.find(row => row.position === '8a').spotifyPosition, 6);
+  assert.equal(current.entries.find(row => row.position === 12).spotifyPosition, 10);
+  assert.equal(current.playlistUrl, 'https://open.spotify.com/playlist/' + volume.playlistId);
+});

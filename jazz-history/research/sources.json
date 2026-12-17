@@ -326,5 +326,61 @@
     "url": "https://www.si.edu/object/west-end-blues-composed-joe-king-oliver-and-clarence-williams-transcribed-randy-sandke-edited-david%3Asiris_sil_745479",
     "notes": "people/joe-king-oliver.md",
     "access": "Catalog credits both creators and displays Oliver’s birth year as 1885. The catalog is evidence of that authority date, not a birth record."
+  },
+  "loc-williams-piron": {
+    "author": "Library of Congress",
+    "title": "Sheet Music Spotlight: New Orleans Turns 300",
+    "url": "https://blogs.loc.gov/music/2018/10/sheet-music-spotlight-new-orleans-turns-300/",
+    "notes": "people/clarence-williams.md",
+    "access": "Consulted New Orleans publishing history and discussion of America They Are Both for You."
+  },
+  "lha-clarence-williams": {
+    "author": "Louisiana Historical Association",
+    "title": "Dictionary of Louisiana Biography, Clarence Williams",
+    "url": "https://www.lahistory.org/resources/dictionary-louisiana-biography/dictionary-of-louisiana-biography-w/",
+    "notes": "people/clarence-williams.md",
+    "access": "Career entry and bibliography consulted. Cross-check its compressed Blue Five chronology against session records. Identifies Eva Taylor’s Storyville memoir."
+  },
+  "ucsb-bussard-okeh": {
+    "author": "UCSB Library",
+    "title": "Joe Bussard Collection in DAHR",
+    "url": "https://www.library.ucsb.edu/joe-bussard-collection-dahr",
+    "notes": "people/clarence-williams.md",
+    "access": "Catalog matrix, issue and date details consulted for OKeh 4740 and 4925."
+  },
+  "loc-gulf-coast-blues": {
+    "author": "Library of Congress",
+    "title": "Gulf Coast blues, National Jukebox",
+    "url": "https://www.loc.gov/item/jukebox-670192/",
+    "notes": "people/clarence-williams.md",
+    "access": "Columbia A3844, matrix 80864, take 3. Catalog credits Williams for words, music and piano."
+  },
+  "mosaic-armstrong-ny": {
+    "author": "Mosaic Records",
+    "title": "The Complete Louis Armstrong in New York 1924–1925, sessionography",
+    "url": "https://www.mosaicrecords.com/product/complete-louis-armstrong-in-new-york-1924-1925/",
+    "notes": "people/clarence-williams.md",
+    "access": "Sessions V and X document personnel and matrices. Session V cites Gennett file cards for December 23, 1924. The cards have yet to be inspected directly."
+  },
+  "billboard-williams-big-six": {
+    "author": "Clarence Williams Music Publishing Co.",
+    "title": "The Big Six from the Home of Blues, Billboard ad, November 22, 1924",
+    "url": "https://device.report/m/734333952a2ad274ae77aedebca7ffee7a82e41cc46931450dd94097e3ae2504.pdf#page=4",
+    "notes": "people/clarence-williams.md",
+    "access": "Digitized trade ad promoting Everybody Loves My Baby and Cake Walking Babies. Promotional evidence of the publisher’s offerings."
+  },
+  "cake-walking-sheet": {
+    "author": "Clarence Williams Music Publishing Co.",
+    "title": "Cake Walking Babies from Home, 1924 sheet music",
+    "url": "https://imslp.org/wiki/Cake_Walking_Babies_from_Home_%28Smith%2C_Chris%29",
+    "notes": "people/clarence-williams.md",
+    "access": "Score record lists the 1924 New York imprint and credits Smith, Troy and Williams."
+  },
+  "loc-everybody-loves-my-baby": {
+    "author": "Library of Congress",
+    "title": "Rhapsody in Blue at 100, concert program",
+    "url": "https://www.loc.gov/static/events/concerts-from-the-library-of-congress/documents/programs/2324-Rhapsody-In-Blue-Dinnerstein-Air-Force-Feb12-program.pdf#page=7",
+    "notes": "people/clarence-williams.md",
+    "access": "Program note credits the 1924 song to Spencer Williams and Jack Palmer."
   }
 }

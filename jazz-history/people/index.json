@@ -41,6 +41,23 @@
     ]
   },
   {
+    "id": "clarence-williams",
+    "name": "Clarence Williams",
+    "profile": "clarence-williams.md",
+    "facts": "clarence-williams-facts.json",
+    "sharedDraft": "armstrong-and-bechet.md",
+    "status": "research-draft",
+    "recordings": [
+      { "volume": 1, "guide": "37", "title": "Gulf Coast Blues" },
+      { "volume": 1, "guide": "59", "title": "Wild Cat Blues" },
+      { "volume": 1, "guide": "60", "title": "Kansas City Man Blues" },
+      { "volume": 1, "guide": "81", "title": "Texas Moaner Blues" },
+      { "volume": 1, "guide": "84", "title": "Everybody Loves My Baby" },
+      { "volume": 1, "guide": "88", "title": "Cake Walking Babies from Home (Red Onion comparison)" },
+      { "volume": 1, "guide": "89", "title": "Cake Walking Babies from Home" }
+    ]
+  },
+  {
     "id": "sidney-bechet",
     "revisedDraft": "sidney-bechet-revised.md",
     "sharedDraft": "armstrong-and-bechet.md",

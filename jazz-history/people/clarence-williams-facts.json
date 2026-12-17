@@ -1,0 +1,300 @@
+[
+  {
+    "id": "clarence-williams-piron",
+    "date": "1915",
+    "status": "reported",
+    "claim": "Clarence Williams and Armand J. Piron established a music publishing enterprise in New Orleans.",
+    "people": [
+      "clarence-williams",
+      "armand-piron"
+    ],
+    "places": [
+      "new-orleans"
+    ],
+    "evidence": [
+      {
+        "source": "loc-williams-piron",
+        "locator": "African American music publishing and Williams–Piron partnership"
+      },
+      {
+        "source": "loc-wild-cat",
+        "locator": "Page 1, publication partnership"
+      }
+    ]
+  },
+  {
+    "id": "clarence-williams-war-song",
+    "status": "documented",
+    "claim": "Williams and Piron composed, arranged and published America They Are Both for You through their firm.",
+    "people": [
+      "clarence-williams",
+      "armand-piron"
+    ],
+    "places": [
+      "new-orleans"
+    ],
+    "evidence": [
+      {
+        "source": "loc-williams-piron",
+        "locator": "Discussion of the wartime sheet"
+      }
+    ]
+  },
+  {
+    "id": "clarence-williams-texas",
+    "status": "recollection",
+    "claim": "Sidney Bechet recalled that he, Williams and Louis Wade used performances on a Texas trip to sell sheet music.",
+    "people": [
+      "clarence-williams",
+      "sidney-bechet",
+      "louis-wade"
+    ],
+    "places": [
+      "texas"
+    ],
+    "evidence": [
+      {
+        "source": "loc-wild-cat",
+        "locator": "Page 2, quoted Bechet recollection"
+      }
+    ],
+    "qualification": "Date and itinerary remain open."
+  },
+  {
+    "id": "clarence-williams-chicago",
+    "date": "1918",
+    "status": "reported",
+    "claim": "Williams moved to Chicago and operated music shops.",
+    "people": [
+      "clarence-williams"
+    ],
+    "places": [
+      "chicago"
+    ],
+    "evidence": [
+      {
+        "source": "lha-clarence-williams",
+        "locator": "Clarence Williams entry, Chicago shops"
+      },
+      {
+        "source": "loc-wild-cat",
+        "locator": "Page 1, publishing move"
+      }
+    ]
+  },
+  {
+    "id": "clarence-williams-taylor-okeh",
+    "date": "1922-11-25",
+    "status": "documented",
+    "claim": "Eva Taylor and Clarence Williams recorded Baby, Won’t You Please Come Home for OKeh.",
+    "people": [
+      "clarence-williams",
+      "eva-taylor"
+    ],
+    "organizations": [
+      "okeh"
+    ],
+    "evidence": [
+      {
+        "source": "ucsb-bussard-okeh",
+        "locator": "OKeh 4740, matrix S-71057"
+      }
+    ]
+  },
+  {
+    "id": "clarence-williams-smith-gulf-coast",
+    "date": "1923-02-16",
+    "status": "documented",
+    "claim": "Williams wrote Gulf Coast Blues and played piano for Bessie Smith’s Columbia recording.",
+    "people": [
+      "clarence-williams",
+      "bessie-smith"
+    ],
+    "organizations": [
+      "columbia-records"
+    ],
+    "places": [
+      "new-york"
+    ],
+    "evidence": [
+      {
+        "source": "loc-gulf-coast-blues",
+        "locator": "A3844, matrix 80864, take 3"
+      }
+    ],
+    "recordings": [
+      "jh-035"
+    ]
+  },
+  {
+    "id": "clarence-williams-blue-five-4925",
+    "date": "1923-07-30",
+    "status": "documented",
+    "claim": "Williams led the Blue Five session with Bechet and Thomas Morrison that produced Wild Cat Blues and Kansas City Man Blues, coupled on OKeh 4925.",
+    "people": [
+      "clarence-williams",
+      "sidney-bechet",
+      "thomas-morrison"
+    ],
+    "organizations": [
+      "clarence-williams-blue-five",
+      "okeh"
+    ],
+    "places": [
+      "new-york"
+    ],
+    "evidence": [
+      {
+        "source": "ucsb-bussard-okeh",
+        "locator": "OKeh 4925, matrices S-71706 and S-71707"
+      },
+      {
+        "source": "loc-wild-cat",
+        "locator": "Page 2, personnel and Williams at piano"
+      }
+    ],
+    "recordings": [
+      "jh-056",
+      "jh-057"
+    ],
+    "qualification": "Project catalog entries give month precision. UCSB gives the day."
+  },
+  {
+    "id": "clarence-williams-publishing-ad",
+    "date": "1924-11-22",
+    "status": "documented",
+    "claim": "Williams’s firm advertised Everybody Loves My Baby and Cake Walking Babies in the same Billboard ad.",
+    "people": [
+      "clarence-williams",
+      "spencer-williams",
+      "jack-palmer"
+    ],
+    "organizations": [
+      "clarence-williams-music-publishing-company"
+    ],
+    "places": [
+      "new-york"
+    ],
+    "evidence": [
+      {
+        "source": "billboard-williams-big-six",
+        "locator": "November 22 issue, the company’s advertisement"
+      },
+      {
+        "source": "loc-everybody-loves-my-baby",
+        "locator": "Writer credits for Everybody Loves My Baby"
+      }
+    ],
+    "recordings": [
+      "jh-080"
+    ],
+    "qualification": "The advertisement establishes promotion. Rights and fees require separate evidence."
+  },
+  {
+    "id": "clarence-williams-cake-sheet",
+    "date": "1924",
+    "status": "documented",
+    "claim": "Clarence Williams Music Publishing Co. issued Cake Walking Babies from Home, credited to Chris Smith, Henry Troy and Clarence Williams.",
+    "people": [
+      "clarence-williams",
+      "chris-smith",
+      "henry-troy"
+    ],
+    "organizations": [
+      "clarence-williams-music-publishing-company"
+    ],
+    "places": [
+      "new-york"
+    ],
+    "evidence": [
+      {
+        "source": "cake-walking-sheet",
+        "locator": "Score and publication entry"
+      }
+    ],
+    "recordings": [
+      "jh-084",
+      "jh-085"
+    ]
+  },
+  {
+    "id": "clarence-williams-cake-gennett",
+    "date": "1924-12-23",
+    "status": "documented",
+    "claim": "Lil Hardin played piano and Alberta Hunter and Clarence Todd sang on the Red Onion Jazz Babies recording of Cake Walking Babies from Home.",
+    "people": [
+      "clarence-williams",
+      "alberta-hunter",
+      "clarence-todd",
+      "lil-hardin-armstrong",
+      "louis-armstrong",
+      "sidney-bechet"
+    ],
+    "organizations": [
+      "red-onion-jazz-babies",
+      "gennett"
+    ],
+    "places": [
+      "new-york"
+    ],
+    "evidence": [
+      {
+        "source": "mosaic-armstrong-ny",
+        "locator": "Session V, matrix 9248-A and date note"
+      }
+    ],
+    "recordings": [
+      "jh-084"
+    ],
+    "qualification": "Mosaic cites Gennett file cards for December 23. The consolidated catalog retains the older December 22 date."
+  },
+  {
+    "id": "clarence-williams-cake-okeh",
+    "date": "1925-01-08",
+    "status": "documented",
+    "claim": "Eva Taylor sang and Williams played piano on the Blue Five recording of Cake Walking Babies from Home, with Armstrong and Bechet alongside Charlie Irvis and Buddy Christian.",
+    "people": [
+      "clarence-williams",
+      "eva-taylor",
+      "louis-armstrong",
+      "sidney-bechet",
+      "charlie-irvis",
+      "buddy-christian"
+    ],
+    "organizations": [
+      "clarence-williams-blue-five",
+      "okeh"
+    ],
+    "places": [
+      "new-york"
+    ],
+    "evidence": [
+      {
+        "source": "mosaic-armstrong-ny",
+        "locator": "Session X, OKeh 40321, matrix S-73-083-A"
+      }
+    ],
+    "recordings": [
+      "jh-085"
+    ]
+  },
+  {
+    "id": "clarence-williams-birth-year",
+    "status": "disputed",
+    "claim": "The Louisiana Historical Association gives 1893 as Williams’s birth year, and the Registry essay by Thomas Morgan gives 1898.",
+    "people": [
+      "clarence-williams"
+    ],
+    "evidence": [
+      {
+        "source": "lha-clarence-williams",
+        "locator": "Clarence Williams entry"
+      },
+      {
+        "source": "loc-wild-cat",
+        "locator": "Page 1"
+      }
+    ],
+    "qualification": "Check a primary record before assigning the year."
+  }
+]

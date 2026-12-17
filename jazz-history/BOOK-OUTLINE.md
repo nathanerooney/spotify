@@ -33,8 +33,8 @@ The prologue and [introduction](opening.md) establish the question of who gets t
 | Point of entry | Passage and form | What the reader gains | Research | Prose | Listening | Publication |
 | --- | --- | --- | --- | --- | --- | --- |
 | Chapter 4, Chicago, 1923 | [The part that traveled](people/armstrong-and-bechet.md#the-part-that-traveled) · cameo | Establish the leader and second cornet on “Canal Street Blues,” then use Oliver’s muted feature on “Dipper Mouth Blues” to prepare the Henderson return. Move the final two sentences to the transition after Bechet. [Oliver research](people/joe-king-oliver.md) | Sourced | Draft | Pending | Hold |
-| New York, July 1923 | [The price of the sheet music](people/sidney-bechet-revised.md#the-price-of-the-sheet-music) · biographical sketch | Bechet’s teachers, Williams’s publishing business and the difficulty of hearing Morrison beside Bechet on “Wild Cat Blues.” This absorbs the earlier soprano sidebar. | Sourced | Draft | Pending | Hold |
-| December 1924 to January 1925 | [After the singing](people/armstrong-and-bechet.md#after-the-singing) · comparative listening | Armstrong and Bechet with two vocal settings of “Cake Walking Babies from Home.” Follow the handoff from voices to horns. Volume 1, guides 88 and 89. | Sourced | Draft | Pending | Hold |
+| New York, July 1923 | [The price of the sheet music](people/sidney-bechet-revised.md#the-price-of-the-sheet-music) · biographical sketch | Follow the Piron publishing partnership and Williams’s work at the piano with Taylor and Smith into the Blue Five session with Bechet. [Williams research](people/clarence-williams.md) | Sourced | Draft | Pending | Hold |
+| November 1924 to January 1925 | [After the singing](people/armstrong-and-bechet.md#after-the-singing) · comparative listening | Start from Williams’s trade ad and the 1924 sheet for “Cake Walking Babies.” Follow the same song onto Gennett and OKeh with different singers and pianists, then hear the handoff from voices to horns. [Publishing and session evidence](people/clarence-williams.md#work-and-contributions) | Sourced | Draft | Pending | Hold |
 | May 1925 | [An arrangement for Henderson](people/armstrong-and-bechet.md#an-arrangement-for-henderson) · focused listening | Don Redman’s setting of “Sugar Foot Stomp” returns us to Oliver and opens up the work of the arranger. | Sourced | Draft | Pending | Hold |
 
 ## II · A record under your own name
@@ -94,7 +94,7 @@ The prologue and [introduction](opening.md) establish the question of who gets t
 
 ## Next research in reading order
 
-[King Oliver’s profile](people/joe-king-oliver.md) now supplies the Lincoln Gardens evidence and recording comparisons for Chapter 4 and the Henderson return. The next research subjects are **Clarence Williams**, through the publishing and recording decisions that brought the Blue Five together, **Fletcher Henderson**, through Redman’s work with Armstrong’s material, and **Lil Hardin Armstrong**, through the Chicago engagements and the OKeh negotiations. Each profile should contribute evidence to the shared passages before a separate portrait is proposed.
+[King Oliver’s profile](people/joe-king-oliver.md) supplies the Lincoln Gardens evidence and recording comparisons. [Clarence Williams’s profile](people/clarence-williams.md) supplies publication artifacts and session evidence for the Blue Five and the two “Cake Walking Babies” sides. The next research subjects are **Fletcher Henderson**, through Redman’s work with Armstrong’s material, and **Lil Hardin Armstrong**, through the Chicago engagements and the OKeh negotiations. Each profile should contribute evidence to the shared passages before a separate portrait is proposed.
 
 ## Assembly and verification
 

@@ -2,7 +2,7 @@
 
 [Research approach and copy-ready continuation prompt](RESEARCH.md)
 
-[Excel workbook](Jazz-History-01-19.xlsx) · [JSON catalog in listening order](Jazz-History-01-19.json) · 2,024 guide entries across nineteen volumes, including 1,903 Spotify tracks, two local-only recordings and 125 gaps. Volumes 8 and 10 each share one track across two sides. Six performances in Volumes 9, 11, 12 and 15 span multiple tracks.
+[Excel workbook](Jazz-History-01-20.xlsx) · [JSON catalog in listening order](Jazz-History-01-20.json) · 2,123 guide entries across twenty volumes, including 1,996 Spotify tracks, two local-only recordings and 131 gaps. Volumes 8 and 10 each share one track across two sides. Six performances in Volumes 9, 11, 12 and 15 span multiple tracks.
 
 ## Listen and compare
 

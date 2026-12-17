@@ -1,5 +1,5 @@
 {
-  "state": "matched-awaiting-account-validation",
+  "state": "verified",
   "name": "Jazz History Vol. 20 — Hard bop, Newport and the workshop",
   "description": "What can a band hold together?. Rollins works a small figure through a whole blues. Ellington asks a single tenor to sustain a festival audience before the band comes back. Mingus, Taylor, Russell and Sun Ra give their groups different ways to keep their bearings as the music changes shape. The record industry gives the listener short sides, songbook sets and concert albums that place these ideas within reach.",
   "account": "nathan_rooney",
@@ -2450,5 +2450,9 @@
       },
       "note": "The same Modern Art reissue carries Blues Out, IM-3841. This and Blues In are distinct performances with Pepper and Tucker."
     }
-  ]
+  ],
+  "playlistDescription": "",
+  "playlistId": "7DiIY3slCQdi5VgWzQRMal",
+  "snapshotId": "AAAAAssoTrlygnuZwCwvw9jyrF6adJJF",
+  "verifiedOn": "2026-12-17"
 }

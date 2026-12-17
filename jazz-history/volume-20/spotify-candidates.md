@@ -1,6 +1,6 @@
 # Jazz History Vol. 20 · Spotify matching
 
-The workbook and research draft agree on all 99 guide rows. 93 recordings have Spotify matches in the workbook’s order. 6 editions remain open. Account-level validation is pending.
+The workbook and research draft agree on all 99 guide rows. 93 recordings have Spotify matches in the workbook’s order. 6 editions remain open. All 93 positions were verified in the [Spotify playlist](https://open.spotify.com/playlist/7DiIY3slCQdi5VgWzQRMal) on 2026-12-17.
 
 [Workbook](Volume-20.xlsx) · [Historical order](proposed-order.md) · [Matching JSON](spotify-matching.json)
 

@@ -18,7 +18,7 @@ Lengths guide pacing. Shorter drafts can carry the argument on their own. A main
 
 ## Reading the status columns
 
-The [continuous Chicago–New York–Chicago draft](chicago-new-york-chicago.md) runs from Oliver’s Lincoln Gardens band through the first Hot Five session. Use it across the end of Part I and the opening of Part II. The rows below retain links to the [earlier shared passages](people/armstrong-and-bechet.md) and the [Bechet sketch](people/sidney-bechet-revised.md#the-price-of-the-sheet-music) for comparison. The separate 1928 “West End Blues” material follows this draft in the outline.
+[Chicago–New York–Chicago, Draft 2](chicago-new-york-chicago-draft-2.md) runs from Oliver’s Lincoln Gardens band through the first Hot Five session. Use it across the end of Part I and the opening of Part II. Compare [Draft 1](chicago-new-york-chicago.md) for pacing and the earlier ending. The rows below retain links to the [earlier shared passages](people/armstrong-and-bechet.md) and the [Bechet sketch](people/sidney-bechet-revised.md#the-price-of-the-sheet-music) for comparison. The separate 1928 “West End Blues” material follows this draft in the outline.
 
 | Passage | Research | Prose | Listening | Publication |
 | --- | --- | --- | --- | --- |
@@ -103,10 +103,10 @@ The prologue and [introduction](opening.md) establish the question of who gets t
 
 ## Next research in reading order
 
-[King Oliver’s profile](people/joe-king-oliver.md) supplies the Lincoln Gardens evidence. [Clarence Williams’s profile](people/clarence-williams.md) supplies publication and session evidence for the Blue Five. [Fletcher Henderson’s profile](people/fletcher-henderson.md) follows Redman’s work with Armstrong and the charts that traveled to Goodman’s band. [Lil Hardin Armstrong’s profile](people/lil-hardin-armstrong.md) connects the Dreamland job to the OKeh negotiations and “My Heart.” Use these profiles to turn the shared passages from Chicago to New York and back into a continuous chapter.
+[King Oliver’s profile](people/joe-king-oliver.md) supplies the Lincoln Gardens evidence. [Clarence Williams’s profile](people/clarence-williams.md) supplies publication and session evidence for the Blue Five. [Fletcher Henderson’s profile](people/fletcher-henderson.md) follows Redman’s work with Armstrong and the charts that traveled to Goodman’s band. [Lil Hardin Armstrong’s profile](people/lil-hardin-armstrong.md) connects the Dreamland job to the OKeh negotiations and “My Heart.” Check both chapter drafts against these profiles when integrating the surrounding passages.
 
 ## Assembly and verification
 
-For the continuous draft, audition the first cornet exchange on “Canal Street Blues,” the vocal handoffs on both “Cake Walking Babies” sides, the clarinet and trumpet changes on “Sugar Foot Stomp,” and the introduction and stop-time passage on “My Heart.” Check transitions into the preceding New Orleans material and into the recorded jazz age before marking prose Integrated.
+For Draft 2, audition the first cornet exchange on “Canal Street Blues,” Oliver’s muted choruses on “Dipper Mouth Blues,” the balance on “Wild Cat Blues,” the early two-note echo on the Red Onion side and the vocal handoffs on both “Cake Walking Babies” sides, the clarinet and trumpet changes on “Sugar Foot Stomp,” the introduction and stop-time passage on “My Heart,” and the spoken introductions on “Gut Bucket Blues.” Document the first horn heard after each vocal and the other player’s response before settling the comparison. Check transitions into the preceding New Orleans material and into the recorded jazz age before marking prose Integrated.
 
 Read the adjacent paragraphs before inserting a piece. Remove a second introduction, move any displaced source notes with the text, and retain the moment that advances the chapter. The [earlier drafts](people/README.md#portrait-drafts) remain available for comparison. The listening observations are working interpretations. Audition the exact transfers before publication, particularly the vocal handoffs on the two “Cake Walking Babies” sides, the reed lines, the two “Virgo” takes and the 1952 Vogue candidate. Confirm the spoken sequence on *The History of Jazz* before assigning cues.

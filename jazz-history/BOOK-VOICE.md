@@ -46,6 +46,10 @@ Keep guide numbers distinct from playlist positions. Verify links against the gu
 
 ## Editing a run of passages
 
+Before combining drafts, mark the sentences you would miss, the discoveries that change the story and the questions that make you want to hear a record. Keep each beside its source and listening status. Decide where each belongs in the new chapter. Save the earlier pieces for a side-by-side read. In the Chicago chapter, the question about how much a horn player can get up to behind a singer does two jobs. It brings Armstrong and Bechet together and gives the singers a claim on our attention.
+
+After assembly, read the paragraph endings alone. If each one sums up the evidence or offers a small joke, cut back until the events carry the reader forward. Then compare the new draft with the marked passages. Check whether the writer still takes a position a reader could dispute, whether the musical detail supports it and whether the chapter has kept its best question alive long enough to answer it.
+
 Read the last paragraph before a piece and the first one after it, with headings hidden. Identify what the reader is waiting to find out. If Oliver’s solo is about to travel, either follow it or delay the promise until Armstrong leaves for New York. Introduce an individual by the name and role a reader needs at that point. On a return, let a changed job, collaborator or audience explain why we are seeing the musician again.
 
 Read several pages aloud and mark repeated turns of phrase. In the pilots, “considerable,” “there’s a particular pleasure,” “what interests me” and invitations to “try” or “follow” often do the same work. Cut the preamble when the observation can stand alone. Keep the first person where the author makes a judgment another listener might contest. Let a paragraph end on an action, a sound or an unresolved detail when it has earned that ending. Resist adding a little verdict to every paragraph.

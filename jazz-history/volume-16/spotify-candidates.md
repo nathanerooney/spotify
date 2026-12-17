@@ -1,16 +1,16 @@
 # Jazz History Vol. 16 — 1952 · Spotify matching checkpoint
 
-The supplied workbook and session file agree on 94 entries. This proposed guide includes a 95th entry, Sidney Bechet’s January 18 “Si tu vois ma mère,” as 8a. Spotify searches and the local cache have yielded 23 recording matches. The sequence below is provisional. The next search can resume after December 17, 2026 at 2:13 p.m. Indianapolis time, according to Spotify’s retry time.
+The supplied workbook and session file agree on 94 entries. This proposed guide includes a 95th entry, Sidney Bechet’s January 18 “Si tu vois ma mère,” as 8a. Spotify searches resumed December 17. The 23 earlier choices remain in place, with 61 additional recording matches. Eleven editions remain open. Live account validation and playlist creation are pending.
 
 [Supplied historical order](proposed-order.md) · [Supplied workbook](Volume-16.xlsx) · [Matching state](spotify-matching.json)
 
 ## Bechet chronology
 
-Frémeaux identifies “Si tu vois ma mère” as Vogue 5076, matrix V 4202-1, from Paris on January 18, 1952. The Bibliothèque nationale de France confirms the date and Claude Luter credit. Vogue’s *Les Années Bechet* carries the roughly 3:14 transfer as “Si tu vois ma mère – Slow.” The longer transfer and the later Daniel-Sidney Bechet Quintet result were left out. “Petite Fleur” stays in guide 12. The January 21 All Stars matrix V 4176 still requires a Spotify transfer check. [Frémeaux notes](https://www.fremeaux.com/en/3003-sidney-bechet-the-quintessence-vol-2-3448960307123-fa3071.html) · [BnF session record](https://catalogue.bnf.fr/ark%3A/12148/cb38258135q) · [Vogue digital credits](https://www.qobuz.com/us-en/album/les-annees-bechet-sidney-bechet/0743214837924)
+Frémeaux identifies “Si tu vois ma mère” as Vogue 5076, matrix V 4202-1, from Paris on January 18, 1952. The Bibliothèque nationale de France confirms the date and Claude Luter credit. Vogue’s *Les Années Bechet* carries the roughly 3:14 transfer as “Si tu vois ma mère – Slow.” The longer transfer and the later Daniel-Sidney Bechet Quintet result were left out. “Petite Fleur” stays in guide 12. The [1997 sampler](https://music.amazon.ca/albums/B073JT6SSL) has a 3:10 candidate for V 4176. The [companion Bechet disc](https://musicbase.net/planet-jazz-0yrbnz2) names the All-Stars on track 3. Confirm the sampler uses that same performance. [Frémeaux notes](https://www.fremeaux.com/en/3003-sidney-bechet-the-quintessence-vol-2-3448960307123-fa3071.html) · [BnF session record](https://catalogue.bnf.fr/ark%3A/12148/cb38258135q) · [Vogue digital credits](https://www.qobuz.com/us-en/album/les-annees-bechet-sidney-bechet/0743214837924)
 
 ## Proposed historical order and Spotify status
 
-Matched numbers show the order among the 23 tracks identified so far. Spotify positions may shift as gaps are filled.
+The 84 numbered links form the provisional Spotify order. Unnumbered entries retain their source positions. Guide 80 includes the following Storyville number on the same track.
 
 | Guide | Session | Artist | Performance | Spotify status |
 |---:|---|---|---|---|
@@ -33,121 +33,163 @@ Matched numbers show the order among the 23 tracks identified so far. Spotify po
 | 16 | 1952-01-26 | The Oscar Peterson Trio | [They Can’t Take That Away From Me](https://www.jazzdisco.org/verve-records/discography-1952/) | [12 · They Can't Take That Away From Me](https://open.spotify.com/track/7408PdUQmnzrsQ8731QP5g) |
 | 17 | 1952-01-28 | The Dominoes | [Have Mercy Baby](https://en.wikipedia.org/wiki/Have_Mercy_Baby) | [13 · Have Mercy Baby](https://open.spotify.com/track/6rx4dG09gLYCCIN8rqEBng) |
 | 18 | 1952-02-13 | Ruth Brown | [5-10-15 Hours](https://www.jazzdisco.org/atlantic-records/discography-1952/) | [14 · 5-10-15 Hours](https://open.spotify.com/track/0w20j6tOA22U8Q8brOysGK) |
-| 19 | 1952-02-19 | King Pleasure | [Moody’s Mood for Love](https://www.jazzdisco.org/prestige-records/discography-1952/) | Edition unresolved |
-| 20 | 1952-02-29 | Dizzy Gillespie Quintet | [Love Is Here to Stay](https://www.jazzdisco.org/atlantic-records/discography-1952/) | [15 · Our Love Is Here to Stay](https://open.spotify.com/track/0BjZ8NyZQHy1eSNwtVD0nP) |
-| 21 | 1952-03-04 | Art Pepper Quartet | [Brown Gold](https://www.jazzdisco.org/savoy-records/discography-1952/) | [16 · Brown Gold](https://open.spotify.com/track/2CQ58RhyjlRjDcrptZaPGy) |
-| 22 | 1952-03-04 | Art Pepper Quartet | [Surf Ride](https://www.jazzdisco.org/savoy-records/discography-1952/) | [17 · Surf Ride](https://open.spotify.com/track/2GZYIauxdRFDVv9dVwxfr6) |
-| 23 | 1952-03-11 | Johnny Smith Quintet | [Moonlight in Vermont](https://www.jazzdisco.org/stan-getz/discography/) | [Public lead](https://open.spotify.com/album/1VHNoV18FcZEj4aiV9xhg0) |
-| 24 | 1952-03-13 | Lloyd Price | [Lawdy Miss Clawdy](https://geoffcabin.com/images/geoffcabin/Rock%20Beat%20Issue%2046.pdf#page=5) | Search pending |
-| 25 | 1952-03-18 | The Clovers | [Ting-A-Ling](https://www.jazzdisco.org/atlantic-records/discography-1952/) | Search pending |
-| 26 | 1952-03-18 | The Clovers | [I Played the Fool](https://www.jazzdisco.org/atlantic-records/discography-1952/) | [18 · I Played the Fool](https://open.spotify.com/track/0PwcgTA5I7Rc6k16d1UqdB) |
-| 27 | 1952-03-18 | Machito and His Afro-Cubans | [Mambo Inn](https://violafair.com/hmrproject/b/bauza-mario.htm) | Search pending |
-| 28 | 1952-03-21 | Chris Powell and the Five Blue Flames | [Ida Red](https://www.jazzdisco.org/clifford-brown/discography/) | Search pending |
-| 29 | 1952-03-25 | Charlie Parker with Joe Lippman Orchestra | [Night and Day](https://www.jazzdisco.org/verve-records/discography-1952/) | Search pending |
-| 30 | 1952-03-25 | Sonny Stitt Band | [Cool Mambo](https://www.jazzdisco.org/prestige-records/discography-1952/) | Search pending |
-| 31 | 1952-03-26 | Billie Holiday and Her Orchestra | [East of the Sun](https://www.jazzdisco.org/verve-records/discography-1952/) | Search pending |
-| 32 | 1952-03-26 | Billie Holiday and Her Orchestra | [Blue Moon](https://www.jazzdisco.org/verve-records/discography-1952/) | [19 · Blue Moon](https://open.spotify.com/track/1pZn8AX1WulW8IO338hE5D) |
-| 33 | 1952-03-26 | Billie Holiday and Her Orchestra | [Solitude](https://www.jazzdisco.org/verve-records/discography-1952/) | [20 · Solitude](https://open.spotify.com/track/30QD4VRP9yEneOh0eGTrtJ) |
-| 34 | 1952-04-06 | Dizzy Gillespie Quintet | [Blue Marine](https://www.jazzdisco.org/atlantic-records/discography-1952/) | Search pending |
-| 35 | 1952-04 | Billie Holiday and Her Orchestra | [Tenderly](https://www.jazzdisco.org/verve-records/discography-1952/) | Search pending |
-| 36 | 1952-04 | Billie Holiday and Her Orchestra | [Autumn in New York](https://www.jazzdisco.org/verve-records/discography-1952/) | [21 · Autumn In New York](https://open.spotify.com/track/6o5RbQYhmF4yRRw7ZArxGL) |
-| 37 | 1952-05-09 | Miles Davis Sextet | [Dear Old Stockholm](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/) | [Public lead](https://open.spotify.com/track/5TLEotAuCGWRCMtgs2PLuW) |
-| 38 | 1952-05-09 | Miles Davis Sextet | [Would’n You (alternate master)](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/) | Search pending |
-| 39 | 1952-05-09 | Miles Davis Sextet | [Yesterdays](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/) | [22 · Yesterdays](https://open.spotify.com/track/1NPbR9xEe9mtaW4wRkryPQ) |
-| 40 | 1952-05-12 | Little Walter and His Night Cats | [Juke](https://campber.people.clemson.edu/chess1.html) | Search pending |
-| 41 | 1952-05-13 | Bennie Green Quartet with Strings | [Embraceable You](https://www.jazzdisco.org/prestige-records/discography-1952/) | Search pending |
-| 42 | 1952-05 | Johnny Ace with the Beale Streeters | [My Song](https://www.bluesguitarinsider.com/blues-stories/blues-stories-the-late-great-johnny-ace) | Search pending |
-| 43 | 1952-05-23 | Willis Jackson and His Band | [Gator’s Groove](https://www.jazzdisco.org/atlantic-records/discography-1952/) | [Public lead](https://open.spotify.com/playlist/5Z6CnSNG7jmDkJ0K3Qvw3f) |
-| 44 | 1952-05-30 | Thelonious Monk Sextet | [Skippy](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/) | [Public lead](https://open.spotify.com/album/4ubJ3fUu8l3u77s7jWZBZx) |
-| 45 | 1952-05-30 | Thelonious Monk Sextet | [Hornin’ in](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/) | [Public lead](https://open.spotify.com/album/4ubJ3fUu8l3u77s7jWZBZx) |
-| 46 | 1952-05-30 | Thelonious Monk Sextet | [Let’s Cool One](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/) | [Public lead](https://open.spotify.com/album/4ubJ3fUu8l3u77s7jWZBZx) |
-| 47 | 1952-05-30 | Thelonious Monk Sextet | [Carolina Moon](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/) | [Public lead](https://open.spotify.com/album/4ubJ3fUu8l3u77s7jWZBZx) |
-| 48 | 1952-06-10 | Gerry Mulligan Trio | [Godchild](https://www.jazzdisco.org/pacific-jazz-records/discography-1952-1954/) | [Public lead](https://open.spotify.com/album/6JhAMF7jld721Vz77L0NrK) |
-| 49 | 1952-07-09 | Gerry Mulligan Quartet | [She Didn’t Say Yes](https://www.jazzdisco.org/pacific-jazz-records/discography-1952-1954/) | Search pending |
-| 50 | 1952-07-17 | Johnny Hodges and His Orchestra | [I Got It Bad and That Ain’t Good](https://www.jazzdisco.org/verve-records/discography-1952/) | Search pending |
-| 51 | 1952-07-17 | Johnny Hodges and His Orchestra | [For This Is My Night of Love](https://www.jazzdisco.org/verve-records/discography-1952/) | Search pending |
-| 52 | 1952-07-27 | Billie Holiday and Her Orchestra | [Stormy Weather](https://www.jazzdisco.org/verve-records/discography-1952/) | Search pending |
-| 53 | 1952-07-31 | Joe Holiday Quintet | [Cuban Nightingale](https://www.jazzdisco.org/prestige-records/discography-1952/) | Search pending |
-| 54 | 1952-08-04 | Lester Young with the Oscar Peterson Trio | [Just You, Just Me](https://www.jazzdisco.org/verve-records/discography-1952/) | Search pending |
-| 55 | 1952-08-04 | Lester Young with the Oscar Peterson Trio | [These Foolish Things](https://www.jazzdisco.org/verve-records/discography-1952/) | Search pending |
-| 56 | 1952-08-04 | Lester Young with the Oscar Peterson Trio | [Stardust](https://www.jazzdisco.org/verve-records/discography-1952/) | [23 · Stardust](https://open.spotify.com/track/5gHPj9g3L9e2cu81LZUc5F) |
-| 57 | 1952-08-07 | The Clovers | [Hey, Miss Fannie](https://www.jazzdisco.org/atlantic-records/discography-1952/) | Search pending |
-| 58 | 1952-08-13 | Willie Mae “Big Mama” Thornton | [Hound Dog](https://nwr-site-liner-notes.s3.amazonaws.com/80261.pdf#page=9) | Search pending |
-| 59 | 1952-08-16 | Gerry Mulligan Quartet | [Bernie’s Tune](https://www.jazzdisco.org/pacific-jazz-records/discography-1952-1954/) | Search pending |
-| 60 | 1952-08-16 | Gerry Mulligan Quartet | [Lullaby of the Leaves](https://www.jazzdisco.org/pacific-jazz-records/discography-1952-1954/) | [Public lead](https://open.spotify.com/album/2KwCgO4fksT3THnj5ofNa6) |
-| 61 | 1952-09-02 | Gerry Mulligan Quartet | [Line for Lyons](https://www.jazzdisco.org/fantasy-records/discography-1951-1952/) | Search pending |
-| 62 | 1952-09-02 | Gerry Mulligan Quartet | [My Funny Valentine](https://www.jazzdisco.org/fantasy-records/discography-1951-1952/) | Search pending |
-| 63 | 1952-09-11 | Ray Charles | [The Sun’s Gonna Shine Again](https://www.jazzdisco.org/atlantic-records/discography-1952/) | Search pending |
-| 64 | 1952-09-11 | Ray Charles | [Jumpin’ in the Mornin’](https://www.jazzdisco.org/atlantic-records/discography-1952/) | Search pending |
-| 65 | 1952-09-12 | Count Basie and His Orchestra | [Little Pony](https://www.jazzdisco.org/verve-records/discography-1952/) | Search pending |
-| 66 | 1952-09-13 | The Oscar Peterson Trio At JATP | [C Jam Blues](https://www.jazzdisco.org/verve-records/discography-1952/) | Search pending |
-| 67 | 1952-09-17 | Muddy Waters and His Guitar | [Standing Around Crying](https://campber.people.clemson.edu/chess1.html) | Search pending |
-| 68 | 1952-09-18 | Benny Carter and His Strings with the Oscar Peterson Quartet | [Isn’t It Romantic](https://www.jazzdisco.org/verve-records/discography-1952/) | Search pending |
-| 69 | 1952-09-19 | Benny Carter and His Strings with the Oscar Peterson Quartet | [Alone Together](https://www.jazzdisco.org/verve-records/discography-1952/) | Search pending |
-| 70 | 1952-10-09 | Annie Ross with Teacho Wiltshire and His Band | [Twisted](https://www.jazzdisco.org/prestige-records/discography-1952/) | Search pending |
-| 71 | 1952-10-09 | Annie Ross with Teacho Wiltshire and His Band | [Farmer’s Market](https://www.jazzdisco.org/prestige-records/discography-1952/) | Search pending |
-| 72 | 1952-10-09 | Horace Silver Trio | [Safari](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/) | [Public lead](https://open.spotify.com/album/4Cu57f0WkNAOERhiCxGSSo) |
-| 73 | 1952-10-09 | Horace Silver Trio | [Thou Swell](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/) | [Public lead](https://open.spotify.com/album/4Cu57f0WkNAOERhiCxGSSo) |
-| 74 | 1952-10-15 | Thelonious Monk Trio | [Little Rootie Tootie](https://www.jazzdisco.org/prestige-records/discography-1952/) | Search pending |
-| 75 | 1952-10-15 | Thelonious Monk Trio | [Bye-Ya](https://www.jazzdisco.org/prestige-records/discography-1952/) | Search pending |
-| 76 | 1952-10-15 | Thelonious Monk Trio | [Monk’s Dream](https://www.jazzdisco.org/prestige-records/discography-1952/) | Search pending |
-| 77 | 1952-10 | Willie Mabon and His Combo | [I Don’t Know](https://en.wikipedia.org/wiki/I_Don%27t_Know_%28Willie_Mabon_song%29) | Search pending |
-| 78 | 1952-10-20 | Horace Silver Trio | [Ecaroh](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/) | [Public lead](https://open.spotify.com/album/4Cu57f0WkNAOERhiCxGSSo) |
-| 79 | 1952-10-20 | Horace Silver Trio | [Quicksilver](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/) | [Public lead](https://open.spotify.com/album/4Cu57f0WkNAOERhiCxGSSo) |
-| 80 | 1952-10-22 | The Dave Brubeck Quartet | [Give A Little Whistle](https://www.jazzdisco.org/fantasy-records/discography-1951-1952/) | Search pending |
-| 81 | 1952-10-28 | Lars Gullin Octet | [Smart Alec](https://www.jazzdisco.org/prestige-records/discography-1952/) | Search pending |
-| 82 | 1952-12-11 | Johnny Hodges and His Orchestra | [Come Sunday](https://www.jazzdisco.org/verve-records/discography-1952/) | Search pending |
-| 83 | 1952-12-12 | Charlie Ferguson Quintet with King Pleasure | [Red Top](https://www.jazzdisco.org/prestige-records/discography-1952/) | Search pending |
-| 84 | 1952-12-12 | Charlie Ferguson Quintet with King Pleasure | [Jumpin’ with Symphony Sid](https://www.jazzdisco.org/prestige-records/discography-1952/) | Search pending |
-| 85 | 1952-12-12 | Stan Getz Quintet | [Stars Fell On Alabama](https://www.jazzdisco.org/verve-records/discography-1952/) | Search pending |
-| 86 | 1952-12-18 | Thelonious Monk Trio | [Trinkle Tinkle](https://www.jazzdisco.org/prestige-records/discography-1952/) | Search pending |
-| 87 | 1952-12-18 | Thelonious Monk Trio | [Bemsha Swing](https://www.jazzdisco.org/prestige-records/discography-1952/) | Search pending |
-| 88 | 1952-12-18 | Thelonious Monk Trio | [Reflections](https://www.jazzdisco.org/prestige-records/discography-1952/) | Search pending |
-| 89 | 1952-12-19 | Ruth Brown | [Mama, He Treats Your Daughter Mean](https://www.jazzdisco.org/atlantic-records/discography-1952/) | Search pending |
-| 90 | 1952-12-22 | The Modern Jazz Quartet | [La Ronde](https://www.jazzdisco.org/prestige-records/discography-1952/) | Search pending |
-| 91 | 1952-12-22 | The Modern Jazz Quartet | [Vendome](https://www.jazzdisco.org/prestige-records/discography-1952/) | Search pending |
-| 92 | 1952-12-22 | The Modern Jazz Quartet | [All the Things You Are](https://www.jazzdisco.org/prestige-records/discography-1952/) | Search pending |
-| 93 | 1952-12-30 | Charlie Parker Quartet | [The Song Is You](https://www.jazzdisco.org/verve-records/discography-1952/) | Search pending |
-| 94 | 1952-12-30 | Charlie Parker Quartet | [Kim](https://www.jazzdisco.org/verve-records/discography-1952/) | Search pending |
+| 19 | 1952-02-19 | King Pleasure | [Moody’s Mood for Love](https://www.jazzdisco.org/prestige-records/discography-1952/) | [15 · I'm In The Mood For Love](https://open.spotify.com/track/4YvbPxyffAmUjw8gizYXgM) |
+| 20 | 1952-02-29 | Dizzy Gillespie Quintet | [Love Is Here to Stay](https://www.jazzdisco.org/atlantic-records/discography-1952/) | [16 · Our Love Is Here to Stay](https://open.spotify.com/track/0BjZ8NyZQHy1eSNwtVD0nP) |
+| 21 | 1952-03-04 | Art Pepper Quartet | [Brown Gold](https://www.jazzdisco.org/savoy-records/discography-1952/) | [17 · Brown Gold](https://open.spotify.com/track/2CQ58RhyjlRjDcrptZaPGy) |
+| 22 | 1952-03-04 | Art Pepper Quartet | [Surf Ride](https://www.jazzdisco.org/savoy-records/discography-1952/) | [18 · Surf Ride](https://open.spotify.com/track/2GZYIauxdRFDVv9dVwxfr6) |
+| 23 | 1952-03-11 | Johnny Smith Quintet | [Moonlight in Vermont](https://www.jazzdisco.org/stan-getz/discography/) | [19 · Moonlight in Vermont](https://open.spotify.com/track/1ST91fDj40GKh4dIrc20CP) |
+| 24 | 1952-03-13 | Lloyd Price | [Lawdy Miss Clawdy](https://geoffcabin.com/images/geoffcabin/Rock%20Beat%20Issue%2046.pdf#page=5) | [20 · Lawdy Miss Clawdy](https://open.spotify.com/track/6wXZ56sKUCt8bicp8DJjmA) |
+| 25 | 1952-03-18 | The Clovers | [Ting-A-Ling](https://www.jazzdisco.org/atlantic-records/discography-1952/) | [21 · Ting-A-Ling](https://open.spotify.com/track/2MtJAezLvV7pEpOvQzLVvx) |
+| 26 | 1952-03-18 | The Clovers | [I Played the Fool](https://www.jazzdisco.org/atlantic-records/discography-1952/) | [22 · I Played the Fool](https://open.spotify.com/track/0PwcgTA5I7Rc6k16d1UqdB) |
+| 27 | 1952-03-18 | Machito and His Afro-Cubans | [Mambo Inn](https://violafair.com/hmrproject/b/bauza-mario.htm) | [23 · Mambo Inn](https://open.spotify.com/track/0M2BPaCjxUhLItYHvwe9zf) |
+| 28 | 1952-03-21 | Chris Powell and the Five Blue Flames | [Ida Red](https://www.jazzdisco.org/clifford-brown/discography/) | [24 · Ida Red](https://open.spotify.com/track/39csuTK9VJq6qOYCQEGI3d) |
+| 29 | 1952-03-25 | Charlie Parker with Joe Lippman Orchestra | [Night and Day](https://www.jazzdisco.org/verve-records/discography-1952/) | [25 · Night And Day](https://open.spotify.com/track/03yPheflmkbafsI4k4Ghi3) |
+| 30 | 1952-03-25 | Sonny Stitt Band | [Cool Mambo](https://www.jazzdisco.org/prestige-records/discography-1952/) | [26 · Cool Mambo](https://open.spotify.com/track/1ka1VSvhZOClZnAN93qSBT) |
+| 31 | 1952-03-26 | Billie Holiday and Her Orchestra | [East of the Sun](https://www.jazzdisco.org/verve-records/discography-1952/) | [27 · East Of The Sun (West Of The Moon)](https://open.spotify.com/track/1zE0JZiHOBPlHwLsf4wBld) |
+| 32 | 1952-03-26 | Billie Holiday and Her Orchestra | [Blue Moon](https://www.jazzdisco.org/verve-records/discography-1952/) | [28 · Blue Moon](https://open.spotify.com/track/1pZn8AX1WulW8IO338hE5D) |
+| 33 | 1952-03-26 | Billie Holiday and Her Orchestra | [Solitude](https://www.jazzdisco.org/verve-records/discography-1952/) | [29 · Solitude](https://open.spotify.com/track/30QD4VRP9yEneOh0eGTrtJ) |
+| 34 | 1952-04-06 | Dizzy Gillespie Quintet | [Blue Marine](https://www.jazzdisco.org/atlantic-records/discography-1952/) | Edition unresolved |
+| 35 | 1952-04 | Billie Holiday and Her Orchestra | [Tenderly](https://www.jazzdisco.org/verve-records/discography-1952/) | [30 · Tenderly](https://open.spotify.com/track/1vOZTwtGwHp3ZYhltHAzIb) |
+| 36 | 1952-04 | Billie Holiday and Her Orchestra | [Autumn in New York](https://www.jazzdisco.org/verve-records/discography-1952/) | [31 · Autumn In New York](https://open.spotify.com/track/6o5RbQYhmF4yRRw7ZArxGL) |
+| 37 | 1952-05-09 | Miles Davis Sextet | [Dear Old Stockholm](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/) | [32 · Dear Old Stockholm](https://open.spotify.com/track/7koPNOlqaE7IdVGONBqayv) |
+| 38 | 1952-05-09 | Miles Davis Sextet | [Would’n You (alternate master)](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/) | [33 · Woody'n You - Alternate Take](https://open.spotify.com/track/3xI5JP5RiJXO5JLABviLzv) |
+| 39 | 1952-05-09 | Miles Davis Sextet | [Yesterdays](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/) | [34 · Yesterdays](https://open.spotify.com/track/1NPbR9xEe9mtaW4wRkryPQ) |
+| 40 | 1952-05-12 | Little Walter and His Night Cats | [Juke](https://campber.people.clemson.edu/chess1.html) | [35 · Juke](https://open.spotify.com/track/57W5o6ojTFtydDMZ0mDDB3) |
+| 41 | 1952-05-13 | Bennie Green Quartet with Strings | [Embraceable You](https://www.jazzdisco.org/prestige-records/discography-1952/) | [36 · Embraceable You](https://open.spotify.com/track/7CVZLy8SBhYmAwkrR7YORx) |
+| 42 | 1952-05 | Johnny Ace with the Beale Streeters | [My Song](https://www.bluesguitarinsider.com/blues-stories/blues-stories-the-late-great-johnny-ace) | [37 · My Song](https://open.spotify.com/track/0q0QFsShm4sigtRpnG7jgF) |
+| 43 | 1952-05-23 | Willis Jackson and His Band | [Gator’s Groove](https://www.jazzdisco.org/atlantic-records/discography-1952/) | Edition unresolved |
+| 44 | 1952-05-30 | Thelonious Monk Sextet | [Skippy](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/) | [38 · Skippy - Remastered 2013](https://open.spotify.com/track/7tc08xo4CLhJrdCR5TPSI4) |
+| 45 | 1952-05-30 | Thelonious Monk Sextet | [Hornin’ in](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/) | [39 · Hornin' In - Remastered 2013](https://open.spotify.com/track/0aRRnBbB5LJLdlnZXyNN8n) |
+| 46 | 1952-05-30 | Thelonious Monk Sextet | [Let’s Cool One](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/) | [40 · Let's Cool One - Remastered 2013](https://open.spotify.com/track/2T23zbVFXJprjiKEyrsy0s) |
+| 47 | 1952-05-30 | Thelonious Monk Sextet | [Carolina Moon](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/) | [41 · Carolina Moon - Remastered 2013](https://open.spotify.com/track/2VA6HeJB7A1yY7fnKv0Ga1) |
+| 48 | 1952-06-10 | Gerry Mulligan Trio | [Godchild](https://www.jazzdisco.org/pacific-jazz-records/discography-1952-1954/) | [42 · Godchild - Los Angeles, June 10th. 1952 - Restauración 2024](https://open.spotify.com/track/0UaHO17F0AQ9h3kJMi8Vbk) |
+| 49 | 1952-07-09 | Gerry Mulligan Quartet | [She Didn’t Say Yes](https://www.jazzdisco.org/pacific-jazz-records/discography-1952-1954/) | [43 · She Didn't Say Yes, She Didn't Say No - 1998 Digital Remaster](https://open.spotify.com/track/1P0EeJ3ZOeCA3vnj7oGTsM) |
+| 50 | 1952-07-17 | Johnny Hodges and His Orchestra | [I Got It Bad and That Ain’t Good](https://www.jazzdisco.org/verve-records/discography-1952/) | Edition unresolved |
+| 51 | 1952-07-17 | Johnny Hodges and His Orchestra | [For This Is My Night of Love](https://www.jazzdisco.org/verve-records/discography-1952/) | Edition unresolved |
+| 52 | 1952-07-27 | Billie Holiday and Her Orchestra | [Stormy Weather](https://www.jazzdisco.org/verve-records/discography-1952/) | [44 · Stormy Weather](https://open.spotify.com/track/3mwIoHzwnTnGWjAUVqajLr) |
+| 53 | 1952-07-31 | Joe Holiday Quintet | [Cuban Nightingale](https://www.jazzdisco.org/prestige-records/discography-1952/) | [45 · Cuban Nightingale](https://open.spotify.com/track/2nmb1sKYytfrSlhBgyJEiv) |
+| 54 | 1952-08-04 | Lester Young with the Oscar Peterson Trio | [Just You, Just Me](https://www.jazzdisco.org/verve-records/discography-1952/) | [46 · Just You, Just Me](https://open.spotify.com/track/5beii4gDylW7eFnWJ1uZaH) |
+| 55 | 1952-08-04 | Lester Young with the Oscar Peterson Trio | [These Foolish Things](https://www.jazzdisco.org/verve-records/discography-1952/) | [47 · These Foolish Things](https://open.spotify.com/track/07l1kkIQkfNlCmVwMC4GD0) |
+| 56 | 1952-08-04 | Lester Young with the Oscar Peterson Trio | [Stardust](https://www.jazzdisco.org/verve-records/discography-1952/) | [48 · Stardust](https://open.spotify.com/track/5gHPj9g3L9e2cu81LZUc5F) |
+| 57 | 1952-08-07 | The Clovers | [Hey, Miss Fannie](https://www.jazzdisco.org/atlantic-records/discography-1952/) | [49 · Hey, Miss Fannie](https://open.spotify.com/track/18DlqX2un51KUZVxfxT52n) |
+| 58 | 1952-08-13 | Willie Mae “Big Mama” Thornton | [Hound Dog](https://nwr-site-liner-notes.s3.amazonaws.com/80261.pdf#page=9) | [50 · Hound Dog](https://open.spotify.com/track/4GgmAsaolWaBPn4DofdCck) |
+| 59 | 1952-08-16 | Gerry Mulligan Quartet | [Bernie’s Tune](https://www.jazzdisco.org/pacific-jazz-records/discography-1952-1954/) | [51 · Bernie's Tune - 1998 Digital Remaster](https://open.spotify.com/track/47u7s4MxyE0bD9LTZAVVg0) |
+| 60 | 1952-08-16 | Gerry Mulligan Quartet | [Lullaby of the Leaves](https://www.jazzdisco.org/pacific-jazz-records/discography-1952-1954/) | [52 · Lullaby Of The Leaves - 1998 Digital Remaster](https://open.spotify.com/track/08rTZ8jNknn8VBS3v2o8pT) |
+| 61 | 1952-09-02 | Gerry Mulligan Quartet | [Line for Lyons](https://www.jazzdisco.org/fantasy-records/discography-1951-1952/) | [53 · Line For Lyons - Instrumental](https://open.spotify.com/track/29q3LvVxljm9iJZGErJ4it) |
+| 62 | 1952-09-02 | Gerry Mulligan Quartet | [My Funny Valentine](https://www.jazzdisco.org/fantasy-records/discography-1951-1952/) | [54 · My Funny Valentine](https://open.spotify.com/track/0SSiefQHHFe22w3yx7Jhko) |
+| 63 | 1952-09-11 | Ray Charles | [The Sun’s Gonna Shine Again](https://www.jazzdisco.org/atlantic-records/discography-1952/) | [55 · The Sun's Gonna Shine Again](https://open.spotify.com/track/3kbFqFnb85RsyKBORV5bfx) |
+| 64 | 1952-09-11 | Ray Charles | [Jumpin’ in the Mornin’](https://www.jazzdisco.org/atlantic-records/discography-1952/) | [56 · Jumpin' in the Mornin'](https://open.spotify.com/track/01qo8fSTHVD3NGbdODMIlS) |
+| 65 | 1952-09-12 | Count Basie and His Orchestra | [Little Pony](https://www.jazzdisco.org/verve-records/discography-1952/) | Edition unresolved |
+| 66 | 1952-09-13 | The Oscar Peterson Trio At JATP | [C Jam Blues](https://www.jazzdisco.org/verve-records/discography-1952/) | [57 · C Jam Blues](https://open.spotify.com/track/6sI74KbJiqI4mJkZA0nz32) |
+| 67 | 1952-09-17 | Muddy Waters and His Guitar | [Standing Around Crying](https://campber.people.clemson.edu/chess1.html) | [58 · Standing Around Crying](https://open.spotify.com/track/7swlOBbQqgxgIayoV1Gxzt) |
+| 68 | 1952-09-18 | Benny Carter and His Strings with the Oscar Peterson Quartet | [Isn’t It Romantic](https://www.jazzdisco.org/verve-records/discography-1952/) | [59 · Isn't It Romantic](https://open.spotify.com/track/5XAE0mNBORDmLOnInFl6d1) |
+| 69 | 1952-09-19 | Benny Carter and His Strings with the Oscar Peterson Quartet | [Alone Together](https://www.jazzdisco.org/verve-records/discography-1952/) | [60 · Alone Together](https://open.spotify.com/track/0mMTWh6SQhXGnxSfdKR2hu) |
+| 70 | 1952-10-09 | Annie Ross with Teacho Wiltshire and His Band | [Twisted](https://www.jazzdisco.org/prestige-records/discography-1952/) | [61 · Twisted - Remastered 2015](https://open.spotify.com/track/1QFxOyTW3U4E7taNVzzICO) |
+| 71 | 1952-10-09 | Annie Ross with Teacho Wiltshire and His Band | [Farmer’s Market](https://www.jazzdisco.org/prestige-records/discography-1952/) | [62 · Farmer's Market](https://open.spotify.com/track/61J1X9hTnDWNwrFkxjh0jx) |
+| 72 | 1952-10-09 | Horace Silver Trio | [Safari](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/) | [63 · Safari - Rudy Van Gelder Edition / Remastered 1999](https://open.spotify.com/track/1W1prVwAYQ6XnM9g15o43G) |
+| 73 | 1952-10-09 | Horace Silver Trio | [Thou Swell](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/) | [64 · Thou Swell - Remastered](https://open.spotify.com/track/6R62D5n442lnkedKvm354Z) |
+| 74 | 1952-10-15 | Thelonious Monk Trio | [Little Rootie Tootie](https://www.jazzdisco.org/prestige-records/discography-1952/) | [65 · Little Rootie Tootie](https://open.spotify.com/track/1kY4Vur335CTv5L4sGLQjr) |
+| 75 | 1952-10-15 | Thelonious Monk Trio | [Bye-Ya](https://www.jazzdisco.org/prestige-records/discography-1952/) | [66 · Bye-Ya](https://open.spotify.com/track/7LGPyNIOEOOynMyBxGLn8Y) |
+| 76 | 1952-10-15 | Thelonious Monk Trio | [Monk’s Dream](https://www.jazzdisco.org/prestige-records/discography-1952/) | [67 · Monk's Dream](https://open.spotify.com/track/1BWnFNO9TjwICAxCL9FmQz) |
+| 77 | 1952-10 | Willie Mabon and His Combo | [I Don’t Know](https://en.wikipedia.org/wiki/I_Don%27t_Know_%28Willie_Mabon_song%29) | [68 · I Don't Know](https://open.spotify.com/track/3B4XwIQYdbiqC8TcjQcjeh) |
+| 78 | 1952-10-20 | Horace Silver Trio | [Ecaroh](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/) | [69 · Ecaroh - Remastered](https://open.spotify.com/track/55g5ZOxje3HwJR2BR9LjhE) |
+| 79 | 1952-10-20 | Horace Silver Trio | [Quicksilver](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/) | [70 · Quicksilver - Remastered](https://open.spotify.com/track/2UgtVQeUlFgJD5aJhjpWFm) |
+| 80 | 1952-10-22 | The Dave Brubeck Quartet | [Give A Little Whistle](https://www.jazzdisco.org/fantasy-records/discography-1951-1952/) | [71 · Give A Little Whistle / Oh, Lady Be Good](https://open.spotify.com/track/1aelWeS8E6fl7dbaIpjUg5) |
+| 81 | 1952-10-28 | Lars Gullin Octet | [Smart Alec](https://www.jazzdisco.org/prestige-records/discography-1952/) | [72 · Smart Alec](https://open.spotify.com/track/1oyeUlRsfJD8CJaIntG3kj) |
+| 82 | 1952-12-11 | Johnny Hodges and His Orchestra | [Come Sunday](https://www.jazzdisco.org/verve-records/discography-1952/) | [73 · Come Sunday](https://open.spotify.com/track/04micaGywpT0KizoiHtWIe) |
+| 83 | 1952-12-12 | Charlie Ferguson Quintet with King Pleasure | [Red Top](https://www.jazzdisco.org/prestige-records/discography-1952/) | [74 · Red Top](https://open.spotify.com/track/5SfcswXZTNU0WnNi9DW5vx) |
+| 84 | 1952-12-12 | Charlie Ferguson Quintet with King Pleasure | [Jumpin’ with Symphony Sid](https://www.jazzdisco.org/prestige-records/discography-1952/) | [75 · Jumpin' With Symphony Sid](https://open.spotify.com/track/3KpH2shVtngzFAg3fXy260) |
+| 85 | 1952-12-12 | Stan Getz Quintet | [Stars Fell On Alabama](https://www.jazzdisco.org/verve-records/discography-1952/) | Edition unresolved |
+| 86 | 1952-12-18 | Thelonious Monk Trio | [Trinkle Tinkle](https://www.jazzdisco.org/prestige-records/discography-1952/) | [76 · Trinkle, Tinkle](https://open.spotify.com/track/6yZULDOIn7DIt0pnTJfdc3) |
+| 87 | 1952-12-18 | Thelonious Monk Trio | [Bemsha Swing](https://www.jazzdisco.org/prestige-records/discography-1952/) | [77 · Bemsha Swing](https://open.spotify.com/track/48YrM4ChHPnBQUbLiTC5aD) |
+| 88 | 1952-12-18 | Thelonious Monk Trio | [Reflections](https://www.jazzdisco.org/prestige-records/discography-1952/) | [78 · Reflections](https://open.spotify.com/track/3whhX46WznXTm6upH2SKQe) |
+| 89 | 1952-12-19 | Ruth Brown | [Mama, He Treats Your Daughter Mean](https://www.jazzdisco.org/atlantic-records/discography-1952/) | [79 · Mama He Treats Your Daughter Mean](https://open.spotify.com/track/2yShRZBSQ7Pa7GPrdQBjhy) |
+| 90 | 1952-12-22 | The Modern Jazz Quartet | [La Ronde](https://www.jazzdisco.org/prestige-records/discography-1952/) | [80 · La Ronde](https://open.spotify.com/track/4jHhtnKaMEeC4U7wJSXApH) |
+| 91 | 1952-12-22 | The Modern Jazz Quartet | [Vendome](https://www.jazzdisco.org/prestige-records/discography-1952/) | [81 · Vendôme](https://open.spotify.com/track/4E011ALof6yc7P8xdjMw4j) |
+| 92 | 1952-12-22 | The Modern Jazz Quartet | [All the Things You Are](https://www.jazzdisco.org/prestige-records/discography-1952/) | [82 · All The Things You Are](https://open.spotify.com/track/0R8yZwC5zoC9LdFPtFbuDF) |
+| 93 | 1952-12-30 | Charlie Parker Quartet | [The Song Is You](https://www.jazzdisco.org/verve-records/discography-1952/) | [83 · The Song Is You](https://open.spotify.com/track/3SqzkMmiujVEcbGu8gntsq) |
+| 94 | 1952-12-30 | Charlie Parker Quartet | [Kim](https://www.jazzdisco.org/verve-records/discography-1952/) | [84 · Kim - Alternate Take](https://open.spotify.com/track/0zPePnCjLaZXWYQgJkXt2r) |
 
 ## Follow-up checks
 
-- **1 · Heart in Sorrow**. Folkways links are the 1958 performances. Seek Par Presentation PAR 1301, matrix 285. [Session source](https://www.jazzdisco.org/prestige-records/discography-1952/)
-- **3 · Jumpin’ At the Woodside**. The January 6 performance is documented on Live At The Lighthouse ’52, Vantage NOCD-5630. The initial search yielded no match. [Session source](https://www.jazzdisco.org/art-pepper/discography/)
-- **6 · Day Dream**. Seek the 1952 Day Dream on Memories of Ellington or In a Mellow Tone, matrix 661-2. The Passion Flower result is the earlier 1941 recording, and the Johnny Hodges With Billy Strayhorn result is later. [Session source](https://www.jazzdisco.org/verve-records/discography-1952/)
-- **12 · Petite Fleur**. The 3:18 Vogue compilation performance credits Claude Luter, which differs from the January 21 All Stars. Seek the roughly 3:11 V 4176 first version on the Frémeaux or equivalent transfer. Do not settle it on duration alone. [Session source](https://www.fremeaux.com/img/cms/Livret%2028P%20Sidney%20Bechet%20V2%20FA3071.pdf#page=4)
-- **15 · I’ll Remember April**. Use the January 24 Birdland aircheck on Modern Complex Dialogues. A 4:39 track on a broad compilation lacks a documented link to that date. The Fantasy trio recording is separate. [Session source](https://www.jazzdisco.org/dave-brubeck/discography/)
-- **19 · Moody’s Mood for Love**. The cached Golden Days track comes from the later remake. Seek the Prestige performance with Blossom Dearie on King Pleasure Sings / Annie Ross Sings under “I’m In The Mood For Love.” [Session source](https://www.jazzdisco.org/prestige-records/discography-1952/)
+- **1 · Heart in Sorrow**. Folkways links are the 1958 performances. Seek Par Presentation PAR 1301, matrix 285. Only Folkways-family transfers found again. No PAR 1301 evidence. [Session source](https://www.jazzdisco.org/prestige-records/discography-1952/)
+- **3 · Jumpin’ At the Woodside**. The January 6 performance is documented on Live At The Lighthouse ’52, Vantage NOCD-5630. The initial search yielded no match. The Rumsey search did not locate the Vantage performance either. [Session source](https://www.jazzdisco.org/art-pepper/discography/)
+- **6 · Day Dream**. Seek the 1952 Day Dream on Memories of Ellington or In a Mellow Tone, matrix 661-2. The Passion Flower result is the earlier 1941 recording, and the Johnny Hodges With Billy Strayhorn result is later. The filtered 1952 search returned no result. [Session source](https://www.jazzdisco.org/verve-records/discography-1952/)
+- **12 · Petite Fleur**. The 3:18 Vogue compilation performance credits Claude Luter, which differs from the January 21 All Stars. Seek the roughly 3:11 V 4176 first version on the Frémeaux or equivalent transfer. Do not settle it on duration alone. The cached Planet Jazz/Sampler transfer FRZ195200010 is the strongest lead. The companion Planet Jazz disc credits the All-Stars at 3:10, but the sampler does not name them. Confirm the sampler master against V 4176. [Candidate only](https://open.spotify.com/track/3u1LosC9i6YapAclWPMx5g) [Session source](https://www.fremeaux.com/img/cms/Livret%2028P%20Sidney%20Bechet%20V2%20FA3071.pdf#page=4)
+- **15 · I’ll Remember April**. Use the January 24 Birdland aircheck on Modern Complex Dialogues. A 4:39 track on a broad compilation lacks a documented link to that date. The Fantasy trio recording is separate. The Birdland search yielded no dated quartet transfer. [Session source](https://www.jazzdisco.org/dave-brubeck/discography/)
+- **34 · Blue Marine**. No Blue Marine or Bleue Marine result establishes Paris, April 6, Blue Star 15176. Reject Blue ’n’ Boogie. [Session source](https://www.jazzdisco.org/atlantic-records/discography-1952/)
+- **43 · Gator’s Groove**. The Atlantic playlist leads to Lovin’ & Rockin’, GBGN39373011. Spotify marks that URI market-restricted and the ISRC search returned no substitute. Still need Atlantic 844. [Candidate only](https://open.spotify.com/track/7mEwGdrkrM6aOUZWKqDzDN) [Session source](https://www.jazzdisco.org/atlantic-records/discography-1952/)
+- **50 · I Got It Bad and That Ain’t Good**. The Strayhorn album and concert versions do not establish Norgran 800-1. No match on the 1952 filter. [Session source](https://www.jazzdisco.org/verve-records/discography-1952/)
+- **51 · For This Is My Night of Love**. No identified transfer of Norgran 798-4 under the full or shortened title. [Session source](https://www.jazzdisco.org/verve-records/discography-1952/)
+- **65 · Little Pony**. The guide specifies September 12, 1952. Avoid the more familiar July 1951 Columbia master. The session index marks the Shrine concert unissued by Clef. No documented September 12 transfer surfaced. [Session source](https://www.jazzdisco.org/verve-records/discography-1952/)
+- **85 · Stars Fell On Alabama**. Stan Getz Plays is 962-6. The required 962-2 is the Japanese Clef JP 1013 issue. Exclude the Roost performance as well. [Session source](https://www.jazzdisco.org/verve-records/discography-1952/)
+
+## Recording choices
+
+Additional references include the [Carnegie Hall trio sequence](https://www.allaboutjazz.com/birth-of-a-legend-historic-carnegie-hall-concerts-oscar-peterson-giant-steps-review-by-nic-jones/) for 66, [Universal’s Carter track times](https://www.universalmusic.it/musica-jazz/album/new-jazz-sounds-the-benny-carter-verve-story_20014090095/) for 69, the [Brubeck reissue catalog](https://www.jazzdisco.org/dave-brubeck/catalog/) for 80, [Dragon DRCD 395](https://www.prestomusic.com/jazz/products/8673080--silhouette-1951-1953-vol-7) for 81 and the [BnF songbook entry](https://catalogue.bnf.fr/ark%3A/12148/cb381989378) for 82.
+
+- **19 · Moody’s Mood for Love**. Prestige 330 on King Pleasure Sings / Annie Ross Sings uses the underlying song title. Excluded the dated 1956 and 1962 versions. [Session source](https://www.jazzdisco.org/prestige-records/discography-1952/)
 - **20 · Love Is Here to Stay**. The Atlantic track is indexed as “Our Love Is Here to Stay.” [Session source](https://www.jazzdisco.org/atlantic-records/discography-1952/)
-- **23 · Moonlight in Vermont**. Lullaby of Birdland credits Stan Getz and Johnny Smith on the same track. Confirm Roost R1108 against the Smith session before selecting the URI. [Session source](https://www.jazzdisco.org/stan-getz/discography/)
+- **23 · Moonlight in Vermont**. Complete Roost Recordings credits Getz and Smith. The Roost session index places R1108 on 7243 8 59622 2 6. [Session source](https://www.jazzdisco.org/stan-getz/discography/)
+- **24 · Lawdy Miss Clawdy**. Specialty Profiles supplies the Specialty single, 2:31, rather than a later ABC recording. [Session source](https://geoffcabin.com/images/geoffcabin/Rock%20Beat%20Issue%2046.pdf#page=5)
+- **25 · Ting-A-Ling**. The Clovers LP, Atlantic 1248, includes matrix 822. [Session source](https://www.jazzdisco.org/atlantic-records/discography-1952/)
+- **27 · Mambo Inn**. The source identifies the Columbia/Legacy CK 62097 reissue, The Complete Columbia Masters. Excluded the extended live version. [Session source](https://violafair.com/hmrproject/b/bauza-mario.htm)
+- **28 · Ida Red**. OKeh CCO5322 was reissued on Columbia KC 32284, The Beginning And The End. Spotify indexes it under Clifford Brown. [Session source](https://www.jazzdisco.org/clifford-brown/discography/)
+- **29 · Night and Day**. Parker’s orchestral Big Band issue carries the Lippman performance. [Session source](https://www.jazzdisco.org/verve-records/discography-1952/)
+- **30 · Cool Mambo**. Prestige 335 on the Stitt’s Bits Prestige collection, also on Kaleidoscope. [Session source](https://www.jazzdisco.org/prestige-records/discography-1952/)
+- **31 · East of the Sun**. Solitude album session with the full subtitle West of the Moon. [Session source](https://www.jazzdisco.org/verve-records/discography-1952/)
 - **32 · Blue Moon**. The 1952 Verve Blue Moon is distinct from the Dave Brubeck trio reading in Volume 13. [Session source](https://www.jazzdisco.org/verve-records/discography-1952/)
 - **33 · Solitude**. Use the Mercury performance on Verve’s Solitude, with code USPR35200072. The 1940s Decca version has separate codes. [Session source](https://www.jazzdisco.org/verve-records/discography-1952/)
-- **37 · Dear Old Stockholm**. The Blue Note public listing is 4:12. Confirm it against BN428-1 and account metadata. [Session source](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/)
-- **38 · Would’n You (alternate master)**. Search for the Blue Note alternate master as “Would’n You” and “Woody’n You.” Require BN431-2, take 12, rather than the single master. [Session source](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/)
-- **43 · Gator’s Groove**. The original-era Atlantic collection has Gator’s Groove under Willis Jackson. Confirm the Atlantic 844 transfer. [Session source](https://www.jazzdisco.org/atlantic-records/discography-1952/)
-- **44 · Skippy**. Complete Jazz Series lists the May 30 session. Require BN434-1, take 2, and distinguish it from the other Skippy take. [Session source](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/)
-- **45 · Hornin’ in**. The dated Complete Jazz Series track is a search lead. Require BN435-3, take 7. [Session source](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/)
-- **46 · Let’s Cool One**. The dated Complete Jazz Series track is a search lead. Require BN438-0, take 11. [Session source](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/)
-- **47 · Carolina Moon**. The dated Complete Jazz Series track is a search lead. Require BN437-0, take 10. [Session source](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/)
-- **48 · Godchild**. The public album credits the Gerry Mulligan Trio. Require the June 10 private session with Red Mitchell and Chico Hamilton. [Session source](https://www.jazzdisco.org/pacific-jazz-records/discography-1952-1954/)
-- **54 · Just You, Just Me**. August 4, 1952 session anchor is The President Plays With The Oscar Peterson Trio or the Verve Pres And Teddy And Oscar collection. [Session source](https://www.jazzdisco.org/verve-records/discography-1952/)
-- **55 · These Foolish Things**. Avoid the cached Aladdin These Foolish Things, an earlier session. Seek Norgran 887-1 from August 4, 1952. [Session source](https://www.jazzdisco.org/verve-records/discography-1952/)
+- **35 · Tenderly**. The Clef performance on An Evening With Billie Holiday also appears on Solitude with the same recording code. [Session source](https://www.jazzdisco.org/verve-records/discography-1952/)
+- **37 · Dear Old Stockholm**. Blue Note Volume 1 carries BN428-1, take 2. Excluded the later Columbia performance. [Session source](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/)
+- **38 · Would’n You (alternate master)**. Blue Note Volume 1 labels Woody’n You as the alternate. BN431-2 is take 12, distinct from the 1595 single, take 13. [Session source](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/)
+- **40 · Juke**. The Essential Little Walter studio single, 2:45, excluding later live versions. [Session source](https://campber.people.clemson.edu/chess1.html)
+- **41 · Embraceable You**. Bennie Green With Strings on the Prestige reissue, PRLP 7030. [Session source](https://www.jazzdisco.org/prestige-records/discography-1952/)
+- **42 · My Song**. The Complete Duke Recordings contains the Duke 102 vocal. [Session source](https://www.bluesguitarinsider.com/blues-stories/blues-stories-the-late-great-johnny-ace)
+- **44 · Skippy**. Standard Genius of Modern Music Vol. 2 selection, take 2. The alternate is take 3. [Session source](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/)
+- **45 · Hornin’ in**. Standard Genius of Modern Music Vol. 2 selection, take 7. Excluded the separately credited alternate take 5. [Session source](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/)
+- **46 · Let’s Cool One**. Genius of Modern Music Vol. 2, the Blue Note single master. Excluded the later Monk’s Blues performance. [Session source](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/)
+- **47 · Carolina Moon**. Genius of Modern Music Vol. 2, original Blue Note master paired with Hornin’ In. [Session source](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/)
+- **48 · Godchild**. The dated track identifies June 10, Los Angeles. The collection title mentions Baker, but the private trio date features Mitchell and Hamilton. [Session source](https://www.jazzdisco.org/pacific-jazz-records/discography-1952-1954/)
+- **49 · She Didn’t Say Yes**. The Original Quartet With Chet Baker carries the extended title. The session index places it on July 9 with Rowles and Mondragon. A competing digital edition dates it June 10, in conflict with the session index. [Session source](https://www.jazzdisco.org/pacific-jazz-records/discography-1952-1954/)
+- **52 · Stormy Weather**. An Evening With Billie Holiday includes the Clef side paired with Tenderly. [Session source](https://www.jazzdisco.org/verve-records/discography-1952/)
+- **53 · Cuban Nightingale**. Mambo Jazz reissue OJCCD-1786-2, the Prestige 786 coupling with Serenata. [Session source](https://www.jazzdisco.org/prestige-records/discography-1952/)
+- **54 · Just You, Just Me**. The President Plays With The Oscar Peterson Trio, August 4 session with the same group as guide 56. [Session source](https://www.jazzdisco.org/verve-records/discography-1952/)
+- **55 · These Foolish Things**. The President Plays With The Oscar Peterson Trio supplies the August studio performance. Excluded the Aladdin version. [Session source](https://www.jazzdisco.org/verve-records/discography-1952/)
 - **56 · Stardust**. “Stardust” on The President Plays With The Oscar Peterson Trio is tied to the August 4 studio session, matrix 889-1. [Session source](https://www.jazzdisco.org/verve-records/discography-1952/)
-- **59 · Bernie’s Tune**. Use the August Pacific Jazz master. Check the personnel and duration if a later Gerry Mulligan version appears. [Session source](https://www.jazzdisco.org/pacific-jazz-records/discography-1952-1954/)
-- **60 · Lullaby of the Leaves**. The public Pacific Jazz album lists Lullaby of the Leaves with Chet Baker. Confirm PJ-209-1. [Session source](https://www.jazzdisco.org/pacific-jazz-records/discography-1952-1954/)
-- **61 · Line for Lyons**. Seek Fantasy 9258, with Chet Baker, Carson Smith and Chico Hamilton. The Paul Desmond Two of a Mind performance is from 1962. [Session source](https://www.jazzdisco.org/fantasy-records/discography-1951-1952/)
-- **62 · My Funny Valentine**. Seek Fantasy 9266, the September 1952 instrumental. Do not substitute a later Chet Baker vocal. [Session source](https://www.jazzdisco.org/fantasy-records/discography-1951-1952/)
-- **65 · Little Pony**. The guide specifies September 12, 1952. Avoid the more familiar July 1951 Columbia master. [Session source](https://www.jazzdisco.org/verve-records/discography-1952/)
-- **66 · C Jam Blues**. Require the September 13 JATP recording from the Oscar Peterson Trio including the audience. [Session source](https://www.jazzdisco.org/verve-records/discography-1952/)
-- **68 · Isn’t It Romantic**. Start with Benny Carter’s Norgran Alone Together, which contains matrix 871-7 with strings and Oscar Peterson. [Session source](https://www.jazzdisco.org/verve-records/discography-1952/)
-- **69 · Alone Together**. Use the same September strings sessions, matrix 879-2. A later Carter rendition with the same title is a separate recording. [Session source](https://www.jazzdisco.org/verve-records/discography-1952/)
-- **70 · Twisted**. The cached Three Mo’ Tenors recording is a later performance. The original is vocalese under Annie Ross with Teacho Wiltshire. [Session source](https://www.jazzdisco.org/prestige-records/discography-1952/)
-- **72 · Safari**. The Horace Silver Trio album includes the Blue Note performance. Distinguish it from the later Further Explorations recording. [Session source](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/)
-- **73 · Thou Swell**. Use the Horace Silver Trio reissue’s BN450-6 master. [Session source](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/)
-- **78 · Ecaroh**. Use the Horace Silver Trio reissue’s BN453-2 master. [Session source](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/)
-- **79 · Quicksilver**. Use the Horace Silver Trio reissue’s BN452-1 master. [Session source](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/)
-- **81 · Smart Alec**. Also search “Smart Alice.” First Walk includes an October 2 quartet recording. The guide calls for the October 28 octet, mr408. [Session source](https://www.jazzdisco.org/prestige-records/discography-1952/)
-- **83 · Red Top**. Verify Prestige 394 and the King Pleasure vocal rather than an instrumental. [Session source](https://www.jazzdisco.org/prestige-records/discography-1952/)
-- **84 · Jumpin’ with Symphony Sid**. Verify Prestige 395 from December 1952. George Shearing’s MGM version is already in Volume 14. [Session source](https://www.jazzdisco.org/prestige-records/discography-1952/)
-- **93 · The Song Is You**. Require the late December Clef quartet master 1118-3. [Session source](https://www.jazzdisco.org/verve-records/discography-1952/)
-- **94 · Kim**. The specified 1120-2 appears as “Kim” take 2 or alternate on the complete Verve set. The 1120-4 78 master has nearly the same duration. [Session source](https://www.jazzdisco.org/verve-records/discography-1952/)
+- **57 · Hey, Miss Fannie**. The Clovers LP, Atlantic 1248, includes 874, paired on 977 with guide 26. [Session source](https://www.jazzdisco.org/atlantic-records/discography-1952/)
+- **58 · Hound Dog**. Peacock singles collection, 2:52. Excluded the Ball N’ Chain result. [Session source](https://nwr-site-liner-notes.s3.amazonaws.com/80261.pdf#page=9)
+- **59 · Bernie’s Tune**. The Original Quartet With Chet Baker, August single master paired with guide 60. Excluded the extended version. [Session source](https://www.jazzdisco.org/pacific-jazz-records/discography-1952-1954/)
+- **60 · Lullaby of the Leaves**. The Original Quartet With Chet Baker, Pacific Jazz 601 reverse side. [Session source](https://www.jazzdisco.org/pacific-jazz-records/discography-1952-1954/)
+- **61 · Line for Lyons**. The Mulligan/Chubby Jackson reissue OJCCD-711-2 contains Fantasy 9258. Excluded the Desmond performance. [Session source](https://www.jazzdisco.org/fantasy-records/discography-1951-1952/)
+- **62 · My Funny Valentine**. Same OJCCD-711-2 reissue as guide 61. Baker is listed first on the 2:55 instrumental. Excluded the vocal on Chet Baker Sings. [Session source](https://www.jazzdisco.org/fantasy-records/discography-1951-1952/)
+- **63 · The Sun’s Gonna Shine Again**. Yes Indeed! is Atlantic LP 8025, the reissue of matrix 890. [Session source](https://www.jazzdisco.org/atlantic-records/discography-1952/)
+- **64 · Jumpin’ in the Mornin’**. What’d I Say is Atlantic LP 8029, the reissue of the other side of Atlantic 984. [Session source](https://www.jazzdisco.org/atlantic-records/discography-1952/)
+- **66 · C Jam Blues**. Birth of a Legend, Carnegie Hall track 8, in the 1952 Kessel trio sequence. Excluded the studio Night Train performance. [Session source](https://www.jazzdisco.org/verve-records/discography-1952/)
+- **67 · Standing Around Crying**. The Chess Box supplies the Chess single, also issued on The Best of Muddy Waters. [Session source](https://campber.people.clemson.edu/chess1.html)
+- **68 · Isn’t It Romantic**. Alone Together includes the issued 871-7. Same ISRC as the New Jazz Sounds transfer. [Session source](https://www.jazzdisco.org/verve-records/discography-1952/)
+- **69 · Alone Together**. Verve 531 637-2, New Jazz Sounds, carries 879-2 at 2:38. The similarly titled Norgran album carries 879-3 instead. [Session source](https://www.jazzdisco.org/verve-records/discography-1952/)
+- **70 · Twisted**. Original Prestige session on King Pleasure Sings / Annie Ross Sings. Excluded the later Three Mo’ Tenors performance. [Session source](https://www.jazzdisco.org/prestige-records/discography-1952/)
+- **71 · Farmer’s Market**. Same October Prestige vocal session as guide 70 on King Pleasure Sings / Annie Ross Sings. [Session source](https://www.jazzdisco.org/prestige-records/discography-1952/)
+- **72 · Safari**. Horace Silver Trio, 2:48 Blue Note trio performance. Excluded the 5:08 Further Explorations version. [Session source](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/)
+- **73 · Thou Swell**. Horace Silver Trio reissue of Blue Note 1608, paired with Safari. [Session source](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/)
+- **74 · Little Rootie Tootie**. The Prestige trio album carries matrix 367. Excluded the Town Hall performance. [Session source](https://www.jazzdisco.org/prestige-records/discography-1952/)
+- **75 · Bye-Ya**. Prestige trio performance, 2:45. Excluded the Columbia remake on Monk’s Dream. [Session source](https://www.jazzdisco.org/prestige-records/discography-1952/)
+- **76 · Monk’s Dream**. Prestige trio performance, 3:05. Excluded the Columbia quartet take. [Session source](https://www.jazzdisco.org/prestige-records/discography-1952/)
+- **77 · I Don’t Know**. The Chess Story 1947–1956 provides the Chess single rather than the later remake. [Session source](https://en.wikipedia.org/wiki/I_Don%27t_Know_%28Willie_Mabon_song%29)
+- **78 · Ecaroh**. Horace Silver Trio, Blue Note 5018 selection, October session. [Session source](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/)
+- **79 · Quicksilver**. Horace Silver Trio, Blue Note 5018 selection, distinct from later live versions. [Session source](https://www.jazzdisco.org/blue-note-records/discography-1951-1952/)
+- **80 · Give A Little Whistle**. Fantasy F-24727 combines the adjacent Storyville numbers Give A Little Whistle and Oh, Lady Be Good in one 6:52 track. One Spotify slot includes both. [Session source](https://www.jazzdisco.org/fantasy-records/discography-1951-1952/)
+- **81 · Smart Alec**. Dragon DRCD 395, Silhouette, track 10 is the October 28 octet. First Walk contains the October 2 quartet. [Session source](https://www.jazzdisco.org/prestige-records/discography-1952/)
+- **82 · Come Sunday**. The Ellington/Strayhorn songbook compilation carries the December 11 performance at 2:32. Excluded the earlier Passion Flower transfer. [Session source](https://www.jazzdisco.org/verve-records/discography-1952/)
+- **83 · Red Top**. King Pleasure Sings / Annie Ross Sings carries the Prestige 821 vocal master. [Session source](https://www.jazzdisco.org/prestige-records/discography-1952/)
+- **84 · Jumpin’ with Symphony Sid**. Same Prestige 821 pairing, with King Pleasure singing. Excluded the Shearing instrumental. [Session source](https://www.jazzdisco.org/prestige-records/discography-1952/)
+- **86 · Trinkle Tinkle**. Prestige trio performance, 2:48. Excluded the longer John Coltrane performance. [Session source](https://www.jazzdisco.org/prestige-records/discography-1952/)
+- **87 · Bemsha Swing**. Prestige trio performance, 3:09. Excluded Brilliant Corners. [Session source](https://www.jazzdisco.org/prestige-records/discography-1952/)
+- **88 · Reflections**. Prestige trio, 2:46. Excluded solo piano and orchestral remakes. [Session source](https://www.jazzdisco.org/prestige-records/discography-1952/)
+- **89 · Mama, He Treats Your Daughter Mean**. Atlantic Ruth Brown album performance of the Atlantic 986 single. [Session source](https://www.jazzdisco.org/atlantic-records/discography-1952/)
+- **90 · La Ronde**. Complete Modern Jazz Quartet Prestige collection, 3:09 original. Excluded the extended La Ronde Suite. [Session source](https://www.jazzdisco.org/prestige-records/discography-1952/)
+- **91 · Vendome**. Complete Modern Jazz Quartet Prestige collection, 3:13. Excluded the Atlantic Pyramid remake. [Session source](https://www.jazzdisco.org/prestige-records/discography-1952/)
+- **92 · All the Things You Are**. Same Prestige collection as guides 90 and 91, 3:15 quartet performance. [Session source](https://www.jazzdisco.org/prestige-records/discography-1952/)
+- **93 · The Song Is You**. Now’s The Time quartet session, 1118-3, also listed as I Hear Music. [Session source](https://www.jazzdisco.org/verve-records/discography-1952/)
+- **94 · Kim**. Now’s The Time explicitly labels this Kim as the alternate. The 78 master is 1120-4. Duration alone cannot separate the takes. [Session source](https://www.jazzdisco.org/verve-records/discography-1952/)

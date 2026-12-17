@@ -24,11 +24,11 @@ In May Henderson’s orchestra made [“Sugar Foot Stomp”](https://open.spotif
 
 Lil Hardin had heard Armstrong and Oliver at closer quarters than most people in Chicago. She was the pianist at the Lincoln Gardens. She and Armstrong married in 1924. By the fall of 1925 she was helping arrange his return from New York.
 
-There were two kinds of work to be had in Chicago that fall. Hardin had a band at the Dreamland. She also got in touch with Ralph Peer, who was in charge of production at OKeh Records, to tell him Louis was coming home. Peer offered to put an orchestra under Armstrong’s name. The details went to E. A. Fearn in Chicago and to Richard M. Jones, a pianist and composer who managed the company’s business in what the trade called race records, the records it marketed to Black buyers.[^hot]
+There were two kinds of work to be had in Chicago that fall. At the Dreamland, Hardin was already leading her own band. George Mitchell held the cornet chair while Louis finished his engagement with Henderson. Hardin also got in touch with Ralph Peer, who was in charge of production at OKeh Records, to tell him Louis was coming home. Peer offered to put an orchestra under Armstrong’s name. The details went to E. A. Fearn in Chicago and to Richard M. Jones, a pianist and composer who managed the company’s business in what the trade called race records, the records it marketed to Black buyers.[^hot]
 
 Armstrong remembered getting on the telephone to the musicians’ union for permission to hire Ory, the clarinetist Johnny Dodds and St. Cyr on banjo. Dodds and St. Cyr were in Chicago. Ory was in California with a band of his own. In Ory’s recollection the prospect of making some money at the Dreamland as well as at OKeh entered into his decision to give up the band and come east. He was also very fond of Louis.[^hot]
 
-The five of them, with Hardin at the piano, went into the studio on November 12, 1925. They could make records as Louis Armstrong and His Hot Five and go out that night to earn their living in other combinations. It’s a curious feature of the way the music has come down to us that we can get to know this occasional band so intimately and have to work so hard to find out what its members did all week.
+The five of them, with Hardin at the piano, went into the studio on November 12, 1925. The first number they recorded was hers, “My Heart.” They could make records as Louis Armstrong and His Hot Five and go out that night to earn their living in other combinations. It’s a curious feature of the way the music has come down to us that we can get to know this occasional band so intimately and have to work so hard to find out what its members did all week.[^hardin]
 
 One of Armstrong’s other jobs was playing for Erskine Tate at the Vendome Theatre, where the trumpet parts put his sight-reading to considerable use. When he played [“Cornet Chop Suey”](https://open.spotify.com/track/43yFThYhrbtKGYVna1hOBs) on the radio in 1956, it was the Vendome job he recalled in explaining how he came to change instruments. He’d made the record on cornet. At the theater he took up the trumpet.[^vendome]
 
@@ -47,6 +47,8 @@ Armstrong goes up the trumpet in great easy strides, comes spilling down again i
 [^lead]: [Studs Terkel’s 1962 Chicago interview with Armstrong](https://studsterkel.wfmt.com/programs/louis-armstrong-discusses-music), WFMT transcript, exchange on playing lead.
 
 [^move]: [Armstrong’s New York employment and the Henderson record](../research/armstrong-henderson.md).
+
+[^hardin]: [Hardin’s research profile](lil-hardin-armstrong.md#chicago-and-the-work-behind-the-hot-five), with the Dreamland scrapbook, OKeh accounts and first-session documentation.
 
 [^cake]: [Volume 1, guides 88 and 89](../volume-01/book-notes.md) and the [Smithsonian lesson on the Red Onion performance](https://amhistory.si.edu/jazz/education/Act3.pdf). [The Williams research profile](clarence-williams.md) documents the publication and advertising evidence and the December session date discrepancy.
 

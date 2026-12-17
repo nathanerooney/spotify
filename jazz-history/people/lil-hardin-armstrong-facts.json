@@ -1,0 +1,324 @@
+[
+  {
+    "id": "hardin-oliver-piano",
+    "date": "1923-04-05",
+    "status": "documented",
+    "claim": "Hardin played piano in King Oliver’s Creole Jazz Band on the Gennett recording of Canal Street Blues.",
+    "people": [
+      "lil-hardin-armstrong",
+      "joe-king-oliver",
+      "louis-armstrong"
+    ],
+    "organizations": [
+      "king-oliver-creole-jazz-band",
+      "gennett"
+    ],
+    "places": [
+      "richmond-indiana"
+    ],
+    "evidence": [
+      {
+        "source": "sager-canal-street",
+        "locator": "April 5 session and rhythm-section discussion"
+      }
+    ],
+    "recordings": [
+      "jh-039"
+    ]
+  },
+  {
+    "id": "hardin-dreamland",
+    "date": "1925-10-24",
+    "status": "reported",
+    "claim": "Hardin opened at the Dreamland leading her Syncopators, with George Mitchell on cornet while Louis Armstrong was still with Henderson.",
+    "people": [
+      "lil-hardin-armstrong",
+      "george-mitchell",
+      "louis-armstrong"
+    ],
+    "organizations": [
+      "dreamland-cafe"
+    ],
+    "places": [
+      "chicago"
+    ],
+    "evidence": [
+      {
+        "source": "lahm-hot-five",
+        "locator": "Dreamland opening and scrapbook LAHM1987_08_83_028"
+      }
+    ],
+    "qualification": "The museum reconstructs the opening and reproduces a contemporary review of her band."
+  },
+  {
+    "id": "hardin-dreamland-offer",
+    "date": "1925",
+    "status": "reported",
+    "claim": "Hardin negotiated an offer for Louis Armstrong to play at the Dreamland.",
+    "people": [
+      "lil-hardin-armstrong",
+      "bill-bottoms",
+      "louis-armstrong"
+    ],
+    "organizations": [
+      "dreamland-cafe"
+    ],
+    "places": [
+      "chicago"
+    ],
+    "evidence": [
+      {
+        "source": "lahm-hot-five",
+        "locator": "Account of the offer from Bill Bottoms"
+      },
+      {
+        "source": "anderson-hot-five",
+        "locator": "Dreamland engagement"
+      }
+    ],
+    "qualification": "Sources report $75 per week. Use with attribution pending underlying agreement or payroll evidence."
+  },
+  {
+    "id": "hardin-peer",
+    "date": "1925",
+    "status": "recollection",
+    "claim": "Hardin recalled approaching Ralph Peer about recording work as Armstrong returned to Chicago.",
+    "people": [
+      "lil-hardin-armstrong",
+      "ralph-peer",
+      "louis-armstrong"
+    ],
+    "organizations": [
+      "okeh"
+    ],
+    "places": [
+      "chicago"
+    ],
+    "evidence": [
+      {
+        "source": "lahm-hot-five",
+        "locator": "Reported Hardin–Peer exchange"
+      },
+      {
+        "source": "loc-louis-lil",
+        "locator": "Introduction, Dreamland and OKeh"
+      }
+    ],
+    "qualification": "Shared with the Armstrong research. Check the underlying testimony and distinguish the approach from contract terms."
+  },
+  {
+    "id": "hardin-okeh-handoff",
+    "date": "1925",
+    "status": "reported",
+    "claim": "Peer passed the recording project to E. A. Fearn and Richard M. Jones in the museum’s reconstruction.",
+    "people": [
+      "lil-hardin-armstrong",
+      "ralph-peer",
+      "ea-fearn",
+      "richard-m-jones"
+    ],
+    "organizations": [
+      "okeh",
+      "consolidated-talking-machine-company"
+    ],
+    "places": [
+      "chicago"
+    ],
+    "evidence": [
+      {
+        "source": "lahm-hot-five",
+        "locator": "Paragraph following the Peer exchange"
+      }
+    ]
+  },
+  {
+    "id": "hardin-my-heart",
+    "date": "1925-11-12",
+    "status": "documented",
+    "claim": "Hardin played piano in the first Hot Five session and brought My Heart, which the group recorded as its opening selection.",
+    "people": [
+      "lil-hardin-armstrong",
+      "louis-armstrong",
+      "kid-ory",
+      "johnny-dodds",
+      "johnny-st-cyr"
+    ],
+    "organizations": [
+      "louis-armstrong-hot-five",
+      "okeh"
+    ],
+    "places": [
+      "chicago"
+    ],
+    "evidence": [
+      {
+        "source": "lahm-hot-five",
+        "locator": "First-session account and manuscript image"
+      },
+      {
+        "source": "loc-hardin-music",
+        "locator": "Hardin’s works and Library of Congress holdings"
+      }
+    ],
+    "recordings": [
+      "jh-098",
+      "jh-099",
+      "jh-100"
+    ],
+    "qualification": "Separate the order recorded from the order issued."
+  },
+  {
+    "id": "hardin-first-coupling",
+    "date": "1925-11-12",
+    "status": "documented",
+    "claim": "Yes! I’m in the Barrel and Gut Bucket Blues were both recorded at the first session and coupled on OKeh 8261.",
+    "people": [
+      "lil-hardin-armstrong",
+      "louis-armstrong"
+    ],
+    "organizations": [
+      "louis-armstrong-hot-five",
+      "okeh"
+    ],
+    "places": [
+      "chicago"
+    ],
+    "evidence": [
+      {
+        "source": "ucsb-bussard-hot-five",
+        "locator": "OKeh 8261, matrices 9485 and 9486"
+      },
+      {
+        "source": "lahm-hot-five",
+        "locator": "Release discussion"
+      }
+    ],
+    "recordings": [
+      "jh-099",
+      "jh-100"
+    ]
+  },
+  {
+    "id": "hardin-georgia-grind",
+    "date": "1926-02-26",
+    "status": "documented",
+    "claim": "Hardin is credited on the Hot Five’s Georgia Grind, a recording that features her singing.",
+    "people": [
+      "lil-hardin-armstrong",
+      "louis-armstrong"
+    ],
+    "organizations": [
+      "louis-armstrong-hot-five",
+      "okeh"
+    ],
+    "places": [
+      "chicago"
+    ],
+    "evidence": [
+      {
+        "source": "ucsb-bussard-hot-five",
+        "locator": "OKeh 8318, matrix 9533"
+      }
+    ],
+    "recordings": [
+      "1926-02-26-georgia-grind"
+    ]
+  },
+  {
+    "id": "hardin-barbecue",
+    "date": "1927-12-09",
+    "status": "documented",
+    "claim": "The Hot Five recorded Hardin’s composition Struttin’ With Some Barbecue.",
+    "people": [
+      "lil-hardin-armstrong",
+      "louis-armstrong"
+    ],
+    "organizations": [
+      "louis-armstrong-hot-five",
+      "okeh"
+    ],
+    "places": [
+      "chicago"
+    ],
+    "evidence": [
+      {
+        "source": "loc-hardin-music",
+        "locator": "Composition holdings"
+      },
+      {
+        "source": "volume-02-sessions",
+        "locator": "Guide 70"
+      }
+    ],
+    "recordings": [
+      "1927-12-09-struttin-with-some-barbecue"
+    ]
+  },
+  {
+    "id": "hardin-thrill",
+    "date": "1936-10-27",
+    "status": "documented",
+    "claim": "Hardin sang Just for a Thrill on the recording billed to her Swing Band, with Teddy Cole credited at the piano.",
+    "people": [
+      "lil-hardin-armstrong",
+      "teddy-cole"
+    ],
+    "organizations": [
+      "lil-armstrong-swing-band",
+      "decca"
+    ],
+    "evidence": [
+      {
+        "source": "rust-hardin-decca",
+        "locator": "Decca 1182, matrix 90971-A and October 27 personnel"
+      }
+    ],
+    "recordings": [
+      "1936-10-27-just-for-a-thrill"
+    ],
+    "qualification": "Rust and the NPS compilation differ on the city. Identify the side by matrix and issue."
+  },
+  {
+    "id": "hardin-harlem",
+    "date": "1938-09-09",
+    "status": "documented",
+    "claim": "Harlem on Saturday Night was recorded under Hardin’s band billing for Decca.",
+    "people": [
+      "lil-hardin-armstrong"
+    ],
+    "organizations": [
+      "lil-armstrong-swing-band",
+      "decca"
+    ],
+    "places": [
+      "new-york"
+    ],
+    "evidence": [
+      {
+        "source": "tucker-hardin-decca",
+        "locator": "September 9 session, matrix 64606-A, Decca 2234"
+      }
+    ],
+    "recordings": [
+      "1938-09-09-harlem-on-saturday-night"
+    ]
+  },
+  {
+    "id": "hardin-autobiography-tapes",
+    "status": "reported",
+    "claim": "The Louis Armstrong House Museum acquired recordings of Hardin reading chapters from her unfinished autobiography.",
+    "people": [
+      "lil-hardin-armstrong"
+    ],
+    "organizations": [
+      "louis-armstrong-house-museum"
+    ],
+    "evidence": [
+      {
+        "source": "lahm-hardin-tapes",
+        "locator": "Acquisition and early 1960s recording description"
+      }
+    ],
+    "qualification": "Use as a primary-source lead. Consult the relevant excerpt or transcript before using testimony."
+  }
+]

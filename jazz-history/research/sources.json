@@ -438,5 +438,54 @@
     "url": "https://www.loc.gov/static/events/concerts-from-the-library-of-congress/documents/programs/2324-Rhapsody-In-Blue-Dinnerstein-Air-Force-Feb12-program.pdf#page=7",
     "notes": "people/fletcher-henderson.md",
     "access": "Program note identifies Henderson’s arrangement on the July 1935 Goodman recording."
+  },
+  "loc-hardin-music": {
+    "author": "Library of Congress",
+    "title": "The Music of Lillian ‘Lil’ Hardin Armstrong",
+    "url": "https://guides.loc.gov/louis-and-lil/music-by-lillian",
+    "notes": "people/lil-hardin-armstrong.md",
+    "access": "Music resource guide consulted for Hardin’s works and surviving materials."
+  },
+  "anderson-hot-five": {
+    "author": "Paul Allen Anderson",
+    "title": "Hot Five and Hot Seven Recordings",
+    "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Hot-5-and-Hot-7-Recordings_Anderson.pdf",
+    "notes": "people/lil-hardin-armstrong.md",
+    "access": "National Recording Registry essay consulted for Hardin’s Chicago role and the first recordings."
+  },
+  "lahm-hardin-tapes": {
+    "author": "Louis Armstrong House Museum",
+    "title": "Hot Five Centennial Part 2: Archival Presentation and Listening Session",
+    "url": "https://www.louisarmstronghouse.org/virtual-exhibits/hot-five-centennial-celebration-part-2-archival-presentation-and-listening-session/",
+    "notes": "people/lil-hardin-armstrong.md",
+    "access": "Collection announcement consulted. It identifies Hardin’s recorded readings of her unfinished autobiography. The tapes still need direct review."
+  },
+  "ucsb-bussard-hot-five": {
+    "author": "UCSB Library",
+    "title": "Joe Bussard Collection in DAHR, Hot Five records",
+    "url": "https://www.library.ucsb.edu/joe-bussard-collection-dahr",
+    "notes": "people/lil-hardin-armstrong.md",
+    "access": "Entries for OKeh 8261 and 8318 establish matrices, dates and issue pairings."
+  },
+  "rust-hardin-decca": {
+    "author": "Brian Rust",
+    "title": "Jazz and Ragtime Records, Lil Armstrong and Her Swing Band",
+    "url": "https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf#page=43",
+    "notes": "people/lil-hardin-armstrong.md",
+    "access": "Decca discography consulted for the October 1936 session. Rust locates it in Chicago, while the NPS compilation labels it New York. The date, take and issue agree."
+  },
+  "tucker-hardin-decca": {
+    "author": "Sherrie Tucker",
+    "title": "New Orleans Jazzwomen, discographical appendix",
+    "url": "https://www.govinfo.gov/content/pkg/GOVPUB-I29-PURL-gpo247918/pdf/GOVPUB-I29-PURL-gpo247918.pdf#page=141",
+    "notes": "people/lil-hardin-armstrong.md",
+    "access": "Consulted September 9, 1938 session and Decca matrix and issue."
+  },
+  "hardin-melody-maker-1967": {
+    "author": "Melody Maker",
+    "title": "Lil Armstrong interview, April 8, 1967",
+    "url": "https://www.worldradiohistory.com/UK/Melody-Maker/60s/67/Melody-Maker-1967-0408.pdf#page=8",
+    "notes": "people/lil-hardin-armstrong.md",
+    "access": "Contemporary interview identifies Hardin’s retrospective account of her songs and royalties. Verify the original wording before quoting."
   }
 }

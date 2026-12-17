@@ -76,6 +76,25 @@
     ]
   },
   {
+    "id": "lil-hardin-armstrong",
+    "name": "Lil Hardin Armstrong",
+    "profile": "lil-hardin-armstrong.md",
+    "facts": "lil-hardin-armstrong-facts.json",
+    "sharedDraft": "armstrong-and-bechet.md",
+    "status": "research-draft",
+    "recordings": [
+      { "volume": 1, "guide": "42", "title": "Canal Street Blues" },
+      { "volume": 1, "guide": "88", "title": "Cake Walking Babies from Home" },
+      { "volume": 1, "guide": "103", "title": "My Heart" },
+      { "volume": 1, "guide": "104", "title": "Yes! I’m in the Barrel" },
+      { "volume": 1, "guide": "105", "title": "Gut Bucket Blues" },
+      { "volume": 2, "guide": "6", "title": "Georgia Grind" },
+      { "volume": 2, "guide": "70", "title": "Struttin’ With Some Barbecue" },
+      { "volume": 5, "guide": "45", "title": "Just for a Thrill" },
+      { "volume": 6, "guide": "39", "title": "Harlem on Saturday Night" }
+    ]
+  },
+  {
     "id": "sidney-bechet",
     "revisedDraft": "sidney-bechet-revised.md",
     "sharedDraft": "armstrong-and-bechet.md",

@@ -1,0 +1,459 @@
+[
+  {
+    "id": "armstrong-birth",
+    "date": "1901-08-04",
+    "status": "documented",
+    "claim": "The baptismal record as described by the museum supports August 4, 1901 as Armstrong’s date of birth.",
+    "people": [
+      "louis-armstrong"
+    ],
+    "places": [
+      "new-orleans"
+    ],
+    "evidence": [
+      {
+        "source": "lahm-faq",
+        "locator": "Birth date and baptismal record discussion"
+      }
+    ],
+    "qualification": "Armstrong used July 4, 1900. See armstrong-reported-birth."
+  },
+  {
+    "id": "armstrong-reported-birth",
+    "status": "recollection",
+    "claim": "Armstrong gave July 4, 1900 as his birth date.",
+    "people": [
+      "louis-armstrong"
+    ],
+    "evidence": [
+      {
+        "source": "brothers-karnofsky",
+        "locator": "Armstrong’s date in the manuscript title"
+      },
+      {
+        "source": "lahm-faq",
+        "locator": "Birth date discussion"
+      }
+    ],
+    "qualification": "The date is the subject of the claim. Use armstrong-birth for the supported chronology."
+  },
+  {
+    "id": "armstrong-karnofsky",
+    "status": "recollection",
+    "claim": "Armstrong remembered working for the Karnofsky family as a child.",
+    "people": [
+      "louis-armstrong"
+    ],
+    "organizations": [
+      "karnofsky-family"
+    ],
+    "places": [
+      "new-orleans"
+    ],
+    "evidence": [
+      {
+        "source": "brothers-karnofsky",
+        "locator": "Publisher’s chapter summary"
+      },
+      {
+        "source": "lahm-biography",
+        "locator": "Childhood and Karnofsky family"
+      }
+    ],
+    "qualification": "Check the manuscript and audio before dating the purchase of his first cornet."
+  },
+  {
+    "id": "armstrong-waifs-home",
+    "status": "reported",
+    "claim": "Peter Davis taught Armstrong music and gave him a place in the band at the Colored Waifs’ Home.",
+    "people": [
+      "louis-armstrong",
+      "peter-davis"
+    ],
+    "organizations": [
+      "colored-waifs-home"
+    ],
+    "places": [
+      "new-orleans"
+    ],
+    "evidence": [
+      {
+        "source": "lahm-faq",
+        "locator": "Musical education"
+      },
+      {
+        "source": "nps-armstrong",
+        "locator": "Early life"
+      }
+    ]
+  },
+  {
+    "id": "armstrong-brick-house",
+    "status": "recollection",
+    "claim": "Armstrong recalled working at the Brick House and being glad to have somewhere to play despite the violence there.",
+    "people": [
+      "louis-armstrong"
+    ],
+    "organizations": [
+      "brick-house"
+    ],
+    "places": [
+      "new-orleans"
+    ],
+    "evidence": [
+      {
+        "source": "satchmo-excerpt",
+        "locator": "Brick House passage in the reproduced excerpt"
+      }
+    ]
+  },
+  {
+    "id": "armstrong-marable",
+    "status": "reported",
+    "claim": "Armstrong developed his ability to read written arrangements in Fate Marable’s riverboat band.",
+    "people": [
+      "louis-armstrong",
+      "fate-marable"
+    ],
+    "organizations": [
+      "fate-marable-orchestra"
+    ],
+    "evidence": [
+      {
+        "source": "lahm-faq",
+        "locator": "Riverboat work and reading music"
+      }
+    ]
+  },
+  {
+    "id": "armstrong-riverboat-instrument",
+    "status": "recollection",
+    "claim": "Johnny St. Cyr recalled that Streckfus arranged for Armstrong to pay for a replacement instrument out of his wages after Kid Ory took back the horn he had supplied.",
+    "people": [
+      "louis-armstrong",
+      "johnny-st-cyr",
+      "kid-ory"
+    ],
+    "organizations": [
+      "streckfus"
+    ],
+    "evidence": [
+      {
+        "source": "st-cyr-1958",
+        "locator": "Page 13"
+      }
+    ]
+  },
+  {
+    "id": "armstrong-joins-oliver",
+    "date": "1922",
+    "status": "reported",
+    "claim": "Armstrong joined King Oliver’s band in Chicago as second cornet.",
+    "people": [
+      "louis-armstrong",
+      "joe-king-oliver"
+    ],
+    "organizations": [
+      "king-oliver-creole-jazz-band"
+    ],
+    "places": [
+      "chicago"
+    ],
+    "evidence": [
+      {
+        "source": "lahm-biography",
+        "locator": "Chicago and Oliver"
+      },
+      {
+        "source": "lahm-oliver",
+        "locator": "Accounts of playing second cornet"
+      }
+    ],
+    "recordings": [
+      "jh-042"
+    ]
+  },
+  {
+    "id": "armstrong-oliver-lead-advice",
+    "date": "1962",
+    "status": "recollection",
+    "claim": "In his interview with Studs Terkel, Armstrong remembered Oliver advising him to carry the lead and play fewer notes.",
+    "people": [
+      "louis-armstrong",
+      "joe-king-oliver",
+      "studs-terkel"
+    ],
+    "places": [
+      "chicago"
+    ],
+    "evidence": [
+      {
+        "source": "terkel-1962",
+        "locator": "Exchange on playing lead"
+      }
+    ],
+    "qualification": "The year dates the interview."
+  },
+  {
+    "id": "armstrong-hardin-marriage",
+    "date": "1924",
+    "status": "reported",
+    "claim": "Armstrong and Lil Hardin married in 1924 after playing together in Oliver’s band.",
+    "people": [
+      "louis-armstrong",
+      "lil-hardin-armstrong",
+      "joe-king-oliver"
+    ],
+    "organizations": [
+      "king-oliver-creole-jazz-band"
+    ],
+    "places": [
+      "chicago"
+    ],
+    "evidence": [
+      {
+        "source": "loc-louis-lil",
+        "locator": "Their early careers and partnership"
+      }
+    ]
+  },
+  {
+    "id": "armstrong-henderson",
+    "date": "1924",
+    "status": "reported",
+    "claim": "Armstrong went to New York to play in Fletcher Henderson’s orchestra in 1924.",
+    "people": [
+      "louis-armstrong",
+      "fletcher-henderson"
+    ],
+    "organizations": [
+      "fletcher-henderson-orchestra"
+    ],
+    "places": [
+      "new-york"
+    ],
+    "evidence": [
+      {
+        "source": "lahm-biography",
+        "locator": "Career move to Henderson"
+      },
+      {
+        "source": "loc-louis-lil",
+        "locator": "New York and Henderson"
+      }
+    ],
+    "recordings": [
+      "jh-078",
+      "jh-081",
+      "jh-094"
+    ],
+    "qualification": "Exact hiring and departure dates need direct sourcing."
+  },
+  {
+    "id": "armstrong-sugar-foot",
+    "date": "1925-05-29",
+    "status": "documented",
+    "claim": "Armstrong plays a version of Oliver’s cornet solo on Henderson’s “Sugar Foot Stomp,” Don Redman’s reworking of “Dipper Mouth Blues.”",
+    "people": [
+      "louis-armstrong",
+      "joe-king-oliver",
+      "fletcher-henderson",
+      "don-redman"
+    ],
+    "organizations": [
+      "fletcher-henderson-orchestra"
+    ],
+    "places": [
+      "new-york"
+    ],
+    "evidence": [
+      {
+        "source": "magee-sugar-foot",
+        "locator": "Discussion of Redman’s arrangement and the cornet solo"
+      }
+    ],
+    "recordings": [
+      "jh-042",
+      "jh-094"
+    ]
+  },
+  {
+    "id": "armstrong-hardin-okeh",
+    "date": "1925",
+    "status": "recollection",
+    "claim": "Hardin recalled approaching Ralph Peer about recording Armstrong for OKeh as he returned to Chicago.",
+    "people": [
+      "louis-armstrong",
+      "lil-hardin-armstrong",
+      "ralph-peer"
+    ],
+    "organizations": [
+      "okeh",
+      "louis-armstrong-hot-five"
+    ],
+    "places": [
+      "chicago"
+    ],
+    "evidence": [
+      {
+        "source": "lahm-hot-five",
+        "locator": "Hardin’s account of approaching Peer"
+      }
+    ]
+  },
+  {
+    "id": "armstrong-hot-five-first-session",
+    "date": "1925-11-12",
+    "status": "documented",
+    "claim": "Armstrong, Hardin, Kid Ory, Johnny Dodds and Johnny St. Cyr recorded together at the first Hot Five session.",
+    "people": [
+      "louis-armstrong",
+      "lil-hardin-armstrong",
+      "kid-ory",
+      "johnny-dodds",
+      "johnny-st-cyr"
+    ],
+    "organizations": [
+      "okeh",
+      "louis-armstrong-hot-five"
+    ],
+    "places": [
+      "chicago"
+    ],
+    "evidence": [
+      {
+        "source": "lahm-hot-five",
+        "locator": "First Hot Five recording date and personnel"
+      }
+    ]
+  },
+  {
+    "id": "armstrong-west-end",
+    "date": "1928-06-28",
+    "status": "documented",
+    "claim": "Armstrong’s Chicago recording of “West End Blues” with Earl Hines followed Oliver’s June 11 recording of the piece.",
+    "people": [
+      "louis-armstrong",
+      "earl-hines",
+      "joe-king-oliver"
+    ],
+    "organizations": [
+      "louis-armstrong-hot-five"
+    ],
+    "places": [
+      "chicago"
+    ],
+    "evidence": [
+      {
+        "source": "volume-02-sessions",
+        "locator": "Guides 85 and 88"
+      }
+    ],
+    "recordings": [
+      "1928-06-11-west-end-blues",
+      "1928-06-28-west-end-blues"
+    ]
+  },
+  {
+    "id": "armstrong-weather-bird-credit",
+    "status": "disputed",
+    "claim": "The 1923 “Weather Bird Rag” issue credited Armstrong. The 1928 duet issue credited Oliver. Armstrong associated the tune with Fate Marable in 1956.",
+    "people": [
+      "louis-armstrong",
+      "joe-king-oliver",
+      "earl-hines",
+      "fate-marable"
+    ],
+    "evidence": [
+      {
+        "source": "lahm-voa-1956",
+        "locator": "Weather Bird segment and exhibit discussion of the two issue credits"
+      }
+    ],
+    "recordings": [
+      "jh-041",
+      "1928-12-05-weather-bird"
+    ],
+    "qualification": "Marable’s association may refer to an arrangement. The accounts leave the composition credit unresolved."
+  },
+  {
+    "id": "armstrong-hines-solo-recollection",
+    "date": "1956-07",
+    "status": "recollection",
+    "claim": "Armstrong recalled that Hines would play “West End Blues” on the road with the All Stars but would never reprise his piano solo from the 1928 record.",
+    "people": [
+      "louis-armstrong",
+      "earl-hines"
+    ],
+    "organizations": [
+      "louis-armstrong-all-stars"
+    ],
+    "evidence": [
+      {
+        "source": "lahm-voa-1956",
+        "locator": "West End Blues discussion, LAHM 1993.1.11–12"
+      }
+    ],
+    "recordings": [
+      "1928-06-28-west-end-blues"
+    ],
+    "qualification": "The date is the broadcast. Armstrong’s explanation of Hines’s motive is his account."
+  },
+  {
+    "id": "armstrong-little-rock",
+    "date": "1957-09",
+    "status": "documented",
+    "claim": "Armstrong criticized the handling of the Little Rock school desegregation crisis in an interview with Larry Lubenow and signed a draft of the report.",
+    "people": [
+      "louis-armstrong",
+      "larry-lubenow"
+    ],
+    "places": [
+      "grand-forks",
+      "little-rock"
+    ],
+    "evidence": [
+      {
+        "source": "grand-forks-1957",
+        "locator": "Contemporary articles and facsimile of endorsed draft"
+      }
+    ],
+    "qualification": "Grand Forks was the interview location. Little Rock was the subject."
+  },
+  {
+    "id": "armstrong-hot-five-reels",
+    "status": "documented",
+    "claim": "Armstrong copied Hot Five reissues onto reel-to-reel tape late in life.",
+    "people": [
+      "louis-armstrong"
+    ],
+    "places": [
+      "corona-queens"
+    ],
+    "evidence": [
+      {
+        "source": "lahm-reels",
+        "locator": "Discussion of the later reissues and Armstrong’s dubbing records"
+      }
+    ]
+  },
+  {
+    "id": "armstrong-whistle",
+    "status": "recollection",
+    "claim": "Armstrong identified himself as the slide-whistle player on Oliver’s “Buddy’s Habit” in his handwritten reel notes.",
+    "people": [
+      "louis-armstrong",
+      "joe-king-oliver"
+    ],
+    "organizations": [
+      "king-oliver-creole-jazz-band"
+    ],
+    "evidence": [
+      {
+        "source": "lahm-whistle",
+        "locator": "LAHM 1987.2.58, handwritten contents sheet"
+      }
+    ],
+    "qualification": "Verify the attribution against independent session evidence before using it as a settled personnel credit."
+  }
+]

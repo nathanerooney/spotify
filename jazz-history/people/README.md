@@ -16,4 +16,4 @@ These research profiles support the book and the style playlists. Each begins wi
 | [Sidney Bechet](sidney-bechet.md) | How a distinctive lead voice traveled from New Orleans through New York and Paris |
 | [Mary Lou Williams](mary-lou-williams.md) | How an arranger's choices connect territory-band swing, bebop and the concert hall |
 
-The [JSON index](index.json) identifies the profiles and their project listening references. The [book plan](../BOOK-PLAN.md) and [voice guide](../BOOK-VOICE.md) govern how the research becomes manuscript prose.
+The [JSON index](index.json) identifies the profiles and their project listening references. The [local research guide](../research/README.md) explains how to retrieve and cite individual claims. The [book plan](../BOOK-PLAN.md) and [voice guide](../BOOK-VOICE.md) govern how the research becomes manuscript prose.

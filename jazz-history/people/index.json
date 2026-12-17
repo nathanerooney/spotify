@@ -6,6 +6,7 @@
     "portraitDraft": "louis-armstrong-portrait.md",
     "expandedPortraitDraft": "louis-armstrong-portrait-expanded.md",
     "firstPersonResearch": "louis-armstrong-first-person-research.md",
+    "facts": "louis-armstrong-facts.json",
     "status": "research-draft",
     "recordings": [
       { "volume": 1, "guide": "44", "title": "Weather Bird Rag" },

@@ -1,0 +1,113 @@
+{
+  "lahm-biography": {
+    "author": "Louis Armstrong House Museum",
+    "title": "Louis Armstrong biography",
+    "url": "https://www.louisarmstronghouse.org/biography/",
+    "notes": "people/louis-armstrong.md",
+    "access": "Institutional biography. The embedded Karnofsky audio still needs an audition."
+  },
+  "lahm-faq": {
+    "author": "Louis Armstrong House Museum",
+    "title": "Frequently asked questions",
+    "url": "https://www.louisarmstronghouse.org/faq/",
+    "notes": "people/louis-armstrong-first-person-research.md",
+    "access": "Museum discussion of the baptismal record and musical training. The original baptismal entry has not been inspected for this pilot."
+  },
+  "nps-armstrong": {
+    "author": "National Park Service",
+    "title": "Louis Armstrong",
+    "url": "https://www.nps.gov/jazz/learn/historyculture/people_armstrong.htm",
+    "notes": "people/louis-armstrong.md",
+    "access": "Institutional career summary. Check underlying citations before claiming independent corroboration."
+  },
+  "loc-louis-lil": {
+    "author": "Library of Congress",
+    "title": "Louis Armstrong and Lil Hardin Armstrong",
+    "url": "https://guides.loc.gov/louis-and-lil/",
+    "notes": "people/louis-armstrong.md",
+    "access": "Library guide to their careers and surviving materials."
+  },
+  "satchmo-excerpt": {
+    "author": "Louis Armstrong",
+    "title": "Satchmo: My Life in New Orleans (1954)",
+    "url": "https://catdir.loc.gov/catdir/enhancements/fy0832/86013592-d.html",
+    "notes": "people/louis-armstrong-first-person-research.md",
+    "access": "Library of Congress excerpt covers the Brick House. The full memoir needs a page-level check."
+  },
+  "brothers-karnofsky": {
+    "author": "Louis Armstrong, edited by Thomas Brothers",
+    "title": "Armstrong’s Karnofsky manuscript",
+    "url": "https://academic.oup.com/book/48254/chapter-abstract/422202321",
+    "notes": "people/louis-armstrong-first-person-research.md",
+    "access": "Publisher’s chapter summary. Check the full text before quoting or dating the acquisition of either horn."
+  },
+  "st-cyr-1958": {
+    "author": "Johnny St. Cyr",
+    "title": "Oral history, August 27, 1958",
+    "url": "https://musicrising.tulane.edu/wp-content/uploads/sites/3/2018/07/J.-ST.CYR-8-27-1958.pdf#page=13",
+    "notes": "people/louis-armstrong-first-person-research.md",
+    "access": "Hogan Jazz Archive interview transcript. Check other accounts before fixing the chronology of the instrument purchases."
+  },
+  "terkel-1962": {
+    "author": "Louis Armstrong and Studs Terkel",
+    "title": "Louis Armstrong discusses music (1962)",
+    "url": "https://studsterkel.wfmt.com/programs/louis-armstrong-discusses-music",
+    "notes": "people/louis-armstrong-first-person-research.md",
+    "access": "WFMT transcript. Audition the audio to identify the sung example or supply a timestamp."
+  },
+  "lahm-oliver": {
+    "author": "Louis Armstrong House Museum",
+    "title": "I Always Played Pretty Under Him",
+    "url": "https://www.louisarmstronghouse.org/virtual-exhibits/i-always-played-pretty-under-him-the-king-oliver-creole-jazz-band-centennial-celebration/",
+    "notes": "people/louis-armstrong-first-person-research.md",
+    "access": "Curated retrospective accounts of working with Oliver, including Jazz Casual."
+  },
+  "magee-sugar-foot": {
+    "author": "Jeffrey Magee",
+    "title": "Sugar Foot Stomp — Fletcher Henderson (1925)",
+    "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Sugar-Foot-Stomp_Magee.pdf",
+    "notes": "BOOK-SOURCES.md#magee-on-sugar-foot-stomp",
+    "access": "National Recording Registry essay. Local Volume 1 notes apply its discussion of Don Redman’s arrangement to the Oliver comparison."
+  },
+  "lahm-hot-five": {
+    "author": "Louis Armstrong House Museum",
+    "title": "Birth of the Hot",
+    "url": "https://www.louisarmstronghouse.org/virtual-exhibits/hot-five-centennial-celebration-part-1-birth-of-the-hot/",
+    "notes": "people/louis-armstrong-first-person-research.md",
+    "access": "Combines Hardin’s, Armstrong’s, and Ory’s recollections. Check the complete Hardin tapes for quotations."
+  },
+  "lahm-voa-1956": {
+    "author": "Louis Armstrong and Willis Conover",
+    "title": "Voice of America programs (July 1956)",
+    "url": "https://www.louisarmstronghouse.org/virtual-exhibits/hot-five-centennial-celebration-part-8-louis-spins-records-for-the-voice-of-america-july-1956/",
+    "notes": "people/louis-armstrong-first-person-research.md",
+    "access": "Museum exhibit with audio excerpts, including LAHM 1993.1.11–12. The pilot draws on the published account. Direct audition is pending."
+  },
+  "grand-forks-1957": {
+    "author": "Larry Lubenow and the Grand Forks Herald",
+    "title": "Little Rock coverage and signed draft (September 1957)",
+    "url": "https://virtualexhibits.louisarmstronghouse.org/2025/09/17/solid-satchmo-louis-armstrong-grand-forks-herald-coverage-of-louis-armstrong-and-little-rock/amp/",
+    "notes": "people/louis-armstrong-first-person-research.md",
+    "access": "Museum presentation reproduces the contemporary reporting and handwritten endorsement."
+  },
+  "lahm-whistle": {
+    "author": "Louis Armstrong",
+    "title": "Armstrong’s Personal Recordings, LAHM 1987.2.58",
+    "url": "https://www.louisarmstronghouse.org/virtual-exhibits/armstrongs-personal-recordings-louis-armstrongs-final-tapes-part-3/",
+    "notes": "people/louis-armstrong-first-person-research.md",
+    "access": "Reproduction of Armstrong’s reel contents sheet. It establishes his assertion about the whistle. Check a session source for personnel."
+  },
+  "volume-02-sessions": {
+    "author": "Jazz History project",
+    "title": "Volume 2 book notes",
+    "notes": "volume-02/book-notes.md",
+    "access": "Local synthesis. The individual guide entries retain their session and discography references."
+  },
+  "lahm-reels": {
+    "author": "Louis Armstrong House Museum",
+    "title": "Hot Five centennial part 10",
+    "url": "https://virtualexhibits.louisarmstronghouse.org/2026/01/07/hot-five-centennial-celebration-part-10-later-reissues-in-the-lp-and-cd-era/",
+    "notes": "people/louis-armstrong-first-person-research.md",
+    "access": "The museum traces Armstrong’s late dubbing of Hot Five reissues through his own catalog."
+  }
+}

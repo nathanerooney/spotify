@@ -1,10 +1,10 @@
 {
-  "state": "recording-review",
+  "state": "recording-review-complete",
   "name": "Jazz History Vol. 17 — 1953",
   "description": "A small band in a large room. Hear the quartet at a college, the quintet in Toronto and new work from Paris and Tokyo.",
   "account": "nathan_rooney",
   "researchCount": 89,
-  "matchedCount": 77,
+  "matchedCount": 80,
   "entries": [
     {
       "guide": 1,
@@ -118,7 +118,8 @@
       "status": "edition-open",
       "spotifyPosition": null,
       "spotify": null,
-      "note": "Prestige prEP 1322 matrix 419 is documented. Spotify title and artist searches yielded no Sam Most transfer."
+      "note": "Fresh Sound FSRCD 1155 documents a 2:37 transfer. Its notes give a different recording chronology from the Prestige session index. Neither the title nor the compilation search found a matching Spotify transfer.",
+      "verificationSource": "https://www.freshsoundrecords.com/sam-most-albums/57380-undercurrent-blues-sam-most-sextettes-1952-1954-prestige-debut-vanguard-sessions.html"
     },
     {
       "guide": 6,
@@ -437,8 +438,8 @@
       "status": "edition-open",
       "spotifyPosition": null,
       "spotify": null,
-      "note": "Target is Birdland, March 21, with Mingus and Haynes. Inner Fires is April 5 at Club Kavakos. The Amazing Bud Powell is an August studio take. No ESP Spring Broadcasts Spotify transfer surfaced.",
-      "verificationSource": "https://www.jazzdisco.org/bud-powell/catalog/"
+      "note": "ESP Spring Broadcasts 1953 documents the March 21 performance. Searches returned Inner Fires, Blue Note and Massey Hall versions from other sessions.",
+      "verificationSource": "https://www.allmusic.com/album/spring-broadcasts-1953-mw0000433498"
     },
     {
       "guide": 19,
@@ -451,7 +452,7 @@
       "status": "edition-open",
       "spotifyPosition": null,
       "spotify": null,
-      "note": "Target is the same March 21 Birdland trio broadcast as guide 18. Exclude the Massey Hall, Inner Fires and Essen performances. No target transfer surfaced.",
+      "note": "ESP Spring Broadcasts 1953 is the release lead for the March 21 Birdland trio broadcast. The Spotify results were studio, Toronto or Essen recordings, or lacked a link to that broadcast.",
       "verificationSource": "https://www.jazzdisco.org/bud-powell/catalog/"
     },
     {
@@ -490,8 +491,8 @@
       "status": "edition-open",
       "spotifyPosition": null,
       "spotify": null,
-      "note": "The March 30 Lighthouse performance is on Vantage NOCD-5629 and Holiday Flight. Spotify results did not establish that concert. The cached Storyville medley is a different recording.",
-      "verificationSource": "https://www.jazzdisco.org/sonny-clark/catalog/"
+      "note": "Holiday Flight and Vantage NOCD-5629 document the March 30 Lighthouse performance. Spotify’s Two Altos candidate lacks a link to that concert.",
+      "verificationSource": "https://jazzshiryokan.net/jazzDB/disc_detail.php?recordID=R6995"
     },
     {
       "guide": 22,
@@ -935,11 +936,24 @@
       "artist": "Charlie Parker Quartet with Gil Evans Orchestra",
       "edition": "Verve (J) J00J 29001/10 · 1238-1",
       "source": "https://www.jazzdisco.org/verve-records/discography-1953/",
-      "status": "edition-open",
-      "spotifyPosition": null,
-      "spotify": null,
-      "note": "Verve labels the specified 1238-1 a false start. Take 7 is the full Mercury/Clef master and would be a change of take.",
-      "verificationSource": "https://music.apple.com/us/album/bird-the-complete-charlie-parker-on-verve/1427831174"
+      "status": "matched",
+      "spotifyPosition": 35,
+      "spotify": {
+        "uri": "spotify:track:23oI6KSH9EsKtCjb4oqU2p",
+        "title": "In The Still Of The Night - Take 7 / Master",
+        "artists": [
+          "Charlie Parker"
+        ],
+        "album": "The Magnificent Charlie Parker",
+        "albumReleaseDate": "1955-01-01",
+        "durationMs": 202709,
+        "isrc": "USPR35302101",
+        "playable": true,
+        "url": "https://open.spotify.com/track/23oI6KSH9EsKtCjb4oqU2p"
+      },
+      "note": "Selected the authorized complete take 7, matrix 1238-7. Spotify explicitly labels it Take 7 / Master. The guide’s 1238-1 is a false start.",
+      "verificationSource": "https://www.jazzdisco.org/verve-records/discography-1953/",
+      "selectedEdition": "Mercury 11100 / Clef MGC-646 · 1238-7"
     },
     {
       "guide": 40,
@@ -950,7 +964,7 @@
       "edition": "Blue Note 1623,  BLP 5030 · BN489-1 tk.2",
       "source": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/",
       "status": "matched",
-      "spotifyPosition": 35,
+      "spotifyPosition": 36,
       "spotify": {
         "uri": "spotify:track:1zbdkRBL0sRLUbykAxAhhC",
         "title": "Bellarosa",
@@ -975,7 +989,7 @@
       "edition": "Blue Note 1622,  45-1647 · BN492-0 tk.9",
       "source": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/",
       "status": "matched",
-      "spotifyPosition": 36,
+      "spotifyPosition": 37,
       "spotify": {
         "uri": "spotify:track:5bSgKGVTfVVvZYMAmmz1ds",
         "title": "Brownie Speaks",
@@ -1002,7 +1016,7 @@
       "status": "edition-open",
       "spotifyPosition": null,
       "spotify": null,
-      "note": "The Spotify West Coast Live track is June 12. The June 16 session appears separately in the discography and on the Fresh Sound release. No confirmed June 16 Spotify URI was found.",
+      "note": "Fresh Sound FSR-CD 353 lists a June 16 release lead. Spotify’s West Coast Live result is the June 12 performance, and a search for the Fresh Sound edition found no usable transfer.",
       "verificationSource": "https://www.freshsoundrecords.com/stan-getz-chet-baker-albums/6307-live-at-the-haig-1953.html"
     },
     {
@@ -1014,7 +1028,7 @@
       "edition": "Blue Note BLP 5028,  BLP 1505 · BN504-0 tk.5",
       "source": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/",
       "status": "matched",
-      "spotifyPosition": 37,
+      "spotifyPosition": 38,
       "spotify": {
         "uri": "spotify:track:54wh7Eme9lk3LCCS68y5z4",
         "title": "Lover Man - Remastered 2001/Rudy Van Gelder Edition",
@@ -1039,7 +1053,7 @@
       "edition": "Blue Note 1621,  BLP 5028 · BN505-0 tk.6",
       "source": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/",
       "status": "matched",
-      "spotifyPosition": 38,
+      "spotifyPosition": 39,
       "spotify": {
         "uri": "spotify:track:3Dc3Mgpd1dUQXc4FWJZJcV",
         "title": "Turnpike - Remastered 2001/Rudy Van Gelder Edition",
@@ -1064,7 +1078,7 @@
       "edition": "Prestige 873,  45-174 · 499",
       "source": "https://www.jazzdisco.org/prestige-records/discography-1953/",
       "status": "matched",
-      "spotifyPosition": 39,
+      "spotifyPosition": 40,
       "spotify": {
         "uri": "spotify:track:3olBE3CiZfxTxNFd2YXOt8",
         "title": "The Queen's Fancy",
@@ -1089,7 +1103,7 @@
       "edition": "Prestige 882,  prEP 1325 · 500",
       "source": "https://www.jazzdisco.org/prestige-records/discography-1953/",
       "status": "matched",
-      "spotifyPosition": 40,
+      "spotifyPosition": 41,
       "spotify": {
         "uri": "spotify:track:2kKQv6ohP4VQPTH5f7idx9",
         "title": "Delaunay's Dilemma",
@@ -1114,7 +1128,7 @@
       "edition": "Prestige 882,  45-174 · 501",
       "source": "https://www.jazzdisco.org/prestige-records/discography-1953/",
       "status": "matched",
-      "spotifyPosition": 41,
+      "spotifyPosition": 42,
       "spotify": {
         "uri": "spotify:track:26ChYjh51u5WcbkloYRlUv",
         "title": "Autumn In New York",
@@ -1139,7 +1153,7 @@
       "edition": "Atlantic 1019,  EP 45-534 · 1087",
       "source": "https://www.jazzdisco.org/atlantic-records/discography-1953/",
       "status": "matched",
-      "spotifyPosition": 42,
+      "spotifyPosition": 43,
       "spotify": {
         "uri": "spotify:track:3I9bIBpfNWdCy0dlY8bj1C",
         "title": "Lucille (with Clyde McPhatter)",
@@ -1165,7 +1179,7 @@
       "edition": "Jubilee 5122 · New York master",
       "source": "https://vocalgroup.org/inductees/sonny-til-and-the-orioles/",
       "status": "matched",
-      "spotifyPosition": 43,
+      "spotifyPosition": 44,
       "spotify": {
         "uri": "spotify:track:0dbVxuUG4Mit3N8qKIF7zY",
         "title": "Crying in the Chapel",
@@ -1190,7 +1204,7 @@
       "edition": "Herald 416 · original hit",
       "source": "https://www.uncamarvy.com/FayeAdams/fayeadams.html",
       "status": "matched",
-      "spotifyPosition": 44,
+      "spotifyPosition": 45,
       "spotify": {
         "uri": "spotify:track:7mpJejP0BloOC9WocyKtfb",
         "title": "Shake a Hand",
@@ -1215,7 +1229,7 @@
       "edition": "Clef MGC-626,  MGC-724 · 1256-7",
       "source": "https://www.jazzdisco.org/verve-records/discography-1953/",
       "status": "matched",
-      "spotifyPosition": 45,
+      "spotifyPosition": 46,
       "spotify": {
         "uri": "spotify:track:0Ea2VQU9OnGRaFEe5M9299",
         "title": "Plymouth Rock",
@@ -1240,7 +1254,7 @@
       "edition": "Checker 780 · U-4394",
       "source": "https://www.78discography.com/Checker.htm",
       "status": "matched",
-      "spotifyPosition": 46,
+      "spotifyPosition": 47,
       "spotify": {
         "uri": "spotify:track:7gJ3JAoMSpIA68Ngn10DIt",
         "title": "Blues With A Feeling",
@@ -1265,7 +1279,7 @@
       "edition": "Verve MGV-8005,  825 671-2 · 1246-1",
       "source": "https://www.jazzdisco.org/verve-records/discography-1953/",
       "status": "matched",
-      "spotifyPosition": 47,
+      "spotifyPosition": 48,
       "spotify": {
         "uri": "spotify:track:5ODmgLPqhLqUiw7SdnejJ1",
         "title": "Chi-Chi - Take 1 / Alternate",
@@ -1289,11 +1303,24 @@
       "artist": "Charlie Parker Quartet",
       "edition": "Verve (J) J00J 29001/10,  825 671-2 · 1249-1",
       "source": "https://www.jazzdisco.org/verve-records/discography-1953/",
-      "status": "edition-open",
-      "spotifyPosition": null,
-      "spotify": null,
-      "note": "Verve indexes 1249-1 as a 14-second false start. The third take is the full Clef master. The listening notes describe a complete performance.",
-      "verificationSource": "https://music.apple.com/us/album/bird-the-complete-charlie-parker-on-verve/1427831174"
+      "status": "matched",
+      "spotifyPosition": 49,
+      "spotify": {
+        "uri": "spotify:track:38V109PTsPYGlnVQZ1F8rz",
+        "title": "Confirmation",
+        "artists": [
+          "Charlie Parker"
+        ],
+        "album": "Bird: The Complete Charlie Parker On Verve",
+        "albumReleaseDate": "1990-10-25",
+        "durationMs": 178533,
+        "isrc": "USPR35300011",
+        "playable": true,
+        "url": "https://open.spotify.com/track/38V109PTsPYGlnVQZ1F8rz"
+      },
+      "note": "Selected the authorized complete Clef master 1249-3 from Bird: The Complete Charlie Parker On Verve. The same set separately labels takes 1 and 2 as false starts.",
+      "verificationSource": "https://music.apple.com/us/album/bird-the-complete-charlie-parker-on-verve/1427831174",
+      "selectedEdition": "Clef MGC-157 · 1249-3"
     },
     {
       "guide": 55,
@@ -1304,7 +1331,7 @@
       "edition": "Norgran MGN-1000,  MGN-1087 · 1243-4",
       "source": "https://www.jazzdisco.org/verve-records/discography-1953/",
       "status": "matched",
-      "spotifyPosition": 48,
+      "spotifyPosition": 50,
       "spotify": {
         "uri": "spotify:track:7yFlpbkMRGJB8d40jkg89C",
         "title": "Spring Is Here",
@@ -1329,7 +1356,7 @@
       "edition": "Atlantic 1006,  EP 45-534 · 1105",
       "source": "https://www.jazzdisco.org/atlantic-records/discography-1953/",
       "status": "matched",
-      "spotifyPosition": 49,
+      "spotifyPosition": 51,
       "spotify": {
         "uri": "spotify:track:4cOXb4P2Ri6AMVQqfICPRY",
         "title": "Money Honey",
@@ -1356,7 +1383,8 @@
       "status": "edition-open",
       "spotifyPosition": null,
       "spotify": null,
-      "note": "Blue Note lists BN509-1 take 9 without an issue. Spotify has the unmarked recording and two alternates, but no matrix link to take 9 was established."
+      "note": "The RVG reissue carries the standard performance and two alternates. The session index lists BN509-1 take 9 without a release. No source tied one of the three digital tracks to that matrix.",
+      "verificationSource": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/"
     },
     {
       "guide": 58,
@@ -1367,7 +1395,7 @@
       "edition": "Blue Note 1628,  BLP 5041 · BN516-0 tk.27",
       "source": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/",
       "status": "matched",
-      "spotifyPosition": 50,
+      "spotifyPosition": 52,
       "spotify": {
         "uri": "spotify:track:5rpBl3Tc0sFU3DG7W6NseT",
         "title": "Glass Enclosure - Rudy Van Gelder/24 Bit Mastering/1998 Digital Remaster",
@@ -1392,7 +1420,7 @@
       "edition": "516",
       "source": "https://www.jazzdisco.org/prestige-records/discography-1953/",
       "status": "matched",
-      "spotifyPosition": 51,
+      "spotifyPosition": 53,
       "spotify": {
         "uri": "spotify:track:3e7P6sc3Lh26YpEVq4uh9A",
         "title": "Variations on a Motive by Bud",
@@ -1417,7 +1445,7 @@
       "edition": "Blue Note BLP 7026,  BLP 1207 · BN520-1 tk.8",
       "source": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/",
       "status": "matched",
-      "spotifyPosition": 52,
+      "spotifyPosition": 54,
       "spotify": {
         "uri": "spotify:track:4wKBgfRjc3KRfb2iC7sfb9",
         "title": "Black And Blue",
@@ -1442,7 +1470,7 @@
       "edition": "Blue Note 45-1648,  BLP 5032 · BN525-1 tk.9",
       "source": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/",
       "status": "matched",
-      "spotifyPosition": 53,
+      "spotifyPosition": 55,
       "spotify": {
         "uri": "spotify:track:6ABclPmvU5IqnCceELtu0C",
         "title": "Hymn Of The Orient - Remastered",
@@ -1467,7 +1495,7 @@
       "edition": "Blue Note BLP 5032,  BLP 1526 · BN527-1 tk.21",
       "source": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/",
       "status": "matched",
-      "spotifyPosition": 54,
+      "spotifyPosition": 56,
       "spotify": {
         "uri": "spotify:track:5NcV6aPpb26J2oz66sFF06",
         "title": "Cherokee",
@@ -1492,7 +1520,7 @@
       "edition": "Blue Note 45-1648,  BLP 5032 · BN528-0 tk.23",
       "source": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/",
       "status": "matched",
-      "spotifyPosition": 55,
+      "spotifyPosition": 57,
       "spotify": {
         "uri": "spotify:track:5yiImOvhyoK3QXUHVWcUUl",
         "title": "Easy Living",
@@ -1517,7 +1545,7 @@
       "edition": "Clef MGC-611,  MGC-727 · 1288-7",
       "source": "https://www.jazzdisco.org/verve-records/discography-1953/",
       "status": "matched",
-      "spotifyPosition": 56,
+      "spotifyPosition": 58,
       "spotify": {
         "uri": "spotify:track:7IDh1EW64Vp7WOiOCrkGqd",
         "title": "Air Mail Special",
@@ -1541,11 +1569,23 @@
       "artist": "Annie Ross",
       "edition": "mr517",
       "source": "https://www.jazzdisco.org/prestige-records/discography-1953/",
-      "status": "edition-open",
-      "spotifyPosition": null,
-      "spotify": null,
-      "note": "The September 14 Stockholm vocal is mr517, released on The Bebop Singers. Several Spotify results lack that session credit or credit a different orchestra.",
-      "verificationSource": "https://www.jazzdisco.org/annie-ross/catalog/"
+      "status": "matched",
+      "spotifyPosition": 59,
+      "spotify": {
+        "uri": "spotify:track:0HiCCAYLiqH2IwwZFiDMCo",
+        "title": "Jackie",
+        "artists": [
+          "Annie Ross with Gigi Gryce Orchestra"
+        ],
+        "album": "Swingin' In Sweden",
+        "albumReleaseDate": "2012-09-17",
+        "durationMs": 163182,
+        "isrc": "SEPQA1200673",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0HiCCAYLiqH2IwwZFiDMCo"
+      },
+      "note": "The Spotify Swingin’ In Sweden reissue puts Jackie alongside The Song Is You by the same credited ensemble. This pair matches Metronome B 647, recorded September 14 in Stockholm. The reissue’s orchestra credit differs from the sessionography. The match is based on the paired sides.",
+      "verificationSource": "https://www.jazzdisco.org/prestige-records/discography-1953/"
     },
     {
       "guide": 66,
@@ -1558,7 +1598,7 @@
       "status": "edition-open",
       "spotifyPosition": null,
       "spotify": null,
-      "note": "A single-title Spotify lead exists, but no confirmation that it contains both sides from C1318-4. Keep the complete performance together.",
+      "note": "Clef 89098 splits the complete master C1318-4 across two sides. The single-title Spotify lead could not be validated, so neither complete playback nor availability is established.",
       "verificationSource": "https://jazzcodex.com/albums/johnny-hodges-and-his-orchestra-johnnys-blues/"
     },
     {
@@ -1572,7 +1612,8 @@
       "status": "edition-open",
       "spotifyPosition": null,
       "spotify": null,
-      "note": "Vogue matrix 53V4745 is documented on the Paris release. No matching Spotify transfer surfaced under either spelling."
+      "note": "Contemporary C3502 is a second release lead for Lionel Hampton’s 53V4745. Spotify’s Blues for Panassié is by Don Byas and dates to 1947. No Hampton transfer was confirmed.",
+      "verificationSource": "https://www.jazzdisco.org/contemporary-records/discography-1953-1954/"
     },
     {
       "guide": 68,
@@ -1583,7 +1624,7 @@
       "edition": "Vogue (F) EPL 7062 · 53V4659-1",
       "source": "https://www.jazzdisco.org/prestige-records/discography-1953/",
       "status": "matched",
-      "spotifyPosition": 57,
+      "spotifyPosition": 60,
       "spotify": {
         "uri": "spotify:track:0tW9SB3m3b4kgQgF9tahJv",
         "title": "Conception - Master take",
@@ -1608,7 +1649,7 @@
       "edition": "514",
       "source": "https://www.jazzdisco.org/prestige-records/discography-1953/",
       "status": "matched",
-      "spotifyPosition": 58,
+      "spotifyPosition": 61,
       "spotify": {
         "uri": "spotify:track:04wZpTU8154SvlEPSCaOa2",
         "title": "This Is Always",
@@ -1633,7 +1674,7 @@
       "edition": "Prestige 874,  45-173 · 510",
       "source": "https://www.jazzdisco.org/prestige-records/discography-1953/",
       "status": "matched",
-      "spotifyPosition": 59,
+      "spotifyPosition": 62,
       "spotify": {
         "uri": "spotify:track:5oxFlYbDqXE7wGZ2y1Ojbq",
         "title": "The Stopper",
@@ -1659,7 +1700,7 @@
       "edition": "Prestige prEP 1337,  PRLP 7029 · 512",
       "source": "https://www.jazzdisco.org/prestige-records/discography-1953/",
       "status": "matched",
-      "spotifyPosition": 60,
+      "spotifyPosition": 63,
       "spotify": {
         "uri": "spotify:track:7EY3dq49tlAwipl6zGIiQa",
         "title": "No Moe",
@@ -1685,7 +1726,7 @@
       "edition": "Vogue (F) LD 175 · (tk.1)",
       "source": "https://www.jazzdisco.org/prestige-records/discography-1953/",
       "status": "matched",
-      "spotifyPosition": 61,
+      "spotifyPosition": 64,
       "spotify": {
         "uri": "spotify:track:2ayL2AoOJK0jAc3NX6f5Z0",
         "title": "Minority - Master Take",
@@ -1711,7 +1752,7 @@
       "edition": "BN531-2 tk.19",
       "source": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/",
       "status": "matched",
-      "spotifyPosition": 62,
+      "spotifyPosition": 65,
       "spotify": {
         "uri": "spotify:track:1l2wHVYdXJIa16nbco9RFg",
         "title": "Timepiece",
@@ -1736,7 +1777,7 @@
       "edition": "Specialty 482 · New Orleans",
       "source": "https://www.blues.org/award-search/-em-the-things-that-i-used-to-do",
       "status": "matched",
-      "spotifyPosition": 63,
+      "spotifyPosition": 66,
       "spotify": {
         "uri": "spotify:track:3asn7uekg5NhvnjYH3c9PE",
         "title": "The Things That I Used To Do",
@@ -1761,7 +1802,7 @@
       "edition": "525",
       "source": "https://www.jazzdisco.org/prestige-records/discography-1953/",
       "status": "matched",
-      "spotifyPosition": 64,
+      "spotifyPosition": 67,
       "spotify": {
         "uri": "spotify:track:2HhpH5rwL0xNdKt4SJnQ4Q",
         "title": "My One And Only Love",
@@ -1788,8 +1829,8 @@
       "status": "edition-open",
       "spotifyPosition": null,
       "spotify": null,
-      "note": "Target is November 5 in Eugene with Chet Baker. The cached Dial/Spotify Cool Blues is the 1947 studio performance. The Baker title also appears in later European sessions.",
-      "verificationSource": "https://www.jazzdisco.org/chet-baker/discography/"
+      "note": "Definitive DRCD 11231 includes the 5:36 University of Oregon performance and dates it November 5. The available Spotify studio takes do not match that concert.",
+      "verificationSource": "https://www.freshsoundrecords.com/charlie-parker-chet-baker-albums/2261-complete-jam-sessions.html"
     },
     {
       "guide": 77,
@@ -1800,7 +1841,7 @@
       "edition": "Capitol · 11859-12",
       "source": "https://jazzdiscography.com/Artists/Sinatra/SinatraCD.php",
       "status": "matched",
-      "spotifyPosition": 65,
+      "spotifyPosition": 68,
       "spotify": {
         "uri": "spotify:track:0UgJXbeHm3KBKRaRyh7Tc2",
         "title": "I Get A Kick Out Of You",
@@ -1825,7 +1866,7 @@
       "edition": "Norgran MGN-22 · Radio Tokyo",
       "source": "https://www.jazzdisco.org/toshiko-akiyoshi/discography/",
       "status": "matched",
-      "spotifyPosition": 66,
+      "spotifyPosition": 69,
       "spotify": {
         "uri": "spotify:track:5bDXbl0MDmrXkGOgVDOXzK",
         "title": "What Is This Thing Called Love?",
@@ -1850,7 +1891,7 @@
       "edition": "Blue Note 1626,  BLP 5034 · BN533-0 tk.1",
       "source": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/",
       "status": "matched",
-      "spotifyPosition": 67,
+      "spotifyPosition": 70,
       "spotify": {
         "uri": "spotify:track:3eP4tzzR5OIO15XzdTo6Fh",
         "title": "Message From Kenya - Remastered",
@@ -1875,7 +1916,7 @@
       "edition": "Blue Note 1625,  BLP 5034 · BN534-2 tk.6",
       "source": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/",
       "status": "matched",
-      "spotifyPosition": 68,
+      "spotifyPosition": 71,
       "spotify": {
         "uri": "spotify:track:59SgNbsj3NHKPjMApBmWHU",
         "title": "Opus De Funk - Remastered",
@@ -1900,7 +1941,7 @@
       "edition": "Norgran 115,  MGN-1001 · 1364-3",
       "source": "https://www.jazzdisco.org/verve-records/discography-1953/",
       "status": "matched",
-      "spotifyPosition": 69,
+      "spotifyPosition": 72,
       "spotify": {
         "uri": "spotify:track:4GexggWZGdd0ER5wBAtuwF",
         "title": "Tenderly",
@@ -1925,7 +1966,7 @@
       "edition": "Norgran 103 · 1365-1",
       "source": "https://www.jazzdisco.org/verve-records/discography-1953/",
       "status": "matched",
-      "spotifyPosition": 70,
+      "spotifyPosition": 73,
       "spotify": {
         "uri": "spotify:track:21UJyo1YGUlm0G8BpaljTf",
         "title": "Jive At Six",
@@ -1950,7 +1991,7 @@
       "edition": "Norgran MGN-2,  MGN-1050 · 1368-7 / 63VK624",
       "source": "https://www.jazzdisco.org/verve-records/discography-1953/",
       "status": "matched",
-      "spotifyPosition": 71,
+      "spotifyPosition": 74,
       "spotify": {
         "uri": "spotify:track:6nxeNIU4meNfpJe9120CjL",
         "title": "It Don't Mean A Thing (If It Ain't Got That Swing)",
@@ -1976,7 +2017,7 @@
       "edition": "Clef 89120,  MGC-626 · 1407-6",
       "source": "https://www.jazzdisco.org/verve-records/discography-1953/",
       "status": "matched",
-      "spotifyPosition": 72,
+      "spotifyPosition": 75,
       "spotify": {
         "uri": "spotify:track:1oOtyv8EtOxCo0uvaiKadT",
         "title": "Cherry Point",
@@ -2001,7 +2042,7 @@
       "edition": "Clef 89112,  MGC-626 · 1406-2",
       "source": "https://www.jazzdisco.org/verve-records/discography-1953/",
       "status": "matched",
-      "spotifyPosition": 73,
+      "spotifyPosition": 76,
       "spotify": {
         "uri": "spotify:track:1W1KhKsNjWqlhvxPW1FbQM",
         "title": "Softly, With Feeling",
@@ -2026,7 +2067,7 @@
       "edition": "Fantasy EP 4055,  LP 3-13 · 26588",
       "source": "https://www.jazzdisco.org/atlantic-records/discography-1953/",
       "status": "matched",
-      "spotifyPosition": 74,
+      "spotifyPosition": 77,
       "spotify": {
         "uri": "spotify:track:2dbg6fioacguRJj53d8bms",
         "title": "Laura - Live",
@@ -2054,7 +2095,7 @@
       "edition": "Prestige 880,  45-182 · 538",
       "source": "https://www.jazzdisco.org/prestige-records/discography-1953/",
       "status": "matched",
-      "spotifyPosition": 75,
+      "spotifyPosition": 78,
       "spotify": {
         "uri": "spotify:track:7ER9udeS50HoDaUU8Q9ZqJ",
         "title": "Parker's Mood - Remastered 2015",
@@ -2079,7 +2120,7 @@
       "edition": "Blue Note 1627,  BLP 5036 · BN543-0 (tk.1)",
       "source": "https://www.jazzdisco.org/blue-note-records/discography-1953-1954/",
       "status": "matched",
-      "spotifyPosition": 76,
+      "spotifyPosition": 79,
       "spotify": {
         "uri": "spotify:track:2bRslYNDsp94ttQdZuFiHB",
         "title": "Skylark",
@@ -2105,7 +2146,7 @@
       "edition": "Prestige prEP 1351,  PRLP-168 · 543",
       "source": "https://www.jazzdisco.org/prestige-records/discography-1953/",
       "status": "matched",
-      "spotifyPosition": 77,
+      "spotifyPosition": 80,
       "spotify": {
         "uri": "spotify:track:1vhacwDWeD92i8pDJ7Y5i1",
         "title": "Surrey With The Fringe On Top",

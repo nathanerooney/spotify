@@ -1,0 +1,1347 @@
+{
+  "state": "spotify-rate-limited",
+  "name": "Jazz History Vol. 16 — 1952",
+  "description": "Who owns the tune?. Hear a tenor solo acquire words and a small group make harmony without a piano.",
+  "account": "nathan_rooney",
+  "public": false,
+  "retryAfter": "2026-12-17T19:13:05.040Z",
+  "researchCount": 94,
+  "proposedGuideCount": 95,
+  "matchedCount": 23,
+  "entries": [
+    {
+      "guide": "1",
+      "id": "1952-01-03-heart-in-sorrow",
+      "date": "1952-01-03",
+      "artist": "Brownie McGhee",
+      "title": "Heart in Sorrow",
+      "edition": "Par Presentation PAR 1301 · 285",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1952/",
+      "status": "edition-open",
+      "note": "Folkways links are the 1958 performances. Seek Par Presentation PAR 1301, matrix 285."
+    },
+    {
+      "guide": "2",
+      "id": "1952-01-04-air-mail-special",
+      "date": "1952-01-04",
+      "artist": "Ella Fitzgerald with Ray Charles’s Chorus",
+      "title": "Air Mail Special",
+      "edition": "Decca 28126 · 82075",
+      "source": "https://www.jazzdiscography.com/Artists/ella-discography/ella-fitzgerald-releases.php",
+      "status": "matched",
+      "spotify": {
+        "uri": "spotify:track:1pmZWOaD7Plss3Iq0dEQNJ",
+        "title": "Air Mail Special",
+        "artists": [
+          "Ella Fitzgerald",
+          "The Ray Charles Singers"
+        ],
+        "album": "Lullabies Of Birdland",
+        "albumReleaseDate": "1955-01-01",
+        "durationMs": 182560,
+        "isrc": "USMC15182075",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1pmZWOaD7Plss3Iq0dEQNJ"
+      }
+    },
+    {
+      "guide": "3",
+      "id": "1952-01-06-jumpin-at-the-woodside",
+      "date": "1952-01-06",
+      "artist": "Art Pepper with Howard Rumsey’s Lighthouse All-Stars",
+      "title": "Jumpin’ At the Woodside",
+      "edition": "Documented session performance",
+      "source": "https://www.jazzdisco.org/art-pepper/discography/",
+      "status": "edition-open",
+      "note": "The January 6 performance is documented on Live At The Lighthouse ’52, Vantage NOCD-5630. The initial search yielded no match."
+    },
+    {
+      "guide": "4",
+      "id": "1952-01-11-all-the-things-you-are",
+      "date": "1952-01-11",
+      "artist": "Lars Gullin Quartet",
+      "title": "All the Things You Are",
+      "edition": "Prestige PRLP 133 · mr299-A",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1952/",
+      "status": "matched",
+      "spotify": {
+        "uri": "spotify:track:6INGM102VhPJBDemuCmfUp",
+        "title": "All the Things You Are",
+        "artists": [
+          "Lars Gullin"
+        ],
+        "album": "1951/52, Vol. 5 - First Walk",
+        "albumReleaseDate": "2002",
+        "durationMs": 189773,
+        "isrc": "SEPUC0281150",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6INGM102VhPJBDemuCmfUp"
+      }
+    },
+    {
+      "guide": "5",
+      "id": "1952-01-13-a-pound-of-blues",
+      "date": "1952-01-13",
+      "artist": "Johnny Hodges and His Orchestra",
+      "title": "A Pound of Blues",
+      "edition": "Mercury 8961,  MGC-111 · 657-7",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1952/",
+      "status": "matched",
+      "spotify": {
+        "uri": "spotify:track:3KpHKJgmQf055uiX7NwLuZ",
+        "title": "A Pound Of Blues",
+        "artists": [
+          "Johnny Hodges & His Orchestra"
+        ],
+        "album": "Collates",
+        "albumReleaseDate": "1951-07-12",
+        "durationMs": 191133,
+        "isrc": "USGR10401582",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3KpHKJgmQf055uiX7NwLuZ"
+      }
+    },
+    {
+      "guide": "6",
+      "id": "1952-01-17-day-dream",
+      "date": "1952-01-17",
+      "artist": "Johnny Hodges and His Orchestra",
+      "title": "Day Dream",
+      "edition": "Norgran MGN-1004 · 661-2",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1952/",
+      "status": "edition-open",
+      "note": "Seek the 1952 Day Dream on Memories of Ellington or In a Mellow Tone, matrix 661-2. The Passion Flower result is the earlier 1941 recording, and the Johnny Hodges With Billy Strayhorn result is later."
+    },
+    {
+      "guide": "7",
+      "id": "1952-01-17-sure-thing",
+      "date": "1952-01-17",
+      "artist": "Count Basie and His Orchestra",
+      "title": "Sure Thing",
+      "edition": "666-4",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1952/",
+      "status": "matched",
+      "spotify": {
+        "uri": "spotify:track:5IvisbL3a3hUK48oHkezZe",
+        "title": "Sure Thing",
+        "artists": [
+          "Count Basie"
+        ],
+        "album": "The Complete Clef & Verve Fifties Studio Recordings",
+        "albumReleaseDate": "2005-06-27",
+        "durationMs": 183240,
+        "isrc": "USGR10500348",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5IvisbL3a3hUK48oHkezZe"
+      }
+    },
+    {
+      "guide": "8",
+      "id": "1952-01-18-wheel-of-fortune",
+      "date": "1952-01-18",
+      "artist": "Dinah Washington",
+      "title": "Wheel of Fortune",
+      "edition": "Mercury 8267,  MG-20585 · 4731-9B",
+      "source": "https://www.jazzdisco.org/mercury-records/discography-1952/",
+      "status": "matched",
+      "spotify": {
+        "uri": "spotify:track:65HN23yfHjdKyAiBt0Ho1l",
+        "title": "Wheel Of Fortune",
+        "artists": [
+          "Dinah Washington",
+          "Jimmy Cobb's Orchestra"
+        ],
+        "album": "The Fabulous Miss D! The Keynote, Decca And Mercury Singles 1943-1953",
+        "albumReleaseDate": "2010-11-30",
+        "durationMs": 134653,
+        "isrc": "USPR35200002",
+        "playable": true,
+        "url": "https://open.spotify.com/track/65HN23yfHjdKyAiBt0Ho1l"
+      }
+    },
+    {
+      "id": "1952-01-18-si-tu-vois-ma-mere",
+      "guide": "8a",
+      "date": "1952-01-18",
+      "artist": "Sidney Bechet with Claude Luter and His Orchestra",
+      "title": "Si tu vois ma mère",
+      "edition": "Vogue 5076 · V 4202-1",
+      "source": "https://www.fremeaux.com/en/3003-sidney-bechet-the-quintessence-vol-2-3448960307123-fa3071.html",
+      "dateSource": "https://catalogue.bnf.fr/ark%3A/12148/cb38258135q",
+      "priorGuide": "Volume 15, guide 46",
+      "status": "matched",
+      "spotify": {
+        "uri": "spotify:track:5FWn20xrAQ1IdbA8Dml6pj",
+        "title": "Si tu vois ma mère - Slow",
+        "artists": [
+          "Sidney Bechet",
+          "Claude Luter et son orchestre"
+        ],
+        "album": "Les Années Bechet",
+        "albumReleaseDate": "1997-05-06",
+        "durationMs": 193573,
+        "isrc": "FRZ198900010",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5FWn20xrAQ1IdbA8Dml6pj"
+      }
+    },
+    {
+      "guide": "9",
+      "id": "1952-01-20-sweet-sixteen",
+      "date": "1952-01-20",
+      "artist": "Joe Turner with Vann \"Piano Man\" Walls’ Orchestra",
+      "title": "Sweet Sixteen",
+      "edition": "Atlantic 960,  EP 45-536 · 787",
+      "source": "https://www.jazzdisco.org/atlantic-records/discography-1952/",
+      "status": "matched",
+      "spotify": {
+        "uri": "spotify:track:7MRlhTejQ6u2ypT62xLU7r",
+        "title": "Sweet Sixteen (with Van Piano Man Walls Orchestra)",
+        "artists": [
+          "Big Joe Turner",
+          "Van 'Piano Man' Walls Orchestra"
+        ],
+        "album": "Shake Rattle & Rock",
+        "albumReleaseDate": "2007-10-30",
+        "durationMs": 175386,
+        "isrc": "USAT20000683",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7MRlhTejQ6u2ypT62xLU7r"
+      }
+    },
+    {
+      "guide": "10",
+      "id": "1952-01-21-jackie",
+      "date": "1952-01-21",
+      "artist": "Wardell Gray Los Angeles All Stars",
+      "title": "Jackie",
+      "edition": "Prestige 853,  prEP 1345 · 314",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1952/",
+      "status": "matched",
+      "spotify": {
+        "uri": "spotify:track:2Ydx4bKEzIbewFKlzpaGPO",
+        "title": "Jackie",
+        "artists": [
+          "Wardell Gray"
+        ],
+        "album": "Wardell Gray Memorial, Vol. 2",
+        "albumReleaseDate": "1955-01-01",
+        "durationMs": 150040,
+        "isrc": "USFI85200023",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2Ydx4bKEzIbewFKlzpaGPO"
+      }
+    },
+    {
+      "guide": "11",
+      "id": "1952-01-21-farmers-market",
+      "date": "1952-01-21",
+      "artist": "Wardell Gray Los Angeles All Stars",
+      "title": "Farmer’s Market",
+      "edition": "Prestige 770,  prEP 1345 · 315",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1952/",
+      "status": "matched",
+      "spotify": {
+        "uri": "spotify:track:4suB6lxqsfmpvVmeRppCmB",
+        "title": "Farmer's Market",
+        "artists": [
+          "Wardell Gray"
+        ],
+        "album": "Wardell Gray Memorial, Vol. 2",
+        "albumReleaseDate": "1955-01-01",
+        "durationMs": 165866,
+        "isrc": "USFI85200024",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4suB6lxqsfmpvVmeRppCmB"
+      }
+    },
+    {
+      "guide": "12",
+      "id": "1952-01-21-petite-fleur",
+      "date": "1952-01-21",
+      "artist": "Sidney Bechet All Stars",
+      "title": "Petite Fleur",
+      "edition": "Vogue 5119 · V 4176",
+      "source": "https://www.fremeaux.com/img/cms/Livret%2028P%20Sidney%20Bechet%20V2%20FA3071.pdf#page=4",
+      "status": "edition-open",
+      "note": "The 3:18 Vogue compilation performance credits Claude Luter, which differs from the January 21 All Stars. Seek the roughly 3:11 V 4176 first version on the Frémeaux or equivalent transfer. Do not settle it on duration alone."
+    },
+    {
+      "guide": "13",
+      "id": "1952-01-22-autumn-in-new-york",
+      "date": "1952-01-22",
+      "artist": "Charlie Parker with Joe Lippman Orchestra",
+      "title": "Autumn in New York",
+      "edition": "Mercury 11088,  MGC-609 · 677-4",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1952/",
+      "status": "matched",
+      "spotify": {
+        "uri": "spotify:track:4ZT1wFN9P9zXrbSIILe6v9",
+        "title": "Autumn In New York",
+        "artists": [
+          "Charlie Parker"
+        ],
+        "album": "Charlie Parker With Strings (Deluxe Edition)",
+        "albumReleaseDate": "2015-01-01",
+        "durationMs": 211453,
+        "isrc": "USPR35200109",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4ZT1wFN9P9zXrbSIILe6v9"
+      }
+    },
+    {
+      "guide": "14",
+      "id": "1952-01-22-stella-by-starlight",
+      "date": "1952-01-22",
+      "artist": "Charlie Parker with Joe Lippman Orchestra",
+      "title": "Stella by Starlight",
+      "edition": "Mercury 11089,  MGC-609 · 678-4",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1952/",
+      "status": "matched",
+      "spotify": {
+        "uri": "spotify:track:6cFKcs83T5WOWPDzuPLjZt",
+        "title": "Stella By Starlight",
+        "artists": [
+          "Charlie Parker"
+        ],
+        "album": "Charlie Parker With Strings (Deluxe Edition)",
+        "albumReleaseDate": "2015-01-01",
+        "durationMs": 178866,
+        "isrc": "USPR35200110",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6cFKcs83T5WOWPDzuPLjZt"
+      }
+    },
+    {
+      "guide": "15",
+      "id": "1952-01-24-ill-remember-april",
+      "date": "1952-01-24",
+      "artist": "The Dave Brubeck Quartet",
+      "title": "I’ll Remember April",
+      "edition": "Alto AL 711",
+      "source": "https://www.jazzdisco.org/dave-brubeck/discography/",
+      "status": "edition-open",
+      "note": "Use the January 24 Birdland aircheck on Modern Complex Dialogues. A 4:39 track on a broad compilation lacks a documented link to that date. The Fantasy trio recording is separate."
+    },
+    {
+      "guide": "16",
+      "id": "1952-01-26-they-cant-take-that-away-from-me",
+      "date": "1952-01-26",
+      "artist": "The Oscar Peterson Trio",
+      "title": "They Can’t Take That Away From Me",
+      "edition": "Mercury 89009,  MGC-119 · 693-3",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1952/",
+      "status": "matched",
+      "spotify": {
+        "uri": "spotify:track:7408PdUQmnzrsQ8731QP5g",
+        "title": "They Can't Take That Away From Me",
+        "artists": [
+          "Oscar Peterson"
+        ],
+        "album": "The Complete Mercury/Clef Recordings",
+        "albumReleaseDate": "2011-01-01",
+        "durationMs": 160586,
+        "isrc": "USGR10500674",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7408PdUQmnzrsQ8731QP5g"
+      }
+    },
+    {
+      "guide": "17",
+      "id": "1952-01-28-have-mercy-baby",
+      "date": "1952-01-28",
+      "artist": "The Dominoes",
+      "title": "Have Mercy Baby",
+      "edition": "Federal 12068 · Cincinnati session",
+      "source": "https://en.wikipedia.org/wiki/Have_Mercy_Baby",
+      "status": "matched",
+      "spotify": {
+        "uri": "spotify:track:6rx4dG09gLYCCIN8rqEBng",
+        "title": "Have Mercy Baby",
+        "artists": [
+          "Billy Ward & The Dominoes"
+        ],
+        "album": "After Hours: The King Records Story - Volume 1 (Original King Records Recordings)",
+        "albumReleaseDate": "2022-04-08",
+        "durationMs": 144280,
+        "isrc": "USACU0500244",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6rx4dG09gLYCCIN8rqEBng"
+      }
+    },
+    {
+      "guide": "18",
+      "id": "1952-02-13-5-10-15-hours",
+      "date": "1952-02-13",
+      "artist": "Ruth Brown",
+      "title": "5-10-15 Hours",
+      "edition": "Atlantic 962,  EP 45-505 · 804",
+      "source": "https://www.jazzdisco.org/atlantic-records/discography-1952/",
+      "status": "matched",
+      "spotify": {
+        "uri": "spotify:track:0w20j6tOA22U8Q8brOysGK",
+        "title": "5-10-15 Hours",
+        "artists": [
+          "Ruth Brown"
+        ],
+        "album": "Ruth Brown",
+        "albumReleaseDate": "1957",
+        "durationMs": 195466,
+        "isrc": "USAT20000148",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0w20j6tOA22U8Q8brOysGK"
+      }
+    },
+    {
+      "guide": "19",
+      "id": "1952-02-19-moodys-mood-for-love",
+      "date": "1952-02-19",
+      "artist": "King Pleasure",
+      "title": "Moody’s Mood for Love",
+      "edition": "Prestige 924,  45-744 · 330",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1952/",
+      "status": "edition-open",
+      "note": "The cached Golden Days track comes from the later remake. Seek the Prestige performance with Blossom Dearie on King Pleasure Sings / Annie Ross Sings under “I’m In The Mood For Love.”"
+    },
+    {
+      "guide": "20",
+      "id": "1952-02-29-love-is-here-to-stay",
+      "date": "1952-02-29",
+      "artist": "Dizzy Gillespie Quintet",
+      "title": "Love Is Here to Stay",
+      "edition": "Atlantic 966,  EP 45-521 · 808",
+      "source": "https://www.jazzdisco.org/atlantic-records/discography-1952/",
+      "status": "matched",
+      "spotify": {
+        "uri": "spotify:track:0BjZ8NyZQHy1eSNwtVD0nP",
+        "title": "Our Love Is Here to Stay",
+        "artists": [
+          "Dizzy Gillespie"
+        ],
+        "album": "Atlantic Records - In the Beginning",
+        "albumReleaseDate": "2019-01-18",
+        "durationMs": 165279,
+        "isrc": "USAT20501303",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0BjZ8NyZQHy1eSNwtVD0nP"
+      },
+      "note": "The Atlantic track is indexed as “Our Love Is Here to Stay.”"
+    },
+    {
+      "guide": "21",
+      "id": "1952-03-04-brown-gold",
+      "date": "1952-03-04",
+      "artist": "Art Pepper Quartet",
+      "title": "Brown Gold",
+      "edition": "Discovery 157,  EP 19 · D6001-7 / D6035",
+      "source": "https://www.jazzdisco.org/savoy-records/discography-1952/",
+      "status": "matched",
+      "spotify": {
+        "uri": "spotify:track:2CQ58RhyjlRjDcrptZaPGy",
+        "title": "Brown Gold",
+        "artists": [
+          "Art Pepper"
+        ],
+        "album": "The Discovery Sessions",
+        "albumReleaseDate": "1999-09-21",
+        "durationMs": 143973,
+        "isrc": "USSJ19900223",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2CQ58RhyjlRjDcrptZaPGy"
+      }
+    },
+    {
+      "guide": "22",
+      "id": "1952-03-04-surf-ride",
+      "date": "1952-03-04",
+      "artist": "Art Pepper Quartet",
+      "title": "Surf Ride",
+      "edition": "Discovery 158,  EP 19 · D6003-5 / D6037",
+      "source": "https://www.jazzdisco.org/savoy-records/discography-1952/",
+      "status": "matched",
+      "spotify": {
+        "uri": "spotify:track:2GZYIauxdRFDVv9dVwxfr6",
+        "title": "Surf Ride",
+        "artists": [
+          "Art Pepper"
+        ],
+        "album": "On Savoy: Art Pepper",
+        "albumReleaseDate": "2022-10-21",
+        "durationMs": 173040,
+        "isrc": "USSJ19900225",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2GZYIauxdRFDVv9dVwxfr6"
+      }
+    },
+    {
+      "guide": "23",
+      "id": "1952-03-11-moonlight-in-vermont",
+      "date": "1952-03-11",
+      "artist": "Johnny Smith Quintet",
+      "title": "Moonlight in Vermont",
+      "edition": "Roost RLP 410,  RLP 2211 · R1108",
+      "source": "https://www.jazzdisco.org/stan-getz/discography/",
+      "status": "public-lead",
+      "lead": {
+        "note": "Lullaby of Birdland credits Stan Getz and Johnny Smith on the same track. Confirm Roost R1108 against the Smith session before selecting the URI.",
+        "url": "https://open.spotify.com/album/1VHNoV18FcZEj4aiV9xhg0"
+      }
+    },
+    {
+      "guide": "24",
+      "id": "1952-03-13-lawdy-miss-clawdy",
+      "date": "1952-03-13",
+      "artist": "Lloyd Price",
+      "title": "Lawdy Miss Clawdy",
+      "edition": "Specialty 428 · New Orleans J&M session",
+      "source": "https://geoffcabin.com/images/geoffcabin/Rock%20Beat%20Issue%2046.pdf#page=5",
+      "status": "pending-search"
+    },
+    {
+      "guide": "25",
+      "id": "1952-03-18-ting-a-ling",
+      "date": "1952-03-18",
+      "artist": "The Clovers",
+      "title": "Ting-A-Ling",
+      "edition": "Atlantic 969,  EP 45-537 · 822",
+      "source": "https://www.jazzdisco.org/atlantic-records/discography-1952/",
+      "status": "pending-search"
+    },
+    {
+      "guide": "26",
+      "id": "1952-03-18-i-played-the-fool",
+      "date": "1952-03-18",
+      "artist": "The Clovers",
+      "title": "I Played the Fool",
+      "edition": "Atlantic 977,  EP 45-504 · 821",
+      "source": "https://www.jazzdisco.org/atlantic-records/discography-1952/",
+      "status": "matched",
+      "spotify": {
+        "uri": "spotify:track:0PwcgTA5I7Rc6k16d1UqdB",
+        "title": "I Played the Fool",
+        "artists": [
+          "The Clovers"
+        ],
+        "album": "The Clovers",
+        "albumReleaseDate": "1956",
+        "durationMs": 173373,
+        "isrc": "USAT20105292",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0PwcgTA5I7Rc6k16d1UqdB"
+      }
+    },
+    {
+      "guide": "27",
+      "id": "1952-03-18-mambo-inn",
+      "date": "1952-03-18",
+      "artist": "Machito and His Afro-Cubans",
+      "title": "Mambo Inn",
+      "edition": "New York · March 18 performance",
+      "source": "https://violafair.com/hmrproject/b/bauza-mario.htm",
+      "status": "pending-search"
+    },
+    {
+      "guide": "28",
+      "id": "1952-03-21-ida-red",
+      "date": "1952-03-21",
+      "artist": "Chris Powell and the Five Blue Flames",
+      "title": "Ida Red",
+      "edition": "OKeh 6875 · CCO5322",
+      "source": "https://www.jazzdisco.org/clifford-brown/discography/",
+      "status": "pending-search"
+    },
+    {
+      "guide": "29",
+      "id": "1952-03-25-night-and-day",
+      "date": "1952-03-25",
+      "artist": "Charlie Parker with Joe Lippman Orchestra",
+      "title": "Night and Day",
+      "edition": "Mercury 11096,  MGC-609 · 756-5",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1952/",
+      "status": "pending-search"
+    },
+    {
+      "guide": "30",
+      "id": "1952-03-25-cool-mambo",
+      "date": "1952-03-25",
+      "artist": "Sonny Stitt Band",
+      "title": "Cool Mambo",
+      "edition": "Prestige 775,  PRLP 135 · 335",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1952/",
+      "status": "pending-search"
+    },
+    {
+      "guide": "31",
+      "id": "1952-03-26-east-of-the-sun",
+      "date": "1952-03-26",
+      "artist": "Billie Holiday and Her Orchestra",
+      "title": "East of the Sun",
+      "edition": "Mercury 89005,  MGC-118 · 764-3",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1952/",
+      "status": "pending-search"
+    },
+    {
+      "guide": "32",
+      "id": "1952-03-26-blue-moon",
+      "date": "1952-03-26",
+      "artist": "Billie Holiday and Her Orchestra",
+      "title": "Blue Moon",
+      "edition": "Mercury 89004,  MGC-118 · 765-1",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1952/",
+      "status": "matched",
+      "spotify": {
+        "uri": "spotify:track:1pZn8AX1WulW8IO338hE5D",
+        "title": "Blue Moon",
+        "artists": [
+          "Billie Holiday"
+        ],
+        "album": "Solitude",
+        "albumReleaseDate": "1956-01-01",
+        "durationMs": 207826,
+        "isrc": "USPR35200069",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1pZn8AX1WulW8IO338hE5D"
+      },
+      "note": "The 1952 Verve Blue Moon is distinct from the Dave Brubeck trio reading in Volume 13."
+    },
+    {
+      "guide": "33",
+      "id": "1952-03-26-solitude",
+      "date": "1952-03-26",
+      "artist": "Billie Holiday and Her Orchestra",
+      "title": "Solitude",
+      "edition": "Mercury 89005,  MGC-118 · 771-1",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1952/",
+      "status": "matched",
+      "spotify": {
+        "uri": "spotify:track:30QD4VRP9yEneOh0eGTrtJ",
+        "title": "Solitude",
+        "artists": [
+          "Billie Holiday"
+        ],
+        "album": "Solitude",
+        "albumReleaseDate": "1956-01-01",
+        "durationMs": 207600,
+        "isrc": "USPR35200072",
+        "playable": true,
+        "url": "https://open.spotify.com/track/30QD4VRP9yEneOh0eGTrtJ"
+      },
+      "note": "Use the Mercury performance on Verve’s Solitude, with code USPR35200072. The 1940s Decca version has separate codes."
+    },
+    {
+      "guide": "34",
+      "id": "1952-04-06-blue-marine",
+      "date": "1952-04-06",
+      "artist": "Dizzy Gillespie Quintet",
+      "title": "Blue Marine",
+      "edition": "Blue Star (F) BLP 6807 · 15176",
+      "source": "https://www.jazzdisco.org/atlantic-records/discography-1952/",
+      "status": "pending-search"
+    },
+    {
+      "guide": "35",
+      "id": "1952-04-tenderly",
+      "date": "1952-04",
+      "artist": "Billie Holiday and Her Orchestra",
+      "title": "Tenderly",
+      "edition": "Clef 89064,  MGC-144 · 787-3",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1952/",
+      "status": "pending-search"
+    },
+    {
+      "guide": "36",
+      "id": "1952-04-autumn-in-new-york",
+      "date": "1952-04",
+      "artist": "Billie Holiday and Her Orchestra",
+      "title": "Autumn in New York",
+      "edition": "Clef MGC-161,  MGC-686 · 790-1",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1952/",
+      "status": "matched",
+      "spotify": {
+        "uri": "spotify:track:6o5RbQYhmF4yRRw7ZArxGL",
+        "title": "Autumn In New York",
+        "artists": [
+          "Billie Holiday"
+        ],
+        "album": "Recital",
+        "albumReleaseDate": "1956-01-01",
+        "durationMs": 224333,
+        "isrc": "USPR35200080",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6o5RbQYhmF4yRRw7ZArxGL"
+      }
+    },
+    {
+      "guide": "37",
+      "id": "1952-05-09-dear-old-stockholm",
+      "date": "1952-05-09",
+      "artist": "Miles Davis Sextet",
+      "title": "Dear Old Stockholm",
+      "edition": "Blue Note 1595,  BLP 5013 · BN428-1 tk.2",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1951-1952/",
+      "status": "public-lead",
+      "lead": {
+        "note": "The Blue Note public listing is 4:12. Confirm it against BN428-1 and account metadata.",
+        "url": "https://open.spotify.com/track/5TLEotAuCGWRCMtgs2PLuW"
+      }
+    },
+    {
+      "guide": "38",
+      "id": "1952-05-09-wouldn-you-alternate-master",
+      "date": "1952-05-09",
+      "artist": "Miles Davis Sextet",
+      "title": "Would’n You (alternate master)",
+      "edition": "Blue Note BLP 1501,  CDP 7 81501 2 · BN431-2 tk.12",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1951-1952/",
+      "status": "pending-search",
+      "note": "Search for the Blue Note alternate master as “Would’n You” and “Woody’n You.” Require BN431-2, take 12, rather than the single master."
+    },
+    {
+      "guide": "39",
+      "id": "1952-05-09-yesterdays",
+      "date": "1952-05-09",
+      "artist": "Miles Davis Sextet",
+      "title": "Yesterdays",
+      "edition": "Blue Note 1596,  BLP 5013 · BN432-0 tk.14",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1951-1952/",
+      "status": "matched",
+      "spotify": {
+        "uri": "spotify:track:1NPbR9xEe9mtaW4wRkryPQ",
+        "title": "Yesterdays",
+        "artists": [
+          "Miles Davis"
+        ],
+        "album": "A Night of Miles Davis",
+        "albumReleaseDate": "2025-03-15",
+        "durationMs": 225146,
+        "isrc": "USBN28800204",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1NPbR9xEe9mtaW4wRkryPQ"
+      }
+    },
+    {
+      "guide": "40",
+      "id": "1952-05-12-juke",
+      "date": "1952-05-12",
+      "artist": "Little Walter and His Night Cats",
+      "title": "Juke",
+      "edition": "Checker 758 · May 12 Chess session",
+      "source": "https://campber.people.clemson.edu/chess1.html",
+      "status": "pending-search"
+    },
+    {
+      "guide": "41",
+      "id": "1952-05-13-embraceable-you",
+      "date": "1952-05-13",
+      "artist": "Bennie Green Quartet with Strings",
+      "title": "Embraceable You",
+      "edition": "Prestige 847,  prEP 1304 · 344",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1952/",
+      "status": "pending-search"
+    },
+    {
+      "guide": "42",
+      "id": "1952-05-my-song",
+      "date": "1952-05",
+      "artist": "Johnny Ace with the Beale Streeters",
+      "title": "My Song",
+      "edition": "Duke 102 · R-102-A",
+      "source": "https://www.bluesguitarinsider.com/blues-stories/blues-stories-the-late-great-johnny-ace",
+      "status": "pending-search"
+    },
+    {
+      "guide": "43",
+      "id": "1952-05-23-gators-groove",
+      "date": "1952-05-23",
+      "artist": "Willis Jackson and His Band",
+      "title": "Gator’s Groove",
+      "edition": "Atlantic 975,  LP 8013 · 844",
+      "source": "https://www.jazzdisco.org/atlantic-records/discography-1952/",
+      "status": "public-lead",
+      "lead": {
+        "note": "The original-era Atlantic collection has Gator’s Groove under Willis Jackson. Confirm the Atlantic 844 transfer.",
+        "url": "https://open.spotify.com/playlist/5Z6CnSNG7jmDkJ0K3Qvw3f"
+      }
+    },
+    {
+      "guide": "44",
+      "id": "1952-05-30-skippy",
+      "date": "1952-05-30",
+      "artist": "Thelonious Monk Sextet",
+      "title": "Skippy",
+      "edition": "Blue Note 1602,  BLP 1511 · BN434-1 tk.2",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1951-1952/",
+      "status": "public-lead",
+      "lead": {
+        "note": "Complete Jazz Series lists the May 30 session. Require BN434-1, take 2, and distinguish it from the other Skippy take.",
+        "url": "https://open.spotify.com/album/4ubJ3fUu8l3u77s7jWZBZx"
+      }
+    },
+    {
+      "guide": "45",
+      "id": "1952-05-30-hornin-in",
+      "date": "1952-05-30",
+      "artist": "Thelonious Monk Sextet",
+      "title": "Hornin’ in",
+      "edition": "Blue Note 1603,  BLP 1511 · BN435-3 tk.7",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1951-1952/",
+      "status": "public-lead",
+      "lead": {
+        "note": "The dated Complete Jazz Series track is a search lead. Require BN435-3, take 7.",
+        "url": "https://open.spotify.com/album/4ubJ3fUu8l3u77s7jWZBZx"
+      }
+    },
+    {
+      "guide": "46",
+      "id": "1952-05-30-lets-cool-one",
+      "date": "1952-05-30",
+      "artist": "Thelonious Monk Sextet",
+      "title": "Let’s Cool One",
+      "edition": "Blue Note 1602,  BLP 1511 · BN438-0 tk.11",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1951-1952/",
+      "status": "public-lead",
+      "lead": {
+        "note": "The dated Complete Jazz Series track is a search lead. Require BN438-0, take 11.",
+        "url": "https://open.spotify.com/album/4ubJ3fUu8l3u77s7jWZBZx"
+      }
+    },
+    {
+      "guide": "47",
+      "id": "1952-05-30-carolina-moon",
+      "date": "1952-05-30",
+      "artist": "Thelonious Monk Sextet",
+      "title": "Carolina Moon",
+      "edition": "Blue Note 1603,  BLP 1511 · BN437-0 tk.10",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1951-1952/",
+      "status": "public-lead",
+      "lead": {
+        "note": "The dated Complete Jazz Series track is a search lead. Require BN437-0, take 10.",
+        "url": "https://open.spotify.com/album/4ubJ3fUu8l3u77s7jWZBZx"
+      }
+    },
+    {
+      "guide": "48",
+      "id": "1952-06-10-godchild",
+      "date": "1952-06-10",
+      "artist": "Gerry Mulligan Trio",
+      "title": "Godchild",
+      "edition": "Documented session performance",
+      "source": "https://www.jazzdisco.org/pacific-jazz-records/discography-1952-1954/",
+      "status": "public-lead",
+      "lead": {
+        "note": "The public album credits the Gerry Mulligan Trio. Require the June 10 private session with Red Mitchell and Chico Hamilton.",
+        "url": "https://open.spotify.com/album/6JhAMF7jld721Vz77L0NrK"
+      }
+    },
+    {
+      "guide": "49",
+      "id": "1952-07-09-she-didnt-say-yes",
+      "date": "1952-07-09",
+      "artist": "Gerry Mulligan Quartet",
+      "title": "She Didn’t Say Yes",
+      "edition": "Pacific Jazz PJ-8",
+      "source": "https://www.jazzdisco.org/pacific-jazz-records/discography-1952-1954/",
+      "status": "pending-search"
+    },
+    {
+      "guide": "50",
+      "id": "1952-07-17-i-got-it-bad-and-that-aint-good",
+      "date": "1952-07-17",
+      "artist": "Johnny Hodges and His Orchestra",
+      "title": "I Got It Bad and That Ain’t Good",
+      "edition": "Norgran MGN-1004 · 800-1",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1952/",
+      "status": "pending-search"
+    },
+    {
+      "guide": "51",
+      "id": "1952-07-17-for-this-is-my-night-of-love",
+      "date": "1952-07-17",
+      "artist": "Johnny Hodges and His Orchestra",
+      "title": "For This Is My Night of Love",
+      "edition": "Norgran MGN-1024 · 798-4",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1952/",
+      "status": "pending-search"
+    },
+    {
+      "guide": "52",
+      "id": "1952-07-27-stormy-weather",
+      "date": "1952-07-27",
+      "artist": "Billie Holiday and Her Orchestra",
+      "title": "Stormy Weather",
+      "edition": "Clef 89064,  MGC-144 · 841-3",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1952/",
+      "status": "pending-search"
+    },
+    {
+      "guide": "53",
+      "id": "1952-07-31-cuban-nightingale",
+      "date": "1952-07-31",
+      "artist": "Joe Holiday Quintet",
+      "title": "Cuban Nightingale",
+      "edition": "350",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1952/",
+      "status": "pending-search"
+    },
+    {
+      "guide": "54",
+      "id": "1952-08-04-just-you-just-me",
+      "date": "1952-08-04",
+      "artist": "Lester Young with the Oscar Peterson Trio",
+      "title": "Just You, Just Me",
+      "edition": "Norgran MGN-5,  MGN-1054 · 884-1",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1952/",
+      "status": "pending-search",
+      "note": "August 4, 1952 session anchor is The President Plays With The Oscar Peterson Trio or the Verve Pres And Teddy And Oscar collection."
+    },
+    {
+      "guide": "55",
+      "id": "1952-08-04-these-foolish-things",
+      "date": "1952-08-04",
+      "artist": "Lester Young with the Oscar Peterson Trio",
+      "title": "These Foolish Things",
+      "edition": "Norgran MGN-1005 · 887-1",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1952/",
+      "status": "pending-search",
+      "note": "Avoid the cached Aladdin These Foolish Things, an earlier session. Seek Norgran 887-1 from August 4, 1952."
+    },
+    {
+      "guide": "56",
+      "id": "1952-08-04-stardust",
+      "date": "1952-08-04",
+      "artist": "Lester Young with the Oscar Peterson Trio",
+      "title": "Stardust",
+      "edition": "Norgran MGN-1005 · 889-1",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1952/",
+      "status": "matched",
+      "spotify": {
+        "uri": "spotify:track:5gHPj9g3L9e2cu81LZUc5F",
+        "title": "Stardust",
+        "artists": [
+          "Lester Young",
+          "Oscar Peterson Trio"
+        ],
+        "album": "The President Plays With The Oscar Peterson Trio",
+        "albumReleaseDate": "1959-06-02",
+        "durationMs": 212600,
+        "isrc": "USPR35252005",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5gHPj9g3L9e2cu81LZUc5F"
+      },
+      "note": "“Stardust” on The President Plays With The Oscar Peterson Trio is tied to the August 4 studio session, matrix 889-1."
+    },
+    {
+      "guide": "57",
+      "id": "1952-08-07-hey-miss-fannie",
+      "date": "1952-08-07",
+      "artist": "The Clovers",
+      "title": "Hey, Miss Fannie",
+      "edition": "Atlantic 977,  EP 45-504 · 874",
+      "source": "https://www.jazzdisco.org/atlantic-records/discography-1952/",
+      "status": "pending-search"
+    },
+    {
+      "guide": "58",
+      "id": "1952-08-13-hound-dog",
+      "date": "1952-08-13",
+      "artist": "Willie Mae “Big Mama” Thornton",
+      "title": "Hound Dog",
+      "edition": "Peacock 1612 · ACA 2258",
+      "source": "https://nwr-site-liner-notes.s3.amazonaws.com/80261.pdf#page=9",
+      "status": "pending-search"
+    },
+    {
+      "guide": "59",
+      "id": "1952-08-16-bernies-tune",
+      "date": "1952-08-16",
+      "artist": "Gerry Mulligan Quartet",
+      "title": "Bernie’s Tune",
+      "edition": "Pacific Jazz 601,  EP4-13 · PJ-206-3",
+      "source": "https://www.jazzdisco.org/pacific-jazz-records/discography-1952-1954/",
+      "status": "pending-search",
+      "note": "Use the August Pacific Jazz master. Check the personnel and duration if a later Gerry Mulligan version appears."
+    },
+    {
+      "guide": "60",
+      "id": "1952-08-16-lullaby-of-the-leaves",
+      "date": "1952-08-16",
+      "artist": "Gerry Mulligan Quartet",
+      "title": "Lullaby of the Leaves",
+      "edition": "Pacific Jazz 601,  EP4-13 · PJ-209-1",
+      "source": "https://www.jazzdisco.org/pacific-jazz-records/discography-1952-1954/",
+      "status": "public-lead",
+      "lead": {
+        "note": "The public Pacific Jazz album lists Lullaby of the Leaves with Chet Baker. Confirm PJ-209-1.",
+        "url": "https://open.spotify.com/album/2KwCgO4fksT3THnj5ofNa6"
+      }
+    },
+    {
+      "guide": "61",
+      "id": "1952-09-02-line-for-lyons",
+      "date": "1952-09-02",
+      "artist": "Gerry Mulligan Quartet",
+      "title": "Line for Lyons",
+      "edition": "Fantasy 522,  EP 4028 · 9258",
+      "source": "https://www.jazzdisco.org/fantasy-records/discography-1951-1952/",
+      "status": "pending-search",
+      "note": "Seek Fantasy 9258, with Chet Baker, Carson Smith and Chico Hamilton. The Paul Desmond Two of a Mind performance is from 1962."
+    },
+    {
+      "guide": "62",
+      "id": "1952-09-02-my-funny-valentine",
+      "date": "1952-09-02",
+      "artist": "Gerry Mulligan Quartet",
+      "title": "My Funny Valentine",
+      "edition": "Fantasy 525,  EP 4028 · 9266",
+      "source": "https://www.jazzdisco.org/fantasy-records/discography-1951-1952/",
+      "status": "pending-search",
+      "note": "Seek Fantasy 9266, the September 1952 instrumental. Do not substitute a later Chet Baker vocal."
+    },
+    {
+      "guide": "63",
+      "id": "1952-09-11-the-suns-gonna-shine-again",
+      "date": "1952-09-11",
+      "artist": "Ray Charles",
+      "title": "The Sun’s Gonna Shine Again",
+      "edition": "Atlantic 984,  LP 8025 · 890",
+      "source": "https://www.jazzdisco.org/atlantic-records/discography-1952/",
+      "status": "pending-search"
+    },
+    {
+      "guide": "64",
+      "id": "1952-09-11-jumpin-in-the-mornin",
+      "date": "1952-09-11",
+      "artist": "Ray Charles",
+      "title": "Jumpin’ in the Mornin’",
+      "edition": "Atlantic 984,  LP 8029 · 893",
+      "source": "https://www.jazzdisco.org/atlantic-records/discography-1952/",
+      "status": "pending-search"
+    },
+    {
+      "guide": "65",
+      "id": "1952-09-12-little-pony",
+      "date": "1952-09-12",
+      "artist": "Count Basie and His Orchestra",
+      "title": "Little Pony",
+      "edition": "Documented session performance",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1952/",
+      "status": "pending-search",
+      "note": "The guide specifies September 12, 1952. Avoid the more familiar July 1951 Columbia master."
+    },
+    {
+      "guide": "66",
+      "id": "1952-09-13-c-jam-blues",
+      "date": "1952-09-13",
+      "artist": "The Oscar Peterson Trio At JATP",
+      "title": "C Jam Blues",
+      "edition": "Mercury MG VOL.15",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1952/",
+      "status": "pending-search",
+      "note": "Require the September 13 JATP recording from the Oscar Peterson Trio including the audience."
+    },
+    {
+      "guide": "67",
+      "id": "1952-09-17-standing-around-crying",
+      "date": "1952-09-17",
+      "artist": "Muddy Waters and His Guitar",
+      "title": "Standing Around Crying",
+      "edition": "Chess · 7477",
+      "source": "https://campber.people.clemson.edu/chess1.html",
+      "status": "pending-search"
+    },
+    {
+      "guide": "68",
+      "id": "1952-09-18-isnt-it-romantic",
+      "date": "1952-09-18",
+      "artist": "Benny Carter and His Strings with the Oscar Peterson Quartet",
+      "title": "Isn’t It Romantic",
+      "edition": "Mercury 89026 · 871-7",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1952/",
+      "status": "pending-search",
+      "note": "Start with Benny Carter’s Norgran Alone Together, which contains matrix 871-7 with strings and Oscar Peterson."
+    },
+    {
+      "guide": "69",
+      "id": "1952-09-19-alone-together",
+      "date": "1952-09-19",
+      "artist": "Benny Carter and His Strings with the Oscar Peterson Quartet",
+      "title": "Alone Together",
+      "edition": "Verve 314 531 637-2 · 879-2",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1952/",
+      "status": "pending-search",
+      "note": "Use the same September strings sessions, matrix 879-2. A later Carter rendition with the same title is a separate recording."
+    },
+    {
+      "guide": "70",
+      "id": "1952-10-09-twisted",
+      "date": "1952-10-09",
+      "artist": "Annie Ross with Teacho Wiltshire and His Band",
+      "title": "Twisted",
+      "edition": "Prestige 794,  prEP 1301 · 363",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1952/",
+      "status": "pending-search",
+      "note": "The cached Three Mo’ Tenors recording is a later performance. The original is vocalese under Annie Ross with Teacho Wiltshire."
+    },
+    {
+      "guide": "71",
+      "id": "1952-10-09-farmers-market",
+      "date": "1952-10-09",
+      "artist": "Annie Ross with Teacho Wiltshire and His Band",
+      "title": "Farmer’s Market",
+      "edition": "Prestige 839,  prEP 1301 · 364",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1952/",
+      "status": "pending-search"
+    },
+    {
+      "guide": "72",
+      "id": "1952-10-09-safari",
+      "date": "1952-10-09",
+      "artist": "Horace Silver Trio",
+      "title": "Safari",
+      "edition": "Blue Note 1608,  BLP 5018 · BN449-1 tk.5",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1951-1952/",
+      "status": "public-lead",
+      "lead": {
+        "note": "The Horace Silver Trio album includes the Blue Note performance. Distinguish it from the later Further Explorations recording.",
+        "url": "https://open.spotify.com/album/4Cu57f0WkNAOERhiCxGSSo"
+      }
+    },
+    {
+      "guide": "73",
+      "id": "1952-10-09-thou-swell",
+      "date": "1952-10-09",
+      "artist": "Horace Silver Trio",
+      "title": "Thou Swell",
+      "edition": "Blue Note 1608,  BLP 5018 · BN450-6 tk.15",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1951-1952/",
+      "status": "public-lead",
+      "lead": {
+        "note": "Use the Horace Silver Trio reissue’s BN450-6 master.",
+        "url": "https://open.spotify.com/album/4Cu57f0WkNAOERhiCxGSSo"
+      }
+    },
+    {
+      "guide": "74",
+      "id": "1952-10-15-little-rootie-tootie",
+      "date": "1952-10-15",
+      "artist": "Thelonious Monk Trio",
+      "title": "Little Rootie Tootie",
+      "edition": "Prestige 850,  prEP 1329 · 367",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1952/",
+      "status": "pending-search"
+    },
+    {
+      "guide": "75",
+      "id": "1952-10-15-bye-ya",
+      "date": "1952-10-15",
+      "artist": "Thelonious Monk Trio",
+      "title": "Bye-Ya",
+      "edition": "Prestige 795,  45-162 · 369",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1952/",
+      "status": "pending-search"
+    },
+    {
+      "guide": "76",
+      "id": "1952-10-15-monks-dream",
+      "date": "1952-10-15",
+      "artist": "Thelonious Monk Trio",
+      "title": "Monk’s Dream",
+      "edition": "Prestige 850,  prEP 1329 · 370",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1952/",
+      "status": "pending-search"
+    },
+    {
+      "guide": "77",
+      "id": "1952-10-i-dont-know",
+      "date": "1952-10",
+      "artist": "Willie Mabon and His Combo",
+      "title": "I Don’t Know",
+      "edition": "Chess 1531 · Chicago",
+      "source": "https://en.wikipedia.org/wiki/I_Don%27t_Know_%28Willie_Mabon_song%29",
+      "status": "pending-search"
+    },
+    {
+      "guide": "78",
+      "id": "1952-10-20-ecaroh",
+      "date": "1952-10-20",
+      "artist": "Horace Silver Trio",
+      "title": "Ecaroh",
+      "edition": "Blue Note BLP 5018,  BLP 1520 · BN453-2 tk.6",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1951-1952/",
+      "status": "public-lead",
+      "lead": {
+        "note": "Use the Horace Silver Trio reissue’s BN453-2 master.",
+        "url": "https://open.spotify.com/album/4Cu57f0WkNAOERhiCxGSSo"
+      }
+    },
+    {
+      "guide": "79",
+      "id": "1952-10-20-quicksilver",
+      "date": "1952-10-20",
+      "artist": "Horace Silver Trio",
+      "title": "Quicksilver",
+      "edition": "Blue Note BLP 5018,  BN-LA474-H2 · BN452-1 tk.2",
+      "source": "https://www.jazzdisco.org/blue-note-records/discography-1951-1952/",
+      "status": "public-lead",
+      "lead": {
+        "note": "Use the Horace Silver Trio reissue’s BN452-1 master.",
+        "url": "https://open.spotify.com/album/4Cu57f0WkNAOERhiCxGSSo"
+      }
+    },
+    {
+      "guide": "80",
+      "id": "1952-10-22-give-a-little-whistle",
+      "date": "1952-10-22",
+      "artist": "The Dave Brubeck Quartet",
+      "title": "Give A Little Whistle",
+      "edition": "Fantasy EP 4012,  LP 3-8 · 3.",
+      "source": "https://www.jazzdisco.org/fantasy-records/discography-1951-1952/",
+      "status": "pending-search"
+    },
+    {
+      "guide": "81",
+      "id": "1952-10-28-smart-alec",
+      "date": "1952-10-28",
+      "artist": "Lars Gullin Octet",
+      "title": "Smart Alec",
+      "edition": "mr408",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1952/",
+      "status": "pending-search",
+      "note": "Also search “Smart Alice.” First Walk includes an October 2 quartet recording. The guide calls for the October 28 octet, mr408."
+    },
+    {
+      "guide": "82",
+      "id": "1952-12-11-come-sunday",
+      "date": "1952-12-11",
+      "artist": "Johnny Hodges and His Orchestra",
+      "title": "Come Sunday",
+      "edition": "Mercury 89058 · 953-3",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1952/",
+      "status": "pending-search"
+    },
+    {
+      "guide": "83",
+      "id": "1952-12-12-red-top",
+      "date": "1952-12-12",
+      "artist": "Charlie Ferguson Quintet with King Pleasure",
+      "title": "Red Top",
+      "edition": "Prestige 821,  45-124 · 394",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1952/",
+      "status": "pending-search",
+      "note": "Verify Prestige 394 and the King Pleasure vocal rather than an instrumental."
+    },
+    {
+      "guide": "84",
+      "id": "1952-12-12-jumpin-with-symphony-sid",
+      "date": "1952-12-12",
+      "artist": "Charlie Ferguson Quintet with King Pleasure",
+      "title": "Jumpin’ with Symphony Sid",
+      "edition": "Prestige 821,  45-182 · 395",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1952/",
+      "status": "pending-search",
+      "note": "Verify Prestige 395 from December 1952. George Shearing’s MGM version is already in Volume 14."
+    },
+    {
+      "guide": "85",
+      "id": "1952-12-12-stars-fell-on-alabama",
+      "date": "1952-12-12",
+      "artist": "Stan Getz Quintet",
+      "title": "Stars Fell On Alabama",
+      "edition": "Clef (J) JP 1013 · 962-2",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1952/",
+      "status": "pending-search"
+    },
+    {
+      "guide": "86",
+      "id": "1952-12-18-trinkle-tinkle",
+      "date": "1952-12-18",
+      "artist": "Thelonious Monk Trio",
+      "title": "Trinkle Tinkle",
+      "edition": "Prestige 838,  PRLP 142 · 399",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1952/",
+      "status": "pending-search"
+    },
+    {
+      "guide": "87",
+      "id": "1952-12-18-bemsha-swing",
+      "date": "1952-12-18",
+      "artist": "Thelonious Monk Trio",
+      "title": "Bemsha Swing",
+      "edition": "Prestige PRLP 142,  PRLP 7027 · 401",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1952/",
+      "status": "pending-search"
+    },
+    {
+      "guide": "88",
+      "id": "1952-12-18-reflections",
+      "date": "1952-12-18",
+      "artist": "Thelonious Monk Trio",
+      "title": "Reflections",
+      "edition": "402",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1952/",
+      "status": "pending-search"
+    },
+    {
+      "guide": "89",
+      "id": "1952-12-19-mama-he-treats-your-daughter-mean",
+      "date": "1952-12-19",
+      "artist": "Ruth Brown",
+      "title": "Mama, He Treats Your Daughter Mean",
+      "edition": "Atlantic 986,  EP 45-505 · 960",
+      "source": "https://www.jazzdisco.org/atlantic-records/discography-1952/",
+      "status": "pending-search"
+    },
+    {
+      "guide": "90",
+      "id": "1952-12-22-la-ronde",
+      "date": "1952-12-22",
+      "artist": "The Modern Jazz Quartet",
+      "title": "La Ronde",
+      "edition": "Prestige 828,  prEP 1303 · 404",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1952/",
+      "status": "pending-search"
+    },
+    {
+      "guide": "91",
+      "id": "1952-12-22-vendome",
+      "date": "1952-12-22",
+      "artist": "The Modern Jazz Quartet",
+      "title": "Vendome",
+      "edition": "Prestige 851,  prEP 1303 · 405",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1952/",
+      "status": "pending-search"
+    },
+    {
+      "guide": "92",
+      "id": "1952-12-22-all-the-things-you-are",
+      "date": "1952-12-22",
+      "artist": "The Modern Jazz Quartet",
+      "title": "All the Things You Are",
+      "edition": "Prestige 828,  prEP 1303 · 403",
+      "source": "https://www.jazzdisco.org/prestige-records/discography-1952/",
+      "status": "pending-search"
+    },
+    {
+      "guide": "93",
+      "id": "1952-12-30-the-song-is-you",
+      "date": "1952-12-30",
+      "artist": "Charlie Parker Quartet",
+      "title": "The Song Is You",
+      "edition": "Clef 89144,  MGC-157 · 1118-3",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1952/",
+      "status": "pending-search",
+      "note": "Require the late December Clef quartet master 1118-3."
+    },
+    {
+      "guide": "94",
+      "id": "1952-12-30-kim",
+      "date": "1952-12-30",
+      "artist": "Charlie Parker Quartet",
+      "title": "Kim",
+      "edition": "Verve MGV-8005,  V/V6-8409 · 1120-2",
+      "source": "https://www.jazzdisco.org/verve-records/discography-1952/",
+      "status": "pending-search",
+      "note": "The specified 1120-2 appears as “Kim” take 2 or alternate on the complete Verve set. The 1120-4 78 master has nearly the same duration."
+    }
+  ]
+}

@@ -32,7 +32,7 @@ The prologue and [introduction](opening.md) establish the question of who gets t
 
 | Point of entry | Passage and form | What the reader gains | Research | Prose | Listening | Publication |
 | --- | --- | --- | --- | --- | --- | --- |
-| Chapter 4, Chicago, 1923 | [The part that traveled](people/armstrong-and-bechet.md#the-part-that-traveled) · cameo | Oliver’s muted solo on “Dipper Mouth Blues” gives us a part to recognize later. Move the final two sentences to the transition after Bechet. | Sourced | Draft | Pending | Hold |
+| Chapter 4, Chicago, 1923 | [The part that traveled](people/armstrong-and-bechet.md#the-part-that-traveled) · cameo | Establish the leader and second cornet on “Canal Street Blues,” then use Oliver’s muted feature on “Dipper Mouth Blues” to prepare the Henderson return. Move the final two sentences to the transition after Bechet. [Oliver research](people/joe-king-oliver.md) | Sourced | Draft | Pending | Hold |
 | New York, July 1923 | [The price of the sheet music](people/sidney-bechet-revised.md#the-price-of-the-sheet-music) · biographical sketch | Bechet’s teachers, Williams’s publishing business and the difficulty of hearing Morrison beside Bechet on “Wild Cat Blues.” This absorbs the earlier soprano sidebar. | Sourced | Draft | Pending | Hold |
 | December 1924 to January 1925 | [After the singing](people/armstrong-and-bechet.md#after-the-singing) · comparative listening | Armstrong and Bechet with two vocal settings of “Cake Walking Babies from Home.” Follow the handoff from voices to horns. Volume 1, guides 88 and 89. | Sourced | Draft | Pending | Hold |
 | May 1925 | [An arrangement for Henderson](people/armstrong-and-bechet.md#an-arrangement-for-henderson) · focused listening | Don Redman’s setting of “Sugar Foot Stomp” returns us to Oliver and opens up the work of the arranger. | Sourced | Draft | Pending | Hold |
@@ -94,7 +94,7 @@ The prologue and [introduction](opening.md) establish the question of who gets t
 
 ## Next research in reading order
 
-Start with **King Oliver** at the Lincoln Gardens. Establish the demands of the second cornet job and the history of the muted solo. Follow **Clarence Williams** through the publishing and recording decisions that brought the Blue Five together, **Fletcher Henderson** through the work Redman did with Armstrong’s material, and **Lil Hardin Armstrong** through the Chicago engagements and the OKeh negotiations. Each profile should contribute evidence to the shared passages before a separate portrait is proposed.
+[King Oliver’s profile](people/joe-king-oliver.md) now supplies the Lincoln Gardens evidence and recording comparisons for Chapter 4 and the Henderson return. The next research subjects are **Clarence Williams**, through the publishing and recording decisions that brought the Blue Five together, **Fletcher Henderson**, through Redman’s work with Armstrong’s material, and **Lil Hardin Armstrong**, through the Chicago engagements and the OKeh negotiations. Each profile should contribute evidence to the shared passages before a separate portrait is proposed.
 
 ## Assembly and verification
 

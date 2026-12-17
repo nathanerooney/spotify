@@ -16,6 +16,7 @@ These research profiles support the book and the style playlists. Each begins wi
 
 | Person | Starting point |
 | --- | --- |
+| [Joe “King” Oliver](joe-king-oliver.md) | The Lincoln Gardens dance band, the two-cornet partnership and the music that traveled into other orchestras |
 | [Louis Armstrong](louis-armstrong.md) | How Armstrong changed a band's use of musical time, from King Oliver to the Hot Seven and Hot Five |
 | [Sidney Bechet](sidney-bechet.md) | How a distinctive lead voice traveled from New Orleans through New York and Paris |
 | [Mary Lou Williams](mary-lou-williams.md) | How an arranger's choices connect territory-band swing, bebop and the concert hall |

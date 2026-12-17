@@ -1,0 +1,303 @@
+[
+  {
+    "id": "oliver-birth-year",
+    "status": "disputed",
+    "claim": "Oliver’s birth year differs between the National Park Service and Smithsonian catalog authority data.",
+    "people": [
+      "joe-king-oliver"
+    ],
+    "evidence": [
+      {
+        "source": "nps-king-oliver",
+        "locator": "Quick Facts, 1881"
+      },
+      {
+        "source": "smithsonian-oliver-authority",
+        "locator": "Name entry, 1885"
+      }
+    ],
+    "qualification": "Check a primary record before giving a year."
+  },
+  {
+    "id": "oliver-chicago",
+    "date": "1918",
+    "status": "reported",
+    "claim": "Oliver moved from New Orleans to Chicago and played in Lawrence Duhé’s and Bill Johnson’s bands.",
+    "people": [
+      "joe-king-oliver",
+      "lawrence-duhe",
+      "bill-johnson"
+    ],
+    "places": [
+      "new-orleans",
+      "chicago"
+    ],
+    "evidence": [
+      {
+        "source": "nps-king-oliver",
+        "locator": "Career narrative"
+      }
+    ]
+  },
+  {
+    "id": "oliver-lincoln-gardens",
+    "status": "reported",
+    "claim": "Oliver’s Lincoln Gardens orchestra played stock arrangements early in the evening and a hotter repertoire later in the night.",
+    "people": [
+      "joe-king-oliver"
+    ],
+    "organizations": [
+      "king-oliver-creole-jazz-band",
+      "lincoln-gardens"
+    ],
+    "places": [
+      "chicago"
+    ],
+    "evidence": [
+      {
+        "source": "sager-canal-street",
+        "locator": "Paragraph beginning with Oliver’s stock arrangements"
+      }
+    ]
+  },
+  {
+    "id": "oliver-armstrong-joins",
+    "date": "1922",
+    "status": "reported",
+    "claim": "Oliver recruited Louis Armstrong to play second cornet in Chicago.",
+    "people": [
+      "joe-king-oliver",
+      "louis-armstrong"
+    ],
+    "organizations": [
+      "king-oliver-creole-jazz-band",
+      "lincoln-gardens"
+    ],
+    "places": [
+      "chicago"
+    ],
+    "evidence": [
+      {
+        "source": "lahm-oliver",
+        "locator": "Armstrong joining Oliver"
+      },
+      {
+        "source": "congress-armstrong-1971",
+        "locator": "Page 23838"
+      }
+    ],
+    "qualification": "The National Park Service summary gives 1921. The outline uses 1922."
+  },
+  {
+    "id": "oliver-second-cornet",
+    "status": "recollection",
+    "claim": "Armstrong described playing under Oliver and compared finding a second instrumental part to harmonizing with another singer.",
+    "people": [
+      "joe-king-oliver",
+      "louis-armstrong"
+    ],
+    "organizations": [
+      "king-oliver-creole-jazz-band"
+    ],
+    "places": [
+      "chicago"
+    ],
+    "evidence": [
+      {
+        "source": "lahm-oliver",
+        "locator": "Jazz Casual interview"
+      },
+      {
+        "source": "lahm-oliver-breaks",
+        "locator": "Interview discussion following the advice about improvising"
+      }
+    ]
+  },
+  {
+    "id": "oliver-live-breaks",
+    "status": "reported",
+    "claim": "According to accounts summarized by Dan Morgenstern, Oliver could preview his phrase during the previous ensemble chorus so Armstrong could devise a second part before their break.",
+    "people": [
+      "joe-king-oliver",
+      "louis-armstrong"
+    ],
+    "organizations": [
+      "lincoln-gardens",
+      "king-oliver-creole-jazz-band"
+    ],
+    "places": [
+      "chicago"
+    ],
+    "evidence": [
+      {
+        "source": "morgenstern-oliver",
+        "locator": "Discussion of double breaks and Snake Rag"
+      }
+    ],
+    "recordings": [
+      "jh-045"
+    ],
+    "qualification": "A reported live practice. Establish how the particular studio take works by listening."
+  },
+  {
+    "id": "oliver-gennett",
+    "date": "1923-04-05",
+    "status": "documented",
+    "claim": "Oliver’s Creole Jazz Band recorded Canal Street Blues at its first Gennett session in Richmond, Indiana.",
+    "people": [
+      "joe-king-oliver",
+      "louis-armstrong",
+      "lil-hardin-armstrong",
+      "johnny-dodds",
+      "baby-dodds",
+      "honore-dutrey",
+      "bill-johnson"
+    ],
+    "organizations": [
+      "king-oliver-creole-jazz-band",
+      "gennett"
+    ],
+    "places": [
+      "richmond-indiana"
+    ],
+    "evidence": [
+      {
+        "source": "sager-canal-street",
+        "locator": "First session and recording shed"
+      }
+    ],
+    "recordings": [
+      "jh-039"
+    ]
+  },
+  {
+    "id": "oliver-canal-response",
+    "date": "1923-04-05",
+    "status": "reported",
+    "claim": "David Sager identifies Oliver’s opening call and Armstrong’s answering part on Canal Street Blues.",
+    "people": [
+      "joe-king-oliver",
+      "louis-armstrong"
+    ],
+    "organizations": [
+      "king-oliver-creole-jazz-band"
+    ],
+    "places": [
+      "richmond-indiana"
+    ],
+    "evidence": [
+      {
+        "source": "sager-canal-street",
+        "locator": "First strain and copyright deposit discussion"
+      }
+    ],
+    "recordings": [
+      "jh-039"
+    ],
+    "qualification": "Deposit and audio have yet to be checked directly for this entry."
+  },
+  {
+    "id": "oliver-dipper-redman",
+    "date": "1925-05-29",
+    "status": "reported",
+    "claim": "Jeffrey Magee identifies a written clarinet trio in place of Johnny Dodds’s feature and Armstrong’s open-trumpet reprise of Oliver’s muted solo in Henderson’s Sugar Foot Stomp.",
+    "people": [
+      "joe-king-oliver",
+      "louis-armstrong",
+      "fletcher-henderson",
+      "don-redman",
+      "johnny-dodds"
+    ],
+    "organizations": [
+      "fletcher-henderson-orchestra"
+    ],
+    "evidence": [
+      {
+        "source": "magee-sugar-foot",
+        "locator": "Clarinet trio and Armstrong’s feature"
+      }
+    ],
+    "recordings": [
+      "jh-042",
+      "jh-094"
+    ]
+  },
+  {
+    "id": "oliver-dixie-syncopators",
+    "date": "1926",
+    "status": "reported",
+    "claim": "Oliver led a larger orchestra during the Dixie Syncopators period.",
+    "people": [
+      "joe-king-oliver"
+    ],
+    "organizations": [
+      "king-oliver-dixie-syncopators"
+    ],
+    "places": [
+      "chicago"
+    ],
+    "evidence": [
+      {
+        "source": "nps-king-oliver",
+        "locator": "Career narrative, Plantation Inn and larger group"
+      },
+      {
+        "source": "volume-02-sessions",
+        "locator": "Snag It and Wa Wa Wa entries"
+      }
+    ],
+    "recordings": [
+      "1926-snag-it",
+      "1926-wa-wa-wa"
+    ]
+  },
+  {
+    "id": "oliver-west-end",
+    "date": "1928-06-11",
+    "status": "documented",
+    "claim": "Oliver’s Dixie Syncopators recorded West End Blues on June 11, 1928, before Armstrong’s Chicago recording later that month.",
+    "people": [
+      "joe-king-oliver",
+      "louis-armstrong",
+      "clarence-williams"
+    ],
+    "organizations": [
+      "king-oliver-dixie-syncopators"
+    ],
+    "places": [
+      "new-york"
+    ],
+    "evidence": [
+      {
+        "source": "volume-02-sessions",
+        "locator": "Guides 85 and 88"
+      },
+      {
+        "source": "smithsonian-oliver-authority",
+        "locator": "Composition credit and identification of the later Armstrong recording"
+      }
+    ],
+    "recordings": [
+      "1928-06-11-west-end-blues",
+      "1928-06-28-west-end-blues"
+    ]
+  },
+  {
+    "id": "oliver-savannah",
+    "date": "1938-04",
+    "status": "reported",
+    "claim": "Oliver died in Savannah, Georgia, in April 1938.",
+    "people": [
+      "joe-king-oliver"
+    ],
+    "places": [
+      "savannah"
+    ],
+    "evidence": [
+      {
+        "source": "nps-king-oliver",
+        "locator": "Quick Facts, place and date of death"
+      }
+    ]
+  }
+]

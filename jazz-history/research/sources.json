@@ -284,5 +284,47 @@
     "url": "https://www.southcarolinapublicradio.org/the-arts/2018-07-17/mary-lou-williams-and-marian-mcpartland",
     "notes": "people/mary-lou-williams.md",
     "access": "Identifies the 1978 session and points to the full broadcast. Cue times and speech quotations require audition."
+  },
+  "nps-king-oliver": {
+    "author": "National Park Service",
+    "title": "Joseph ‘King’ Oliver",
+    "url": "https://www.nps.gov/people/joseph-king-oliver.htm",
+    "notes": "people/joe-king-oliver.md",
+    "access": "Quick Facts and career summary consulted. Its date for Armstrong joining differs from the Armstrong House chronology."
+  },
+  "sager-canal-street": {
+    "author": "David Sager",
+    "title": "Canal Street Blues — King Oliver’s Creole Jazz Band (1923)",
+    "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/CanalStreetBlues.pdf",
+    "notes": "people/joe-king-oliver.md",
+    "access": "Registry essay consulted. Opening call and response is the author’s analysis supported by his reading of the deposit. No independent audition or manuscript inspection."
+  },
+  "lahm-oliver-breaks": {
+    "author": "Louis Armstrong House Museum",
+    "title": "Louis Armstrong’s 1969–1971 Tapes: Reels 141–145",
+    "url": "https://virtualexhibits.louisarmstronghouse.org/2022/12/12/louis-armstrongs-1969-1971-tapes-reels-141-145/",
+    "notes": "people/joe-king-oliver.md",
+    "access": "Museum discussion of Armstrong’s interview about playing second and live breaks. Check audio before quoting or giving cues."
+  },
+  "morgenstern-oliver": {
+    "author": "Dan Morgenstern",
+    "title": "Louis Armstrong: Portrait of the Artist as a Young Man, liner notes",
+    "url": "https://docs.gato.txst.edu/199387/Louis_Armstrong%20-Portrait%20of%20the%20Artist%20as%20a%20Young%20Man%201923-1934.pdf#page=39",
+    "notes": "people/joe-king-oliver.md",
+    "access": "Liner notes describe the two-cornet breaks, versions of Snake Rag and how the live breaks were reportedly prepared."
+  },
+  "congress-armstrong-1971": {
+    "author": "United States Congress",
+    "title": "Congressional Record, July 7, 1971",
+    "url": "https://www.govinfo.gov/content/pkg/GPO-CRECB-1971-pt18/pdf/GPO-CRECB-1971-pt18-3-2.pdf#page=39",
+    "notes": "people/joe-king-oliver.md",
+    "access": "Retrospective tribute on p. 23838 places Armstrong’s invitation in 1922. Contemporary engagement records remain a separate check."
+  },
+  "smithsonian-oliver-authority": {
+    "author": "Smithsonian Libraries and Archives",
+    "title": "West End blues, Smithsonian Jazz Masterworks Orchestra transcription",
+    "url": "https://www.si.edu/object/west-end-blues-composed-joe-king-oliver-and-clarence-williams-transcribed-randy-sandke-edited-david%3Asiris_sil_745479",
+    "notes": "people/joe-king-oliver.md",
+    "access": "Catalog credits both creators and displays Oliver’s birth year as 1885. The catalog is evidence of that authority date, not a birth record."
   }
 }

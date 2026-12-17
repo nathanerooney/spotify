@@ -1,5 +1,21 @@
 [
   {
+    "id": "joe-king-oliver",
+    "name": "Joe “King” Oliver",
+    "profile": "joe-king-oliver.md",
+    "facts": "joe-king-oliver-facts.json",
+    "sharedDraft": "armstrong-and-bechet.md",
+    "status": "research-draft",
+    "recordings": [
+      { "volume": 1, "guide": "42", "title": "Canal Street Blues" },
+      { "volume": 1, "guide": "43", "title": "Chimes Blues" },
+      { "volume": 1, "guide": "45", "title": "Dipper Mouth Blues" },
+      { "volume": 1, "guide": "48", "title": "Snake Rag" },
+      { "volume": 1, "guide": "99", "title": "Sugar Foot Stomp (Fletcher Henderson comparison)" },
+      { "volume": 2, "guide": "85", "title": "West End Blues" }
+    ]
+  },
+  {
     "id": "louis-armstrong",
     "revisedDraft": "louis-armstrong-revised.md",
     "sharedDraft": "armstrong-and-bechet.md",

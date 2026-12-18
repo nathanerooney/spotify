@@ -4,7 +4,7 @@ All ten affected playlists through Volume 20 were verified in place. [Current in
 
 The scheduled run refreshed all seven orders after the cooldown cleared. After approval, a live library scan found no existing or partial copies. Each playlist was created once. Spotify acknowledged the additions but returned a snapshot mismatch on immediate readback. A fresh, stable read of each new playlist matched the approved URI order at every position. No writes were retried.
 
-The seven playlists below had 637 verified positions in total. Open entries have no confirmed transfer in this pass. Their edition notes remain in the linked orders. The consolidated exports through Volume 20 retain their existing scope.
+The seven playlists below had 637 verified positions in total. Open entries have no confirmed transfer in this pass. Their edition notes remain in the linked orders. The [consolidated JSON](Jazz-History-01-26.json) and [workbook](Jazz-History-01-26.xlsx) include Volumes 1–26. Hard Bop remains in the style series.
 
 | Verified order | Guide | Spotify tracks | Open |
 |---|---:|---:|---:|

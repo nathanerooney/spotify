@@ -4,9 +4,9 @@
 
 [Year-end rule and verified Spotify changes](RESEARCH.md#december-cutoffs) · Run `node jazz-history/year-end.mjs 21` for the revised Volume 21 order. Use the revised order for matching. The original workbooks and saved matches retain their source numbering.
 
-[Excel workbook](Jazz-History-01-20-year-end.xlsx) · [JSON catalog in listening order](Jazz-History-01-20-year-end.json) · 2,124 guide entries across twenty volumes, including 1,997 Spotify tracks, two local-only recordings and 131 gaps. Volumes 8 and 10 each share one track across two sides. Six performances in Volumes 9, 11, 12 and 15 span multiple tracks.
+[Excel workbook](Jazz-History-01-26.xlsx) · [JSON catalog in listening order](Jazz-History-01-26.json) · 2,777 guide entries across twenty-six volumes, with 2,618 Spotify tracks, two local-only recordings and 165 gaps. Some guide entries share a Spotify track or span multiple tracks. [Year-end baseline through Volume 20](Jazz-History-01-20-year-end.json).
 
-## Verified Spotify playlists beyond Volume 20
+## Verified Spotify playlists for Volumes 21–26 and Hard Bop
 
 | Playlist | Tracks | Order |
 |---|---:|---|

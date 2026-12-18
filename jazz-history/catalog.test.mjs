@@ -24,7 +24,7 @@ for (const [key, snapshotId] of Object.entries(originalSnapshots)) {
   const { name, entries } = baseline.volumes[Number(key)-1];
   Object.assign(volumes[key], { name, snapshotId, order: entries.map(e => e.id) });
 }
-const review = key => currentReview(key, volumes[key]);
+const review = key => currentReview(key, volumes[key], '2026-12-15');
 
 test('year-end catalog preserves chronological sequence and matches verified playlists', () => {
   const latest = JSON.parse(read('Jazz-History-01-20-year-end.json'));
@@ -38,6 +38,34 @@ test('year-end catalog preserves chronological sequence and matches verified pla
     const uris = v.entries.flatMap(e => [e.spotify, ...e.additionalSpotify ?? []].filter(Boolean).map(t => t.uri));
     assert.deepEqual(prepare(live).payload.uris, uris);
     assert.equal(uris.length, v.spotifyCount);
+  }
+});
+
+test('the consolidated export through Volume 26 matches each published order and retains its gaps', () => {
+  const earlier = JSON.parse(read('Jazz-History-01-20-year-end.json'));
+  const latest = JSON.parse(read('Jazz-History-01-26.json'));
+  assert.deepEqual(latest.volumes.slice(0, 20), earlier.volumes);
+  assert.deepEqual(latest.volumes.slice(20).map(v => v.volume), [21, 22, 23, 24, 25, 26]);
+  assert.deepEqual([latest.entryCount, latest.spotifyCount, latest.localOnlyCount, latest.gapCount],
+    [2777, 2618, 2, 165]);
+  for (const v of latest.volumes.slice(20)) {
+    const approved = JSON.parse(read('volume-' + v.volume + '/year-end-preview.json'));
+    const live = currentVolumes[v.volume];
+    const expected = approved.entries.flatMap(e => e.tracks.map(t => t.uri));
+    const exported = v.entries.flatMap(e => [e.spotify, ...e.additionalSpotify ?? []].filter(Boolean).map(t => t.uri));
+    const gaps = approved.entries.filter(e => !e.tracks.length).map(e => e.id);
+    assert.equal(live.snapshotId, approved.publication.snapshotId);
+    assert.equal(live.playlistId, approved.publication.playlistId);
+    assert.equal(v.playlistUrl, approved.publication.playlistUrl);
+    assert.deepEqual(live.order, approved.entries.map(e => e.id));
+    assert.deepEqual(v.entries.map(e => e.id), live.order);
+    assert.deepEqual(exported, expected);
+    assert.deepEqual(prepare(live), {
+      payload: { name: approved.name, description: approved.description, uris: expected },
+      omitted: gaps,
+    });
+    assert.deepEqual(v.entries.filter(e => e.medium === 'Gap').map(e => e.id), gaps);
+    assert.equal(v.spotifyCount, approved.publication.verifiedTrackCount);
   }
 });
 

@@ -94,12 +94,12 @@ export function audit(pool, current, previous) {
   });
 }
 
-export function review(key, volume = volumes[key]) {
+export function review(key, volume = volumes[key], asOf = catalog.asOf) {
   const rows = selectVolume(volume);
   const {payload, omitted} = prepare(volume);
   const minutes = Math.round(rows.flatMap(tracks).reduce((sum,t) => sum + t.durationMs,0) / 60000);
   const lines = ['# ' + volume.name,'',
-    rows.length + ' recording choices · ' + payload.uris.length + ' Spotify tracks · ' + minutes + ' minutes on Spotify · ' + catalog.asOf,'',
+    rows.length + ' recording choices · ' + payload.uris.length + ' Spotify tracks · ' + minutes + ' minutes on Spotify · ' + asOf,'',
     'Dates and editions describe the historical target. Track links open the selected transfer. Each source link gives the basis for the choice. Spotify metadata alone cannot establish a take.',''];
   if (omitted.length) lines.push('Outside the Spotify sequence · ' + omitted.join(', ') +
     (rows.some(r => !r.spotify && r.listeningUrl) ? '. See the separate listening link in the table.' :

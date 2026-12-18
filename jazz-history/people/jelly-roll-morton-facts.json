@@ -1,0 +1,296 @@
+[
+  {
+    "id": "morton-birth",
+    "status": "disputed",
+    "claim": "Biographical sources give both 1885 and 1890 for Morton's birth in New Orleans.",
+    "people": [
+      "jelly-roll-morton"
+    ],
+    "evidence": [
+      {
+        "source": "morton-bio",
+        "locator": "Opening biographical paragraph"
+      },
+      {
+        "source": "morton-hnoc",
+        "locator": "Morton biography"
+      }
+    ]
+  },
+  {
+    "id": "morton-district",
+    "status": "reported",
+    "claim": "Morton grew up in a Creole family in New Orleans and played piano in the city's brothel district.",
+    "people": [
+      "jelly-roll-morton"
+    ],
+    "evidence": [
+      {
+        "source": "morton-hnoc",
+        "locator": "Morton biography"
+      }
+    ]
+  },
+  {
+    "id": "morton-publication",
+    "status": "documented",
+    "date": "1915",
+    "claim": "Will Rossiter published The Jelly Roll Blues in Chicago in 1915.",
+    "people": [
+      "jelly-roll-morton"
+    ],
+    "recordings": [
+      "jh-074"
+    ],
+    "evidence": [
+      {
+        "source": "morton-sheet",
+        "locator": "Digital ID 009414594-1915"
+      }
+    ]
+  },
+  {
+    "id": "morton-gennett",
+    "status": "documented",
+    "date": "1923-07",
+    "claim": "Morton recorded in Richmond with the New Orleans Rhythm Kings and made solo recordings in the same visit.",
+    "people": [
+      "jelly-roll-morton"
+    ],
+    "recordings": [
+      "jh-052",
+      "jh-053"
+    ],
+    "evidence": [
+      {
+        "source": "morton-gennett",
+        "locator": "July 17–18 sessions"
+      }
+    ]
+  },
+  {
+    "id": "morton-black-bottom",
+    "status": "documented",
+    "date": "1926-09-15",
+    "claim": "Victor issued take 2 of Black Bottom Stomp from the Red Hot Peppers' Chicago session.",
+    "people": [
+      "jelly-roll-morton",
+      "omer-simeon",
+      "kid-ory",
+      "george-mitchell",
+      "johnny-st-cyr",
+      "john-lindsay",
+      "andrew-hilaire"
+    ],
+    "recordings": [
+      "1926-black-bottom-stomp"
+    ],
+    "evidence": [
+      {
+        "source": "morton-rust",
+        "locator": "Printed p. 1193, Victor 20221, matrix 36239-2"
+      }
+    ]
+  },
+  {
+    "id": "morton-grandpa",
+    "status": "documented",
+    "date": "1926-12-16",
+    "claim": "Victor issued take 3 and Bluebird issued take 2 of the band's December recording of Grandpa's Spells.",
+    "people": [
+      "jelly-roll-morton"
+    ],
+    "recordings": [
+      "jh-052",
+      "1926-grandpas-spells"
+    ],
+    "evidence": [
+      {
+        "source": "morton-rust",
+        "locator": "Printed p. 1193, matrix 37255"
+      }
+    ]
+  },
+  {
+    "id": "morton-pearls",
+    "status": "documented",
+    "date": "1927-06-10",
+    "claim": "Morton recorded The Pearls with an ensemble in June 1927, after recording a solo version for Gennett in 1923.",
+    "people": [
+      "jelly-roll-morton"
+    ],
+    "recordings": [
+      "jh-053",
+      "1927-06-10-the-pearls"
+    ],
+    "evidence": [
+      {
+        "source": "morton-rust",
+        "locator": "Printed p. 1194, June 10, Victor 20948, takes 38662-2 and 38662-3"
+      },
+      {
+        "source": "morton-gennett",
+        "locator": "July 18, 1923"
+      }
+    ]
+  },
+  {
+    "id": "morton-lomax",
+    "status": "documented",
+    "date": "1938-05-23",
+    "claim": "Lomax began recording Morton's oral history and piano demonstrations at the Library of Congress on May 23, 1938.",
+    "people": [
+      "jelly-roll-morton",
+      "alan-lomax"
+    ],
+    "evidence": [
+      {
+        "source": "morton-loc",
+        "locator": "Coolidge Auditorium account"
+      },
+      {
+        "source": "morton-szwed",
+        "locator": "PDF p. 8"
+      }
+    ]
+  },
+  {
+    "id": "morton-maple",
+    "status": "documented",
+    "date": "1938",
+    "claim": "Morton demonstrated differences he associated with St. Louis and New Orleans playing using two versions of Maple Leaf Rag.",
+    "people": [
+      "jelly-roll-morton",
+      "alan-lomax",
+      "scott-joplin"
+    ],
+    "evidence": [
+      {
+        "source": "morton-maple",
+        "locator": "Circle JM-21/22"
+      },
+      {
+        "source": "morton-rounder",
+        "locator": "Disc 3, track 3"
+      }
+    ]
+  },
+  {
+    "id": "morton-spanish-tinge",
+    "status": "documented",
+    "date": "1938",
+    "claim": "Morton explained and demonstrated the Spanish tinge in connection with his New Orleans Blues.",
+    "people": [
+      "jelly-roll-morton",
+      "alan-lomax"
+    ],
+    "recordings": [
+      "jh-050"
+    ],
+    "evidence": [
+      {
+        "source": "morton-rounder",
+        "locator": "Disc 6, tracks 8–10"
+      },
+      {
+        "source": "morton-latin",
+        "locator": "Discussion of New Orleans Blues"
+      }
+    ],
+    "qualification": "The catalog link identifies the 1923 commercial recording."
+  },
+  {
+    "id": "morton-bolden",
+    "status": "recollection",
+    "date": "1938",
+    "claim": "Morton talked about Buddy Bolden and sang and played Buddy Bolden's Blues during the Lomax interviews.",
+    "people": [
+      "jelly-roll-morton",
+      "alan-lomax",
+      "buddy-bolden"
+    ],
+    "recordings": [
+      "1939-12-16-buddy-boldens-blues"
+    ],
+    "evidence": [
+      {
+        "source": "morton-rounder",
+        "locator": "Disc 3, tracks 11–12"
+      }
+    ],
+    "qualification": "The linked General side is a separate commercial performance from 1939."
+  },
+  {
+    "id": "morton-ripley-letter",
+    "status": "documented",
+    "date": "1938",
+    "claim": "Morton claimed in a letter to Robert Ripley printed in Down Beat that he created jazz in 1902, contesting the credit Ripley had given W. C. Handy.",
+    "people": [
+      "jelly-roll-morton",
+      "robert-ripley",
+      "wc-handy",
+      "roy-carew"
+    ],
+    "evidence": [
+      {
+        "source": "morton-ripley",
+        "locator": "Opening and 1902 claim"
+      },
+      {
+        "source": "morton-szwed",
+        "locator": "PDF pp. 8–9"
+      }
+    ],
+    "qualification": "The publication documents Morton's claim in 1938. The claimed 1902 event remains unsubstantiated."
+  },
+  {
+    "id": "morton-general-sessions",
+    "status": "documented",
+    "date": "1939-12",
+    "claim": "Morton's December 1939 General sessions included The Crave, King Porter Stomp and Buddy Bolden's Blues.",
+    "people": [
+      "jelly-roll-morton"
+    ],
+    "recordings": [
+      "1939-12-14-the-crave",
+      "1939-12-14-king-porter-stomp",
+      "1939-12-16-buddy-boldens-blues"
+    ],
+    "evidence": [
+      {
+        "source": "morton-rust",
+        "locator": "December 14 and December 16 General sessions"
+      }
+    ]
+  },
+  {
+    "id": "morton-carew-file",
+    "status": "documented",
+    "claim": "The William Russell Jazz Collection finding aid identifies Morton–Carew correspondence spanning April 1938 to July 1941.",
+    "people": [
+      "jelly-roll-morton",
+      "roy-carew"
+    ],
+    "evidence": [
+      {
+        "source": "morton-carew",
+        "locator": "Tempo Music Publishing Company files"
+      }
+    ]
+  },
+  {
+    "id": "morton-death",
+    "status": "reported",
+    "date": "1941-07-10",
+    "claim": "Morton died in Los Angeles on July 10, 1941.",
+    "people": [
+      "jelly-roll-morton"
+    ],
+    "evidence": [
+      {
+        "source": "morton-bio",
+        "locator": "Final years and death"
+      }
+    ]
+  }
+]

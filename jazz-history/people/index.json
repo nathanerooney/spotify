@@ -171,5 +171,19 @@
       { "volume": 2, "guide": "18", "title": "Perdido Street Blues" },
       { "volume": 2, "guide": "48", "title": "Wild Man Blues" }
     ]
+  },
+  {
+    "id": "jelly-roll-morton",
+    "name": "Jelly Roll Morton",
+    "profile": "jelly-roll-morton.md",
+    "portraitDraft": "jelly-roll-morton-portrait.md",
+    "returningPortrait": "jelly-roll-morton-lomax.md",
+    "recordings": [
+      { "volume": 1, "guide": "56", "title": "The Pearls" },
+      { "volume": 2, "guide": "20", "title": "Black Bottom Stomp" },
+      { "volume": 2, "guide": "57", "title": "The Pearls" }
+    ],
+    "facts": "jelly-roll-morton-facts.json",
+    "status": "research-draft"
   }
 ]

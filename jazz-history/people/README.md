@@ -6,6 +6,8 @@
 
 ## Portrait drafts
 
+- Jelly Roll Morton · [The guitar player](jelly-roll-morton-portrait.md) · [How much have you got left?](jelly-roll-morton-lomax.md)
+
 - Johnny Dodds · [The man on the wagon, Draft 3](johnny-dodds-sketch-draft-3.md) · [Draft 2](johnny-dodds-sketch-draft-2.md) · [Draft 1](johnny-dodds-sketch.md) · “Perdido Street Blues” and two performances of “Wild Man Blues”
 
 - Jimmie Noone · [The other side of the record, Draft 3](jimmie-noone-sketch-draft-3.md) · [Draft 2](jimmie-noone-sketch-draft-2.md) · “Apex Blues” and “Sweet Lorraine” · [Draft 1](jimmie-noone-sketch.md)
@@ -29,6 +31,7 @@ These research profiles support the book and the style playlists. Each begins wi
 | [Earl Hines](earl-hines.md) | What changed when Hines took “A Monday Date” from the Hot Five to solo piano, and how his playing carried into the Grand Terrace orchestra |
 | [Jimmie Noone](jimmie-noone.md) | What Joe Poston’s melodic lead let Noone do at the Apex Club, and how the band carried its sound to other rooms |
 | [Johnny Dodds](johnny-dodds.md) | How his clarinet sounded behind Oliver and Armstrong and what he did when the band left him room |
+| [Jelly Roll Morton](jelly-roll-morton.md) | How his piano pieces became ensemble records and how he demonstrated early jazz for Alan Lomax |
 | [Sidney Bechet](sidney-bechet.md) | How a distinctive lead voice traveled from New Orleans through New York and Paris |
 | [Mary Lou Williams](mary-lou-williams.md) | How an arranger's choices connect territory-band swing, bebop and the concert hall |
 

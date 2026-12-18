@@ -6,13 +6,16 @@ The [book plan](BOOK-PLAN.md#the-books-arc) sketches the narrative from the open
 
 ## Editorial reference sequence
 
-Read these three pieces consecutively when drafting linked portraits and listening passages. Use the [outline](BOOK-OUTLINE.md#reading-the-status-columns) for their individual verification and publication status.
+Read these four pieces consecutively when drafting linked portraits and listening passages. Use the [outline](BOOK-OUTLINE.md#reading-the-status-columns) for their individual verification and publication status.
 
 1. [Louis Armstrong · The solo Earl Hines wouldn’t play](people/louis-armstrong-portrait-1928.md). A complaint about an old record raises a musician’s question. What did Armstrong need to hear from the piano just before he came in? His years playing beside Oliver give us a way to think about the answer.
 2. [Earl Hines · A hand from each, Draft 3](people/earl-hines-portrait-draft-3.md). Leave the duet for the sight of an elderly man spreading his fingers on a table. Give Hines time to recall the pianists he envied and the trumpet he heard at home. By the time Armstrong returns, the reader can hear what he might have learned from Hines.
 3. [What Hines kept, Draft 3](people/earl-hines-listening-draft-3.md). Poston and Noone give the ear two lines to follow. When the reeds fall silent, that experience prepares us to follow two hands at the piano. The listener who comes to prefer the December performance can understand Armstrong’s complaint without a sentence explaining the connection.
+4. [Jimmie Noone · The other side of the record, Draft 3](people/jimmie-noone-sketch-draft-3.md). A short biographical sketch. The change from Hines at the piano to the musicians playing golf gives the ear a rest. We already know how much Noone can play alongside Poston. Now we hear how readily that ringing clarinet can disappear into the sound of the alto.
 
 Read across the seams with the headings hidden. The jump from Hines alone in December to his five seconds alone in June works because the date is clear and the record supplies the joke. Let a return to an earlier question depend on something the reader has discovered in the meantime. Other stories may end most naturally with a decision, a change of job or the last sound on a side.
+
+Read the endings together, too. Hines leaves us waiting for a climb out of the bass. Noone leaves us listening for a flutter that never comes. The echo works here. A third first-person account of an overturned expectation would make the writer’s habits awfully conspicuous.
 
 ## Voice
 
@@ -27,6 +30,8 @@ Read widely among critics. Study how Stanley Crouch places a musician in a socia
 Give the musician room to tell the story. Look for an interview, letter or recollection in which the person describes a job, a decision or a difficulty in their own terms. Attribute the account and let the reader see what was at stake. In the [Mary Lou Williams portrait](people/mary-lou-williams-portrait.md), the regular pianist has the Steinway, Williams has the small upright and the drummer sits overhead. Williams remembered how little she could hear of her own playing. The humor and the indignity can stand together. A punchline would settle the matter too neatly.
 
 Let one event lead to the next. The telegram brings Williams to Chicago. Her recollection of arriving tired leads into the two pieces she made up at the session. What she earned from the record matters because we already know how badly she wanted steady work. Even a short portrait can give a moment this much room. If the story feels hurried, follow fewer episodes.
+
+When a supporting player becomes the subject of a sketch, ask what the reader could already hear in the previous piece. Choose a record that reveals something else. Put a colleague’s recollection close to the passage where the reader can test it. St. Cyr’s memory of the care Noone took over his tone belongs beside the high note on “Apex Blues.” Noone’s early rooftop engagement can stay in the research file.
 
 Describe the music in words the reader can test against the record. On “Night Life,” the left hand leaps from a low bass note to a chord near the middle of the keyboard. That gives the reader a way to recognize stride. The interesting question is what keeps the music swinging when Williams drops the pattern. An analogy earns its place if it makes a sound easier to hear. Cut it when the next sentence only elaborates the analogy.
 

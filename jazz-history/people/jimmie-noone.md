@@ -35,7 +35,7 @@ The Volume 2 assignments establish catalog references. These listening prompts d
 
 ## What belongs in the manuscript
 
-[The other side of the record, Draft 2](jimmie-noone-sketch-draft-2.md) follows “What Hines kept.” [Who had the tune?, Draft 1](jimmie-noone-sketch.md) remains for comparison. Its Spotify listening prompt is still pending.
+[The other side of the record, Draft 3](jimmie-noone-sketch-draft-3.md) follows “What Hines kept.” It draws on the same two passages checked for [Draft 2](jimmie-noone-sketch-draft-2.md). The impression of the clarinet blending back into the alto is an interpretation of the paired attacks. The Spotify prompt in [Draft 1](jimmie-noone-sketch.md) remains pending.
 
 ### Draft 2 listening check
 

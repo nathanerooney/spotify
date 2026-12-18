@@ -18,6 +18,7 @@
   {
     "id": "louis-armstrong",
     "revisedDraft": "louis-armstrong-revised.md",
+    "currentPortrait": "louis-armstrong-portrait-1928.md",
     "sharedDraft": "armstrong-and-bechet.md",
     "name": "Louis Armstrong",
     "profile": "louis-armstrong.md",
@@ -131,7 +132,8 @@
     "name": "Earl Hines",
     "profile": "earl-hines.md",
     "portraitDraft": "earl-hines-portrait.md",
-    "revisedDraft": "earl-hines-portrait-draft-2.md",
+    "revisedDraft": "earl-hines-portrait-draft-3.md",
+    "currentPortrait": "earl-hines-portrait-draft-3.md",
     "facts": "earl-hines-facts.json",
     "status": "research-draft",
     "recordings": [

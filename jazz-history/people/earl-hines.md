@@ -48,7 +48,7 @@ Start the portrait with a choice Hines made at the keyboard, such as how to get 
 
 ## Placement in the book
 
-[Draft 2](earl-hines-portrait-draft-2.md) follows Armstrong’s “Weather Bird” ending. Deppe’s recollection of the dancers comes from Dance, p. 140. Hines describes coordinating his hands in the Doerschuk interview after the recital story. Compare [Draft 1](earl-hines-portrait.md), then follow the revised ending with the three performances of “A Monday Date”. Return to Hines as a bandleader in the swing narrative with “Rosetta” and “Piano Man.” Dorothy Donegan's Smithsonian interview gives the Grand Terrace broadcast story another perspective worth developing. [Armstrong passage](louis-armstrong-revised.md#the-solo-earl-hines-wouldnt-play) · [Donegan interview](https://www.si.edu/media/NMAH/NMAH-AC0808_Donegan_Dorothy_Transcript.pdf#page=21)
+[Draft 3](earl-hines-portrait-draft-3.md) follows Armstrong’s “Weather Bird” ending. Deppe’s recollection of the dancers comes from Dance, p. 140. Hines describes coordinating his hands in the Doerschuk interview after the recital story. Compare [Draft 2](earl-hines-portrait-draft-2.md) and [Draft 1](earl-hines-portrait.md), then follow the revised ending with the three performances of “A Monday Date”. Return to Hines as a bandleader in the swing narrative with “Rosetta” and “Piano Man.” Dorothy Donegan's Smithsonian interview gives the Grand Terrace broadcast story another perspective worth developing. [Armstrong passage](louis-armstrong-portrait-1928.md) · [Donegan interview](https://www.si.edu/media/NMAH/NMAH-AC0808_Donegan_Dorothy_Transcript.pdf#page=21)
 
 ## Catalog findings
 

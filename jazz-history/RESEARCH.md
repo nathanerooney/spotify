@@ -4,6 +4,30 @@
 
 > Continue Nathan’s chronological Jazz History listening series in C:\Projects\spotify. Read jazz-history/RESEARCH.md and the current catalog and volume orders. Research Volume 4 from scratch, starting immediately after December 13, 1932. Check the remainder of December before moving into 1933. Propose a natural musical endpoint. Aim for about 100 recordings and expand when the music warrants it. Apply the editorial weights below, verify the historical performances, then find playable Spotify transfers. Do a second pass for missing classics, period hits and overlooked scenes before presenting the draft. Save a sourced listening guide and exact proposed Spotify order, flag uncertain matches and explain omissions. Show me the proposed sequence, year counts, duration and cutoff for review. Keep the existing playlists intact and wait for my approval before writing to Spotify. After approval, verify every position and update the catalog, guides, Excel workbook and JSON export.
 
+## December cutoffs
+
+When the last selected session falls on **December 16–31**, review the rest of that year in both passes. Include all qualifying performances through December 31 in that volume, even if it grows past the target size. Begin the next search January 1. December 15 itself leaves the usual musical cutoff in place. Keep the actual recording dates and session order. Check uncertain dates and sessions spanning New Year individually. A year can close without a December 31 recording.
+
+Use the historical guide, including gaps, to set the years. Title playlists **Jazz History Vol. NN — YYYY** or **Jazz History Vol. NN — YYYY–YYYY**. Keep thematic headings in the book and listening notes.
+
+### Pending changes from the Volume 20 snapshot
+
+Run `node jazz-history/year-end.mjs` for the offline audit or supply a volume number for its proposed order with original guide positions. Match by recording ID. Keep the supplied research files and Spotify verification snapshots as the baseline until reconciliation.
+
+| Move to the end of | From | Recordings in order | Revised source volume years |
+|---|---|---|---|
+| 04 | 05 | Dec 24, 1935 · Frank Froeba, “The Music Goes ’Round and Around” (keep the January version in 05) | 1936–1938 |
+| 09 | 10 | Dec 31, 1944 · Sarah Vaughan, “Signing Off,” “Interlude,” “East of the Sun” | 1945 |
+| 12 | 13 | Dec 31, 1947 · “Bama Lama-Lam,” “Spooky Boogie” (both gaps, no track move) | 1948–1949 |
+| 14 | 15 | Dec 30, 1950 · “Cool Kid,” “Sixty Minute Man” | 1951 |
+| 20 | 21 | Dec 31, 1956 · “The Blues Train” (reuse the saved match from 21) | 1957 |
+| 21 | 22 | Dec 31, 1957 · “Seventy-Six Trombones” | 1958 |
+| 22 | 23 | Dec 30, 1958 · “Nine-Eight,” “Mary Don’t You Weep (Parts 1 and 2),” “Alone Together” | 1959 |
+
+Volume 24 already covers 1960. Start Volume 25 on January 1, 1961. The saved titles of 19 and 20 also need years (1955 and 1956). Confirm live names before renaming.
+
+When API access returns, compare the affected playlists with their saved snapshots and reconcile any intervening edits. Check the new match on the account. Preserve playlist IDs, verify additions before removing originals, and read back each final URI sequence and title. Update affected descriptions, guides, catalog orders and consolidated exports after verification. Recheck split tracks and shared sides separately from guide totals.
+
 ## Where Volume 4 begins
 
 The first three volumes contain 105, 107 and 122 entries. Volume 3 closes with Bennie Moten’s **Prince of Wails**, recorded December 13, 1932. Review December 14–31 first. One lead from the [second pass](volume-03/second-pass.md) is Don Redman’s **Doin’ the New Low-Down** on December 29. Check matrices B-12810 and B-12811 separately. Decide whether the contrasting performances justify both. Earlier unresolved recordings remain candidates for their own volumes.

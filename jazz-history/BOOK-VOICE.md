@@ -22,6 +22,20 @@ Compare the discoveries as well as the endings. Both clarinetists vary a repeate
 
 Read the endings together, too. Hines leaves us waiting for a climb out of the bass. Noone leaves us listening for a flutter that never comes. The echo works here. A third first-person account of an overturned expectation would make the writer’s habits awfully conspicuous.
 
+## Returning to a musician across chapters
+
+Use Jelly Roll Morton’s two third drafts as editorial references for a principal portrait and a return several chapters later. Read [The guitar player](people/jelly-roll-morton-portrait-draft-3.md) and [How much have you got left?](people/jelly-roll-morton-lomax-draft-3.md) together, then try the Washington piece on its own.
+
+Give each appearance a question the history has brought us to. In Chicago, what did a pianist who could imitate a band want with six other men? In Washington, who gets to tell the history of jazz? By then we’ve heard Goodman’s account at Carnegie Hall. Morton has a piano and as much time as Lomax can get onto the discs.
+
+Let the main narrative carry the years between portraits. Follow Morton to the New York sessions, find him at the piano on Wingy Manone’s date and let Henderson’s arrangement take “King Porter Stomp” into Goodman’s band. When the chapter reaches U Street, the reader already knows how far Morton’s music has traveled. Check the [outline](BOOK-OUTLINE.md) for which encounters have been written.
+
+Look for a habit that survives a change in circumstances. In Chicago, Melrose pays the men while Morton works out what to put behind a soloist. Years later Morton writes Carew about the prospect of copying an arrangement all over again to accommodate a singer. The work makes him recognizable.
+
+Give a reader who has forgotten the earlier episode enough to follow the new one. The St. Louis pianists are about to test Morton’s sight-reading. That much will do. Anyone who remembers the page he couldn’t turn can now reconsider the confidence with which he told the story. Let the admission that he was afraid come in its own time.
+
+Read the public claim and the private letter together. The man who claimed to have invented jazz wanted to know whether Mamie Desdunes was owed royalties. Leave room for the reader to hold both thoughts. A later portrait earns its place when it changes what we make of the first.
+
 ## Voice
 
 Write as a knowledgeable companion who has something at stake in the music. Let the reader hear a judgment and understand how to disagree with it. Use the first person for an interpretation you can defend. Reserve personal anecdotes and claims about what you heard on a particular transfer for experiences you can document.
@@ -40,7 +54,7 @@ When a supporting player becomes the subject of a sketch, ask what the reader co
 
 Describe the music in words the reader can test against the record. On “Night Life,” the left hand leaps from a low bass note to a chord near the middle of the keyboard. That gives the reader a way to recognize stride. The interesting question is what keeps the music swinging when Williams drops the pattern. An analogy earns its place if it makes a sound easier to hear. Cut it when the next sentence only elaborates the analogy.
 
-Read several paragraphs aloud in succession. Listen for repeated invitations to try something, rhetorical questions, and little asides that make every paragraph end with a wink. Keep a direct invitation where the reader has a specific experiment to make. Give the first person to judgments about the music. Let the subject of the passage set its mood.
+Read several paragraphs aloud in succession. Listen for repeated invitations to try something, rhetorical questions, and little asides that make every paragraph end with a wink. Keep a direct invitation where the reader has a specific experiment to make. Give the first person to judgments about the music. Let the subject of the passage set its mood. Across chapters, listen for familiar turns such as “a good deal,” “a little” and “by the time.” Keep them where they give the sentence its rhythm or tell us something precise.
 
 ## Voice at different scales
 

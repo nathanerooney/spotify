@@ -6,7 +6,7 @@
 
 ## Portrait drafts
 
-- Jelly Roll Morton · [The guitar player, Draft 3](jelly-roll-morton-portrait-draft-3.md) · [Draft 2](jelly-roll-morton-portrait-draft-2.md) · [Draft 1](jelly-roll-morton-portrait.md) · [How much have you got left?, Draft 3](jelly-roll-morton-lomax-draft-3.md) · [Draft 2](jelly-roll-morton-lomax-draft-2.md) · [Draft 1](jelly-roll-morton-lomax.md)
+- Jelly Roll Morton · [Editorial reference pair](../BOOK-VOICE.md#returning-to-a-musician-across-chapters) · [The guitar player, Draft 3](jelly-roll-morton-portrait-draft-3.md) · [Draft 2](jelly-roll-morton-portrait-draft-2.md) · [Draft 1](jelly-roll-morton-portrait.md) · [How much have you got left?, Draft 3](jelly-roll-morton-lomax-draft-3.md) · [Draft 2](jelly-roll-morton-lomax-draft-2.md) · [Draft 1](jelly-roll-morton-lomax.md)
 
 - Johnny Dodds · [The man on the wagon, Draft 3](johnny-dodds-sketch-draft-3.md) · [Draft 2](johnny-dodds-sketch-draft-2.md) · [Draft 1](johnny-dodds-sketch.md) · “Perdido Street Blues” and two performances of “Wild Man Blues”
 

@@ -10,7 +10,7 @@ He’d wanted to play it for some time. In the Creole family in which Ferdinand 
 
 He took his lessons in secret. Everybody at home knew.
 
-By the time he went out on the road he had a considerable advantage over a good many of the piano players he was going to meet. In the sporting houses of New Orleans he’d had to play for people who might ask for almost anything, and he had a remarkable memory for music. One of the best stories he told Lomax concerned the efforts of the St. Louis pianists to find out how well the visitor could read.[^work]
+In the sporting houses of New Orleans he’d had to play for people who might ask for almost anything. His remarkable memory for music stood him in good stead when he went out on the road. One of the best stories he told Lomax concerned the efforts of the St. Louis pianists to find out how well the visitor could read.[^work]
 
 They brought him Scott Joplin’s rags. He knew them by heart. They tried James Scott and Louis Chauvin. He knew those, too. Artie Matthews, the composer of the “Pastime” rags and a reader for whom Morton had considerable respect, brought along some of his own music. Morton had played it. By and by they got around to the overture to Suppé’s *Poet and Peasant*.
 
@@ -20,9 +20,9 @@ Matthews snatched the music off the piano. “Hell, don’t be messing with that
 
 I’d have liked to hear Artie Matthews tell that story. In Morton’s account he let the boys in on the joke and played them a little Verdi in his own fashion. At this point in the interview he does as much for Lomax, working the “Anvil Chorus” into the “Miserere” from *Il trovatore*.
 
-There was one piece, though, that gave him considerable trouble when he tried to recall it for Lomax. He’d written it himself.
+There was one piece, though, that Morton couldn’t recall for Lomax. He’d written it himself.
 
-Out in Los Angeles he’d had to supply the singers at the Cadillac Café with material. He’d brought a batch of sheet music from Chicago and written them a number called “The Cadillac Rag.” He’d forgotten the tune. What he remembered was the little conversation he’d arranged to have with the singers. They’d sing a phrase and he’d answer them at the piano. Just where the answer belongs in his account of it the transcribers have put in two words, “strums guitar”.[^west]
+Out in Los Angeles he’d had to supply the singers at the Cadillac Café with material. He’d brought a batch of sheet music from Chicago and written them a number called “The Cadillac Rag.” He’d forgotten the tune. What he remembered was the little conversation he’d arranged to have with the singers. They’d sing a phrase and he’d answer them at the piano. Where the piano ought to answer, the transcript says, “strums guitar.”[^west]
 
 One piece of his that had been making the rounds for years was “The Jelly Roll Blues.” In 1915 Will Rossiter of Chicago had published it. Nine years later Morton sat down at a piano in Richmond, Indiana, and played it for the Gennett company. Two and a half years after that he had seven men, counting himself, to play it for Victor in Chicago.[^work]
 
@@ -50,7 +50,7 @@ There’s a pleasure peculiar to the [piano record of “The Pearls”](https://
 
 At the piano Morton could leave out the bass any time he pleased. In Chicago the bass player had a tune of his own.[^break]
 
-For most of the first half minute of the Victor record, Mitchell has about as much room as a man could ask for. He plays a few notes, the band puts in a chord, he plays a few more. Then for a while there’s a good deal of competition for the upper reaches of the tune. A minute and a half in, the horns go up together, quivering with the effort, stop, take another run at it and leave us with Quinn Wilson playing the tuba.
+For most of the first half minute of the Victor record, Mitchell has about as much room as a man could ask for. He plays a few notes, the band puts in a chord, he plays a few more. Soon the horns are competing for the upper reaches of the tune. A minute and a half in, the horns go up together, quivering with the effort, stop, take another run at it and leave us with Quinn Wilson playing the tuba.
 
 It takes Wilson about two seconds to get from one end of his little tune to the other. The next time Wilson gets those notes to himself the ear goes straight to him, and when the band comes to what sounds very much like the end of the piece, he’s there again.
 

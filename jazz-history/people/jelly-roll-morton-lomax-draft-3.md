@@ -2,7 +2,7 @@
 
 ## How much have you got left?
 
-In January 1938 Benny Goodman had allowed himself part of an evening at Carnegie Hall to tell the history of jazz. Two months later a Treasury man in Washington named Roy Carew came across a piece of that history in the *Daily News*. What caught his eye in an article about Jelly Roll Morton was the name of Tony Jackson. Carew had heard Jackson play the piano in New Orleans. He went looking for Morton.[^carew]
+In January 1938 Benny Goodman had allowed himself part of an evening at Carnegie Hall to tell the history of jazz. Two months later Roy Carew, a ragtime composer who worked for the Treasury Department in Washington, came across a piece of that history in the *Daily News*. What caught his eye in an article about Jelly Roll Morton was the name of Tony Jackson. Carew had heard Jackson play the piano in New Orleans. He went looking for Morton.[^carew]
 
 It was considerably easier in those days to come across a piece of Morton’s music than it was to come across Morton. Anybody who’d been dancing to Goodman’s records for the last three years had a good chance of knowing “King Porter Stomp.” Fletcher Henderson had arranged it for Goodman. The man who’d written it was working at the Music Box, 1211 U Street.[^porter]
 
@@ -16,7 +16,7 @@ I wish the readers of *Down Beat* could have seen some of the mail Carew got the
 
 Was she still alive? Would there be royalties coming to her?[^mamie]
 
-Back in Washington in the spring of 1938 one of the few people at the Music Box who was listening closely enough to get a piano lesson out of Morton was Alistair Cooke. He’d been borrowing folk song records from the Library of Congress for his BBC broadcasts. He suggested to Alan Lomax, who looked after the collection, that he go over to U Street and hear the piano player.
+Back in Washington in the spring of 1938, Alistair Cooke had been listening closely enough at the Music Box to get a piano lesson out of Morton. He’d been borrowing folk song records from the Library of Congress for his BBC broadcasts. He suggested to Alan Lomax, who looked after the collection, that he go over to U Street and hear the piano player.
 
 Lomax had a grievance of his own against jazz. He was afraid that jazz, carried all over the country by radio, was going to put an end to a good deal of the local music he’d been at such pains to collect. And here, as he remembered it, was a man who’d come to the Library to establish his claim to having invented jazz.
 
@@ -32,7 +32,7 @@ He’s scarcely got the word “mine” out of his mouth before he’s at the to
 
 It’s worth going back to hear how beautifully he plays the last half minute of the Missouri version. There’s a lovely easy roll to the way the notes come spilling down from the treble, and a very decided bounce to the pair of low notes that keep turning up underneath. I’d hate to have to make a case against it. Morton has the advantage of being able to play us something else.
 
-A little way into his own version there’s a great commotion in the bass, two sharp chords and a hole in the music big enough to make you wonder for an instant whether he’s going to stop and explain something. Up comes a little run from the bottom of the piano and away he goes again. For some time after that I find it hard to keep my attention on Joplin’s tune. I want to know what’s going to happen under it.
+Early in his own version there’s a great commotion in the bass, two sharp chords and a hole in the music big enough to make you wonder for an instant whether he’s going to stop and explain something. Up comes a little run from the bottom of the piano and away he goes again. For some time after that I find it hard to keep my attention on Joplin’s tune. I want to know what’s going to happen under it.
 
 The first time through I missed a distinction Morton is quite careful to make. He’s willing to speak for the piano players of Missouri. When he comes to New Orleans he speaks for himself.
 
@@ -54,7 +54,7 @@ He went in as a singer.[^snow]
 
 [^snow]: AFS 1654 A, approximately 3:32 onward on the linked track. For the fear of competition and the job as a singer see [AFS 1653 B, Rounder transcript, p. 41](https://silvestreparadox.wordpress.com/wp-content/uploads/2021/05/jelly-roll-morton.pdf#page=41). The club story continues on 1654 B. [Transcript and listening notes](jelly-roll-morton.md#draft-1-listening-check).
 
-[^carew]: Roy Carew’s [recollections of Tony Jackson and Morton](http://www.doctorjazz.co.uk/page26.html). For Carew’s Treasury employment and Cooke’s visits see [John Szwed, “Doctor Jazz,” “Nights in the Music Box”](https://www.jazzstudiesonline.org/files/jso/resources/pdf/DoctorJazz.pdf#page=5).
+[^carew]: Roy Carew’s [recollections of Tony Jackson and Morton](http://www.doctorjazz.co.uk/page26.html). For Carew’s ragtime compositions, his Treasury job and Cooke’s visits see [John Szwed, “Doctor Jazz,” “Nights in the Music Box”](https://www.jazzstudiesonline.org/files/jso/resources/pdf/DoctorJazz.pdf#page=5).
 
 [^porter]: [Jeffrey Magee on Henderson and Goodman’s 1935 recording](https://journals.library.columbia.edu/index.php/currentmusicology/article/download/4819/2168/8398#page=20) and [Szwed on the Music Box](https://www.jazzstudiesonline.org/files/jso/resources/pdf/DoctorJazz.pdf#page=8).
 

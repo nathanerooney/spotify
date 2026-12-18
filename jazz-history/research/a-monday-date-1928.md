@@ -1,6 +1,6 @@
 # “A Monday Date” in 1928
 
-The [comparative listening draft](../people/earl-hines-listening.md) follows [Hines’s portrait](../people/earl-hines-portrait-draft-3.md). All three performances were heard in full on the transfers below. Use these timings only with these copies. The original Spotify and YouTube selections still require comparison before transferring the cues to them.
+The [second draft](../people/earl-hines-listening-draft-2.md) follows [Hines’s portrait](../people/earl-hines-portrait-draft-3.md). The [original](../people/earl-hines-listening.md) is retained for comparison. All three performances were heard in full on the transfers below. Use these timings only with these copies. The original Spotify and YouTube selections still require comparison before transferring the cues to them.
 
 ## Audition notes
 
@@ -17,6 +17,32 @@ The [comparative listening draft](../people/earl-hines-listening.md) follows [Hi
 ## The other solo
 
 Rust also lists a solo made in Long Island City on December 8, matrix 290, issued on QRS R-7037. Use the matrix or a documented reissue to identify a solo transfer. A title and year alone leave both 1928 performances in play. Keep the QRS performance as an optional comparison so the three main selections can lead directly from the ensembles to the Chicago solo in the portrait. [Rust, p. 820](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf#page=821)
+
+The [Great 78 Project’s HRS 19 transfer](https://archive.org/details/78_monday-date_earl-hines-hines_gbia0383894a) is publicly playable. Its label and archive metadata give the reissue matrix as R2168. The HRS discography links HRS 19 and its later single-disc registration HRS 1009 to QRS 7037 and original matrix 290. The archive file runs about 3:02 with lead-in and tail. Ethan Iverson discusses this performance on a different transfer timed at 2:53. Dan Morgenstern also identifies it as one of the QRS sides on Milestone MLP 2012. The Milestone copy on Internet Archive lists restricted audio, so use HRS 19 as the reference. The solo in the portrait is the later Chicago recording. [HRS discography](https://www.78discography.com/HRS.htm) · [Iverson on stride piano](https://jazz.com/dozens/the-dozens-ethan-iverson-on-stride-piano) · [Morgenstern’s review](https://gato-docs.its.txst.edu/jcr%3A55eaca69-792b-4153-a7a9-1ed853643d82/Morgenstern%2C%20Dan.%20%5BRecord%20Review-%20Earl%20Hines-%20A%20Monday%20Date%5D%20Down%20Beat%2038-5%20%28March%204%2C%201971%29-%2024%2C26.pdf#page=1)
+
+## Evidence for Draft 2
+
+### The figure and its surroundings
+
+| Performance | Location in the form | Cue |
+| --- | --- | --- |
+| Noone, August 23 | Bars 21–24 of Hines’s piano chorus, the third chorus of the side | Start near 0:59 for the piano entrance. The earlier audition marked the fast upper gesture and low turn near 1:17–1:22. Noone’s solo entrance around 1:28 anchors the end of the piano chorus. |
+| QRS, December 8 | Bars 21–24 of the second chorus | Use HRS 19, count from the second statement of the 32-bar form. A fixed timestamp remains open. |
+| OKeh, December 11 | Bars 21–24 of the third chorus | Use W402211-A. The earlier audition marked 1:40–1:55 for the upper run, low turn and rising recovery. This is a search window. The exact four-bar boundaries still need marking. |
+
+Taylor establishes recurrence at the same point in the tune, with the idea appearing a chorus later in the OKeh solo than in the QRS. The comparison can ask what the listener hears around the figure in each setting. A claim that Hines first invented it in Noone’s band, reproduced it note for note, or used it on the Armstrong side would require separate evidence. I tested short pitch-pattern matches across the three audio files. The strongest matches shifted with the search window, so they provide no reliable cue for the QRS or proof of exact repetition. [Taylor, p. 87](https://journals.library.columbia.edu/index.php/currentmusicology/article/download/4821/2170/8402#page=11) · [Taylor, note 7, p. 98](https://journals.library.columbia.edu/index.php/currentmusicology/article/download/4821/2170/8402#page=22)
+
+### Hines’s hands
+
+Ed Hazell hears the left hand leave its regular rhythmic work and interact with the right on “A Monday Date” in the Mosaic set. Mosaic’s session listing confirms that this is OKeh W402211-A. Ethan Iverson discusses another kind of independence on the QRS side, where a left hand that can keep up fast stride tenths also participates in a performance full of breaks and pauses. These are published readings of the two identified performances. [Hazell on the Mosaic set](https://www.pointofdeparture.org/PoD42/PoD42MoreMoments3.html) · [Mosaic session A](https://www.mosaicrecords.com/classic-earl-hines-recording-sessions-1928-1943/) · [Iverson on the QRS performance](https://jazz.com/dozens/the-dozens-ethan-iverson-on-stride-piano)
+
+For the OKeh paragraph, the existing audition supplies a testable sequence of sounds. Follow the regular low tread under the chords, then the bass drawing attention during the turn, then the spare line climbing out of it. This connects to Hines’s recollection by changing which register the listener follows. Reserve any claim about exactly which hand leads on a given beat for a score or a defensible transcription. Taylor’s *Selected Piano Solos, 1928–1941*, MUSA 14, includes “A Monday Date.” The library record and contents are accessible. The score pages were unavailable for this pass, and the independent-hands claim at the four-bar level remains open. Audio exports from the HRS file decoded successfully, but this session’s audio input did not deliver them for a fresh listening check. [Score catalog](https://ge.nii.ac.jp/ncid/BA76614116) · [Hines interview](https://robertdoerschuk.substack.com/p/earl-hines)
+
+### Noone and Poston
+
+Brunswick 80026-A identifies C-2259-C as Noone on clarinet, Joe Poston on alto saxophone, Hines on piano, Bud Scott on banjo, Lawson Buford on tuba and Johnny Wells on drums. Noone and Poston had played together with Doc Cook. In the opening choruses of “A Monday Date,” listen for Poston carrying the melody while Noone moves around it, sometimes close enough to sound like a harmonized line. Compare the opening with the shift around 1:28, where the chorus-by-chorus account identifies the single reed as Noone taking his solo. Poston returns on the following chorus. That gives each player an audible job and makes Hines’s entrance after two reeds a real change in the arrangement. [Brunswick matrix and personnel](https://www.78rpmrecord.com/brn80000.htm) · [Apex Club profile](https://syncopatedtimes.com/jimmie-noone-profiles-in-jazz/) · [Chorus-by-chorus account, p. 3](https://static1.squarespace.com/static/6839d2fb8c382f5fd713b8bf/t/68d5aea81a02fe625a4bd9f8/1758834344091/JazzSoundings_Mar2014.pdf#page=3)
+
+The chorus account says Scott and Buford lay out under the piano and Wells continues softly on brushes. That conflicts with reading the steady sound in our earlier audition as the banjo or tuba. Keep the pulse as a listening cue and leave the sound unassigned pending a closer check. The reed entrance in Draft 1 can be made specific by crediting the published identification of Noone.
 
 ## Questions from the initial research
 

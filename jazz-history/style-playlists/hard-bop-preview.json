@@ -5,7 +5,7 @@
   "account": "nathan_rooney",
   "public": false,
   "asOf": "2026-12-18",
-  "note": "Superseded preview. Replace the 4:31 Blue Bossa at position 13 with the 8:02 Page One master. Verify Shirley Scott’s Soul Shoutin’ at 14 and replan before approval.",
+  "note": "Exact order validated on nathan_rooney on December 18, 2026. Awaiting approval and creation.",
   "entries": [
     {
       "guide": 1,
@@ -196,9 +196,11 @@
       "tracks": [
         {
           "position": 13,
-          "uri": "spotify:track:26g2HsIOznFYeJWR9zhRXZ",
+          "uri": "spotify:track:6qqK0oeBRapZn8f9hJJENw",
           "title": "Blue Bossa - Remastered",
-          "album": "Blue Note Trip 2: Sunset/Sunrise"
+          "album": "Page One",
+          "durationMs": 482440,
+          "isrc": "USBN29801025"
         }
       ]
     },
@@ -211,9 +213,11 @@
       "tracks": [
         {
           "position": 14,
-          "uri": "spotify:track:6jV9l3LJxWm39fcgpkrByy",
+          "uri": "spotify:track:6zFC4r6Jg3Zl1PPk9zi5AP",
           "title": "Soul Shoutin'",
-          "album": "Gravy Waltz"
+          "album": "Soul Shoutin' (Remastered 1994)",
+          "durationMs": 342120,
+          "isrc": "USFI86400210"
         }
       ]
     },
@@ -248,23 +252,6 @@
       ]
     }
   ],
-  "replacement": {
-    "uri": "spotify:track:6qqK0oeBRapZn8f9hJJENw",
-    "title": "Blue Bossa - Remastered",
-    "artists": [
-      "Joe Henderson"
-    ],
-    "album": "Page One",
-    "albumId": "7mQGTuvmdp56DNz0AmMwWi",
-    "albumReleaseDate": "1963-10-01",
-    "discNumber": 1,
-    "trackNumber": 1,
-    "durationMs": 482440,
-    "isrc": "USBN29801025",
-    "playable": true,
-    "url": "https://open.spotify.com/track/6qqK0oeBRapZn8f9hJJENw"
-  },
-  "pendingAlbumId": "33Lzt9sy9lzd3oGBX06Vhd",
   "tracks": [
     {
       "title": "Moanin'",
@@ -329,12 +316,12 @@
     {
       "title": "Blue Bossa - Remastered",
       "artist": "Joe Henderson",
-      "album": "Blue Note Trip 2: Sunset/Sunrise"
+      "album": "Page One"
     },
     {
       "title": "Soul Shoutin'",
       "artist": "Shirley Scott",
-      "album": "Gravy Waltz"
+      "album": "Soul Shoutin' (Remastered 1994)"
     },
     {
       "title": "The Sidewinder - Remastered 1999/Rudy Van Gelder Edition",

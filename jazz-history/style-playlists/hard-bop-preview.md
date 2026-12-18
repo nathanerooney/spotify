@@ -2,7 +2,7 @@
 
 Sixteen recordings from 1954 to 1964, beginning with Moanin’ and ending with Song for My Father.
 
-Superseded preview. Replace the 4:31 Blue Bossa at position 13 with the 8:02 Page One master. Verify Shirley Scott’s Soul Shoutin’ at 14 and replan before approval. Private · nathan_rooney · 16 tracks · [Order data](hard-bop-preview.json)
+Exact order validated December 18, 2026. Awaiting approval and creation. Private · nathan_rooney · 16 tracks · [Order data](hard-bop-preview.json)
 
 | Guide | Spotify | Date | Artist | Title | Historical edition | Transfer |
 |---:|---:|---|---|---|---|---|
@@ -18,7 +18,7 @@ Superseded preview. Replace the 4:31 Blue Bossa at position 13 with the 8:02 Pag
 | 10 | [10](https://open.spotify.com/track/5f0n6K8hW2RIVXuZjxO0bu) |  | Hank Mobley | This I Dig Of You - Remastered 1999/Rudy Van Gelder Edition |  | This I Dig Of You - Remastered 1999/Rudy Van Gelder Edition |
 | 11 | [11](https://open.spotify.com/track/4hoVU73FGFu7oL1Nhw7Ksn) |  | Art Farmer & Benny Golson Jazztet | Killer Joe |  | Killer Joe |
 | 12 | [12](https://open.spotify.com/track/19naWBsLEkWKc61ERtQ3xm) |  | Freddie Hubbard | Hub-Tones - Remastered 1999/Rudy Van Gelder Edition |  | Hub-Tones - Remastered 1999/Rudy Van Gelder Edition |
-| 13 | [13](https://open.spotify.com/track/26g2HsIOznFYeJWR9zhRXZ) |  | Joe Henderson | Blue Bossa - Remastered |  | Blue Bossa - Remastered |
-| 14 | [14](https://open.spotify.com/track/6jV9l3LJxWm39fcgpkrByy) |  | Shirley Scott | Soul Shoutin' |  | Soul Shoutin' |
+| 13 | [13](https://open.spotify.com/track/6qqK0oeBRapZn8f9hJJENw) | 1963-06-03 | Joe Henderson | Blue Bossa | Blue Note BLP 4140, take 14 | Page One, 8:02 |
+| 14 | [14](https://open.spotify.com/track/6zFC4r6Jg3Zl1PPk9zi5AP) | 1963-10-15 | Shirley Scott with Stanley Turrentine | Soul Shoutin’ | [Prestige PR 7312 studio title track](https://www.jazzdisco.org/shirley-scott/catalog/) | Soul Shoutin’ (Remastered 1994), 5:42 |
 | 15 | [15](https://open.spotify.com/track/1dZHIbmuBDAwXfQOM4dyM3) |  | Lee Morgan | The Sidewinder - Remastered 1999/Rudy Van Gelder Edition |  | The Sidewinder - Remastered 1999/Rudy Van Gelder Edition |
 | 16 | [16](https://open.spotify.com/track/1CDBaGlisZlOJzvx88lL8A) |  | Horace Silver | Song For My Father |  | Song For My Father |

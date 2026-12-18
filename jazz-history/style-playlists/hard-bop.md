@@ -6,7 +6,7 @@
 
 Start with the piano and horns trading phrases on “Moanin’.” From there the order follows the sessions from the mid-1950s through “Song for My Father.” The selections give the blues, the lyrical quintet, the club performance, and the organ combo room to sound different. The last few tracks show how readily these groups could work with other rhythms.
 
-The dates below identify the recording sessions. Spotify links point to candidate transfers, albums, or searches. For albums with extra material, use the title and take specified here. Account playability and exact transfers await the Spotify playlist preview.
+The dates below identify the recording sessions. Use the [validated Spotify preview](hard-bop-preview.md) for the exact transfers in order. The playlist awaits approval and creation.
 
 ## Playlist
 
@@ -86,13 +86,13 @@ October 10, 1962 · Blue Note BLP 4115, take 20 · [Recording source](https://ww
 
 Kenny Dorham’s tune has a clear descending shape that the trumpet and tenor can set down in very little space. Keep an ear on Butch Warren and Pete La Roca as the solos move farther from the theme. The bossa rhythm gives this hard bop quintet a different relationship to the beat without taking away the precision of its phrasing.
 
-June 3, 1963 · Blue Note *Page One*, BLP 4140, take 14 · [Recording source](https://www.jazzdisco.org/blue-note-records/discography-1963-1964/) · [Spotify track](https://open.spotify.com/track/26g2HsIOznFYeJWR9zhRXZ)
+June 3, 1963 · Blue Note *Page One*, BLP 4140, take 14 · [Recording source](https://www.jazzdisco.org/blue-note-records/discography-1963-1964/) · [Spotify track](https://open.spotify.com/track/6qqK0oeBRapZn8f9hJJENw)
 
 ### 14. Soul Shoutin’ · Shirley Scott with Stanley Turrentine
 
 Scott’s organ can sustain a response after Turrentine has finished a phrase, or cut it off early enough to make the next entrance stick out. Follow that exchange when she takes over the lead. The organ combo belongs here at the edge where hard bop and soul jazz share the same rhythmic language.
 
-October 15, 1963 · Prestige PR 7312, studio title track · [Recording source](https://www.jazzdisco.org/van-gelder-studio/catalog-1963/) · [Spotify track](https://open.spotify.com/track/6jV9l3LJxWm39fcgpkrByy)
+October 15, 1963 · Prestige PR 7312, studio title track · [Recording source](https://www.jazzdisco.org/shirley-scott/catalog/) · [Spotify track](https://open.spotify.com/track/6zFC4r6Jg3Zl1PPk9zi5AP)
 
 ### 15. The Sidewinder · Lee Morgan
 

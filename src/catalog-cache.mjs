@@ -61,6 +61,13 @@ export class CatalogCache {
     if (hit && hit.expires > Date.now()) return structuredClone(hit.value);
   }
 
+  discoveryPages(scope) {
+    const prefix = cacheKey(scope, 'discovery');
+    const entries = this.file ? read(this.file, []) : [...(this.#entries ?? [])];
+    return entries.flatMap(([, item]) => item.expires > Date.now() && item.discovery?.scope === prefix
+      ? [{ albumId: item.discovery.albumId, offset: item.discovery.offset, value: item.value }] : []);
+  }
+
   rememberPage(scope, path, result) {
     const search = path.startsWith('search?');
     const page = search ? result?.tracks : result;
@@ -68,7 +75,12 @@ export class CatalogCache {
     const { items, total, next } = page;
     const value = { items: items.map(compact), total, ...(search ? {} : { next: Boolean(next) }) };
     const now = Date.now();
-    const updates = new Map([[cacheKey(scope, path), { expires: now + searchTTL, value: search ? { tracks: value } : value }]]);
+    const albumId = search ? undefined : path.split('/')[1];
+    const offset = search ? undefined : Number(new URLSearchParams(path.split('?')[1]).get('offset'));
+    const updates = new Map([[cacheKey(scope, path), {
+      expires: now + searchTTL, value: search ? { tracks: value } : value,
+      discovery: { scope: cacheKey(scope, 'discovery'), albumId, offset },
+    }]]);
     // Album pages can contain simplified tracks. Fresh playability comes from track results.
     if (search) this.addTracks(updates, scope, items, now);
     this.saveEntries(updates, now);

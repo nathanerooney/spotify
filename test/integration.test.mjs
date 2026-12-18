@@ -354,8 +354,8 @@ test('MCP exposes tools and reports missing configuration without contacting Spo
   assert.equal(child.status, 0, child.stderr);
   const results = child.stdout.trim().split('\n').map(line => JSON.parse(line));
   const tools = results.find(r => r.id === 1).result.tools;
-  assert.equal(tools.length, 10);
-  for (const name of ['get_album_tracks', 'request_diagnostics']) {
+  assert.equal(tools.length, 11);
+  for (const name of ['get_album_tracks', 'request_diagnostics', 'estimate_recording_requests']) {
     assert.equal(tools.find(tool => tool.name === name)?.annotations.readOnlyHint, true);
   }
   assert.match(results.find(r => r.id === 2).result.content[0].text, /SPOTIFY_CLIENT_ID/);

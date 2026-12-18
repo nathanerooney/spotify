@@ -1,5 +1,6 @@
 import { createHash } from 'node:crypto';
 import { CatalogCache } from './catalog-cache.mjs';
+import { estimateDiscovery, recordingQuery } from './recording-discovery.mjs';
 
 const idPattern = /^[A-Za-z0-9]{22}$/;
 const trackBatchSize = 100;
@@ -47,6 +48,24 @@ export class Spotify {
     const { retryAt, kind, reason } = this.catalog.cooldown;
     return { cooldown: { active: retryAt > Date.now(), retryAt: retryAt ? new Date(retryAt).toISOString() : null, kind, reason },
       countsSinceServerStart: structuredClone(Object.fromEntries(this.#counts)) };
+  }
+  async discoveryEstimate(recordings, reviewed) {
+    // Reading the local authorization scope does not refresh authorization or call Spotify.
+    const scope = await this.auth.catalogScope();
+    const pages = this.catalog.discoveryPages(scope).map(({ albumId, offset, value }) => value.tracks
+      ? { candidates: value.tracks.items.map(trackSummary) }
+      : { albumId, offset, nextOffset: value.next ? offset + value.items.length : null,
+        candidates: value.items.map(track => ({ ...trackSummary(track), albumId })) });
+    // The previous cache format can still serve exact queries even though it has
+    // no metadata to enumerate related pages.
+    for (const row of Array.isArray(recordings) ? recordings.slice(0, 2000) : []) {
+      if (!row || typeof row.title !== 'string' || typeof row.artist !== 'string') continue;
+      const params = new URLSearchParams({ q: recordingQuery(row), type: 'track', limit: 10, offset: 0 });
+      const path = 'search?' + params;
+      const value = this.catalog.get(scope, path);
+      if (value) pages.push({ query: params.get('q'), limit: 10, offset: 0, candidates: value.tracks.items.map(trackSummary) });
+    }
+    return estimateDiscovery(recordings, { reviewed, pages });
   }
   async request(path, { method = 'GET', body, expectedScope } = {}) {
     const url = new URL(path, 'https://api.spotify.com/v1/');

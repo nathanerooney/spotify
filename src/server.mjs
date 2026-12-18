@@ -2,6 +2,7 @@ import { appendFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { Auth } from './auth.mjs';
 import { Spotify } from './spotify.mjs';
+import { loadRecordingIndex } from './recording-discovery.mjs';
 
 const auth = new Auth();
 const cacheFile = fileURLToPath(new URL('../.local/spotify-catalog-v1.json', import.meta.url));
@@ -12,6 +13,15 @@ const definitions = [
   ['connection_status', 'Check local configuration and stored authorization without exposing credentials.', {}, [], true, () => auth.status()],
   ['begin_login', 'Start a five-minute loopback PKCE login and return a URL for the user to open. Does not open a browser.', {}, [], false, () => auth.beginLogin()],
   ['current_account', 'Verify the connected Spotify account through Spotify.', {}, [], true, () => spotify.me()],
+  ['estimate_recording_requests', 'Offline lookup against saved recording IDs and fresh cached candidates. Return album pages and release searches before individual searches. Candidate leads still require historical review.',
+    { recordings: { type: 'array', minItems: 1, maxItems: 2000, items: { type: 'object',
+      required: ['id', 'title', 'artist'], properties: {
+        id: string, title: string, artist: string, edition: string, releaseKey: string, isrc: string,
+        spotifyTrackId: string, spotifyTrackUrl: string, spotifyAlbumId: string, spotifyAlbumUrl: string,
+        spotifyTrackIds: { type: 'array', items: string }, excludeUris: { type: 'array', items: string },
+        spotifyQuery: string,
+      }, additionalProperties: false } } }, ['recordings'], true,
+    a => spotify.discoveryEstimate(a.recordings, loadRecordingIndex())],
   ['search_tracks', 'Find recording candidates. Never assume the first result is the intended historical performance.', { query: string, limit: { type: 'integer', minimum: 1, maximum: 10 }, offset: integer }, ['query'], true, a => spotify.search(a.query, a.limit, a.offset)],
   ['get_album_tracks', 'Read one cached or live track-list page for a Spotify album ID. Compare candidates from the same edition together.',
     { albumId: string, offset: integer }, ['albumId'], true, a => spotify.albumTracks(a.albumId, a.offset)],

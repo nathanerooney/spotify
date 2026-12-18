@@ -6,6 +6,17 @@
 
 [Excel workbook](Jazz-History-01-26.xlsx) · [JSON catalog in listening order](Jazz-History-01-26.json) · 2,777 guide entries across twenty-six volumes, with 2,618 Spotify tracks, two local-only recordings and 165 gaps. Some guide entries share a Spotify track or span multiple tracks. [Year-end baseline through Volume 20](Jazz-History-01-20-year-end.json).
 
+## Proposed volumes for 1963–1966
+
+Both research passes cover each calendar year through December 31. The 405 guide entries below await Spotify matching and listening checks. The verified catalog still ends in 1962.
+
+| Volume | Year | Guide entries | Listening comparison | Research |
+|---|---|---:|---|---|
+| [27](volume-27/proposed-order.md) | 1963 | 107 | [Mingus at the piano and with the band](volume-27/book-notes.md) | [Review](volume-27/second-pass.md) |
+| [28](volume-28/proposed-order.md) | 1964 | 99 | [Three tenors on “So What”](volume-28/book-notes.md) | [Review](volume-28/second-pass.md) |
+| [29](volume-29/proposed-order.md) | 1965 | 100 | [Dorothy Ashby on successive days](volume-29/book-notes.md) | [Review](volume-29/second-pass.md) |
+| [30](volume-30/proposed-order.md) | 1966 | 99 | [Two rhythm sections on “Footprints”](volume-30/book-notes.md) | [Review](volume-30/second-pass.md) |
+
 ## Verified Spotify playlists for Volumes 21–26 and Hard Bop
 
 | Playlist | Tracks | Order |

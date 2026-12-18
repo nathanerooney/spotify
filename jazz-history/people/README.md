@@ -9,6 +9,7 @@
 - Louis Armstrong · [The solo Earl Hines wouldn’t play](louis-armstrong-portrait-expanded.md) · [When the band comes in (original)](louis-armstrong-portrait.md)
 - Sidney Bechet · [The price of the sheet music](sidney-bechet-portrait.md) · [Focused listening drafts](sidney-bechet-listening.md)
 - Mary Lou Williams · [A job for the saxophones](mary-lou-williams-portrait.md) · [Focused listening drafts](mary-lou-williams-listening.md)
+- Earl Hines · [A hand from each](earl-hines-portrait.md)
 
 ## Research profiles
 
@@ -21,6 +22,7 @@ These research profiles support the book and the style playlists. Each begins wi
 | [Fletcher Henderson](fletcher-henderson.md) | How the orchestra made room for soloists and how its arrangements traveled |
 | [Lil Hardin Armstrong](lil-hardin-armstrong.md) | From the Dreamland engagement and OKeh negotiations to “My Heart” and her own swing records |
 | [Louis Armstrong](louis-armstrong.md) | How Armstrong changed a band's use of musical time, from King Oliver to the Hot Seven and Hot Five |
+| [Earl Hines](earl-hines.md) | What changed when Hines took “A Monday Date” from the Hot Five to solo piano, and how his playing carried into the Grand Terrace orchestra |
 | [Sidney Bechet](sidney-bechet.md) | How a distinctive lead voice traveled from New Orleans through New York and Paris |
 | [Mary Lou Williams](mary-lou-williams.md) | How an arranger's choices connect territory-band swing, bebop and the concert hall |
 

@@ -1,0 +1,303 @@
+[
+  {
+    "id": "hines-monday-date-hot-five",
+    "date": "1928-06-27",
+    "status": "documented",
+    "claim": "Hines played piano on the Hot Five’s recording of A Monday Date, his composition.",
+    "people": [
+      "earl-hines",
+      "louis-armstrong"
+    ],
+    "evidence": [
+      {
+        "source": "hines-columbia-liners",
+        "locator": "June 27 Chicago session, A Monday Date"
+      }
+    ],
+    "recordings": [
+      "1928-06-27-a-monday-date"
+    ]
+  },
+  {
+    "id": "hines-west-end-blues",
+    "date": "1928-06-28",
+    "status": "documented",
+    "claim": "Hines played piano on the June 28 Hot Five recording of West End Blues.",
+    "people": [
+      "earl-hines",
+      "louis-armstrong"
+    ],
+    "evidence": [
+      {
+        "source": "hines-columbia-liners",
+        "locator": "June 28 Chicago session, West End Blues"
+      }
+    ],
+    "recordings": [
+      "1928-06-28-west-end-blues"
+    ]
+  },
+  {
+    "id": "hines-noone-monday-date",
+    "date": "1928-08-23",
+    "status": "documented",
+    "claim": "Hines’s A Monday Date also appears in Jimmie Noone’s Apex Club Orchestra discography at the August 23 Chicago session.",
+    "people": [
+      "earl-hines",
+      "jimmie-noone"
+    ],
+    "evidence": [
+      {
+        "source": "hines-noone-discography",
+        "locator": "A Monday Date, August 23, 1928"
+      },
+      {
+        "source": "hines-rust",
+        "locator": "p. 1250, C-2259-C"
+      }
+    ]
+  },
+  {
+    "id": "hines-weather-bird",
+    "date": "1928-12-05",
+    "status": "documented",
+    "claim": "Armstrong and Hines recorded Weather Bird in Chicago as a trumpet and piano duet.",
+    "people": [
+      "earl-hines",
+      "louis-armstrong"
+    ],
+    "evidence": [
+      {
+        "source": "hines-columbia-liners",
+        "locator": "December 5 Chicago session, Weather Bird"
+      }
+    ],
+    "recordings": [
+      "1928-12-05-weather-bird"
+    ]
+  },
+  {
+    "id": "hines-monday-date-solo",
+    "date": "1928-12-11",
+    "status": "documented",
+    "claim": "Hines recorded a solo A Monday Date for OKeh, matrix W402211-A.",
+    "people": [
+      "earl-hines"
+    ],
+    "evidence": [
+      {
+        "source": "hines-mosaic-sessions",
+        "locator": "Session A, OKeh file-card note"
+      }
+    ],
+    "qualification": "Mosaic dates this session December 11 from OKeh file cards and reports December 9 in earlier discographies."
+  },
+  {
+    "id": "hines-grand-terrace-opening",
+    "date": "1928-12",
+    "status": "reported",
+    "claim": "Hines began leading his own orchestra at Chicago’s Grand Terrace in December 1928.",
+    "people": [
+      "earl-hines"
+    ],
+    "evidence": [
+      {
+        "source": "hines-grand-terrace-history",
+        "locator": "Career account, Grand Terrace debut and residence"
+      }
+    ]
+  },
+  {
+    "id": "hines-rosetta-takes",
+    "date": "1933-02-13",
+    "status": "documented",
+    "claim": "Hines’s orchestra recorded instrumental and vocal takes of Rosetta at the same New York session. Mosaic identifies B-13060-A as instrumental and B-13060-B as the Brunswick issue with Walter Fuller’s vocal.",
+    "people": [
+      "earl-hines",
+      "walter-fuller"
+    ],
+    "evidence": [
+      {
+        "source": "hines-mosaic-sessions",
+        "locator": "Session K, B-13060 take and reissue notes"
+      }
+    ],
+    "recordings": [
+      "1933-02-13-rosetta"
+    ],
+    "qualification": "Mosaic flags a mislabeled Epic reissue and uncertainty about the issue history of the C and D takes."
+  },
+  {
+    "id": "hines-piano-man",
+    "date": "1939-07-12",
+    "status": "documented",
+    "claim": "Hines’s orchestra recorded Piano Man, arranged by Budd Johnson, in Chicago. Mosaic identifies matrix BS-038260-1 and an ensemble vocal. “Piano Man” was issued on Bluebird B-10377 backed with “Father Steps In.”",
+    "people": [
+      "earl-hines",
+      "budd-johnson"
+    ],
+    "evidence": [
+      {
+        "source": "hines-mosaic-sessions",
+        "locator": "Session S, BS-038260-1"
+      },
+      {
+        "source": "hines-bluebird-smithsonian",
+        "locator": "Object description, Bluebird B-10377, sides 1 and 2"
+      }
+    ],
+    "recordings": [
+      "1939-07-12-piano-man"
+    ],
+    "qualification": "The original issue is established. The selected transfer has yet to be auditioned for the book."
+  },
+  {
+    "id": "hines-early-piano-tenths",
+    "status": "recollection",
+    "claim": "Hines remembered adapting the tenths he heard other pianists play to the reach of his hands.",
+    "people": [
+      "earl-hines"
+    ],
+    "evidence": [
+      {
+        "source": "hines-dance",
+        "locator": "p. 18, stretching and substituting for tenths"
+      },
+      {
+        "source": "hines-doerschuk",
+        "locator": "Lessons, tenths and the stories about Fellman and Watters"
+      }
+    ]
+  },
+  {
+    "id": "hines-deppe-sessions",
+    "date": "1923",
+    "status": "documented",
+    "claim": "Hines played piano with Deppe’s Serenaders on Congaine and accompanied Lois Deppe on Sometimes I Feel Like a Motherless Child at separate Gennett sessions.",
+    "people": [
+      "earl-hines",
+      "lois-deppe"
+    ],
+    "evidence": [
+      {
+        "source": "hines-rust",
+        "locator": "p. 439, October 3 and November 6 Richmond entries"
+      }
+    ]
+  },
+  {
+    "id": "hines-apex-blues",
+    "date": "1928-08-23",
+    "status": "documented",
+    "claim": "Rust dates Noone’s Apex Blues, matrix C-2258, to August 23, 1928, and identifies Vocalion 1207 among its issues.",
+    "people": [
+      "earl-hines",
+      "jimmie-noone"
+    ],
+    "evidence": [
+      {
+        "source": "hines-rust",
+        "locator": "p. 1250, C-2258"
+      }
+    ],
+    "recordings": [
+      "1928-08-23-apex-blues"
+    ]
+  },
+  {
+    "id": "hines-sunset-armstrong-exchange",
+    "status": "recollection",
+    "claim": "Hines recalled hearing affinities with Armstrong’s trumpet playing and exchanging musical ideas with him at the Sunset Cafe.",
+    "people": [
+      "earl-hines",
+      "louis-armstrong"
+    ],
+    "evidence": [
+      {
+        "source": "hines-coda",
+        "locator": "PDF p. 8, Hines on sitting beside Armstrong at the Sunset"
+      }
+    ]
+  },
+  {
+    "id": "hines-piano-projection",
+    "status": "recollection",
+    "claim": "Hines attributed his trumpet-style playing to the need to be heard in bands and to the way his father played melody.",
+    "people": [
+      "earl-hines"
+    ],
+    "evidence": [
+      {
+        "source": "hines-doerschuk",
+        "locator": "Question about trumpet style and soloing in bands"
+      }
+    ]
+  },
+  {
+    "id": "hines-grand-terrace-staging",
+    "status": "recollection",
+    "claim": "Hines recalled staging a Grand Terrace number with dancers playing notes he taught them at small white pianos.",
+    "people": [
+      "earl-hines"
+    ],
+    "evidence": [
+      {
+        "source": "hines-new-world",
+        "locator": "p. 1, Hines quotation via Whitney Balliett"
+      }
+    ]
+  },
+  {
+    "id": "hines-grand-terrace-move",
+    "date": "1937",
+    "status": "reported",
+    "claim": "The Grand Terrace moved from South Parkway to the former Sunset Cafe at 315 East 35th Street.",
+    "people": [
+      "earl-hines"
+    ],
+    "evidence": [
+      {
+        "source": "hines-chicago-exhibit",
+        "locator": "PDF p. 9, Grand Terrace venue history"
+      }
+    ]
+  },
+  {
+    "id": "hines-1943-orchestra",
+    "date": "1943",
+    "status": "reported",
+    "claim": "Petersen’s reconstructed Hines orchestra lineup includes Charlie Parker on tenor, Dizzy Gillespie on trumpet, Sarah Vaughan on vocals and piano, and Billy Eckstine on vocals.",
+    "people": [
+      "earl-hines",
+      "charlie-parker",
+      "dizzy-gillespie",
+      "sarah-vaughan",
+      "billy-eckstine"
+    ],
+    "evidence": [
+      {
+        "source": "hines-petersen",
+        "locator": "Part 2, reconstructed pre-bop lineup"
+      }
+    ]
+  },
+  {
+    "id": "hines-little-theater",
+    "date": "1964-03",
+    "status": "documented",
+    "claim": "Hines performed at New York’s Little Theater in March 1964, an engagement covered in The New Yorker.",
+    "people": [
+      "earl-hines"
+    ],
+    "evidence": [
+      {
+        "source": "hines-new-yorker",
+        "locator": "Contemporary review of Hines’s Friday performance"
+      },
+      {
+        "source": "hines-new-world",
+        "locator": "p. 1, Little Theater account"
+      }
+    ]
+  }
+]

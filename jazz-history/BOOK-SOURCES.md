@@ -1001,3 +1001,23 @@ Duke University Department of Music, “Black History Month,” profile of Mary 
 ## Williams on the history of jazz
 
 Mary Lou Williams, *The History of Jazz*, Smithsonian Folkways Recordings. Album description and track listing for her spoken and musical account, including “Night Life.” [Source](https://folkways.si.edu/mary-lou-williams/the-history-of-jazz/ragtime/music/album/smithsonian)
+
+## Earl Hines recollections and catalog evidence
+
+Brian Rust, *Jazz and Ragtime Records (1897–1942), sixth edition*. Consulted p. 439 for Deppe and p. 1250 for Noone. [Source](https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf)
+
+National Museum of American History, *Piano Man; Father Steps In*. Consulted the object description for both sides of Bluebird B-10377. [Source](https://www.americanhistory.si.edu/collections/object/nmah_666597)
+
+Stanley Dance, *The World of Earl Hines (Scribner, 1977)*. Consulted accessible page excerpts from interviews with Hines, Lois Deppe and Quinn Wilson. [Source](https://www.worldradiohistory.com/Archive-All-Music/Band-Leaders/The-World-of-Earl-Hines-Dance-1977.pdf)
+
+Robert Doerschuk, *Earl Hines*. Read the republished interview on lessons, tenths, trumpet style and the rhythm section. [Source](https://robertdoerschuk.substack.com/p/earl-hines)
+
+Coda, *November 1994, no. 258*. Consulted the published quotation of Hines on trading ideas with Armstrong. [Source](https://www.worldradiohistory.com/Archive-All-Music/CODA/1994/CODA%20NOV%201994%20ISS%20258.pdf#page=8)
+
+New World Records, *Earl Hines Plays Cole Porter, 80501, liner notes*. Consulted the Little Theater account and Hines's Grand Terrace recollection transmitted through Balliett. [Source](https://nwr-site-liner-notes.s3.amazonaws.com/80501.pdf#page=1)
+
+University of Chicago Library, *From Dreamland to Showcase: Jazz in Chicago, 1912 to 1996*. Consulted the venue chronology and addresses. [Source](https://www.lib.uchicago.edu/media/documents/exfds-text.pdf#page=9)
+
+Leif Bo Petersen, with Lewis Porter, *Earl Hines: His Unrecorded Band with Parker and Gillespie, part 2*. Consulted the lineup reconstruction and account of a lost private recording. [Source](https://lewisporter.substack.com/p/earl-hines-his-unrecorded-band-with)
+
+The New Yorker, *Jazz Concerts*. Consulted the contemporary review excerpt on Hines's Little Theater engagement. [Source](https://www.newyorker.com/magazine/1964/03/14/jazz-concerts)

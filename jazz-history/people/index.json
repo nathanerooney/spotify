@@ -125,5 +125,20 @@
       { "volume": 5, "guide": "13", "title": "Walkin’ and Swingin’" },
       { "volume": 6, "guide": "60", "title": "Mary’s Idea" }
     ]
+  },
+  {
+    "id": "earl-hines",
+    "name": "Earl Hines",
+    "profile": "earl-hines.md",
+    "portraitDraft": "earl-hines-portrait.md",
+    "facts": "earl-hines-facts.json",
+    "status": "research-draft",
+    "recordings": [
+      { "volume": 2, "guide": "87", "title": "A Monday Date" },
+      { "volume": 2, "guide": "88", "title": "West End Blues" },
+      { "volume": 2, "guide": "102", "title": "Weather Bird" },
+      { "volume": 4, "guide": "7", "title": "Rosetta" },
+      { "volume": 6, "guide": "102", "title": "Piano Man" }
+    ]
   }
 ]

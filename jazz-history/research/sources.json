@@ -487,5 +487,103 @@
     "url": "https://www.worldradiohistory.com/UK/Melody-Maker/60s/67/Melody-Maker-1967-0408.pdf#page=8",
     "notes": "people/lil-hardin-armstrong.md",
     "access": "Contemporary interview identifies Hardin’s retrospective account of her songs and royalties. Verify the original wording before quoting."
+  },
+  "hines-columbia-liners": {
+    "author": "Columbia/Legacy",
+    "title": "Louis Armstrong: Portrait of the Artist as a Young Man, 1923–1934",
+    "url": "https://docs.gato.txst.edu/199387/Louis_Armstrong%20-Portrait%20of%20the%20Artist%20as%20a%20Young%20Man%201923-1934.pdf",
+    "notes": "people/earl-hines.md",
+    "access": "Consulted the 1928 Chicago session notes and discussion of Hines’s solos."
+  },
+  "hines-mosaic-sessions": {
+    "author": "Scott Wenzel and Brian Priestley",
+    "title": "Classic Earl Hines Sessions, 1928–1945, session discography",
+    "url": "https://www.mosaicrecords.com/classic-earl-hines-recording-sessions-1928-1943/",
+    "notes": "people/earl-hines.md",
+    "access": "Consulted sessions A, K and S and their take and issue notes."
+  },
+  "hines-noone-discography": {
+    "author": "The Syncopated Times",
+    "title": "Jimmie Noone’s Apex Club Orchestra",
+    "url": "https://syncopatedtimes.com/jimmie-noones-apex-club-orchestra/",
+    "notes": "people/earl-hines.md",
+    "access": "Consulted the band history and separate entries for A Monday Date and Apex Blues."
+  },
+  "hines-grand-terrace-history": {
+    "author": "EBSCO Research Starters",
+    "title": "Earl Hines",
+    "url": "https://www.ebsco.com/research-starters/history/earl-hines",
+    "notes": "people/earl-hines.md",
+    "access": "Consulted the Grand Terrace career account and interpretation of Hines’s piano style."
+  },
+  "hines-donegan-recollection": {
+    "author": "Smithsonian Jazz Oral History Program",
+    "title": "Dorothy Donegan interview transcript",
+    "url": "https://www.si.edu/media/NMAH/NMAH-AC0808_Donegan_Dorothy_Transcript.pdf#page=21",
+    "notes": "people/earl-hines.md",
+    "access": "Located the Grand Terrace broadcast exchange as a lead for further research."
+  },
+  "hines-rust": {
+    "author": "Brian Rust",
+    "title": "Jazz and Ragtime Records (1897–1942), sixth edition",
+    "url": "https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf",
+    "notes": "people/earl-hines.md",
+    "access": "Consulted p. 439 for Deppe and p. 1250 for Noone."
+  },
+  "hines-bluebird-smithsonian": {
+    "author": "National Museum of American History",
+    "title": "Piano Man; Father Steps In",
+    "url": "https://www.americanhistory.si.edu/collections/object/nmah_666597",
+    "notes": "people/earl-hines.md",
+    "access": "Consulted the object description for both sides of Bluebird B-10377."
+  },
+  "hines-dance": {
+    "author": "Stanley Dance",
+    "title": "The World of Earl Hines (Scribner, 1977)",
+    "url": "https://www.worldradiohistory.com/Archive-All-Music/Band-Leaders/The-World-of-Earl-Hines-Dance-1977.pdf",
+    "notes": "people/earl-hines.md",
+    "access": "Consulted accessible page excerpts from interviews with Hines, Lois Deppe and Quinn Wilson."
+  },
+  "hines-doerschuk": {
+    "author": "Robert Doerschuk",
+    "title": "Earl Hines",
+    "url": "https://robertdoerschuk.substack.com/p/earl-hines",
+    "notes": "people/earl-hines.md",
+    "access": "Read the republished interview on lessons, tenths, trumpet style and the rhythm section."
+  },
+  "hines-coda": {
+    "author": "Coda",
+    "title": "November 1994, no. 258",
+    "url": "https://www.worldradiohistory.com/Archive-All-Music/CODA/1994/CODA%20NOV%201994%20ISS%20258.pdf#page=8",
+    "notes": "people/earl-hines.md",
+    "access": "Consulted the published quotation of Hines on trading ideas with Armstrong."
+  },
+  "hines-new-world": {
+    "author": "New World Records",
+    "title": "Earl Hines Plays Cole Porter, 80501, liner notes",
+    "url": "https://nwr-site-liner-notes.s3.amazonaws.com/80501.pdf#page=1",
+    "notes": "people/earl-hines.md",
+    "access": "Consulted the Little Theater account and Hines's Grand Terrace recollection transmitted through Balliett."
+  },
+  "hines-chicago-exhibit": {
+    "author": "University of Chicago Library",
+    "title": "From Dreamland to Showcase: Jazz in Chicago, 1912 to 1996",
+    "url": "https://www.lib.uchicago.edu/media/documents/exfds-text.pdf#page=9",
+    "notes": "people/earl-hines.md",
+    "access": "Consulted the venue chronology and addresses."
+  },
+  "hines-petersen": {
+    "author": "Leif Bo Petersen, with Lewis Porter",
+    "title": "Earl Hines: His Unrecorded Band with Parker and Gillespie, part 2",
+    "url": "https://lewisporter.substack.com/p/earl-hines-his-unrecorded-band-with",
+    "notes": "people/earl-hines.md",
+    "access": "Consulted the lineup reconstruction and account of a lost private recording."
+  },
+  "hines-new-yorker": {
+    "author": "The New Yorker",
+    "title": "Jazz Concerts",
+    "url": "https://www.newyorker.com/magazine/1964/03/14/jazz-concerts",
+    "notes": "people/earl-hines.md",
+    "access": "Consulted the contemporary review excerpt on Hines's Little Theater engagement."
   }
 }

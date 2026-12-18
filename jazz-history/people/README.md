@@ -6,6 +6,8 @@
 
 ## Portrait drafts
 
+- Johnny Dodds · [The man on the wagon](johnny-dodds-sketch.md) · “Perdido Street Blues” and two performances of “Wild Man Blues”
+
 - Jimmie Noone · [The other side of the record, Draft 3](jimmie-noone-sketch-draft-3.md) · [Draft 2](jimmie-noone-sketch-draft-2.md) · “Apex Blues” and “Sweet Lorraine” · [Draft 1](jimmie-noone-sketch.md)
 
 - Louis Armstrong · [The solo Earl Hines wouldn’t play](louis-armstrong-portrait-1928.md) · [Earlier portrait](louis-armstrong-revised.md#the-solo-earl-hines-wouldnt-play) · [Expanded draft](louis-armstrong-portrait-expanded.md) · [When the band comes in (original)](louis-armstrong-portrait.md)

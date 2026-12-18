@@ -1,0 +1,350 @@
+{
+  "name": "Jazz History — Hard Bop",
+  "description": "Sixteen recordings from 1954 to 1964, beginning with Moanin’ and ending with Song for My Father.",
+  "count": 16,
+  "account": "nathan_rooney",
+  "public": false,
+  "asOf": "2026-12-18",
+  "note": "Superseded preview. Replace the 4:31 Blue Bossa at position 13 with the 8:02 Page One master. Verify Shirley Scott’s Soul Shoutin’ at 14 and replan before approval.",
+  "entries": [
+    {
+      "guide": 1,
+      "id": "hard-bop-1",
+      "artist": "Art Blakey & The Jazz Messengers",
+      "title": "Moanin'",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 1,
+          "uri": "spotify:track:4Vkk3iD1VrENHJEACNddvt",
+          "title": "Moanin'",
+          "album": "Moanin' (Expanded Edition)"
+        }
+      ]
+    },
+    {
+      "guide": 2,
+      "id": "hard-bop-2",
+      "artist": "Miles Davis Sextet",
+      "title": "Walkin'",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 2,
+          "uri": "spotify:track:2ru3PcIOCaJmy9HML8iTGk",
+          "title": "Walkin'",
+          "album": "The Best Of Miles Davis"
+        }
+      ]
+    },
+    {
+      "guide": 3,
+      "id": "hard-bop-3",
+      "artist": "Clifford Brown",
+      "title": "Joy Spring",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 3,
+          "uri": "spotify:track:7gQ5WG7GlLzHi1RIaN5TLg",
+          "title": "Joy Spring",
+          "album": "Clifford Brown And Max Roach"
+        }
+      ]
+    },
+    {
+      "guide": 4,
+      "id": "hard-bop-4",
+      "artist": "Horace Silver",
+      "title": "The Preacher - Remastered 2004",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 4,
+          "uri": "spotify:track:07hGvL3j4d6exe8sv0dFUg",
+          "title": "The Preacher - Remastered 2004",
+          "album": "Horace Silver And The Jazz Messengers"
+        }
+      ]
+    },
+    {
+      "guide": 5,
+      "id": "hard-bop-5",
+      "artist": "Art Blakey & The Jazz Messengers",
+      "title": "Nica's Dream",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 5,
+          "uri": "spotify:track:2rni8t97ifMgEyDrhc9w0z",
+          "title": "Nica's Dream",
+          "album": "The Jazz Messengers"
+        }
+      ]
+    },
+    {
+      "guide": 6,
+      "id": "hard-bop-6",
+      "artist": "Sonny Rollins",
+      "title": "St. Thomas",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 6,
+          "uri": "spotify:track:05LNBtMuc26HSAHh7C6iG8",
+          "title": "St. Thomas",
+          "album": "Saxophone Colossus"
+        }
+      ]
+    },
+    {
+      "guide": 7,
+      "id": "hard-bop-7",
+      "artist": "John Coltrane",
+      "title": "Blue Train",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 7,
+          "uri": "spotify:track:3CABfEMOTXoF4HoBm4HsWH",
+          "title": "Blue Train",
+          "album": "Blue Train: The Complete Masters"
+        }
+      ]
+    },
+    {
+      "guide": 8,
+      "id": "hard-bop-8",
+      "artist": "Sonny Clark",
+      "title": "Cool Struttin'",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 8,
+          "uri": "spotify:track:7CnOzCWGrTINcDExG6u99y",
+          "title": "Cool Struttin'",
+          "album": "Cool Struttin' (Remastered / Rudy Van Gelder Edition)"
+        }
+      ]
+    },
+    {
+      "guide": 9,
+      "id": "hard-bop-9",
+      "artist": "The Cannonball Adderley Quintet",
+      "title": "This Here - Live",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 9,
+          "uri": "spotify:track:4Bi7r38CrDSdOxVYB1KEzX",
+          "title": "This Here - Live",
+          "album": "Cannonball Adderley Quintet In San Francisco (Remastered - Keepnews Collection)"
+        }
+      ]
+    },
+    {
+      "guide": 10,
+      "id": "hard-bop-10",
+      "artist": "Hank Mobley",
+      "title": "This I Dig Of You - Remastered 1999/Rudy Van Gelder Edition",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 10,
+          "uri": "spotify:track:5f0n6K8hW2RIVXuZjxO0bu",
+          "title": "This I Dig Of You - Remastered 1999/Rudy Van Gelder Edition",
+          "album": "Soul Station"
+        }
+      ]
+    },
+    {
+      "guide": 11,
+      "id": "hard-bop-11",
+      "artist": "Art Farmer & Benny Golson Jazztet",
+      "title": "Killer Joe",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 11,
+          "uri": "spotify:track:4hoVU73FGFu7oL1Nhw7Ksn",
+          "title": "Killer Joe",
+          "album": "Meet The Jazztet"
+        }
+      ]
+    },
+    {
+      "guide": 12,
+      "id": "hard-bop-12",
+      "artist": "Freddie Hubbard",
+      "title": "Hub-Tones - Remastered 1999/Rudy Van Gelder Edition",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 12,
+          "uri": "spotify:track:19naWBsLEkWKc61ERtQ3xm",
+          "title": "Hub-Tones - Remastered 1999/Rudy Van Gelder Edition",
+          "album": "Hub-Tones"
+        }
+      ]
+    },
+    {
+      "guide": 13,
+      "id": "hard-bop-13",
+      "artist": "Joe Henderson",
+      "title": "Blue Bossa - Remastered",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 13,
+          "uri": "spotify:track:26g2HsIOznFYeJWR9zhRXZ",
+          "title": "Blue Bossa - Remastered",
+          "album": "Blue Note Trip 2: Sunset/Sunrise"
+        }
+      ]
+    },
+    {
+      "guide": 14,
+      "id": "hard-bop-14",
+      "artist": "Shirley Scott",
+      "title": "Soul Shoutin'",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 14,
+          "uri": "spotify:track:6jV9l3LJxWm39fcgpkrByy",
+          "title": "Soul Shoutin'",
+          "album": "Gravy Waltz"
+        }
+      ]
+    },
+    {
+      "guide": 15,
+      "id": "hard-bop-15",
+      "artist": "Lee Morgan",
+      "title": "The Sidewinder - Remastered 1999/Rudy Van Gelder Edition",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 15,
+          "uri": "spotify:track:1dZHIbmuBDAwXfQOM4dyM3",
+          "title": "The Sidewinder - Remastered 1999/Rudy Van Gelder Edition",
+          "album": "The Sidewinder (The Rudy Van Gelder Edition)"
+        }
+      ]
+    },
+    {
+      "guide": 16,
+      "id": "hard-bop-16",
+      "artist": "Horace Silver",
+      "title": "Song For My Father",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 16,
+          "uri": "spotify:track:1CDBaGlisZlOJzvx88lL8A",
+          "title": "Song For My Father",
+          "album": "Song For My Father"
+        }
+      ]
+    }
+  ],
+  "replacement": {
+    "uri": "spotify:track:6qqK0oeBRapZn8f9hJJENw",
+    "title": "Blue Bossa - Remastered",
+    "artists": [
+      "Joe Henderson"
+    ],
+    "album": "Page One",
+    "albumId": "7mQGTuvmdp56DNz0AmMwWi",
+    "albumReleaseDate": "1963-10-01",
+    "discNumber": 1,
+    "trackNumber": 1,
+    "durationMs": 482440,
+    "isrc": "USBN29801025",
+    "playable": true,
+    "url": "https://open.spotify.com/track/6qqK0oeBRapZn8f9hJJENw"
+  },
+  "pendingAlbumId": "33Lzt9sy9lzd3oGBX06Vhd",
+  "tracks": [
+    {
+      "title": "Moanin'",
+      "artist": "Art Blakey & The Jazz Messengers",
+      "album": "Moanin' (Expanded Edition)"
+    },
+    {
+      "title": "Walkin'",
+      "artist": "Miles Davis Sextet",
+      "album": "The Best Of Miles Davis"
+    },
+    {
+      "title": "Joy Spring",
+      "artist": "Clifford Brown",
+      "album": "Clifford Brown And Max Roach"
+    },
+    {
+      "title": "The Preacher - Remastered 2004",
+      "artist": "Horace Silver",
+      "album": "Horace Silver And The Jazz Messengers"
+    },
+    {
+      "title": "Nica's Dream",
+      "artist": "Art Blakey & The Jazz Messengers",
+      "album": "The Jazz Messengers"
+    },
+    {
+      "title": "St. Thomas",
+      "artist": "Sonny Rollins",
+      "album": "Saxophone Colossus"
+    },
+    {
+      "title": "Blue Train",
+      "artist": "John Coltrane",
+      "album": "Blue Train: The Complete Masters"
+    },
+    {
+      "title": "Cool Struttin'",
+      "artist": "Sonny Clark",
+      "album": "Cool Struttin' (Remastered / Rudy Van Gelder Edition)"
+    },
+    {
+      "title": "This Here - Live",
+      "artist": "The Cannonball Adderley Quintet",
+      "album": "Cannonball Adderley Quintet In San Francisco (Remastered - Keepnews Collection)"
+    },
+    {
+      "title": "This I Dig Of You - Remastered 1999/Rudy Van Gelder Edition",
+      "artist": "Hank Mobley",
+      "album": "Soul Station"
+    },
+    {
+      "title": "Killer Joe",
+      "artist": "Art Farmer & Benny Golson Jazztet",
+      "album": "Meet The Jazztet"
+    },
+    {
+      "title": "Hub-Tones - Remastered 1999/Rudy Van Gelder Edition",
+      "artist": "Freddie Hubbard",
+      "album": "Hub-Tones"
+    },
+    {
+      "title": "Blue Bossa - Remastered",
+      "artist": "Joe Henderson",
+      "album": "Blue Note Trip 2: Sunset/Sunrise"
+    },
+    {
+      "title": "Soul Shoutin'",
+      "artist": "Shirley Scott",
+      "album": "Gravy Waltz"
+    },
+    {
+      "title": "The Sidewinder - Remastered 1999/Rudy Van Gelder Edition",
+      "artist": "Lee Morgan",
+      "album": "The Sidewinder (The Rudy Van Gelder Edition)"
+    },
+    {
+      "title": "Song For My Father",
+      "artist": "Horace Silver",
+      "album": "Song For My Father"
+    }
+  ]
+}

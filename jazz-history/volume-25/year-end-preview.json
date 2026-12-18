@@ -1,0 +1,1754 @@
+{
+  "name": "Jazz History Vol. 25 — 1961",
+  "description": "Jazz in 1961, including the Village Vanguard recordings of Bill Evans and John Coltrane.",
+  "count": 99,
+  "account": "nathan_rooney",
+  "public": false,
+  "asOf": "2026-12-18",
+  "note": "Preview only. No playlist created.",
+  "entries": [
+    {
+      "guide": 1,
+      "id": "1961-01-03-hallelujah-its-done",
+      "date": "1961-01-03",
+      "artist": "The Caravans",
+      "title": "Hallelujah, It's Done",
+      "edition": "Gospel 1058 · STC4155",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 1,
+          "uri": "spotify:track:4dHhGi462k2mmpl0UugHcy",
+          "title": "Hallelujah It's Done",
+          "album": "The Caravans"
+        }
+      ]
+    },
+    {
+      "guide": 2,
+      "id": "1961-01-06-mojo",
+      "date": "1961-01-06",
+      "artist": "Booker Ervin Quartet",
+      "title": "Mojo",
+      "edition": "Candid CJM 8014",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 2,
+          "uri": "spotify:track:6A8CTLvEZntMuzOmIrJIka",
+          "title": "Mojo - Remastered",
+          "album": "That's It! (Remastered)"
+        }
+      ]
+    },
+    {
+      "guide": 3,
+      "id": "1961-01-08-bluesnik",
+      "date": "1961-01-08",
+      "artist": "Jackie McLean Quintet",
+      "title": "Bluesnik",
+      "edition": "Blue Note BLP 4067 · tk.20A",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 3,
+          "uri": "spotify:track:2IsqnLcjbH7AM4HsrYYBTX",
+          "title": "Bluesnik - Rudy Van Gelder Edition/2009 Digital Remaster",
+          "album": "Bluesnik (Remastered/ Expanded Edition)"
+        }
+      ]
+    },
+    {
+      "guide": 4,
+      "id": "1961-01-09-cell-walk-for-celeste-take-3",
+      "date": "1961-01-09",
+      "artist": "Cecil Taylor & Buell Neidlinger",
+      "title": "Cell Walk For Celeste (take 3)",
+      "edition": "Mosaic MR6-127",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 4,
+          "uri": "spotify:track:2bNbpFz6188lTitN3MD8Ck",
+          "title": "Cell Walk for Celeste",
+          "album": "New York City R&B"
+        }
+      ]
+    },
+    {
+      "guide": 5,
+      "id": "1961-01-14-stormy-weather",
+      "date": "1961-01-14",
+      "artist": "Ella Fitzgerald With Billy May Orchestra",
+      "title": "Stormy Weather",
+      "edition": "Verve V/V6-4046-2 · 26912-5",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 5,
+          "uri": "spotify:track:4mO7E8psP6HQiPasRbRlPP",
+          "title": "Stormy Weather",
+          "album": "Ella Fitzgerald Sings The Harold Arlen Song Book"
+        }
+      ]
+    },
+    {
+      "guide": 6,
+      "id": "1961-01-15-whistle-stop",
+      "date": "1961-01-15",
+      "artist": "Kenny Dorham Quintet",
+      "title": "Whistle Stop",
+      "edition": "Blue Note BLP 4063 · tk.11",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 6,
+          "uri": "spotify:track:7CdPxuzHTYf9MJMlvuT5Xe",
+          "title": "Whistle Stop - Remastered 2014",
+          "album": "Whistle Stop (Remastered 2014)"
+        }
+      ]
+    },
+    {
+      "guide": 7,
+      "id": "1961-01-24-strike-up-the-band",
+      "date": "1961-01-24",
+      "artist": "Quincy Jones And His Orchestra",
+      "title": "Strike Up The Band",
+      "edition": "Mercury PPS-2014 · 20838",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 7,
+          "uri": "spotify:track:6FPpH3yfo88FEhOJKJRZCK",
+          "title": "Strike Up The Band",
+          "album": "Around The World"
+        }
+      ]
+    },
+    {
+      "guide": 8,
+      "id": "1961-01-25-high-society",
+      "date": "1961-01-25",
+      "artist": "\"Sweet Emma\" Barrett And Her Dixieland Boys",
+      "title": "High Society",
+      "edition": "Riverside RLP 356/357 · 186",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 8,
+          "uri": "spotify:track:4y58p783ULcuJFq8bqToCe",
+          "title": "High Society",
+          "album": "The Bell Gal And Her Dixieland Boys"
+        }
+      ]
+    },
+    {
+      "guide": 9,
+      "id": "1961-01-28-miss-anns-tempo",
+      "date": "1961-01-28",
+      "artist": "Grant Green Trio",
+      "title": "Miss Ann's Tempo",
+      "edition": "Blue Note 45-1811 · tk.9",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 9,
+          "uri": "spotify:track:1FDVWAHG7MUBSSzcmCj77S",
+          "title": "Miss Ann's Tempo - Rudy Van Gelder Edition / Remastered 2009",
+          "album": "Grant's First Stand (Rudy Van Gelder Edition / Remastered 2009)"
+        }
+      ]
+    },
+    {
+      "guide": 10,
+      "id": "1961-02-02-nardis",
+      "date": "1961-02-02",
+      "artist": "Bill Evans Trio",
+      "title": "Nardis",
+      "edition": "Riverside RLP 351",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 10,
+          "uri": "spotify:track:37vEa9sfgAqEZuqX8AX0Zk",
+          "title": "Nardis",
+          "album": "Explorations"
+        }
+      ]
+    },
+    {
+      "guide": 11,
+      "id": "1961-02-07-the-guns-of-navarone",
+      "date": "1961-02-07",
+      "artist": "Johnny Griffin",
+      "title": "The Guns Of Navarone",
+      "edition": "Riverside R-4506",
+      "status": "edition unconfirmed",
+      "tracks": []
+    },
+    {
+      "guide": 12,
+      "id": "1961-02-21-airegin",
+      "date": "1961-02-21",
+      "artist": "Stan Getz Quartet",
+      "title": "Airegin",
+      "edition": "Verve 815 239-1 · 23490-3",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 11,
+          "uri": "spotify:track:5AqK7Afk4GeJoOussMUmp7",
+          "title": "Airegin - Live At The Village Gate, 1961",
+          "album": "Getz At The Gate (Live)"
+        }
+      ]
+    },
+    {
+      "guide": 13,
+      "id": "1961-02-22-blue-monk",
+      "date": "1961-02-22",
+      "artist": "Abbey Lincoln",
+      "title": "Blue Monk",
+      "edition": "Candid CJM 8015",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 12,
+          "uri": "spotify:track:7cYaTD3pv9Kn1iDVGTHc9Y",
+          "title": "Blue Monk - Remastered",
+          "album": "Straight Ahead (Remastered)"
+        }
+      ]
+    },
+    {
+      "guide": 14,
+      "id": "1961-02-22-retribution",
+      "date": "1961-02-22",
+      "artist": "Abbey Lincoln",
+      "title": "Retribution",
+      "edition": "Candid 45-602 (later)",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 13,
+          "uri": "spotify:track:4CbdMbLrbHRV7EppgHnFDo",
+          "title": "Retribution - Remastered",
+          "album": "Straight Ahead (Remastered)"
+        }
+      ]
+    },
+    {
+      "guide": 15,
+      "id": "1961-02-23-stolen-moments",
+      "date": "1961-02-23",
+      "artist": "Oliver Nelson Sextet",
+      "title": "Stolen Moments",
+      "edition": "Impulse! A-5",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 14,
+          "uri": "spotify:track:1sce5VJvCOYYDAR9rp9KdG",
+          "title": "Stolen Moments",
+          "album": "The Blues And The Abstract Truth"
+        }
+      ]
+    },
+    {
+      "guide": 16,
+      "id": "1961-02-23-butch-and-butch",
+      "date": "1961-02-23",
+      "artist": "Oliver Nelson Sextet",
+      "title": "Butch And Butch",
+      "edition": "Impulse! A-5",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 15,
+          "uri": "spotify:track:1zNpEhOhQhFaXS7zVFmJFe",
+          "title": "Butch And Butch",
+          "album": "The Blues And The Abstract Truth"
+        }
+      ]
+    },
+    {
+      "guide": 17,
+      "id": "1961-02-28-speak-low",
+      "date": "1961-02-28",
+      "artist": "Coleman Hawkins Quintet",
+      "title": "Speak Low",
+      "edition": "Moodsville MVLP 15 · 2895",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 16,
+          "uri": "spotify:track:0qAlWNdVfF3MxJZVnc7L9G",
+          "title": "Speak Low",
+          "album": "The Hawk Relaxes"
+        }
+      ]
+    },
+    {
+      "guide": 18,
+      "id": "1961-03-02-the-waiting-game",
+      "date": "1961-03-02",
+      "artist": "Tina Brooks Quintet",
+      "title": "The Waiting Game",
+      "edition": "Mosaic MR4-106 · tk.6",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 17,
+          "uri": "spotify:track:5xksBIqyfj1a5TycrNLjnS",
+          "title": "The Waiting Game - Remastered 1999",
+          "album": "The Waiting Game"
+        }
+      ]
+    },
+    {
+      "guide": 19,
+      "id": "1961-03-03-jesus-maria",
+      "date": "1961-03-03",
+      "artist": "The Jimmy Giuffre 3",
+      "title": "Jesus Maria",
+      "edition": "Verve V/V6-8397 · 23498-6",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 18,
+          "uri": "spotify:track:5EnzZSqytPo7iZfSOWpHLn",
+          "title": "Jesus Maria",
+          "album": "Jimmy Giuffre 3, 1961"
+        }
+      ]
+    },
+    {
+      "guide": 20,
+      "id": "1961-03-03-the-champ",
+      "date": "1961-03-03",
+      "artist": "Shelly Manne & His Men",
+      "title": "The Champ",
+      "edition": "Contemporary M3593/4",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 19,
+          "uri": "spotify:track:5oiphzekexiRqeo2glLBxP",
+          "title": "The Champ - Live At Shelly's Manne-Hole / 1961",
+          "album": "At The Mane-Hole (Vol. 1)"
+        }
+      ]
+    },
+    {
+      "guide": 21,
+      "id": "1961-03-07-mood-indigo",
+      "date": "1961-03-07",
+      "artist": "Shirley Scott Trio",
+      "title": "Mood Indigo",
+      "edition": "Prestige PRLP 7283 · 2909",
+      "status": "edition unconfirmed",
+      "tracks": []
+    },
+    {
+      "guide": 22,
+      "id": "1961-03-13-waltz-for-debby",
+      "date": "1961-03-13",
+      "artist": "Cannonball Adderley Quartet With Bill Evans",
+      "title": "Waltz For Debby",
+      "edition": "Riverside RLP 433",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 20,
+          "uri": "spotify:track:4mH2GwDyurRpDSO9Ks3E6K",
+          "title": "Waltz For Debby",
+          "album": "Know What I Mean?"
+        }
+      ]
+    },
+    {
+      "guide": 23,
+      "id": "1961-03-14-the-witch-doctor",
+      "date": "1961-03-14",
+      "artist": "Art Blakey And The Jazz Messengers",
+      "title": "The Witch Doctor",
+      "edition": "Blue Note BST 84258 · tk.30",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 21,
+          "uri": "spotify:track:1maUXICRRl9ceIsqiUU2lA",
+          "title": "The Witch Doctor",
+          "album": "The Witch Doctor"
+        }
+      ]
+    },
+    {
+      "guide": 24,
+      "id": "1961-03-14-giant-steps",
+      "date": "1961-03-14",
+      "artist": "Jaki Byard Trio",
+      "title": "Giant Steps",
+      "edition": "New Jazz NJLP 8256 · 2922",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 22,
+          "uri": "spotify:track:1J9uaQvFusZZ6WeEIBRJjo",
+          "title": "Giant Steps",
+          "album": "Here's Jaki"
+        }
+      ]
+    },
+    {
+      "guide": 25,
+      "id": "1961-03-17-we-speak",
+      "date": "1961-03-17",
+      "artist": "Booker Little Sextet",
+      "title": "We Speak",
+      "edition": "Candid CJM 8027",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 23,
+          "uri": "spotify:track:0ORaEWV4DOl3yeGRx9w9Ak",
+          "title": "We Speak - Remastered",
+          "album": "Out Front (Remastered)"
+        }
+      ]
+    },
+    {
+      "guide": 26,
+      "id": "1961-03-18-on-the-spur-of-the-moment",
+      "date": "1961-03-18",
+      "artist": "Horace Parlan Quintet",
+      "title": "On The Spur Of The Moment",
+      "edition": "Blue Note 45-1835 · tk.3",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 24,
+          "uri": "spotify:track:6p0r0zD7IJcIu25BnlawMM",
+          "title": "On The Spur Of The Moment",
+          "album": "On The Spur Of The Moment"
+        }
+      ]
+    },
+    {
+      "guide": 27,
+      "id": "1961-03-20-someday-my-prince-will-come",
+      "date": "1961-03-20",
+      "artist": "Miles Davis",
+      "title": "Someday My Prince Will Come",
+      "edition": "Columbia CL 1656, take 15",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 25,
+          "uri": "spotify:track:0PHqHvmg4TIaANfbsvDMTR",
+          "title": "Someday My Prince Will Come (feat. John Coltrane, Hank Mobley, Wynton Kelly, Paul Chambers & Jimmy Cobb)",
+          "album": "Someday My Prince Will Come"
+        }
+      ]
+    },
+    {
+      "guide": 28,
+      "id": "1961-03-21-teo",
+      "date": "1961-03-21",
+      "artist": "Miles Davis",
+      "title": "Teo",
+      "edition": "Columbia CL 1656, take 9",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 26,
+          "uri": "spotify:track:0JqcQVl5lMlMC7gc14Vq7p",
+          "title": "Teo (feat. John Coltrane, Wynton Kelly, Paul Chambers & Jimmy Cobb)",
+          "album": "Someday My Prince Will Come"
+        }
+      ]
+    },
+    {
+      "guide": 29,
+      "id": "1961-03-26-workout",
+      "date": "1961-03-26",
+      "artist": "Hank Mobley Quintet",
+      "title": "Workout",
+      "edition": "Blue Note BLP 4080 · tk.11",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 27,
+          "uri": "spotify:track:6zAPaRDoT99ThFtIXUJwhO",
+          "title": "Workout - Remastered 2005",
+          "album": "Workout"
+        }
+      ]
+    },
+    {
+      "guide": 30,
+      "id": "1961-03-27-enfant",
+      "date": "1961-03-27",
+      "artist": "Ornette Coleman Quartet",
+      "title": "Enfant",
+      "edition": "Atlantic LP 1394 · 5427",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 28,
+          "uri": "spotify:track:3W5tGVs8wUeaTpqz8b61k6",
+          "title": "Enfant",
+          "album": "Ornette On Tenor"
+        }
+      ]
+    },
+    {
+      "guide": 31,
+      "id": "1961-03-30-fools-rush-in",
+      "date": "1961-03-30",
+      "artist": "Etta Jones",
+      "title": "Fools Rush In",
+      "edition": "Prestige PRLP 7194 · 2956",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 29,
+          "uri": "spotify:track:4Z4yimFo4pAWutELlCNrYq",
+          "title": "Fools Rush In (Where Angels Fear To Tread)",
+          "album": "Something Nice"
+        }
+      ]
+    },
+    {
+      "guide": 32,
+      "id": "1961-04-house-of-the-rising-sun",
+      "date": "1961-04",
+      "artist": "Nina Simone",
+      "title": "House of the Rising Sun",
+      "edition": "At the Village Gate, Colpix CP 421",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 30,
+          "uri": "spotify:track:0cpEhkrQAzSp0YSLoDWbYy",
+          "title": "House of the Rising Sun - Live at the Village Gate",
+          "album": "Nina at the Village Gate"
+        }
+      ]
+    },
+    {
+      "guide": 33,
+      "id": "1961-04-03-dukes-place",
+      "date": "1961-04-03",
+      "artist": "Louis Armstrong & Duke Ellington",
+      "title": "Duke’s Place",
+      "edition": "Roulette R-52074",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 31,
+          "uri": "spotify:track:1LveDDWOHSztJ0FqgdG1my",
+          "title": "Duke's Place - 1990 Remaster",
+          "album": "The Great Summit - The Complete Sessions-Deluxe Edition"
+        }
+      ]
+    },
+    {
+      "guide": 34,
+      "id": "1961-04-04-man-of-words",
+      "date": "1961-04-04",
+      "artist": "Booker Little Sextet",
+      "title": "Man Of Words",
+      "edition": "Candid CJM 8027",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 32,
+          "uri": "spotify:track:6LYTPF7NIqFRxK3kFHiH5q",
+          "title": "Man Of Words - Remastered",
+          "album": "Out Front (Remastered)"
+        }
+      ]
+    },
+    {
+      "guide": 35,
+      "id": "1961-04-10-blue-farouq",
+      "date": "1961-04-10",
+      "artist": "The Junior Cook Quintet Featuring Blue Mitchell",
+      "title": "Blue Farouq",
+      "edition": "Jazzland JLP 58",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 33,
+          "uri": "spotify:track:45m10cORuMArv7b6LeHZBW",
+          "title": "Blue Farouq",
+          "album": "Junior's Cookin' (Reissue)"
+        }
+      ]
+    },
+    {
+      "guide": 36,
+      "id": "1961-04-21-my-funny-valentine-take-1",
+      "date": "1961-04-21",
+      "artist": "Don Ellis Trio",
+      "title": "My Funny Valentine (take 1)",
+      "edition": "Candid (Eu) CS 9032",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 34,
+          "uri": "spotify:track:7gn53xvZb5wcTiZRWSNu6W",
+          "title": "My Funny Valentine",
+          "album": "Out Of Nowhere"
+        }
+      ]
+    },
+    {
+      "guide": 37,
+      "id": "1961-04-21-walkin",
+      "date": "1961-04-21",
+      "artist": "Miles Davis Quintet",
+      "title": "Walkin’",
+      "edition": "Friday, Blackhawk, San Francisco, complete performance",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 35,
+          "uri": "spotify:track:2PZigKRh08QjDirqv07LDK",
+          "title": "Walkin' - Live at the Black Hawk, San Francisco, CA - April 21, 1961",
+          "album": "Miles Davis - In Person Friday And Saturday Nights At The Blackhawk, Complete"
+        }
+      ]
+    },
+    {
+      "guide": 38,
+      "id": "1961-05-02-hello-bright-sunflower",
+      "date": "1961-05-02",
+      "artist": "Donald Byrd Quintet",
+      "title": "Hello Bright Sunflower",
+      "edition": "Blue Note BLP 4075 · tk.5",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 36,
+          "uri": "spotify:track:2Q6fLryY9lv34jazpe4bnE",
+          "title": "Hello Bright Sunflower - Rudy Van Gelder Edition/2006 Digital Remaster",
+          "album": "The Cat Walk"
+        }
+      ]
+    },
+    {
+      "guide": 39,
+      "id": "1961-05-06-youve-changed",
+      "date": "1961-05-06",
+      "artist": "Dexter Gordon Quintet",
+      "title": "You've Changed",
+      "edition": "Blue Note BLP 4077 · tk.12",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 37,
+          "uri": "spotify:track:1tYMoCu2u5FCylI4Xn5T8Y",
+          "title": "You've Changed - Remastered 2015",
+          "album": "Doin' Allright (Remastered)"
+        }
+      ]
+    },
+    {
+      "guide": 40,
+      "id": "1961-05-09-modal-mood",
+      "date": "1961-05-09",
+      "artist": "Dexter Gordon Quartet",
+      "title": "Modal Mood",
+      "edition": "Blue Note 45-1829 · tk.8",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 38,
+          "uri": "spotify:track:1QVD24iXRpQ2Lp2Iga7WhO",
+          "title": "Modal Mood",
+          "album": "Dexter Calling (Remastered / Rudy Van Gelder Edition)"
+        }
+      ]
+    },
+    {
+      "guide": 41,
+      "id": "1961-05-24-freedom-sound",
+      "date": "1961-05-24",
+      "artist": "The Jazz Crusaders",
+      "title": "Freedom Sound",
+      "edition": "Pacific Jazz X-324 · E7912",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 39,
+          "uri": "spotify:track:0RCl5heVm78hSWeyeOpAno",
+          "title": "Freedom Sound",
+          "album": "Freedom Sound"
+        }
+      ]
+    },
+    {
+      "guide": 42,
+      "id": "1961-05-25-ole",
+      "date": "1961-05-25",
+      "artist": "John Coltrane Septet",
+      "title": "Ole",
+      "edition": "Atlantic LP 1373 · 5556",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 40,
+          "uri": "spotify:track:5T2Cft0v1qKSmH0GUDzB2b",
+          "title": "Ole",
+          "album": "Olé Coltrane (Deluxe Edition)"
+        }
+      ]
+    },
+    {
+      "guide": 43,
+      "id": "1961-05-25-aisha",
+      "date": "1961-05-25",
+      "artist": "John Coltrane Septet",
+      "title": "Aisha",
+      "edition": "Atlantic LP 1373 · 5558",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 41,
+          "uri": "spotify:track:0Haa5GeQyJJ9SjSqbqcXsT",
+          "title": "Aisha",
+          "album": "Olé Coltrane (Deluxe Edition)"
+        }
+      ]
+    },
+    {
+      "guide": 44,
+      "id": "1961-05-27-tell-it-like-it-is",
+      "date": "1961-05-27",
+      "artist": "Art Blakey And The Jazz Messengers",
+      "title": "Tell It Like It Is",
+      "edition": "Blue Note BLP 4156 · tk.7",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 42,
+          "uri": "spotify:track:3hOh8TYr0YIcu6eM6852yA",
+          "title": "Tell It Like It Is",
+          "album": "The Freedom Rider"
+        }
+      ]
+    },
+    {
+      "guide": 45,
+      "id": "1961-06-07-africa",
+      "date": "1961-06-07",
+      "artist": "John Coltrane Orchestra",
+      "title": "Africa",
+      "edition": "Impulse! A-6",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 43,
+          "uri": "spotify:track:6hMeSfuMy2u92yyZeZOrdU",
+          "title": "Africa",
+          "album": "Africa/Brass"
+        }
+      ]
+    },
+    {
+      "guide": 46,
+      "id": "1961-06-08-unsquare-dance",
+      "date": "1961-06-08",
+      "artist": "Dave Brubeck Quartet",
+      "title": "Unsquare Dance",
+      "edition": "Columbia CO67195",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 44,
+          "uri": "spotify:track:2VUo8O3ymKRYNgj97ZG2kM",
+          "title": "Unsquare Dance",
+          "album": "Time Further Out"
+        }
+      ]
+    },
+    {
+      "guide": 47,
+      "id": "1961-06-13-blues-march",
+      "date": "1961-06-13",
+      "artist": "Carmell Jones Quintet",
+      "title": "Blues March",
+      "edition": "Pacific Jazz X-326",
+      "status": "edition unconfirmed",
+      "tracks": []
+    },
+    {
+      "guide": 48,
+      "id": "1961-06-14-alamode",
+      "date": "1961-06-14",
+      "artist": "Art Blakey And The Jazz Messengers",
+      "title": "Alamode",
+      "edition": "Impulse! A-7 · 10414",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 45,
+          "uri": "spotify:track:3Wglt4wIgeXIBp8nDTh7mQ",
+          "title": "Alamode",
+          "album": "Art Blakey & The Jazz Messengers"
+        }
+      ]
+    },
+    {
+      "guide": 49,
+      "id": "1961-06-23-round-midnight",
+      "date": "1961-06-23",
+      "artist": "Ella Fitzgerald",
+      "title": "'Round Midnight",
+      "edition": "Verve V/V6-4053 · 61VK408",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 46,
+          "uri": "spotify:track:4NhpkZjAfpx9h3S1VETwVp",
+          "title": "'Round Midnight",
+          "album": "Clap Hands, Here Comes Charlie! (Expanded Edition)"
+        }
+      ]
+    },
+    {
+      "guide": 50,
+      "id": "1961-06-24-cry-me-a-river",
+      "date": "1961-06-24",
+      "artist": "Ella Fitzgerald",
+      "title": "Cry Me A River",
+      "edition": "Verve VK-10241 · 61VK410",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 47,
+          "uri": "spotify:track:5jkd3e1qgmsTWJm3NvQ7X4",
+          "title": "Cry Me A River",
+          "album": "Clap Hands, Here Comes Charlie! (Expanded Edition)"
+        }
+      ]
+    },
+    {
+      "guide": 51,
+      "id": "1961-06-25-my-foolish-heart",
+      "date": "1961-06-25",
+      "artist": "Bill Evans Trio Featuring Scott LaFaro",
+      "title": "My Foolish Heart",
+      "edition": "Riverside RLP 399",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 48,
+          "uri": "spotify:track:6yKkA8HzwWTZ5taIMaG4Nm",
+          "title": "My Foolish Heart",
+          "album": "Waltz For Debby (Original Jazz Classics Remaster 2010)"
+        }
+      ]
+    },
+    {
+      "guide": 52,
+      "id": "1961-06-25-solar",
+      "date": "1961-06-25",
+      "artist": "Bill Evans Trio Featuring Scott LaFaro",
+      "title": "Solar",
+      "edition": "Riverside RLP 376",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 49,
+          "uri": "spotify:track:2fNccFJXp8DDo1oq5A4qcZ",
+          "title": "Solar - Live At The Village Vanguard, 1961",
+          "album": "Sunday At The Village Vanguard"
+        }
+      ]
+    },
+    {
+      "guide": 53,
+      "id": "1961-06-25-glorias-step-take-2",
+      "date": "1961-06-25",
+      "artist": "Bill Evans Trio Featuring Scott LaFaro",
+      "title": "Gloria's Step (take 2)",
+      "edition": "Riverside RLP 376",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 50,
+          "uri": "spotify:track:7l1m40tpCgoTrEvxfoGsNK",
+          "title": "Gloria's Step - Live At The Village Vanguard, 1961 / Take 2",
+          "album": "Sunday At The Village Vanguard"
+        }
+      ]
+    },
+    {
+      "guide": 54,
+      "id": "1961-06-25-waltz-for-debby-take-2",
+      "date": "1961-06-25",
+      "artist": "Bill Evans Trio Featuring Scott LaFaro",
+      "title": "Waltz For Debby (take 2)",
+      "edition": "Riverside RLP 399",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 51,
+          "uri": "spotify:track:49H4LDNFE5BU7ZMIg8UsZy",
+          "title": "Waltz for Debby (Take 2) - Live",
+          "album": "Waltz For Debby (Original Jazz Classics Remaster 2010)"
+        }
+      ]
+    },
+    {
+      "guide": 55,
+      "id": "1961-06-25-jade-visions-take-2",
+      "date": "1961-06-25",
+      "artist": "Bill Evans Trio Featuring Scott LaFaro",
+      "title": "Jade Visions (take 2)",
+      "edition": "Riverside RLP 376",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 52,
+          "uri": "spotify:track:0sTH0B52DxAijZ8HQuIAq6",
+          "title": "Jade Visions - Live At The Village Vanguard, 1961 / Take 2",
+          "album": "Sunday At The Village Vanguard"
+        }
+      ]
+    },
+    {
+      "guide": 56,
+      "id": "1961-06-27-fire-waltz",
+      "date": "1961-06-27",
+      "artist": "Mal Waldron Sextet With Eric Dolphy And Booker Ervin",
+      "title": "Fire Waltz",
+      "edition": "New Jazz NJLP 8269 · 3115",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 53,
+          "uri": "spotify:track:7d9srOy7FyORfKT7ke2tQM",
+          "title": "Fire Waltz - Live",
+          "album": "The Quest"
+        }
+      ]
+    },
+    {
+      "guide": 57,
+      "id": "1961-07-05-hit-the-road-jack",
+      "date": "1961-07-05",
+      "artist": "Ray Charles and the Raelettes",
+      "title": "Hit the Road Jack",
+      "edition": "ABC-Paramount 10244",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 54,
+          "uri": "spotify:track:28oWUQCEDG6sK0HTev979v",
+          "title": "Hit the Road Jack",
+          "album": "Soul"
+        }
+      ]
+    },
+    {
+      "guide": 58,
+      "id": "1961-07-06-battle-royal",
+      "date": "1961-07-06",
+      "artist": "Duke Ellington & Count Basie",
+      "title": "Battle Royal",
+      "edition": "Columbia CL 1660",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 55,
+          "uri": "spotify:track:30Gm2heCyY2Vqz2Ggq8WMc",
+          "title": "Battle Royal",
+          "album": "First Time! The Count Meets The Duke"
+        }
+      ]
+    },
+    {
+      "guide": 59,
+      "id": "1961-07-07-drifting-blues",
+      "date": "1961-07-07",
+      "artist": "John Lee Hooker",
+      "title": "Drifting Blues",
+      "edition": "Atco LP 33-151",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 56,
+          "uri": "spotify:track:3SlQCqymAf5rLqBtT0pBkY",
+          "title": "Drifting Blues",
+          "album": "Don't Turn Me From Your Door"
+        }
+      ]
+    },
+    {
+      "guide": 60,
+      "id": "1961-07-10-israel",
+      "date": "1961-07-10",
+      "artist": "Gerry Mulligan And The Concert Jazz Band",
+      "title": "Israel",
+      "edition": "Verve V/V6-8415 · 61VK338",
+      "status": "edition unconfirmed",
+      "tracks": []
+    },
+    {
+      "guide": 61,
+      "id": "1961-07-16-status-seeking",
+      "date": "1961-07-16",
+      "artist": "Eric Dolphy - Booker Little Quintet",
+      "title": "Status Seeking",
+      "edition": "Prestige PR 7382 · 3147",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 57,
+          "uri": "spotify:track:1azP7qJJmlIxkFSTSMhP7k",
+          "title": "Status Seeking",
+          "album": "The Quest"
+        }
+      ]
+    },
+    {
+      "guide": 62,
+      "id": "1961-07-16-fire-waltz",
+      "date": "1961-07-16",
+      "artist": "Eric Dolphy - Booker Little Quintet",
+      "title": "Fire Waltz",
+      "edition": "New Jazz NJLP 8260 · 3151",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 58,
+          "uri": "spotify:track:1heuNsveTrbygNMoRgQSZk",
+          "title": "Fire Waltz",
+          "album": "At The 5 Spot, Vol. 1"
+        }
+      ]
+    },
+    {
+      "guide": 63,
+      "id": "1961-07-16-bee-vamp",
+      "date": "1961-07-16",
+      "artist": "Eric Dolphy - Booker Little Quintet",
+      "title": "Bee Vamp",
+      "edition": "New Jazz NJLP 8260 · 3152",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 59,
+          "uri": "spotify:track:0jD3dUHA6q913ZH52ejVks",
+          "title": "Bee Vamp",
+          "album": "At The 5 Spot, Vol. 1"
+        }
+      ]
+    },
+    {
+      "guide": 64,
+      "id": "1961-07-21-the-catbird-seat",
+      "date": "1961-07-21",
+      "artist": "The Mitchell-Ruff Trio",
+      "title": "The Catbird Seat",
+      "edition": "Atlantic LP 1374 · 5737",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 60,
+          "uri": "spotify:track:0p3WdYFCovRjEu8mIDYtgh",
+          "title": "The Catbird Seat (feat. Charlie Smith) - Live at the Playback Club, New Haven, CT, July 21, 1961",
+          "album": "Hommage à Nesuhi"
+        }
+      ]
+    },
+    {
+      "guide": 65,
+      "id": "1961-07-27-solitude",
+      "date": "1961-07-27",
+      "artist": "Helen Humes",
+      "title": "Solitude",
+      "edition": "Contemporary M3598",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 61,
+          "uri": "spotify:track:4UCzOkMxvYKXQo0XVs7W0h",
+          "title": "Solitude",
+          "album": "Swingin' With Humes (Remastered 1991)"
+        }
+      ]
+    },
+    {
+      "guide": 66,
+      "id": "1961-08-01-mendacity",
+      "date": "1961-08-01",
+      "artist": "Max Roach",
+      "title": "Mendacity",
+      "edition": "Impulse! A-8 · 10461",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 62,
+          "uri": "spotify:track:2LFhPg2SbL7STJFhaAF3hz",
+          "title": "Mendacity",
+          "album": "Percussion Bitter Sweet"
+        }
+      ]
+    },
+    {
+      "guide": 67,
+      "id": "1961-08-04-twisted-blues",
+      "date": "1961-08-04",
+      "artist": "Wes Montgomery Quintet",
+      "title": "Twisted Blues",
+      "edition": "Riverside RLP 382",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 63,
+          "uri": "spotify:track:5StqOtAqluXAD1JnfwTa85",
+          "title": "Twisted Blues",
+          "album": "So Much Guitar!"
+        }
+      ]
+    },
+    {
+      "guide": 68,
+      "id": "1961-08-04-ictus",
+      "date": "1961-08-04",
+      "artist": "The Jimmy Giuffre 3",
+      "title": "Ictus",
+      "edition": "Verve V/V6-8402 · 61VK268",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 64,
+          "uri": "spotify:track:35lbMa4TckGhH80QijcYQf",
+          "title": "Ictus",
+          "album": "Selected Recordings"
+        }
+      ]
+    },
+    {
+      "guide": 69,
+      "id": "1961-08-15-soft-winds",
+      "date": "1961-08-15",
+      "artist": "Dorothy Ashby Quartet",
+      "title": "Soft Winds",
+      "edition": "Jazzland JLP 61",
+      "status": "edition unconfirmed",
+      "tracks": []
+    },
+    {
+      "guide": 70,
+      "id": "1961-08-16-the-haunted-melody",
+      "date": "1961-08-16",
+      "artist": "Roland Kirk Quartet",
+      "title": "The Haunted Melody",
+      "edition": "Mercury MG-20679 · 21891",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 65,
+          "uri": "spotify:track:2q2KGe7PSLP0iWMc3LdDV3",
+          "title": "The Haunted Melody",
+          "album": "We Free Kings (Expanded Edition)"
+        }
+      ]
+    },
+    {
+      "guide": 71,
+      "id": "1961-08-17-we-free-kings",
+      "date": "1961-08-17",
+      "artist": "Roland Kirk Quartet",
+      "title": "We Free Kings",
+      "edition": "Mercury MG-20679 · 21893",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 66,
+          "uri": "spotify:track:5n0M0YxUt9KXjobHs64MZ7",
+          "title": "We Free Kings",
+          "album": "We Free Kings (Expanded Edition)"
+        }
+      ]
+    },
+    {
+      "guide": 72,
+      "id": "1961-08-21-birdlike",
+      "date": "1961-08-21",
+      "artist": "Freddie Hubbard Sextet",
+      "title": "Birdlike",
+      "edition": "Blue Note BLP 4085 · tk.16",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 67,
+          "uri": "spotify:track:4CHHDkxbgYOE0wP71CL0AT",
+          "title": "Birdlike - Remastered 2004/Rudy Van Gelder Edition",
+          "album": "Ready For Freddie (Rudy Van Gelder Remaster Edition)"
+        }
+      ]
+    },
+    {
+      "guide": 73,
+      "id": "1961-08-24-all-of-me",
+      "date": "1961-08-24",
+      "artist": "Lee Konitz Trio",
+      "title": "All Of Me",
+      "edition": "Verve V/V6-8399 · 61VK392",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 68,
+          "uri": "spotify:track:3Fa1u9uDaAvLq77HsS4yuM",
+          "title": "All Of Me",
+          "album": "Motion"
+        }
+      ]
+    },
+    {
+      "guide": 74,
+      "id": "1961-09-01-c-jam-blues",
+      "date": "1961-09-01",
+      "artist": "Lovie Austin's Blues Serenaders",
+      "title": "C-Jam Blues",
+      "edition": "Riverside RLP 418 · 321",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 69,
+          "uri": "spotify:track:0ZufUDmPT0cVZMr1lcbBlN",
+          "title": "C Jam Blues",
+          "album": "C Jam Blues"
+        }
+      ]
+    },
+    {
+      "guide": 75,
+      "id": "1961-09-05-the-plum-blossom",
+      "date": "1961-09-05",
+      "artist": "Yusef Lateef Quartet",
+      "title": "The Plum Blossom",
+      "edition": "Moodsville MVLP 22 · 3198",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 70,
+          "uri": "spotify:track:28KPkyrSqMDrriF7JjZ6Wi",
+          "title": "The Plum Blossom - Remastered 2023",
+          "album": "Eastern Sounds (Remastered 2023)"
+        }
+      ]
+    },
+    {
+      "guide": 76,
+      "id": "1961-09-06-take-five",
+      "date": "1961-09-06",
+      "artist": "Carmen McRae with Dave Brubeck",
+      "title": "Take Five",
+      "edition": "Live, Take Five Live at Basin Street East",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 71,
+          "uri": "spotify:track:1VGVzEPokQevEBUVhhKoh9",
+          "title": "Take Five",
+          "album": "Carmen McRae Live at The Montreux Jazz Festival 1982"
+        }
+      ]
+    },
+    {
+      "guide": 77,
+      "id": "1961-09-07-royal-garden-blues",
+      "date": "1961-09-07",
+      "artist": "Lil Hardin Armstrong And Her Orchestra",
+      "title": "Royal Garden Blues",
+      "edition": "Riverside RLP 401 · 369",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 72,
+          "uri": "spotify:track:5DeUMtzQKfa4XCEn7jvwsz",
+          "title": "Royal Garden Blues",
+          "album": "Milestones of Jazz Legends: Piano Divas, Vol. 1"
+        }
+      ]
+    },
+    {
+      "guide": 78,
+      "id": "1961-09-08-god-bless-the-child",
+      "date": "1961-09-08",
+      "artist": "Eric Dolphy",
+      "title": "God Bless the Child",
+      "edition": "Copenhagen, Prestige PRLP 7304",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 73,
+          "uri": "spotify:track:42OQM4yzWj72Av0CKjaagj",
+          "title": "God Bless The Child - Live At Studenterforeningen, Copenhagen, DK / September 8, 1961",
+          "album": "Eric Dolphy In Europe, Vol. 1"
+        }
+      ]
+    },
+    {
+      "guide": 79,
+      "id": "1961-09-15-on-green-dolphin-street",
+      "date": "1961-09-15",
+      "artist": "Oscar Peterson Trio With Milt Jackson",
+      "title": "On Green Dolphin Street",
+      "edition": "Verve V/V6-8429 · 61VK344",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 74,
+          "uri": "spotify:track:4JNnMqFWiVQdNTgKi8v3aJ",
+          "title": "On Green Dolphin Street",
+          "album": "Very Tall"
+        }
+      ]
+    },
+    {
+      "guide": 80,
+      "id": "1961-09-16-barbados",
+      "date": "1961-09-16",
+      "artist": "The Montgomery Brothers",
+      "title": "Barbados",
+      "edition": "Fantasy LP 3323",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 75,
+          "uri": "spotify:track:6GFEH99za2KOpddR2ht8kc",
+          "title": "Barbados",
+          "album": "Groove Brothers"
+        }
+      ]
+    },
+    {
+      "guide": 81,
+      "id": "1961-09-21-hush",
+      "date": "1961-09-21",
+      "artist": "Donald Byrd Quintet",
+      "title": "Hush",
+      "edition": "Blue Note 45-1853 · tk.10",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 76,
+          "uri": "spotify:track:6Bl03TMkHvwkvOkZ3vvzp2",
+          "title": "Hush!",
+          "album": "Groovin For Nat"
+        }
+      ]
+    },
+    {
+      "guide": 82,
+      "id": "1961-10-02-mosaic",
+      "date": "1961-10-02",
+      "artist": "Art Blakey And The Jazz Messengers",
+      "title": "Mosaic",
+      "edition": "Blue Note BLP 4090 · tk.6",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 77,
+          "uri": "spotify:track:7fX1jZuluhiOhVx5HKzIBA",
+          "title": "Mosaic - 2005 Remaster",
+          "album": "Mosaic (The Rudy Van Gelder Edition)"
+        }
+      ]
+    },
+    {
+      "guide": 83,
+      "id": "1961-10-10-bassism",
+      "date": "1961-10-10",
+      "artist": "Sun Ra",
+      "title": "Bassism",
+      "edition": "Savoy MG-12169 · SSR7470",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 78,
+          "uri": "spotify:track:5M7jWeJ5EmyD6OI3fPz2aU",
+          "title": "Bassism",
+          "album": "The Futuristic Sounds Of Sun Ra"
+        }
+      ]
+    },
+    {
+      "guide": 84,
+      "id": "1961-10-10-mixed",
+      "date": "1961-10-10",
+      "artist": "The Cecil Taylor Unit",
+      "title": "Mixed",
+      "edition": "Impulse! A-9 · 10540",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 79,
+          "uri": "spotify:track:5K2NYwLUJySB7qeMg8f9Ao",
+          "title": "Mixed",
+          "album": "Mixed (Cecil Taylor Unit / Roswell Rudd Sextet)"
+        }
+      ]
+    },
+    {
+      "guide": 85,
+      "id": "1961-10-14-triplin-awhile",
+      "date": "1961-10-14",
+      "artist": "The Red Mitchell - Harold Land Quintet",
+      "title": "Triplin' Awhile",
+      "edition": "Atlantic LP 1376 · 5728",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 80,
+          "uri": "spotify:track:0XN17QkovoEmw4NrmWWTeS",
+          "title": "Triplin' Awhile",
+          "album": "Hear Ye!"
+        }
+      ]
+    },
+    {
+      "guide": 86,
+      "id": "1961-10-16-manteca",
+      "date": "1961-10-16",
+      "artist": "Phineas Newborn Jr. Trio",
+      "title": "Manteca",
+      "edition": "Contemporary M3600",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 81,
+          "uri": "spotify:track:6XneJFriJk3TAikFiD3VXZ",
+          "title": "Manteca",
+          "album": "A World Of Piano!"
+        }
+      ]
+    },
+    {
+      "guide": 87,
+      "id": "1961-11-02-chasin-the-trane",
+      "date": "1961-11-02",
+      "artist": "John Coltrane",
+      "title": "Chasin’ the Trane",
+      "edition": "Village Vanguard, Impulse! A-10, 10576",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 82,
+          "uri": "spotify:track:1B8Wgwl8jM0k75FjDSy5SX",
+          "title": "Chasin' The Trane - Live At The Village Vanguard, 1961",
+          "album": "Live At The Village Vanguard"
+        }
+      ]
+    },
+    {
+      "guide": 88,
+      "id": "1961-11-03-spiritual",
+      "date": "1961-11-03",
+      "artist": "John Coltrane Sextet",
+      "title": "Spiritual",
+      "edition": "Impulse! A-10",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 83,
+          "uri": "spotify:track:7A1UgsY87h3i14TeYpg6HL",
+          "title": "Spiritual - Live At The Village Vanguard, 1961",
+          "album": "Live At The Village Vanguard - The Master Takes"
+        }
+      ]
+    },
+    {
+      "guide": 89,
+      "id": "1961-11-03-india",
+      "date": "1961-11-03",
+      "artist": "John Coltrane",
+      "title": "India",
+      "edition": "Village Vanguard, Impulse! A-42",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 84,
+          "uri": "spotify:track:6ecrv8xgRSO8e5GipXqofX",
+          "title": "India - Live At The Village Vanguard, New York/1961",
+          "album": "Impressions"
+        }
+      ]
+    },
+    {
+      "guide": 90,
+      "id": "1961-11-13-midnight-mambo",
+      "date": "1961-11-13",
+      "artist": "Sonny Clark Quintet",
+      "title": "Midnight Mambo",
+      "edition": "Blue Note BLP 4091 · tk.17",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 85,
+          "uri": "spotify:track:4Lp28xhDHUNvdcnfYf4Hhq",
+          "title": "Midnight Mambo",
+          "album": "Leapin' And Lopin'"
+        }
+      ]
+    },
+    {
+      "guide": 91,
+      "id": "1961-11-13-the-midnight-sun-will-never-set",
+      "date": "1961-11-13",
+      "artist": "Benny Carter And His Orchestra",
+      "title": "The Midnight Sun Will Never Set",
+      "edition": "Impulse! A-12 · 10580",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 86,
+          "uri": "spotify:track:2tDKzLQnVYVj6pr8Ha0EBw",
+          "title": "The Midnight Sun Will Never Set",
+          "album": "Further Definitions"
+        }
+      ]
+    },
+    {
+      "guide": 92,
+      "id": "1961-11-26-nature-boy",
+      "date": "1961-11-26",
+      "artist": "Ike Quebec Quartet",
+      "title": "Nature Boy",
+      "edition": "Blue Note 45-1838 · tk.34",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 87,
+          "uri": "spotify:track:2LCTVU6QmUy8pzj1SaYNlV",
+          "title": "Nature Boy - Remastered 2004/Rudy Van Gelder Edition",
+          "album": "Heavy Soul (Remastered 2004/Rudy Van Gelder Edition)"
+        }
+      ]
+    },
+    {
+      "guide": 93,
+      "id": "1961-11-29-the-twitch",
+      "date": "1961-11-29",
+      "artist": "Quincy Jones And His Orchestra",
+      "title": "The Twitch",
+      "edition": "Impulse! A-11 · 10604",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 88,
+          "uri": "spotify:track:1S4vVUcNhI8ETn8WHpzdKB",
+          "title": "The Twitch",
+          "album": "The Quintessence"
+        }
+      ]
+    },
+    {
+      "guide": 94,
+      "id": "1961-12-05-gettin-and-jettin",
+      "date": "1961-12-05",
+      "artist": "Hank Mobley Quartet",
+      "title": "Gettin' And Jettin'",
+      "edition": "Blue Note BST 84431 · tk.2",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 89,
+          "uri": "spotify:track:3dmQ0YoZ1K5HLoDQYxxIgq",
+          "title": "Gettin' And Jettin' - Remastered 2006",
+          "album": "Another Workout"
+        }
+      ]
+    },
+    {
+      "guide": 95,
+      "id": "1961-12-06-cry-to-me",
+      "date": "1961-12-06",
+      "artist": "Solomon Burke With Claus Ogerman's Orchestra",
+      "title": "Cry To Me",
+      "edition": "Atlantic 45-2131 · 5844",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 90,
+          "uri": "spotify:track:0sDeU2murnLh4yVHQ5IV70",
+          "title": "Cry to Me",
+          "album": "Rock 'N Soul"
+        }
+      ]
+    },
+    {
+      "guide": 96,
+      "id": "1961-12-08-nirvana",
+      "date": "1961-12-08",
+      "artist": "Herbie Mann With The Bill Evans Trio",
+      "title": "Nirvana",
+      "edition": "Atlantic LP 1426 · 5847",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 91,
+          "uri": "spotify:track:3A1SrrRXEKxN9mypmRl0C7",
+          "title": "Nirvana",
+          "album": "Nirvana"
+        }
+      ]
+    },
+    {
+      "guide": 97,
+      "id": "1961-12-16-blue-and-sentimental",
+      "date": "1961-12-16",
+      "artist": "Ike Quebec Quartet",
+      "title": "Blue And Sentimental",
+      "edition": "Blue Note BLP 4098 · tk.28",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 92,
+          "uri": "spotify:track:4kFv25xG46k1MH0D8741Pb",
+          "title": "Blue And Sentimental - Remastered 2007/Rudy Van Gelder Edition",
+          "album": "Blue And Sentimental (Remastered)"
+        }
+      ]
+    },
+    {
+      "guide": 98,
+      "id": "1961-12-18-bus-delight",
+      "date": "1961-12-18",
+      "artist": "Art Blakey And The Jazz Messengers",
+      "title": "Bu's Delight",
+      "edition": "Blue Note BLP 4104 · tk.10",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 93,
+          "uri": "spotify:track:1HGT8LppbMIui1FtlcOMic",
+          "title": "Bu's Delight - Remastered 2003/Rudy Van Gelder Edition",
+          "album": "Buhaina's Delight (Rudy Van Gelder Edition / Remastered)"
+        }
+      ]
+    },
+    {
+      "guide": 99,
+      "id": "1961-12-18-stablemates-take-4",
+      "date": "1961-12-18",
+      "artist": "Milt Jackson And Wes Montgomery",
+      "title": "Stablemates (take 4)",
+      "edition": "Riverside RLP 407",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 94,
+          "uri": "spotify:track:0kF9tLLfBVt04snvAHQKM7",
+          "title": "Stablemates (Take 4)",
+          "album": "Bags Meets Wes [Keepnews Collection]"
+        }
+      ]
+    },
+    {
+      "guide": 100,
+      "id": "1961-12-19-les-i-cant",
+      "date": "1961-12-19",
+      "artist": "John Wright Trio",
+      "title": "Les I Can't",
+      "edition": "New Jazz NJLP 8322 · 3316",
+      "status": "edition unconfirmed",
+      "tracks": []
+    },
+    {
+      "guide": 101,
+      "id": "1961-12-21-its-easy-to-remember",
+      "date": "1961-12-21",
+      "artist": "John Coltrane Quartet",
+      "title": "It’s Easy to Remember",
+      "edition": "Ballads, Impulse! A-32, issued master",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 95,
+          "uri": "spotify:track:1lZ41PumDFX0e82XTGx4sE",
+          "title": "It's Easy To Remember",
+          "album": "Ballads (Deluxe Edition - Rudy Van Gelder Remaster)"
+        }
+      ]
+    },
+    {
+      "guide": 102,
+      "id": "1961-12-22-invitation",
+      "date": "1961-12-22",
+      "artist": "Quincy Jones And His Orchestra",
+      "title": "Invitation",
+      "edition": "Impulse! A-11 · 10671",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 96,
+          "uri": "spotify:track:4yDSdVRcuOXI38PUDMxb3q",
+          "title": "Invitation",
+          "album": "The Quintessence"
+        }
+      ]
+    },
+    {
+      "guide": 103,
+      "id": "1961-12-29-born-to-live-the-blues",
+      "date": "1961-12-29",
+      "artist": "Sonny Terry & Brownie McGhee",
+      "title": "Born To Live The Blues",
+      "edition": "Fantasy LP 3340",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 97,
+          "uri": "spotify:track:0q8OpQsC5pVDilO44AH5SY",
+          "title": "Born To Live The Blues - Live",
+          "album": "At Sugar Hill"
+        }
+      ]
+    },
+    {
+      "guide": 104,
+      "id": "1961-12-29-water-pistol",
+      "date": "1961-12-29",
+      "artist": "Yusef Lateef Quartet",
+      "title": "Water Pistol",
+      "edition": "New Jazz NJLP 8272 · 3326",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 98,
+          "uri": "spotify:track:4w9dajQxPnDa6ErKBk1YfR",
+          "title": "Water Pistol",
+          "album": "Into Something"
+        }
+      ]
+    },
+    {
+      "guide": 105,
+      "id": "1961-12-29-the-shampoo",
+      "date": "1961-12-29",
+      "artist": "Les McCann Ltd.",
+      "title": "The Shampoo",
+      "edition": "Pacific Jazz PJ-63 · (13195)",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 99,
+          "uri": "spotify:track:4GMiDZVE6zo3diWMHnsBQt",
+          "title": "The Shampoo - Recorded Live at the Penthouse in Seattle, WA on January 27, 1966",
+          "album": "The Shampoo (Recorded Live at the Penthouse in Seattle, WA on January 27, 1966)"
+        }
+      ]
+    }
+  ]
+}

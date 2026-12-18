@@ -1,0 +1,1896 @@
+{
+  "name": "Jazz History Vol. 22 — 1958",
+  "description": "Jazz in 1958, from Sarah Vaughan and Sonny Clark to the December sessions of Chet Baker.",
+  "count": 107,
+  "account": "nathan_rooney",
+  "public": false,
+  "asOf": "2026-12-18",
+  "note": "Preview only. No playlist created.",
+  "entries": [
+    {
+      "guide": 1,
+      "id": "1958-01-05-stardust",
+      "date": "1958-01-05",
+      "artist": "Sarah Vaughan with the No Count Band",
+      "title": "Stardust",
+      "edition": "EmArcy MG-36152 · 16931-4",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 1,
+          "uri": "spotify:track:33rhFjtqI16a5Q0qI4VHaO",
+          "title": "Stardust",
+          "album": "No Count Sarah"
+        }
+      ]
+    },
+    {
+      "guide": 2,
+      "id": "1958-01-05-blue-minor",
+      "date": "1958-01-05",
+      "artist": "Sonny Clark Quintet",
+      "title": "Blue Minor",
+      "edition": "Blue Note BLP 1588 · tk.1",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 2,
+          "uri": "spotify:track:4K2wcfSfyNYIJNhoCvVnbP",
+          "title": "Blue Minor - Rudy Van Gelder Edition/1998 Remaster",
+          "album": "Cool Struttin' (Remastered / Rudy Van Gelder Edition)"
+        }
+      ]
+    },
+    {
+      "guide": 3,
+      "id": "1958-01-05-cool-struttin",
+      "date": "1958-01-05",
+      "artist": "Sonny Clark Quintet",
+      "title": "Cool Struttin'",
+      "edition": "Blue Note BLP 1588 · tk.2",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 3,
+          "uri": "spotify:track:7CnOzCWGrTINcDExG6u99y",
+          "title": "Cool Struttin'",
+          "album": "Cool Struttin' (Remastered / Rudy Van Gelder Edition)"
+        }
+      ]
+    },
+    {
+      "guide": 4,
+      "id": "1958-01-06-carls-blues",
+      "date": "1958-01-06",
+      "artist": "The Curtis Counce Group",
+      "title": "Carl's Blues",
+      "edition": "Contemporary M3574",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 4,
+          "uri": "spotify:track:5NrPm27ryvGoDjYJSxVzFz",
+          "title": "Carl's Blues - Remastered 1990",
+          "album": "Carl's Blues (Remastered 1990)"
+        }
+      ]
+    },
+    {
+      "guide": 5,
+      "id": "1958-01-13-moonrays",
+      "date": "1958-01-13",
+      "artist": "Horace Silver Quintet",
+      "title": "Moonrays",
+      "edition": "Blue Note BLP 1589 · tk.10",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 5,
+          "uri": "spotify:track:5WjSAiWpyUxVbyI73aDCo8",
+          "title": "Moon Rays - 2007 Digital Remaster/Rudy Van Gelder Edition",
+          "album": "Further Explorations By The Horace Silver Quintet (Remastered)"
+        }
+      ]
+    },
+    {
+      "guide": 6,
+      "id": "1958-01-16-poinciana",
+      "date": "1958-01-16",
+      "artist": "Ahmad Jamal Trio",
+      "title": "Poinciana",
+      "edition": "At the Pershing · Argo LP 628",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 6,
+          "uri": "spotify:track:19CKYnx17KtyWRtmCa5tMf",
+          "title": "Poinciana - Live At The Pershing, Chicago, 1958",
+          "album": "Ahmad Jamal At The Pershing: But Not For Me"
+        }
+      ]
+    },
+    {
+      "guide": 7,
+      "id": "1958-01-20-back-water-blues-chicago",
+      "date": "1958-01-20",
+      "artist": "Dinah Washington with Eddie Chamblee Orchestra",
+      "title": "Back Water Blues (Chicago)",
+      "edition": "EmArcy MG-36130 · 16975",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 7,
+          "uri": "spotify:track:00XTiz3QknvRGGB03AdzKT",
+          "title": "Backwater Blues",
+          "album": "The Complete Dinah Washington On Mercury Vol.5 (1956-1958)"
+        }
+      ]
+    },
+    {
+      "guide": 8,
+      "id": "1958-02-ginza-samba",
+      "date": "1958-02",
+      "artist": "Cal Tjader - Stan Getz Sextet",
+      "title": "Ginza Samba",
+      "edition": "Fantasy LP 3266",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 8,
+          "uri": "spotify:track:7o5QwddZo12upZ6L5xwPXI",
+          "title": "Ginza Samba - Instrumental",
+          "album": "Stan Getz With Cal Tjader"
+        }
+      ]
+    },
+    {
+      "guide": 9,
+      "id": "1958-02-04-two-bass-hit",
+      "date": "1958-02-04",
+      "artist": "Miles Davis Sextet",
+      "title": "Two Bass Hit",
+      "edition": "Columbia CL 1193 · CO60199-2",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 9,
+          "uri": "spotify:track:0DtEf3aHfOgaCFJQO98x0c",
+          "title": "Two Bass Hit (feat. John Coltrane, Cannonball Adderley, Red Garland, Paul Chambers & Philly Joe Jones)",
+          "album": "Milestones"
+        }
+      ]
+    },
+    {
+      "guide": 10,
+      "id": "1958-02-04-billy-boy",
+      "date": "1958-02-04",
+      "artist": "Red Garland Trio (Miles Davis session)",
+      "title": "Billy Boy",
+      "edition": "Columbia CL 1193 · CO60200-1",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 10,
+          "uri": "spotify:track:0nQcYS8m4bTpkAR3caupIP",
+          "title": "Billy Boy (feat. John Coltrane, Cannonball Adderley, Red Garland, Paul Chambers & Philly Joe Jones)",
+          "album": "Milestones"
+        }
+      ]
+    },
+    {
+      "guide": 11,
+      "id": "1958-02-04-straight-no-chaser",
+      "date": "1958-02-04",
+      "artist": "Miles Davis Sextet",
+      "title": "Straight, No Chaser",
+      "edition": "Columbia CL 1193 · CO60201-2",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 11,
+          "uri": "spotify:track:7l5In0rLyHmqJhKlzZPtYo",
+          "title": "Straight, No Chaser (feat. John Coltrane, Cannonball Adderley, Red Garland, Paul Chambers & Philly Joe Jones)",
+          "album": "Milestones"
+        }
+      ]
+    },
+    {
+      "guide": 12,
+      "id": "1958-02-04-milestones-miles",
+      "date": "1958-02-04",
+      "artist": "Miles Davis Sextet",
+      "title": "Milestones (Miles)",
+      "edition": "Columbia CL 1193 · CO60202-3",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 12,
+          "uri": "spotify:track:1xicvSO4CJ2ymqYgpk7DFh",
+          "title": "Milestones (feat. John Coltrane, Cannonball Adderley, Red Garland, Paul Chambers & Philly Joe Jones)",
+          "album": "Milestones"
+        }
+      ]
+    },
+    {
+      "guide": 13,
+      "id": "1958-02-05-black-brown-and-beige-part-i-work-song",
+      "date": "1958-02-05",
+      "artist": "Duke Ellington and His Orchestra",
+      "title": "Black, Brown and Beige, Part I (Work Song)",
+      "edition": "Columbia CL 1162 · RHCO 40633-5",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 13,
+          "uri": "spotify:track:6PH2ql1YQEsY2ThnkqkUT6",
+          "title": "Part I (with Mahalia Jackson)",
+          "album": "Black, Brown, & Beige (with Mahalia Jackson)"
+        }
+      ]
+    },
+    {
+      "guide": 14,
+      "id": "1958-02-06-round-midnight",
+      "date": "1958-02-06",
+      "artist": "Lee Konitz with Strings",
+      "title": "'Round Midnight",
+      "edition": "Verve MGV-8286 · 21918-5",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 14,
+          "uri": "spotify:track:7LzDBgmMFhfcqPaYBTJoj4",
+          "title": "Round Midnight",
+          "album": "An Image: Lee Konitz With Strings"
+        }
+      ]
+    },
+    {
+      "guide": 15,
+      "id": "1958-02-07-russian-lullaby",
+      "date": "1958-02-07",
+      "artist": "John Coltrane with the Red Garland Trio",
+      "title": "Russian Lullaby",
+      "edition": "Prestige PRLP 7142 · 1460",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 15,
+          "uri": "spotify:track:3aB8CkIu0HkYdFoYjCjTrL",
+          "title": "Russian Lullaby - Remastered 2026",
+          "album": "Soultrane (Remastered 2026)"
+        }
+      ]
+    },
+    {
+      "guide": 16,
+      "id": "1958-02-07-theme-for-ernie",
+      "date": "1958-02-07",
+      "artist": "John Coltrane with the Red Garland Trio",
+      "title": "Theme For Ernie",
+      "edition": "Prestige PRLP 7142 · 1461",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 16,
+          "uri": "spotify:track:7jlq6taZdQ2qjSfitSjZd1",
+          "title": "Theme For Ernie - Remastered 2026",
+          "album": "Soultrane (Remastered 2026)"
+        }
+      ]
+    },
+    {
+      "guide": 17,
+      "id": "1958-02-07-good-bait",
+      "date": "1958-02-07",
+      "artist": "John Coltrane with the Red Garland Trio",
+      "title": "Good Bait",
+      "edition": "Prestige PRLP 7142 · 1463",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 17,
+          "uri": "spotify:track:0KFNLBrEnKseAxVN521RCO",
+          "title": "Good Bait - Remastered 2026",
+          "album": "Soultrane (Remastered 2026)"
+        }
+      ]
+    },
+    {
+      "guide": 18,
+      "id": "1958-02-09-peckin-time",
+      "date": "1958-02-09",
+      "artist": "Hank Mobley - Lee Morgan Quintet",
+      "title": "Peckin' Time",
+      "edition": "Blue Note BLP 1574 · tk.6",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 18,
+          "uri": "spotify:track:7lJmqTBt9KKl0mXU1cNNYs",
+          "title": "Peckin' Time",
+          "album": "Peckin' Time"
+        }
+      ]
+    },
+    {
+      "guide": 19,
+      "id": "1958-02-10-invisible",
+      "date": "1958-02-10/1958-03-24",
+      "artist": "Ornette Coleman Quintet",
+      "title": "Invisible",
+      "edition": "Contemporary C3551",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 19,
+          "uri": "spotify:track:2lwlScELPERmPJzsemoone",
+          "title": "Invisible",
+          "album": "Something Else!!!!: The Music Of Ornette Coleman (Original Jazz Classics Remasters)"
+        }
+      ]
+    },
+    {
+      "guide": 20,
+      "id": "1958-02-10-the-blessing-studio",
+      "date": "1958-02-10/1958-03-24",
+      "artist": "Ornette Coleman Quintet",
+      "title": "The Blessing (studio)",
+      "edition": "Contemporary C3551",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 20,
+          "uri": "spotify:track:09AXI44IaJq2aeIFpfueAF",
+          "title": "The Blessing",
+          "album": "Something Else!!!!: The Music Of Ornette Coleman (Original Jazz Classics Remasters)"
+        }
+      ]
+    },
+    {
+      "guide": 21,
+      "id": "1958-02-10-when-will-the-blues-leave",
+      "date": "1958-02-10/1958-03-24",
+      "artist": "Ornette Coleman Quintet",
+      "title": "When Will The Blues Leave?",
+      "edition": "Contemporary C3551",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 21,
+          "uri": "spotify:track:4LmLxaTfPM1yrtqpX86rLx",
+          "title": "When Will The Blues Leave?",
+          "album": "Something Else!!!!: The Music Of Ornette Coleman (Original Jazz Classics Remasters)"
+        }
+      ]
+    },
+    {
+      "guide": 22,
+      "id": "1958-02-11-come-sunday-black-brown-and-beige-part-iv",
+      "date": "1958-02-11",
+      "artist": "Duke Ellington and His Orchestra with Mahalia Jackson",
+      "title": "Come Sunday (Black, Brown and Beige, Part IV)",
+      "edition": "Columbia CL 1162 · RHCO 40635-10",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 22,
+          "uri": "spotify:track:2riGm2tQu96YMrMsXLTfiN",
+          "title": "Part IV (with Mahalia Jackson) - aka Come Sunday",
+          "album": "Black, Brown, & Beige (with Mahalia Jackson)"
+        }
+      ]
+    },
+    {
+      "guide": 23,
+      "id": "1958-02-20-im-a-fool-to-want-you",
+      "date": "1958-02-20",
+      "artist": "Billie Holiday with Ray Ellis and his Orchestra",
+      "title": "I'm A Fool To Want You",
+      "edition": "Columbia CL 1157 · CO 60466-2",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 23,
+          "uri": "spotify:track:6Rvz1jM5eUqzNs2Pi8RMTG",
+          "title": "I'm a Fool to Want You",
+          "album": "Lady In Satin"
+        }
+      ]
+    },
+    {
+      "guide": 24,
+      "id": "1958-02-25-the-sermon",
+      "date": "1958-02-25",
+      "artist": "Jimmy Smith",
+      "title": "The Sermon",
+      "edition": "Blue Note BLP 4011 · tk.15",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 24,
+          "uri": "spotify:track:1Mg0cSDcSMJpqjDH2AQFwR",
+          "title": "The Sermon - Rudy Van Gelder/Remastered 1999",
+          "album": "The Sermon (The Rudy Van Gelder Edition)"
+        }
+      ]
+    },
+    {
+      "guide": 25,
+      "id": "1958-02-27-the-freedom-suite",
+      "date": "1958-02-27/1958-03-07",
+      "artist": "Sonny Rollins Trio",
+      "title": "The Freedom Suite",
+      "edition": "Riverside RLP 12-258",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 25,
+          "uri": "spotify:track:4L056SN3ZVI28xHCWuuxCj",
+          "title": "The Freedom Suite",
+          "album": "Freedom Suite"
+        }
+      ]
+    },
+    {
+      "guide": 26,
+      "id": "1958-03-04-dr-jackle",
+      "date": "1958-03-04",
+      "artist": "Miles Davis Sextet",
+      "title": "Dr. Jackle",
+      "edition": "Columbia CL 1193 · CO60203-2",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 26,
+          "uri": "spotify:track:1d8nSRQam4oz1J0TDS6nvk",
+          "title": "Dr. Jackle (feat. John Coltrane, Cannonball Adderley, Red Garland, Paul Chambers & Philly Joe Jones)",
+          "album": "Milestones"
+        }
+      ]
+    },
+    {
+      "guide": 27,
+      "id": "1958-03-09-autumn-leaves",
+      "date": "1958-03-09",
+      "artist": "Cannonball Adderley's Five Stars",
+      "title": "Autumn Leaves",
+      "edition": "Blue Note BLP 1595 · tk.2",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 27,
+          "uri": "spotify:track:0X5DcGkbxCXSadgj01ZXd7",
+          "title": "Autumn Leaves",
+          "album": "Somethin' Else (Rudy Van Gelder Edition)"
+        }
+      ]
+    },
+    {
+      "guide": 28,
+      "id": "1958-03-09-love-for-sale",
+      "date": "1958-03-09",
+      "artist": "Cannonball Adderley's Five Stars",
+      "title": "Love For Sale",
+      "edition": "Blue Note BLP 1595 · tk.3",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 28,
+          "uri": "spotify:track:16Po3i2Kcsy74jz0lp6fdJ",
+          "title": "Love For Sale",
+          "album": "Somethin' Else (Rudy Van Gelder Edition)"
+        }
+      ]
+    },
+    {
+      "guide": 29,
+      "id": "1958-03-09-somethin-else",
+      "date": "1958-03-09",
+      "artist": "Cannonball Adderley's Five Stars",
+      "title": "Somethin' Else",
+      "edition": "Blue Note BLP 1595 · tk.4",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 29,
+          "uri": "spotify:track:1iXpq6uyves7dVGJ4MwGYr",
+          "title": "Somethin' Else",
+          "album": "Somethin' Else (Rudy Van Gelder Edition)"
+        }
+      ]
+    },
+    {
+      "guide": 30,
+      "id": "1958-03-16-minor-move",
+      "date": "1958-03-16",
+      "artist": "Tina Brooks Quintet",
+      "title": "Minor Move",
+      "edition": "Blue Note (J) GXF-3072 · tk.15",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 30,
+          "uri": "spotify:track:2lCrTvF3Ei0UJ8Zefg42iU",
+          "title": "Minor Move",
+          "album": "Minor Move (Expanded Edition)"
+        }
+      ]
+    },
+    {
+      "guide": 31,
+      "id": "1958-03-17-suppertime",
+      "date": "1958-03-17",
+      "artist": "Ella Fitzgerald with Paul Weston and his Orchestra",
+      "title": "Suppertime",
+      "edition": "Verve MGV-4031 · 22129-2",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 31,
+          "uri": "spotify:track:0CmUB0X8pKJY1J9jBT46jm",
+          "title": "Supper Time",
+          "album": "Ella Fitzgerald Sings The Irving Berlin Song Book"
+        }
+      ]
+    },
+    {
+      "guide": 32,
+      "id": "1958-03-17-blues-montage-parts-1-3",
+      "date": "1958-03-17",
+      "artist": "Langston Hughes with Red Allen",
+      "title": "Blues Montage, Parts 1–3",
+      "edition": "MGM E-3697",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 32,
+          "uri": "spotify:track:3hvm0E1WDtKm5KCtXvycnP",
+          "title": "Blues Montage, Pt. 1: Opening Blues/Blues Montage",
+          "album": "The Weary Blues"
+        },
+        {
+          "position": 33,
+          "uri": "spotify:track:7kGwsoDitUQHzHkxt6O7Nu",
+          "title": "Blues Montage, Pt. 2: Commercial Theatre/Morning After",
+          "album": "The Weary Blues"
+        },
+        {
+          "position": 34,
+          "uri": "spotify:track:2MvddAL3i0PHwfHcBMmOxB",
+          "title": "Blues Montage, Pt. 3: Could Be/Opening Blues",
+          "album": "The Weary Blues"
+        }
+      ]
+    },
+    {
+      "guide": 33,
+      "id": "1958-03-17-yakety-yak",
+      "date": "1958-03-17",
+      "artist": "The Coasters",
+      "title": "Yakety Yak",
+      "edition": "Atco 6116 · 4123",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 35,
+          "uri": "spotify:track:6IUd7PAsGaI8J19KrP7wNi",
+          "title": "Yakety Yak",
+          "album": "20 Greatest Hits"
+        }
+      ]
+    },
+    {
+      "guide": 34,
+      "id": "1958-03-18-lets-face-the-music-and-dance",
+      "date": "1958-03-18",
+      "artist": "Ella Fitzgerald with Paul Weston and his Orchestra",
+      "title": "Let's Face The Music And Dance",
+      "edition": "Verve MGV-4030 · 22144-3",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 36,
+          "uri": "spotify:track:11pHiBQfJyLJafOflgzkln",
+          "title": "Let's Face The Music And Dance",
+          "album": "Ella Fitzgerald Sings The Irving Berlin Song Book"
+        }
+      ]
+    },
+    {
+      "guide": 35,
+      "id": "1958-03-18-consider-me-the-stranger-midnight-stroll-backstage",
+      "date": "1958-03-18",
+      "artist": "Langston Hughes with Charles Mingus",
+      "title": "Consider Me · The Stranger / Midnight Stroll / Backstage",
+      "edition": "MGM E-3697",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 37,
+          "uri": "spotify:track:3aMOuE1ggmwli1t7LkvyTJ",
+          "title": "Consider Me: The Stranger/Midnight Stroll/ Backstage",
+          "album": "The Weary Blues"
+        }
+      ]
+    },
+    {
+      "guide": 36,
+      "id": "1958-03-21-pawky",
+      "date": "1958-03-21",
+      "artist": "Dorothy Ashby with Frank Wess",
+      "title": "Pawky",
+      "edition": "Prestige PRLP 7140 · 1487",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 38,
+          "uri": "spotify:track:3g5duwKZe3vDzElRicZwOH",
+          "title": "Pawky",
+          "album": "Hip Harp (Japan)"
+        }
+      ]
+    },
+    {
+      "guide": 37,
+      "id": "1958-04-chega-de-saudade",
+      "date": "1958-04",
+      "artist": "Elizeth Cardoso",
+      "title": "Chega de Saudade",
+      "edition": "Festa · Canção do Amor Demais",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 39,
+          "uri": "spotify:track:57dsGvnWJyr3zx3zGNyrH8",
+          "title": "Chega de Saudade",
+          "album": "Canção do Amor Demais"
+        }
+      ]
+    },
+    {
+      "guide": 38,
+      "id": "1958-04-04-preludio",
+      "date": "1958-04-04",
+      "artist": "Luiz Bonfá",
+      "title": "Prelúdio",
+      "edition": "Atlantic LP 8028 · 3026",
+      "status": "edition unconfirmed",
+      "tracks": []
+    },
+    {
+      "guide": 39,
+      "id": "1958-04-09-king-porter-stomp",
+      "date": "1958-04-09",
+      "artist": "Gil Evans and his Orchestra",
+      "title": "King Porter Stomp",
+      "edition": "World Pacific WP-1246",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 40,
+          "uri": "spotify:track:15apl0uarydomWG39gDi6x",
+          "title": "King Porter Stomp - Remastered 2006",
+          "album": "New Bottle Old Wine"
+        }
+      ]
+    },
+    {
+      "guide": 40,
+      "id": "1958-04-10-splish-splash",
+      "date": "1958-04-10",
+      "artist": "Bobby Darin",
+      "title": "Splish Splash",
+      "edition": "Atco 6117 · 3039",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 41,
+          "uri": "spotify:track:40fD7ct05FvQHLdQTgJelG",
+          "title": "Splish Splash",
+          "album": "Bobby Darin"
+        }
+      ]
+    },
+    {
+      "guide": 41,
+      "id": "1958-04-11-parkers-mood",
+      "date": "1958-04-11",
+      "artist": "Max Roach Quartet",
+      "title": "Parker's Mood",
+      "edition": "EmArcy MG-36127 · 17279",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 42,
+          "uri": "spotify:track:3YK8oPzfpOKHao0cd8SdNV",
+          "title": "Parker's Mood",
+          "album": "The Max Roach 4 Plays Charlie Parker"
+        }
+      ]
+    },
+    {
+      "guide": 42,
+      "id": "1958-04-18-far-wes",
+      "date": "1958-04-18",
+      "artist": "Wes Montgomery - Harold Land Quintet",
+      "title": "Far Wes",
+      "edition": "Pacific Jazz PJ-5 · 4321",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 43,
+          "uri": "spotify:track:6hZwHG7tN4KQiBelKMHB5O",
+          "title": "Far Wes",
+          "album": "Montgomeryland"
+        }
+      ]
+    },
+    {
+      "guide": 43,
+      "id": "1958-05-19-fever",
+      "date": "1958-05-19",
+      "artist": "Peggy Lee",
+      "title": "Fever",
+      "edition": "Capitol 3998 · mono single",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 44,
+          "uri": "spotify:track:4Ke1CYcm2wYDFlOhziFFjK",
+          "title": "Fever",
+          "album": "All Aglow Again!"
+        }
+      ]
+    },
+    {
+      "guide": 44,
+      "id": "1958-05-24-johns-abbey",
+      "date": "1958-05-24",
+      "artist": "Bud Powell Trio",
+      "title": "John's Abbey",
+      "edition": "Blue Note BLP 1598 · tk.9",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 45,
+          "uri": "spotify:track:1Vj1gVh6fcTk6ZPEvVy7KU",
+          "title": "John's Abbey - Remastered 1999/Rudy Van Gelder Edition",
+          "album": "Time Waits: The Amazing Bud Powell, Vol. 4"
+        }
+      ]
+    },
+    {
+      "guide": 45,
+      "id": "1958-05-26-on-green-dolphin-street",
+      "date": "1958-05-26",
+      "artist": "Miles Davis Sextet",
+      "title": "On Green Dolphin Street",
+      "edition": "Columbia CL 1268 · CO61165-3",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 46,
+          "uri": "spotify:track:6jKnYx2RNJ8a5g1JLfxyRZ",
+          "title": "On Green Dolphin Street (feat. John Coltrane, Cannonball Adderley & Bill Evans)",
+          "album": "1958 Miles"
+        }
+      ]
+    },
+    {
+      "guide": 46,
+      "id": "1958-05-26-stella-by-starlight",
+      "date": "1958-05-26",
+      "artist": "Miles Davis Sextet",
+      "title": "Stella By Starlight",
+      "edition": "Legacy CK 47835 · CO61167-3",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 47,
+          "uri": "spotify:track:6PnwRDNfUBmUfY8RsJvANP",
+          "title": "Stella By Starlight (feat. John Coltrane & Bill Evans)",
+          "album": "Birth of the Blue"
+        }
+      ]
+    },
+    {
+      "guide": 47,
+      "id": "1958-05-27-the-scott",
+      "date": "1958-05-27",
+      "artist": "The Shirley Scott Trio",
+      "title": "The Scott",
+      "edition": "Prestige PRLP 7143 · 1520",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 48,
+          "uri": "spotify:track:1D3LBgipmv2m8IJXS5os0p",
+          "title": "The Scott",
+          "album": "Great Scott!"
+        }
+      ]
+    },
+    {
+      "guide": 48,
+      "id": "1958-06-09-luyah-the-glorious-step",
+      "date": "1958-06-09",
+      "artist": "The Cecil Taylor Quartet",
+      "title": "Luyah! The Glorious Step",
+      "edition": "Contemporary M3562",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 49,
+          "uri": "spotify:track:21kLFc1EKUKOArF5BKP0HD",
+          "title": "Luyah! The Glorious Step",
+          "album": "Looking Ahead!"
+        }
+      ]
+    },
+    {
+      "guide": 49,
+      "id": "1958-06-15-senor-blues-vocal",
+      "date": "1958-06-15",
+      "artist": "Bill Henderson with the Horace Silver Quintet",
+      "title": "Señor Blues (vocal)",
+      "edition": "Blue Note 45-1710 · tk.11",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 50,
+          "uri": "spotify:track:4cgIREmgwerovAUEGLG6QP",
+          "title": "Senor Blues - Vocal Version / Remastered 2000/Rudy Van Gelder Edition",
+          "album": "Six Pieces Of Silver (Remastered 1998/Rudy Van Gelder Edition)"
+        }
+      ]
+    },
+    {
+      "guide": 50,
+      "id": "1958-06-20-in-the-kitchen",
+      "date": "1958-06-20",
+      "artist": "Eddie “Lockjaw” Davis with Shirley Scott",
+      "title": "In The Kitchen",
+      "edition": "Prestige PRLP 7141 · 1526",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 51,
+          "uri": "spotify:track:5jXm8NvV38zl9kjBjRVaMA",
+          "title": "In The Kitchen",
+          "album": "Cookin' With Jaws And The Queen: The Legendary Prestige Cookbook Albums"
+        }
+      ]
+    },
+    {
+      "guide": 51,
+      "id": "1958-06-25-the-jitterbug-waltz",
+      "date": "1958-06-25",
+      "artist": "Michel Legrand Orchestra",
+      "title": "The Jitterbug Waltz",
+      "edition": "Columbia CL 1250 · CO61069",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 52,
+          "uri": "spotify:track:0jwvd8E834bGMEZRxIIgWa",
+          "title": "The Jitterbug Waltz",
+          "album": "Legrand Jazz"
+        }
+      ]
+    },
+    {
+      "guide": 52,
+      "id": "1958-07-01-nardis-take-5",
+      "date": "1958-07-01",
+      "artist": "Cannonball Adderley Quintet",
+      "title": "Nardis (take 5)",
+      "edition": "Riverside RLP 12-269",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 53,
+          "uri": "spotify:track:2h6NPQnZnxc4SD7DsLD9x3",
+          "title": "Nardis - Take 5",
+          "album": "Portrait Of Cannonball"
+        }
+      ]
+    },
+    {
+      "guide": 53,
+      "id": "1958-07-03-ah-leu-cha",
+      "date": "1958-07-03",
+      "artist": "Miles Davis Sextet",
+      "title": "Ah-Leu-Cha",
+      "edition": "Columbia CL 2178 · CO81844",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 54,
+          "uri": "spotify:track:1yDngUM0Ho4337zJUWSYzP",
+          "title": "Ah-Leu-Cha (feat. John Coltrane, Bill Evans, Cannonball Adderley, Paul Chambers & Jimmy Cobb) - Live at the Newport Jazz Festival, Newport, RI - July 1958",
+          "album": "At Newport 1958"
+        }
+      ]
+    },
+    {
+      "guide": 54,
+      "id": "1958-07-05-the-right-time-newport",
+      "date": "1958-07-05",
+      "artist": "Ray Charles",
+      "title": "The Right Time (Newport)",
+      "edition": "Atlantic LP 1289 · 3125",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 55,
+          "uri": "spotify:track:4Op8PX9aLwSza4WDwf8sB8",
+          "title": "The Right Time - Live at Newport Jazz Festival, Rhode Island, 7/5/1958",
+          "album": "Ray Charles At Newport"
+        }
+      ]
+    },
+    {
+      "guide": 55,
+      "id": "1958-07-06-sweet-georgia-brown",
+      "date": "1958-07-06",
+      "artist": "Anita O’Day",
+      "title": "Sweet Georgia Brown",
+      "edition": "Newport · Jazz on a Summer’s Day",
+      "status": "edition unconfirmed",
+      "tracks": []
+    },
+    {
+      "guide": 56,
+      "id": "1958-07-06-back-water-blues-newport",
+      "date": "1958-07-06",
+      "artist": "Dinah Washington",
+      "title": "Back Water Blues (Newport)",
+      "edition": "EmArcy MG-36141 · 17640",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 56,
+          "uri": "spotify:track:5jWtGiRGqIqg6eLQXvOYWN",
+          "title": "Back Water Blues - Live At Newport Jazz Festival, 1958",
+          "album": "Newport '58 (Live)"
+        }
+      ]
+    },
+    {
+      "guide": 57,
+      "id": "1958-07-06-deeds-not-words-newport",
+      "date": "1958-07-06",
+      "artist": "Max Roach New Quintet",
+      "title": "Deeds, Not Words (Newport)",
+      "edition": "Mercury (J) 195J-42 · 17647",
+      "status": "edition unconfirmed",
+      "tracks": []
+    },
+    {
+      "guide": 58,
+      "id": "1958-07-06-the-lords-prayer",
+      "date": "1958-07-06",
+      "artist": "Mahalia Jackson",
+      "title": "The Lord’s Prayer",
+      "edition": "Newport · closing performance",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 57,
+          "uri": "spotify:track:0f2ScpOsyeM9NQvpQZkTzm",
+          "title": "The Lord's Prayer - Live",
+          "album": "Mahalia Jackson Live At Newport 1958"
+        }
+      ]
+    },
+    {
+      "guide": 59,
+      "id": "1958-07-09-blues-five-spot",
+      "date": "1958-07-09",
+      "artist": "Thelonious Monk Quartet with Johnny Griffin",
+      "title": "Blues Five Spot",
+      "edition": "Milestone M-9124 · Five Spot",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 58,
+          "uri": "spotify:track:40GXw4OFzVILwoi36DixC7",
+          "title": "Blues Five Spot",
+          "album": "Misterioso [Original Jazz Classics Remasters]"
+        }
+      ]
+    },
+    {
+      "guide": 60,
+      "id": "1958-07-10-body-and-soul",
+      "date": "1958-07-10",
+      "artist": "Sonny Rollins Trio",
+      "title": "Body And Soul",
+      "edition": "Metrojazz E1002",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 59,
+          "uri": "spotify:track:5o1B2XVOoDebxwrdTBgPcc",
+          "title": "Body And Soul",
+          "album": "Sonny Rollins And The Big Brass (Expanded Edition)"
+        }
+      ]
+    },
+    {
+      "guide": 61,
+      "id": "1958-07-10-chega-de-saudade",
+      "date": "1958-07-10",
+      "artist": "João Gilberto",
+      "title": "Chega de Saudade",
+      "edition": "Odeon 14360",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 60,
+          "uri": "spotify:track:2TTDfPtov15ivnqIFjA6KQ",
+          "title": "Chega de Saudade",
+          "album": "Chega de saudade by João Gilberto"
+        }
+      ]
+    },
+    {
+      "guide": 62,
+      "id": "1958-07-10-bim-bom",
+      "date": "1958-07-10",
+      "artist": "João Gilberto",
+      "title": "Bim Bom",
+      "edition": "Odeon 14360 · reverse",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 61,
+          "uri": "spotify:track:1A6KDZo2l03lUbPLgnN0Ls",
+          "title": "Bim Bom",
+          "album": "Chega de saudade by João Gilberto"
+        }
+      ]
+    },
+    {
+      "guide": 63,
+      "id": "1958-07-11-invitation",
+      "date": "1958-07-11",
+      "artist": "John Coltrane Quintet",
+      "title": "Invitation",
+      "edition": "Prestige PRLP 7243 · 1542",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 62,
+          "uri": "spotify:track:1wwHJGs7efn0oOoGPINqAH",
+          "title": "Invitation",
+          "album": "Standard Coltrane (RVG Remaster)"
+        }
+      ]
+    },
+    {
+      "guide": 64,
+      "id": "1958-07-22-gone",
+      "date": "1958-07-22",
+      "artist": "Miles Davis with Gil Evans Orchestra",
+      "title": "Gone",
+      "edition": "Columbia CL 1274 · CO61302",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 63,
+          "uri": "spotify:track:3GO5CdNm32wIIH5xQ2lNwd",
+          "title": "Gone",
+          "album": "Porgy And Bess"
+        }
+      ]
+    },
+    {
+      "guide": 65,
+      "id": "1958-07-28-blues-walk",
+      "date": "1958-07-28",
+      "artist": "Lou Donaldson Quintet",
+      "title": "Blues Walk",
+      "edition": "Blue Note BLP 1593 · tk.15",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 64,
+          "uri": "spotify:track:7dMWiyYYkxNC0mz90Ni9L3",
+          "title": "Blues Walk",
+          "album": "Blues Walk"
+        }
+      ]
+    },
+    {
+      "guide": 66,
+      "id": "1958-08-aint-nobodys-business",
+      "date": "1958-08",
+      "artist": "Abbey Lincoln",
+      "title": "Ain't Nobody's Business",
+      "edition": "Riverside RLP 12-277",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 65,
+          "uri": "spotify:track:6NpJrIHz1AeRdbZMCCcA7f",
+          "title": "Ain't Nobody's Business",
+          "album": "It's Magic"
+        }
+      ]
+    },
+    {
+      "guide": 67,
+      "id": "1958-08-key-to-the-highway",
+      "date": "1958-08",
+      "artist": "Little Walter",
+      "title": "Key to the Highway",
+      "edition": "Checker 904",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 66,
+          "uri": "spotify:track:4E3Q2DOynwgP3VwBFf59kL",
+          "title": "Key To The Highway",
+          "album": "Hate To See You Go"
+        }
+      ]
+    },
+    {
+      "guide": 68,
+      "id": "1958-08-07-blue-monk",
+      "date": "1958-08-07",
+      "artist": "Thelonious Monk Quartet with Johnny Griffin",
+      "title": "Blue Monk",
+      "edition": "Riverside RLP 12-262",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 67,
+          "uri": "spotify:track:6Ijq9UCrC9BLeoo8mCkCWq",
+          "title": "Blue Monk - Live At The Five Spot / August 7, 1958"
+        }
+      ]
+    },
+    {
+      "guide": 69,
+      "id": "1958-08-07-evidence",
+      "date": "1958-08-07",
+      "artist": "Thelonious Monk Quartet with Johnny Griffin",
+      "title": "Evidence",
+      "edition": "Riverside RLP 12-262",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 68,
+          "uri": "spotify:track:56hVzPi255njUv1saBF5uf",
+          "title": "Evidence - Live At The Five Spot / August 7, 1958"
+        }
+      ]
+    },
+    {
+      "guide": 70,
+      "id": "1958-08-07-nutty",
+      "date": "1958-08-07",
+      "artist": "Thelonious Monk Quartet with Johnny Griffin",
+      "title": "Nutty",
+      "edition": "Riverside RLP 12-279",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 69,
+          "uri": "spotify:track:0FyyIpgA9JHn8kMwr2E9ei",
+          "title": "Nutty",
+          "album": "Misterioso [Original Jazz Classics Remasters]"
+        }
+      ]
+    },
+    {
+      "guide": 71,
+      "id": "1958-08-18-summertime",
+      "date": "1958-08-18",
+      "artist": "Miles Davis with Gil Evans Orchestra",
+      "title": "Summertime",
+      "edition": "Columbia CL 1274 · CO61421",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 70,
+          "uri": "spotify:track:25H0Wd1ugPRXGM2LlpjVXM",
+          "title": "Summertime",
+          "album": "Porgy And Bess"
+        }
+      ]
+    },
+    {
+      "guide": 72,
+      "id": "1958-08-18-i-loves-you-porgy",
+      "date": "1958-08-18",
+      "artist": "Miles Davis with Gil Evans Orchestra",
+      "title": "I Loves You, Porgy",
+      "edition": "Columbia CL 1274 · CO61423",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 71,
+          "uri": "spotify:track:4udO0OrgJ1Z4CtL9GiOYw9",
+          "title": "I Loves You, Porgy (From \"Porgy & Bess\")",
+          "album": "Porgy And Bess"
+        }
+      ]
+    },
+    {
+      "guide": 73,
+      "id": "1958-08-22-in-a-sentimental-mood",
+      "date": "1958-08-22",
+      "artist": "Chico Hamilton Quintet with Eric Dolphy",
+      "title": "In A Sentimental Mood",
+      "edition": "Pacific Jazz 7243 5 24567 2 7 · uncut",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 72,
+          "uri": "spotify:track:3wq8h2a1Vs0Pt23JefcZ5c",
+          "title": "In A Sentimental Mood - Remastered 2000",
+          "album": "The Original Ellington Suite"
+        }
+      ]
+    },
+    {
+      "guide": 74,
+      "id": "1958-08-23-calcutta-blues",
+      "date": "1958-08-23",
+      "artist": "The Dave Brubeck Quartet",
+      "title": "Calcutta Blues",
+      "edition": "Columbia CL 1251 · CO61325",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 73,
+          "uri": "spotify:track:3sTomlxN1GeL5Bbkx0svUE",
+          "title": "Calcutta Blues - Remastered",
+          "album": "Jazz Impressions Of Eurasia"
+        }
+      ]
+    },
+    {
+      "guide": 75,
+      "id": "1958-08-24-blues-in-trinity",
+      "date": "1958-08-24",
+      "artist": "Dizzy Reece with Tubby Hayes",
+      "title": "Blues In Trinity",
+      "edition": "Blue Note BLP 4006 · 1001",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 74,
+          "uri": "spotify:track:4NtCiR2VUe2FPNHUiOn1ID",
+          "title": "Blues In Trinity",
+          "album": "Blues In Trinity"
+        }
+      ]
+    },
+    {
+      "guide": 76,
+      "id": "1958-08-31-a-night-in-tunisia",
+      "date": "1958-08-31",
+      "artist": "The Modern Jazz Quartet with Sonny Rollins",
+      "title": "A Night in Tunisia",
+      "edition": "Atlantic LP 1299 · 3938",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 75,
+          "uri": "spotify:track:1FyGrzGzLroG3Dc8zd5TNv",
+          "title": "Night in Tunisia - Live Version",
+          "album": "The Modern Jazz Quartet at the Music Inn, Vol. 2 w/Sonny Rollins"
+        }
+      ]
+    },
+    {
+      "guide": 77,
+      "id": "1958-09-04-deeds-not-words-studio",
+      "date": "1958-09-04",
+      "artist": "Max Roach New Quintet",
+      "title": "Deeds, Not Words (studio)",
+      "edition": "Riverside RLP 12-280",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 76,
+          "uri": "spotify:track:4G36KkkKL0YYrn6Juu3pXM",
+          "title": "Deeds, Not Words",
+          "album": "Deeds, Not Words"
+        }
+      ]
+    },
+    {
+      "guide": 78,
+      "id": "1958-09-08-didnt-it-rain",
+      "date": "1958-09-08",
+      "artist": "Sister Rosetta Tharpe",
+      "title": "Didn't It Rain",
+      "edition": "Mercury MG-20412 · 17985",
+      "status": "edition unconfirmed",
+      "tracks": []
+    },
+    {
+      "guide": 79,
+      "id": "1958-09-09-my-funny-valentine",
+      "date": "1958-09-09",
+      "artist": "Miles Davis Sextet",
+      "title": "My Funny Valentine",
+      "edition": "Columbia C 32470",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 77,
+          "uri": "spotify:track:3p9388737p5D1MgNldevFm",
+          "title": "My Funny Valentine - Live at the Plaza Hotel, New York, NY - Sept. 1958",
+          "album": "Jazz At The Plaza"
+        }
+      ]
+    },
+    {
+      "guide": 80,
+      "id": "1958-09-12-manhattan",
+      "date": "1958-09-12",
+      "artist": "George Russell and his Orchestra with Jon Hendricks",
+      "title": "Manhattan",
+      "edition": "Decca DL 9216 · 105626",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 78,
+          "uri": "spotify:track:7GlrdUtKH8l57PPe2AD3I5",
+          "title": "Manhattan",
+          "album": "New York, N.Y."
+        }
+      ]
+    },
+    {
+      "guide": 81,
+      "id": "1958-09-25-ive-grown-accustomed-to-your-face",
+      "date": "1958-09-25",
+      "artist": "Annie Ross with Gerry Mulligan Quartet",
+      "title": "I've Grown Accustomed To Your Face",
+      "edition": "World Pacific WP-1253",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 79,
+          "uri": "spotify:track:3Yhu6QaCby10R7RlKykudM",
+          "title": "I've Grown Accustomed To Your Face",
+          "album": "Sings A Song With Mulligan"
+        }
+      ]
+    },
+    {
+      "guide": 82,
+      "id": "1958-10-the-blessing-hillcrest",
+      "date": "1958-10",
+      "artist": "Paul Bley Quintet",
+      "title": "The Blessing (Hillcrest)",
+      "edition": "America (F) 30 AM 6120",
+      "status": "edition unconfirmed",
+      "tracks": []
+    },
+    {
+      "guide": 83,
+      "id": "1958-10-13-shifting-down",
+      "date": "1958-10-13",
+      "artist": "Cecil Taylor Quintet",
+      "title": "Shifting Down",
+      "edition": "United Artists UAL 4014",
+      "status": "edition unconfirmed",
+      "tracks": []
+    },
+    {
+      "guide": 84,
+      "id": "1958-10-17-reflections",
+      "date": "1958-10-17",
+      "artist": "Steve Lacy Quartet",
+      "title": "Reflections",
+      "edition": "New Jazz PRLP 8206 · 1620",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 80,
+          "uri": "spotify:track:44FIdY6m7E6oysjkhy2ZYL",
+          "title": "Reflections",
+          "album": "Reflections: Steve Lacy Plays Thelonious Monk"
+        }
+      ]
+    },
+    {
+      "guide": 85,
+      "id": "1958-10-28-the-right-time-studio",
+      "date": "1958-10-28",
+      "artist": "Ray Charles",
+      "title": "The Right Time (studio)",
+      "edition": "Atlantic 2010 · 3194",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 81,
+          "uri": "spotify:track:1piX68vNesm5gA3ZRM3z6Y",
+          "title": "The Right Time",
+          "album": "The Genius Sings the Blues"
+        }
+      ]
+    },
+    {
+      "guide": 86,
+      "id": "1958-10-28-things-are-getting-better",
+      "date": "1958-10-28",
+      "artist": "Cannonball Adderley Quintet with Milt Jackson",
+      "title": "Things Are Getting Better",
+      "edition": "Riverside RLP 12-286",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 82,
+          "uri": "spotify:track:4TYNkEldSdfGuSJ2hv6Exr",
+          "title": "Things Are Getting Better",
+          "album": "Things Are Getting Better"
+        }
+      ]
+    },
+    {
+      "guide": 87,
+      "id": "1958-10-30-moanin-studio",
+      "date": "1958-10-30",
+      "artist": "Art Blakey and the Jazz Messengers",
+      "title": "Moanin’ (studio)",
+      "edition": "Blue Note BLP 4003 · tk.4",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 83,
+          "uri": "spotify:track:4Vkk3iD1VrENHJEACNddvt",
+          "title": "Moanin'",
+          "album": "Moanin' (Expanded Edition)"
+        }
+      ]
+    },
+    {
+      "guide": 88,
+      "id": "1958-10-30-the-drum-thunder-suite",
+      "date": "1958-10-30",
+      "artist": "Art Blakey and the Jazz Messengers",
+      "title": "The Drum Thunder Suite",
+      "edition": "Blue Note BLP 4003 · tk.7/9/12/14",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 84,
+          "uri": "spotify:track:3oVxiRYsdchd7Avi3Xx0Bu",
+          "title": "The Drum Thunder Suite",
+          "album": "Moanin' (Expanded Edition)"
+        }
+      ]
+    },
+    {
+      "guide": 89,
+      "id": "1958-10-30-along-came-betty",
+      "date": "1958-10-30",
+      "artist": "Art Blakey and the Jazz Messengers",
+      "title": "Along Came Betty",
+      "edition": "Blue Note BLP 4003 · tk.16",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 85,
+          "uri": "spotify:track:3Ysj0cl3Jlb6Ysp6um8QI7",
+          "title": "Along Came Betty",
+          "album": "Moanin' (Expanded Edition)"
+        }
+      ]
+    },
+    {
+      "guide": 90,
+      "id": "1958-10-30-blues-march",
+      "date": "1958-10-30",
+      "artist": "Art Blakey and the Jazz Messengers",
+      "title": "Blues March",
+      "edition": "Blue Note BLP 4003 · tk.19",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 86,
+          "uri": "spotify:track:3OyJe2L52BHpACsMjOKLFg",
+          "title": "Blues March",
+          "album": "Moanin' (Expanded Edition)"
+        }
+      ]
+    },
+    {
+      "guide": 91,
+      "id": "1958-11-01-bourbon-street-parade",
+      "date": "1958-11-01",
+      "artist": "The Young Tuxedo Brass Band",
+      "title": "Bourbon Street Parade",
+      "edition": "Atlantic LP 1297 · 5344",
+      "status": "edition unconfirmed",
+      "tracks": []
+    },
+    {
+      "guide": 92,
+      "id": "1958-11-02-thou-swell",
+      "date": "1958-11-02",
+      "artist": "The Benny Carter Quartet",
+      "title": "Thou Swell",
+      "edition": "Contemporary M3561",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 87,
+          "uri": "spotify:track:6VpGrrw3O3ZuZUnqRI6QYp",
+          "title": "Thou Swell",
+          "album": "Swingin' The '20s"
+        }
+      ]
+    },
+    {
+      "guide": 93,
+      "id": "1958-11-05-fathead",
+      "date": "1958-11-05",
+      "artist": "David Newman Sextet",
+      "title": "Fathead",
+      "edition": "Atlantic LP 1304 · 3185",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 88,
+          "uri": "spotify:track:1GMEj37M1GP5VFGt0vmnUl",
+          "title": "Fathead - Remaster",
+          "album": "Ray Charles Presents David Newman - Fathead"
+        }
+      ]
+    },
+    {
+      "guide": 94,
+      "id": "1958-11-14-sneakin-around",
+      "date": "1958-11-14",
+      "artist": "Roy Haynes Trio",
+      "title": "Sneakin' Around",
+      "edition": "New Jazz NJLP 8210 · 1648",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 89,
+          "uri": "spotify:track:6HfzVjM5VSSdLLQCXtpN9W",
+          "title": "Sneakin' Around",
+          "album": "We Three"
+        }
+      ]
+    },
+    {
+      "guide": 95,
+      "id": "1958-11-19-flight-sk-641",
+      "date": "1958-11-19",
+      "artist": "Harry Arnold and his Swedish Radio Studio Orchestra",
+      "title": "Flight SK 641",
+      "edition": "Metronome (Swd) MEP 9023 · 3825",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 90,
+          "uri": "spotify:track:2ZmXmeFQXExNAWJxHP9JT4",
+          "title": "Flight SK 641 - Remastered",
+          "album": "Vintage 50's Swedish Jazz 1949-1961"
+        }
+      ]
+    },
+    {
+      "guide": 96,
+      "id": "1958-11-20-the-oblong",
+      "date": "1958-11-20",
+      "artist": "The Jazz Modes",
+      "title": "The Oblong",
+      "edition": "Atlantic LP 1306 · 3205",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 91,
+          "uri": "spotify:track:5aoILP6BZpimzxWMhciCgU",
+          "title": "The Oblong",
+          "album": "The Jazz Modes"
+        }
+      ]
+    },
+    {
+      "guide": 97,
+      "id": "1958-11-20-somebody-bigger-than-you-and-i",
+      "date": "1958-11-20",
+      "artist": "Marion Williams",
+      "title": "Somebody Bigger Than You And I",
+      "edition": "Gospel MG 3003 · GMW70426",
+      "status": "edition unconfirmed",
+      "tracks": []
+    },
+    {
+      "guide": 98,
+      "id": "1958-11-22-soft-winds",
+      "date": "1958-11-22",
+      "artist": "Wes Montgomery",
+      "title": "Soft Winds",
+      "edition": "Resonance Records HLP-9014",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 92,
+          "uri": "spotify:track:0OjssFAEgBjUz8h5QRffcL",
+          "title": "Soft Winds",
+          "album": "In the Beginning"
+        }
+      ]
+    },
+    {
+      "guide": 99,
+      "id": "1958-12-yambu",
+      "date": "1958-12",
+      "artist": "Mongo Santamaría and his Band",
+      "title": "Yambú",
+      "edition": "Fantasy LP 3267",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 93,
+          "uri": "spotify:track:4TLlnP7xPw0RdSWmQiJv1N",
+          "title": "Yambu",
+          "album": "Afro Roots"
+        }
+      ]
+    },
+    {
+      "guide": 100,
+      "id": "1958-12-03-western-suite",
+      "date": "1958-12-03",
+      "artist": "The Jimmy Giuffre 3",
+      "title": "Western Suite",
+      "edition": "Atlantic LP 1330 · 3268",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 94,
+          "uri": "spotify:track:4wN7TKTWYb8XqiUFPHqmhU",
+          "title": "Western Suite (Pony Express, Apaches, Saturday Night Dance, Big Pow Wow)",
+          "album": "Western Suite"
+        }
+      ]
+    },
+    {
+      "guide": 101,
+      "id": "1958-12-11-charlie-brown",
+      "date": "1958-12-11",
+      "artist": "The Coasters",
+      "title": "Charlie Brown",
+      "edition": "Atco 6132 · 4168",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 95,
+          "uri": "spotify:track:0VQBmyGC312oSxIrD6lj5u",
+          "title": "Charlie Brown",
+          "album": "20 Greatest Hits"
+        }
+      ]
+    },
+    {
+      "guide": 102,
+      "id": "1958-12-15-peace-piece",
+      "date": "1958-12-15",
+      "artist": "Bill Evans",
+      "title": "Peace Piece",
+      "edition": "Riverside RLP 12-291",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 96,
+          "uri": "spotify:track:58yFroDNbzHpYzvicaC0de",
+          "title": "Peace Piece",
+          "album": "Everybody Digs Bill Evans"
+        }
+      ]
+    },
+    {
+      "guide": 103,
+      "id": "1958-12-15-oleo",
+      "date": "1958-12-15",
+      "artist": "Bill Evans Trio",
+      "title": "Oleo",
+      "edition": "Riverside RLP 12-291",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 97,
+          "uri": "spotify:track:3llGYv9Qdg9WbWlsL3hTjz",
+          "title": "Oleo",
+          "album": "Everybody Digs Bill Evans"
+        }
+      ]
+    },
+    {
+      "guide": 104,
+      "id": "1958-12-15-some-other-time",
+      "date": "1958-12-15",
+      "artist": "Bill Evans",
+      "title": "Some Other Time",
+      "edition": "Milestone M-47063",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 98,
+          "uri": "spotify:track:59GjkQDvYNvJE9C8o6sN8V",
+          "title": "Some Other Time",
+          "album": "Everybody Digs Bill Evans"
+        }
+      ]
+    },
+    {
+      "guide": 105,
+      "id": "1958-12-17-moanin-paris",
+      "date": "1958-12-17",
+      "artist": "Art Blakey and the Jazz Messengers",
+      "title": "Moanin’ (Paris)",
+      "edition": "Fontana (F) 680.202 ML",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 99,
+          "uri": "spotify:track:5cO9pm576lNCd9p2V8FTYr",
+          "title": "Moanin' - Live at the Olympia, Paris / 1958",
+          "album": "Olympia Concert"
+        }
+      ]
+    },
+    {
+      "guide": 106,
+      "id": "1958-12-19-mack-the-knife",
+      "date": "1958-12-19",
+      "artist": "Bobby Darin with Richard Wess' Orchestra",
+      "title": "Mack The Knife",
+      "edition": "Atco 6147 · 3554",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 100,
+          "uri": "spotify:track:3E5ndyOfO6vFDEIE42HA8o",
+          "title": "Mack the Knife",
+          "album": "That's All"
+        }
+      ]
+    },
+    {
+      "guide": 107,
+      "id": "1958-12-21-sudwest-funk",
+      "date": "1958-12-21",
+      "artist": "Donald Byrd Sextet",
+      "title": "Sudwest Funk",
+      "edition": "Blue Note BLP 4007 · tk.3",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 101,
+          "uri": "spotify:track:6XhZU5osZoYRyfpng46MjC",
+          "title": "Sudwest Funk - Remastered 2006/Rudy Van Gelder Edition",
+          "album": "Off To The Races (Remastered)"
+        }
+      ]
+    },
+    {
+      "guide": 108,
+      "id": "1958-12-23-no-count-blues",
+      "date": "1958-12-23",
+      "artist": "Sarah Vaughan with the No Count Band",
+      "title": "No 'Count Blues",
+      "edition": "EmArcy MG-36152 · 17427-3",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 102,
+          "uri": "spotify:track:6P4cm2IWltiK8InBcabGs6",
+          "title": "No Count Blues",
+          "album": "No Count Sarah"
+        }
+      ]
+    },
+    {
+      "guide": 109,
+      "id": "1958-12-26-bahia",
+      "date": "1958-12-26",
+      "artist": "John Coltrane Quartet",
+      "title": "Bahia",
+      "edition": "Prestige PR 7353 · 1699",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 103,
+          "uri": "spotify:track:5xdhuVXB1dalZ7WoIZ5HIg",
+          "title": "Bahia",
+          "album": "Bahia"
+        }
+      ]
+    },
+    {
+      "guide": 110,
+      "id": "1958-12-29-the-scene-changes",
+      "date": "1958-12-29",
+      "artist": "Bud Powell Trio",
+      "title": "The Scene Changes",
+      "edition": "Blue Note BLP 4009 · tk.1",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 104,
+          "uri": "spotify:track:38m8gUwwegwvV9uVsBTg5O",
+          "title": "The Scene Changes - Remastered 2003/Rudy Van Gelder Edition",
+          "album": "The Scene Changes: The Amazing Bud Powell, Vol. 5 (Remastered)"
+        }
+      ]
+    },
+    {
+      "guide": 111,
+      "id": "1958-12-29-cleopatras-dream",
+      "date": "1958-12-29",
+      "artist": "Bud Powell Trio",
+      "title": "Cleopatra's Dream",
+      "edition": "Blue Note BLP 4009 · tk.10",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 105,
+          "uri": "spotify:track:3fGfgudjzc3v08fWuTV76G",
+          "title": "Cleopatra's Dream - Remastered 2003/Rudy Van Gelder Edition",
+          "album": "The Scene Changes: The Amazing Bud Powell, Vol. 5 (Remastered)"
+        }
+      ]
+    },
+    {
+      "guide": 112,
+      "id": "1958-12-30-nine-eight",
+      "date": "1958-12-30",
+      "artist": "Chick Ganimian and His Oriental Music",
+      "title": "Nine-Eight",
+      "edition": "Atco LP 33-107 · 3278",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 106,
+          "uri": "spotify:track:5Al4E3e2iHkfpNR8r5DBju",
+          "title": "Nine-Eight",
+          "album": "Come with Me to the Casbah"
+        }
+      ]
+    },
+    {
+      "guide": 113,
+      "id": "1958-12-30-mary-dont-you-weep-parts-1-and-2",
+      "date": "1958-12-30",
+      "artist": "The Caravans",
+      "title": "Mary Don’t You Weep (Parts 1 and 2)",
+      "edition": "Gospel 1017 · GCA70455/56",
+      "status": "edition unconfirmed",
+      "tracks": []
+    },
+    {
+      "guide": 114,
+      "id": "1958-12-30-alone-together",
+      "date": "1958-12-30",
+      "artist": "Chet Baker",
+      "title": "Alone Together",
+      "edition": "Riverside RLP 12-299",
+      "status": "previewed",
+      "tracks": [
+        {
+          "position": 107,
+          "uri": "spotify:track:41TfF8i4DzToDOuOJ92Fka",
+          "title": "Alone Together",
+          "album": "Chet (Keepnews Collection)"
+        }
+      ]
+    }
+  ]
+}

@@ -9,7 +9,7 @@
 - Louis Armstrong · [The solo Earl Hines wouldn’t play](louis-armstrong-portrait-expanded.md) · [When the band comes in (original)](louis-armstrong-portrait.md)
 - Sidney Bechet · [The price of the sheet music](sidney-bechet-portrait.md) · [Focused listening drafts](sidney-bechet-listening.md)
 - Mary Lou Williams · [A job for the saxophones](mary-lou-williams-portrait.md) · [Focused listening drafts](mary-lou-williams-listening.md)
-- Earl Hines · [A hand from each](earl-hines-portrait.md)
+- Earl Hines · [A hand from each, Draft 2](earl-hines-portrait-draft-2.md) · [Draft 1](earl-hines-portrait.md)
 
 ## Research profiles
 

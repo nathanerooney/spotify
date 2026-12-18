@@ -157,5 +157,18 @@
       { "volume": 2, "guide": "93", "title": "Apex Blues" },
       { "volume": 2, "guide": "94", "title": "Sweet Lorraine" }
     ]
+  },
+  {
+    "id": "johnny-dodds",
+    "name": "Johnny Dodds",
+    "profile": "johnny-dodds.md",
+    "facts": "johnny-dodds-facts.json",
+    "status": "research-draft",
+    "recordings": [
+      { "volume": 1, "guide": "42", "title": "Canal Street Blues" },
+      { "volume": 1, "guide": "45", "title": "Dipper Mouth Blues" },
+      { "volume": 2, "guide": "18", "title": "Perdido Street Blues" },
+      { "volume": 2, "guide": "48", "title": "Wild Man Blues" }
+    ]
   }
 ]

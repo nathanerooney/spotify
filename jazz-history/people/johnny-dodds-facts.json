@@ -1,0 +1,88 @@
+[
+  {
+    "id": "dodds-first-job-date",
+    "status": "recollection",
+    "claim": "In Russell’s interview Dodds dated his first professional work to 1912, as reported by Martin. Pops Foster recalled bringing him to Kid Ory after hearing him practice at lunchtime and dated it about 1909.",
+    "people": [
+      "johnny-dodds",
+      "pops-foster",
+      "kid-ory"
+    ],
+    "evidence": [
+      {
+        "source": "dodds-martin",
+        "locator": "pp. 24–25, notes 30–34"
+      },
+      {
+        "source": "dodds-russell-finding-aid",
+        "locator": "MSS 515, file 15 per Martin"
+      }
+    ]
+  },
+  {
+    "id": "dodds-oliver-gennett",
+    "date": "1923-04-06",
+    "status": "documented",
+    "claim": "Dodds played clarinet and took a solo on King Oliver’s Dipper Mouth Blues, with Oliver and Armstrong on cornets.",
+    "people": [
+      "johnny-dodds",
+      "joe-king-oliver",
+      "louis-armstrong"
+    ],
+    "evidence": [
+      {
+        "source": "dodds-smithsonian",
+        "locator": "disc 1, track 4, Gennett 5132, 11389-B"
+      }
+    ]
+  },
+  {
+    "id": "dodds-wild-man-brunswick",
+    "date": "1927-04-22",
+    "status": "documented",
+    "claim": "Dodds and Armstrong recorded Wild Man Blues under Dodds’s Black Bottom Stompers billing. Earl Hines played piano.",
+    "people": [
+      "johnny-dodds",
+      "louis-armstrong",
+      "earl-hines"
+    ],
+    "evidence": [
+      {
+        "source": "dodds-wild-man-sessions",
+        "locator": "April 22, 1927, Brunswick 3567"
+      }
+    ]
+  },
+  {
+    "id": "dodds-wild-man-okeh",
+    "date": "1927-05-07",
+    "status": "documented",
+    "claim": "Dodds and Armstrong recorded Wild Man Blues again under Armstrong’s Hot Seven billing. Lil Hardin Armstrong played piano.",
+    "people": [
+      "johnny-dodds",
+      "louis-armstrong",
+      "lil-hardin-armstrong"
+    ],
+    "evidence": [
+      {
+        "source": "dodds-wild-man-sessions",
+        "locator": "May 7, 1927, OKeh 8474, W.80848-C"
+      }
+    ]
+  },
+  {
+    "id": "dodds-russell-oliver-columbias",
+    "status": "recollection",
+    "claim": "Russell recalled that Dodds denied playing on certain Oliver Columbia sides Russell played him, without naming the clarinetist.",
+    "people": [
+      "johnny-dodds",
+      "joe-king-oliver"
+    ],
+    "evidence": [
+      {
+        "source": "dodds-russell-oral-history",
+        "locator": "September 4, 1962, PDF p. 6"
+      }
+    ]
+  }
+]

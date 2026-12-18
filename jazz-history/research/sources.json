@@ -634,5 +634,47 @@
     "url": "https://condor.depaul.edu/tps/resources/chicago/migration/ccrrreport.pdf#page=412",
     "access": "Read printed p. 277, on the Jackson Park tournament entry requirements.",
     "notes": "people/jimmie-noone.md#research-for-draft-2"
+  },
+  "dodds-smithsonian": {
+    "author": "Smithsonian Folkways",
+    "title": "Jazz: The Smithsonian Anthology, disc 1 track 4",
+    "url": "https://folkways-media.si.edu/docs/folkways/artwork/SFW40820.pdf#page=33",
+    "access": "Gennett session, matrix, personnel and soloists.",
+    "notes": "people/johnny-dodds.md"
+  },
+  "dodds-martin": {
+    "author": "Patricia A. Martin",
+    "title": "The Solo Style of Jazz Clarinetist Johnny Dodds: 1923–1938 (2003)",
+    "url": "https://repository.lsu.edu/gradschool_dissertations/1948/",
+    "access": "Chapter 2 on biography and sound, chapter 3 and appendices on transcriptions. Check conflicting personnel in the April 1927 entry before reusing the analysis.",
+    "notes": "people/johnny-dodds.md"
+  },
+  "dodds-russell-finding-aid": {
+    "author": "Historic New Orleans Collection",
+    "title": "William Russell Jazz Collection finding aid",
+    "url": "https://cdn.craft.cloud/97cd51c5-b816-4a93-aea9-fd7e2c5e47da/assets/downloads/Russell_mss500_540.pdf#page=3",
+    "access": "MSS 515. Martin cites file 15 for Russell’s interview of Johnny Dodds. Original interview remains to be consulted.",
+    "notes": "people/johnny-dodds.md"
+  },
+  "dodds-russell-oral-history": {
+    "author": "William Russell and Tulane Hogan Jazz Archive",
+    "title": "William Russell oral history digest, September 4, 1962",
+    "url": "https://musicrising.tulane.edu/wp-content/uploads/sites/3/2018/07/W.RUSSELL-9-4-1962.pdf#page=6",
+    "access": "Russell recalls playing Oliver records for Dodds.",
+    "notes": "people/johnny-dodds.md"
+  },
+  "dodds-wild-man-sessions": {
+    "author": "Michael Minn",
+    "title": "The Louis Armstrong Discography: The Hot Fives/Sevens",
+    "url": "https://michaelminn.net/discographies/armstrong/hot-fives/index.html",
+    "access": "Compare the Chicago sessions of April 22 and May 7, 1927.",
+    "notes": "people/johnny-dodds.md"
+  },
+  "dodds-folkways-perdido": {
+    "author": "Smithsonian Folkways",
+    "title": "Perdido Street Blues, New Orleans Wanderers",
+    "url": "https://folkways.si.edu/the-new-orleans-wanderers/perdido-street-blues/jazz-ragtime/music/track/smithsonian",
+    "access": "Streaming reference. Cross-check personnel and original matrix in Rust.",
+    "notes": "people/johnny-dodds.md"
   }
 }

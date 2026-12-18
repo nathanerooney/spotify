@@ -26,6 +26,7 @@ These research profiles support the book and the style playlists. Each begins wi
 | [Louis Armstrong](louis-armstrong.md) | How Armstrong changed a band's use of musical time, from King Oliver to the Hot Seven and Hot Five |
 | [Earl Hines](earl-hines.md) | What changed when Hines took “A Monday Date” from the Hot Five to solo piano, and how his playing carried into the Grand Terrace orchestra |
 | [Jimmie Noone](jimmie-noone.md) | What Joe Poston’s melodic lead let Noone do at the Apex Club, and how the band carried its sound to other rooms |
+| [Johnny Dodds](johnny-dodds.md) | How his clarinet sounded behind Oliver and Armstrong and what he did when the band left him room |
 | [Sidney Bechet](sidney-bechet.md) | How a distinctive lead voice traveled from New Orleans through New York and Paris |
 | [Mary Lou Williams](mary-lou-williams.md) | How an arranger's choices connect territory-band swing, bebop and the concert hall |
 

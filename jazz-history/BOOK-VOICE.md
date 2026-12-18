@@ -4,6 +4,16 @@
 
 The [book plan](BOOK-PLAN.md#the-books-arc) sketches the narrative from the opening pages through the later parts. The [short Carnegie Hall chapter](carnegie-hall-1938.md) and its [expanded draft](carnegie-hall-1938-expanded.md) show two ways to tell one chapter’s story. The length of the expanded draft suits that material.
 
+## Editorial reference sequence
+
+Read these three pieces consecutively when drafting linked portraits and listening passages. Use the [outline](BOOK-OUTLINE.md#reading-the-status-columns) for their individual verification and publication status.
+
+1. [Louis Armstrong · The solo Earl Hines wouldn’t play](people/louis-armstrong-portrait-1928.md). A complaint about an old record raises a musician’s question. What did Armstrong need to hear from the piano just before he came in? His years playing beside Oliver give us a way to think about the answer.
+2. [Earl Hines · A hand from each, Draft 3](people/earl-hines-portrait-draft-3.md). Leave the duet for the sight of an elderly man spreading his fingers on a table. Give Hines time to recall the pianists he envied and the trumpet he heard at home. By the time Armstrong returns, the reader can hear what he might have learned from Hines.
+3. [What Hines kept, Draft 3](people/earl-hines-listening-draft-3.md). Poston and Noone give the ear two lines to follow. When the reeds fall silent, that experience prepares us to follow two hands at the piano. The listener who comes to prefer the December performance can understand Armstrong’s complaint without a sentence explaining the connection.
+
+Read across the seams with the headings hidden. The jump from Hines alone in December to his five seconds alone in June works because the date is clear and the record supplies the joke. Let a return to an earlier question depend on something the reader has discovered in the meantime. Other stories may end most naturally with a decision, a change of job or the last sound on a side.
+
 ## Voice
 
 Write as a knowledgeable companion who has something at stake in the music. Let the reader hear a judgment and understand how to disagree with it. Use the first person for an interpretation you can defend. Reserve personal anecdotes and claims about what you heard on a particular transfer for experiences you can document.
@@ -52,7 +62,7 @@ After assembly, read the paragraph endings alone. If each one sums up the eviden
 
 Read the last paragraph before a piece and the first one after it, with headings hidden. Identify what the reader is waiting to find out. If Oliver’s solo is about to travel, either follow it or delay the promise until Armstrong leaves for New York. Introduce an individual by the name and role a reader needs at that point. On a return, let a changed job, collaborator or audience explain why we are seeing the musician again.
 
-Read consecutive portraits as a pair. Ask what the second musician can tell us that the first could never have supplied. The Armstrong portrait asks what a trumpeter hears as a piano solo ends. In [Hines’s second draft](people/earl-hines-portrait-draft-2.md), the pianist describes trying to keep up with his own left hand. Let the reader make the connection. Check who has the last word, especially when one of the two is famous enough to dominate both stories.
+Read consecutive portraits as a pair. Ask what the second musician can tell us that the first could never have supplied. Check who has the last word, especially when one of the two is famous enough to dominate both stories. When the surrounding history is in place, look again at compressed stretches of biography. Keep what the reader needs here and trim episodes already told elsewhere.
 
 Keep a technical explanation close to the occasion that made the player care about it. The distance across a tenth matters when a fifteen-year-old tries to reach it. Look for a witness who could see the player at work from another part of the room. Compare [the first Hines draft](people/earl-hines-portrait.md) with Deppe’s memory of the dancers in the revision.
 
@@ -81,15 +91,31 @@ The [reading outline](BOOK-OUTLINE.md#reading-the-status-columns) holds the curr
 
 When a transfer changes, return listening to Pending for affected claims. Reopen research when new evidence challenges an assertion. Return publication to Hold whenever a supporting check needs repeating. Keep a short explanation beside a provisional match or unresolved conflict so the next writer knows what to check.
 
+## Writing history
+
+Give each chapter a working answer to one of the [book’s questions](BOOK-OUTLINE.md#reading-the-status-columns). Trace how a choice became possible, who made it and what followed. Test that explanation against another historian’s reading. Credit the discovery that changes our account and show where the evidence leads us to qualify it. A new interpretation can begin with a familiar record heard from the accompanist’s seat.
+
+Reconstruct the choices people could see at the time. Let styles coexist, compete and persist. Ask what a dance band accomplished for the people in the room that evening, even when a later generation prizes its soloist for something else. Look for regional musicians, arrangers, sidemen, venue owners, booking agents and audiences whose decisions changed the outcome. Leave room for an accident or a missed engagement to matter.
+
+Connect social conditions to particular working lives. Follow a family’s move, a segregated booking circuit, a union decision or a change in a city’s nightlife through to the jobs musicians could take and the people they could reach. Ask how much of a band’s evening would fit on a 78 side, who chose the selection and what a broadcast or an LP allowed the players to do differently. Establish the connection before claiming a cause.
+
+Use active verbs and the simple past for historical events. The present suits a performance unfolding on the record or a historian’s argument under discussion. Anchor a change of time or place promptly. Explain a technical term through something a general reader can hear or feel, as when the young Hines tries to stretch his fingers across a tenth.
+
 ## Evidence and editorial judgment
 
-Separate performance, recording, release and later reputation. Attribute recollections, date them and look for contemporary evidence. If accounts disagree, explain exactly what is disputed and how much weight each can bear. Identify quotations encountered through a secondary source. Introduce an imagined scene as a thought experiment and keep invented dialogue and private thoughts out of the narrative.
+Separate performance, recording, release and later reputation. Attribute recollections and date them. If accounts disagree, explain exactly what is disputed and how much weight each can bear. Identify quotations encountered through a secondary source. Clearly signal a thought experiment, such as asking what happens to a borrowed phrase when the chord changes underneath it.
+
+Start with primary evidence. Ask who made each document, for whom, to what end and with what opportunity to know. Trace repeated anecdotes back to their source before counting independent witnesses. Check a late interview against letters, contracts, session records, local reporting, the Black press and trade papers. A club advertisement can establish what the management promised. Look for a review or a witness to learn what happened.
+
+Read contemporary criticism for the expectations audiences brought to the music. Identify the critic and readership, and seek other accounts of the room. A hostile review and a full dance floor can both belong in the story. Give readers a sense of the distance between the initial reception and the reputation a record acquired later.
+
+Treat a recording as primary evidence of one performance. Ask what happened on other nights, who danced, how long the band played and what changed between engagements. Where sound is lost, use sheet music, advertisements, photographs and testimony to reconstruct what each can support. Say where inference begins and what remains beyond hearing. Keep invented scenes, dialogue and motives out of the history.
 
 Check what the playlist leaves out. A missing singer, regional scene or performance may change the argument. In the Carnegie Hall sample, Martha Tilton’s reception gives the reader a way to question our own choices.
 
 ## Comparing these drafts
 
-After reading both versions, try three questions.
+After reading the [short Carnegie Hall chapter](carnegie-hall-1938.md) and the [expanded draft](carnegie-hall-1938-expanded.md), try three questions.
 
 1. Can a reader explain what Krupa contributes to Stacy’s solo and find the moment on the record?
 2. Do the stories of Tilton, Wilson and Green change the reader’s understanding of who gets heard? Where does the concert lose momentum?

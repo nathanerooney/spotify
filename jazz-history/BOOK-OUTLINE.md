@@ -2,6 +2,8 @@
 
 Use this alongside the [seven-part book plan](BOOK-PLAN.md#the-books-arc) and [voice guide](BOOK-VOICE.md). Each link opens one passage. The chapter writer supplies the surrounding history. This first sequence tracks Armstrong, Bechet and Williams across that history, with room for other figures and subjects as research proceeds.
 
+For the book’s [editorial reference sequence](BOOK-VOICE.md#editorial-reference-sequence), read the two 1928 portraits and “What Hines kept” together. The individual rows below track their research, prose, listening and publication status.
+
 ## Editorial forms
 
 | Form | Usual length in words | What earns the space |

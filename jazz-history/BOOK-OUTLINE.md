@@ -2,7 +2,7 @@
 
 Use this alongside the [seven-part book plan](BOOK-PLAN.md#the-books-arc) and [voice guide](BOOK-VOICE.md). Each link opens one passage. The chapter writer supplies the surrounding history. This first sequence tracks Armstrong, Bechet and Williams across that history, with room for other figures and subjects as research proceeds.
 
-For the book’s [editorial reference sequence](BOOK-VOICE.md#editorial-reference-sequence), read the two 1928 portraits, “What Hines kept” and the Noone sketch in order. The individual rows below track their research, prose, listening and publication status.
+For the book’s [editorial reference sequence](BOOK-VOICE.md#editorial-reference-sequence), read the Dodds sketch, then the two 1928 portraits, “What Hines kept” and the Noone sketch in order. The individual rows below track their research, prose, listening and publication status.
 
 ## Editorial forms
 
@@ -55,7 +55,7 @@ The prologue and [introduction](opening.md) establish the question of who gets t
 | Point of entry | Passage and form | What the reader gains | Research | Prose | Listening | Publication |
 | --- | --- | --- | --- | --- | --- | --- |
 | Chicago, 1925–27 | [A band for records](people/armstrong-and-bechet.md#a-band-for-records) · biographical sketch | Start with Hardin leading at the Dreamland. Follow her approach to Ralph Peer, the handoff to Fearn and Jones, and the first Hot Five session. Use her composition “My Heart” to move from the negotiations to the work in the studio. [Hardin research](people/lil-hardin-armstrong.md#chicago-and-the-work-behind-the-hot-five) | Sourced | Draft | Pending | Hold |
-| Chicago, 1926–27 | [The man on the wagon, Draft 2](people/johnny-dodds-sketch-draft-2.md) · [Draft 1](people/johnny-dodds-sketch.md) | Follow Johnny Dodds from the rice mill to Kelly’s Stables, “Perdido Street Blues” and the two exchanges with Armstrong on “Wild Man Blues.” [Transfer notes](people/johnny-dodds.md#draft-2-listening-check) | Sourced | Draft | Verified | Hold |
+| Chicago, 1926–27 | [The man on the wagon, Draft 3](people/johnny-dodds-sketch-draft-3.md) · [Draft 2](people/johnny-dodds-sketch-draft-2.md) · [Draft 1](people/johnny-dodds-sketch.md) | Follow Johnny Dodds from the rice mill to Kelly’s Stables, “Perdido Street Blues” and the two exchanges with Armstrong on “Wild Man Blues.” [Transfer notes](people/johnny-dodds.md#draft-2-listening-check) | Sourced | Draft | Verified | Hold |
 | Chapter 5, June 1928 | [When the band comes in](people/armstrong-and-bechet.md#when-the-band-comes-in) · focused listening | Follow the [pilot’s Oliver performance](volume-02/book-pilot.md) with the downbeat experiment on Armstrong’s “West End Blues.” Use this once in place of the parallel pilot exercise. | Sourced | Draft | Pending | Hold |
 | Same record, piano chorus to December 1928 | [The solo Earl Hines wouldn’t play](people/louis-armstrong-portrait-1928.md) · principal portrait | Armstrong’s later complaint opens a question about learning to play with others. End on “Weather Bird.” Compare the [earlier portrait](people/louis-armstrong-revised.md#the-solo-earl-hines-wouldnt-play). | Sourced | Draft | Pending | Hold |
 | Chicago, 1928, after “Weather Bird” | [A hand from each, Draft 3](people/earl-hines-portrait-draft-3.md) · principal portrait | From the reach of a tenth to the left hand getting ahead of the right. End on the December solo. Compare [Draft 2](people/earl-hines-portrait-draft-2.md) and [Draft 1](people/earl-hines-portrait.md). | Sourced | Draft | N/A | Hold |

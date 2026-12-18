@@ -292,5 +292,69 @@
         "locator": "Final years and death"
       }
     ]
+  },
+  {
+    "id": "morton-dodds-rehearsal-claim",
+    "status": "recollection",
+    "date": "1927",
+    "claim": "Baby Dodds recalled Morton sometimes marked written music to emphasize specific passages and gave players additional things to do.",
+    "people": [
+      "jelly-roll-morton",
+      "baby-dodds"
+    ],
+    "evidence": [
+      {
+        "source": "morton-dodds-rehearsal",
+        "locator": "Printed p. 214"
+      }
+    ]
+  },
+  {
+    "id": "morton-carew-june-1939-claim",
+    "status": "documented",
+    "date": "1939-06-22",
+    "claim": "Morton reported that an arrangement needed a change for singing and said that changing it meant recopying the whole arrangement.",
+    "people": [
+      "jelly-roll-morton",
+      "roy-carew"
+    ],
+    "evidence": [
+      {
+        "source": "morton-carew-june-1939",
+        "locator": "Note 57, MSS 507 folder 55, published excerpt"
+      }
+    ]
+  },
+  {
+    "id": "morton-carew-mamie-credit-claim",
+    "status": "documented",
+    "date": "1939-12-23",
+    "claim": "Morton credited Mamie Desdume with writing Mamie's Blues in his December 23 letter to Carew and discussed whether any royalty would be owed.",
+    "people": [
+      "jelly-roll-morton",
+      "roy-carew",
+      "mamie-desdume"
+    ],
+    "evidence": [
+      {
+        "source": "morton-carew-mamie-credit",
+        "locator": "Note 28, MSS 507 folder 105, published excerpt"
+      }
+    ]
+  },
+  {
+    "id": "morton-pearls-kernfeld-claim",
+    "status": "reported",
+    "claim": "Kernfeld identifies a piano break from the 1923 The Pearls transferred to clarinet in the 1927 band arrangement.",
+    "people": [
+      "jelly-roll-morton",
+      "johnny-dodds"
+    ],
+    "evidence": [
+      {
+        "source": "morton-pearls-kernfeld",
+        "locator": "Note-for-Note Arrangement"
+      }
+    ]
   }
 ]

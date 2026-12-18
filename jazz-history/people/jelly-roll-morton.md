@@ -1,5 +1,7 @@
 # Jelly Roll Morton
 
+[Four-part research for Draft 2](jelly-roll-morton-draft-2-research.md)
+
 How did Morton make an arrangement give each player room, and what did he want a later listener to hear when he sat down with Alan Lomax?
 
 ## 1. Early New Orleans and the working pianist

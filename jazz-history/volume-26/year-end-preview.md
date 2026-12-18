@@ -2,7 +2,7 @@
 
 Jazz in 1962, from the return of Sonny Rollins to the encounter between jazz and bossa nova.
 
-Preview only. No playlist created. Private · nathan_rooney · 107 tracks · [Order data](year-end-preview.json)
+[Listen on Spotify](https://open.spotify.com/playlist/4tzahB4cN16LEvbecbNGU0) · Exact order verified December 18, 2026. Private · nathan_rooney · 107 tracks · [Order data](year-end-preview.json)
 
 | Guide | Spotify | Date | Artist | Title | Historical edition | Transfer |
 |---:|---:|---|---|---|---|---|

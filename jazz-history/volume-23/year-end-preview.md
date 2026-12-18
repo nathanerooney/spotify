@@ -2,7 +2,7 @@
 
 Jazz in 1959, from Bags & Trane through the year of Kind of Blue, Giant Steps and The Shape of Jazz to Come.
 
-Preview only. No playlist created. Private · nathan_rooney · 103 tracks · [Order data](year-end-preview.json)
+[Listen on Spotify](https://open.spotify.com/playlist/22WKH8LRQhyjZ1yaSNLchn) · Exact order verified December 18, 2026. Private · nathan_rooney · 103 tracks · [Order data](year-end-preview.json)
 
 | Guide | Spotify | Date | Artist | Title | Historical edition | Transfer |
 |---:|---:|---|---|---|---|---|

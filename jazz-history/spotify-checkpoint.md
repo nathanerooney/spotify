@@ -1,12 +1,12 @@
 # Spotify checkpoint · December 18, 2026
 
-All ten affected playlists through Volume 20 were verified in place. [Current index, links and exports](README.md). No new playlists or partial creations.
+All ten affected playlists through Volume 20 were verified in place. [Current index, links and exports](README.md). Volumes 21–26 and Hard Bop were subsequently published and verified under nathan_rooney.
 
-The 3:30 p.m. Indianapolis run confirmed the cooldown had cleared and refreshed all seven exact plans on the target account. Approval is pending. Refresh any expired plan against the saved URI order and inspect the live library for existing or partial playlists before creating anything.
+The scheduled run refreshed all seven orders after the cooldown cleared. After approval, a live library scan found no existing or partial copies. Each playlist was created once. Spotify acknowledged the additions but returned a snapshot mismatch on immediate readback. A fresh, stable read of each new playlist matched the approved URI order at every position. No writes were retried.
 
-Account previews confirmed the ordered URIs below. Historical identifications remain subject to listening review. Open entries have no confirmed transfer in this pass. Do not infer that no edition exists. Refresh expired plans, compare URIs and metadata, and obtain exact approval before creating each private list. Verify the returned order before extending the published catalog.
+The seven playlists below had 637 verified positions in total. Open entries have no confirmed transfer in this pass. Their edition notes remain in the linked orders. The consolidated exports through Volume 20 retain their existing scope.
 
-| List | Guide | Preview | Open |
+| Verified order | Guide | Spotify tracks | Open |
 |---|---:|---:|---:|
 | [Jazz History Vol. 21 — 1957](volume-21/year-end-preview.md) | 105 | 99 | 6 |
 | [Jazz History Vol. 22 — 1958](volume-22/year-end-preview.md) | 114 | 107 | 9 |

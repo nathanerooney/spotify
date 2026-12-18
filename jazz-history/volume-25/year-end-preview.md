@@ -2,7 +2,7 @@
 
 Jazz in 1961, including the Village Vanguard recordings of Bill Evans and John Coltrane.
 
-Preview only. No playlist created. Private · nathan_rooney · 99 tracks · [Order data](year-end-preview.json)
+[Listen on Spotify](https://open.spotify.com/playlist/4W8QXzQGWVhb2YGDbOuGzu) · Exact order verified December 18, 2026. Private · nathan_rooney · 99 tracks · [Order data](year-end-preview.json)
 
 | Guide | Spotify | Date | Artist | Title | Historical edition | Transfer |
 |---:|---:|---|---|---|---|---|

@@ -6,6 +6,18 @@
 
 [Excel workbook](Jazz-History-01-20-year-end.xlsx) · [JSON catalog in listening order](Jazz-History-01-20-year-end.json) · 2,124 guide entries across twenty volumes, including 1,997 Spotify tracks, two local-only recordings and 131 gaps. Volumes 8 and 10 each share one track across two sides. Six performances in Volumes 9, 11, 12 and 15 span multiple tracks.
 
+## Verified Spotify playlists beyond Volume 20
+
+| Playlist | Tracks | Order |
+|---|---:|---|
+| [Jazz History Vol. 21 — 1957](https://open.spotify.com/playlist/3TFaROiQPPyjntQh9S8RVz) | 99 | [Verified order](volume-21/year-end-preview.md) |
+| [Jazz History Vol. 22 — 1958](https://open.spotify.com/playlist/0iVbkhhwnrtMnHZ0xFVySE) | 107 | [Verified order](volume-22/year-end-preview.md) |
+| [Jazz History Vol. 23 — 1959](https://open.spotify.com/playlist/22WKH8LRQhyjZ1yaSNLchn) | 103 | [Verified order](volume-23/year-end-preview.md) |
+| [Jazz History Vol. 24 — 1960](https://open.spotify.com/playlist/5OLFDtGdTcTmw4BRZ6CWKh) | 106 | [Verified order](volume-24/year-end-preview.md) |
+| [Jazz History Vol. 25 — 1961](https://open.spotify.com/playlist/4W8QXzQGWVhb2YGDbOuGzu) | 99 | [Verified order](volume-25/year-end-preview.md) |
+| [Jazz History Vol. 26 — 1962](https://open.spotify.com/playlist/4tzahB4cN16LEvbecbNGU0) | 107 | [Verified order](volume-26/year-end-preview.md) |
+| [Jazz History — Hard Bop](https://open.spotify.com/playlist/34pXzHISNKQhAoBaGmDuVl) | 16 | [Verified order](style-playlists/hard-bop-preview.md) |
+
 ## Listen and compare
 
 [Volume 12 workbook](volume-12/Volume-12.xlsx) · [Volume 12 research JSON](volume-12/draft.json)

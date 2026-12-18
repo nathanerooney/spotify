@@ -5,7 +5,7 @@
   "account": "nathan_rooney",
   "public": false,
   "asOf": "2026-12-18",
-  "note": "Preview only. No playlist created.",
+  "note": "Published and verified by exact ordered readback on December 18, 2026.",
   "entries": [
     {
       "guide": 1,
@@ -1892,5 +1892,12 @@
         }
       ]
     }
-  ]
+  ],
+  "publication": {
+    "playlistId": "0iVbkhhwnrtMnHZ0xFVySE",
+    "playlistUrl": "https://open.spotify.com/playlist/0iVbkhhwnrtMnHZ0xFVySE",
+    "snapshotId": "AAAAAbzgZGrUJ6AFJr4aphfmJIMJwmW3",
+    "verifiedOn": "2026-12-18",
+    "verifiedTrackCount": 107
+  }
 }

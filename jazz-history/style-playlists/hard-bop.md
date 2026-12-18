@@ -6,7 +6,7 @@
 
 Start with the piano and horns trading phrases on “Moanin’.” From there the order follows the sessions from the mid-1950s through “Song for My Father.” The selections give the blues, the lyrical quintet, the club performance, and the organ combo room to sound different. The last few tracks show how readily these groups could work with other rhythms.
 
-The dates below identify the recording sessions. Use the [validated Spotify preview](hard-bop-preview.md) for the exact transfers in order. The playlist awaits approval and creation.
+The dates below identify the recording sessions. Use the [verified Spotify order](hard-bop-preview.md) for the exact transfers, or [open the playlist](https://open.spotify.com/playlist/34pXzHISNKQhAoBaGmDuVl).
 
 ## Playlist
 

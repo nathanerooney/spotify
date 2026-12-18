@@ -2,7 +2,7 @@
 
 Jazz in 1960, including the Five Spot era’s aftermath, We Insist!, the Atlantic Coltrane sessions and Free Jazz.
 
-Preview only. No playlist created. Private · nathan_rooney · 106 tracks · [Order data](year-end-preview.json)
+[Listen on Spotify](https://open.spotify.com/playlist/5OLFDtGdTcTmw4BRZ6CWKh) · Exact order verified December 18, 2026. Private · nathan_rooney · 106 tracks · [Order data](year-end-preview.json)
 
 | Guide | Spotify | Date | Artist | Title | Historical edition | Transfer |
 |---:|---:|---|---|---|---|---|

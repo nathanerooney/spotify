@@ -5,7 +5,7 @@
   "account": "nathan_rooney",
   "public": false,
   "asOf": "2026-12-18",
-  "note": "Exact order validated on nathan_rooney on December 18, 2026. Awaiting approval and creation.",
+  "note": "Published and verified by exact ordered readback on December 18, 2026.",
   "entries": [
     {
       "guide": 1,
@@ -333,5 +333,12 @@
       "artist": "Horace Silver",
       "album": "Song For My Father"
     }
-  ]
+  ],
+  "publication": {
+    "playlistId": "34pXzHISNKQhAoBaGmDuVl",
+    "playlistUrl": "https://open.spotify.com/playlist/34pXzHISNKQhAoBaGmDuVl",
+    "snapshotId": "AAAAASYt/i5Qwlww+FFvapGKxVzOom0v",
+    "verifiedOn": "2026-12-18",
+    "verifiedTrackCount": 16
+  }
 }

@@ -2,7 +2,7 @@
 
 Jazz in 1957, from Billie Holiday’s Moonlight in Vermont to Jimmy Giuffre’s Seventy-Six Trombones.
 
-Preview only. No playlist created. Private · nathan_rooney · 99 tracks · [Order data](year-end-preview.json)
+[Listen on Spotify](https://open.spotify.com/playlist/3TFaROiQPPyjntQh9S8RVz) · Exact order verified December 18, 2026. Private · nathan_rooney · 99 tracks · [Order data](year-end-preview.json)
 
 | Guide | Spotify | Date | Artist | Title | Historical edition | Transfer |
 |---:|---:|---|---|---|---|---|

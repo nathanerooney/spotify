@@ -2,7 +2,7 @@
 
 Jazz in 1958, from Sarah Vaughan and Sonny Clark to the December sessions of Chet Baker.
 
-Preview only. No playlist created. Private · nathan_rooney · 107 tracks · [Order data](year-end-preview.json)
+[Listen on Spotify](https://open.spotify.com/playlist/0iVbkhhwnrtMnHZ0xFVySE) · Exact order verified December 18, 2026. Private · nathan_rooney · 107 tracks · [Order data](year-end-preview.json)
 
 | Guide | Spotify | Date | Artist | Title | Historical edition | Transfer |
 |---:|---:|---|---|---|---|---|

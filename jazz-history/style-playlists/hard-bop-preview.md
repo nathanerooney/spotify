@@ -2,7 +2,7 @@
 
 Sixteen recordings from 1954 to 1964, beginning with Moanin’ and ending with Song for My Father.
 
-Exact order validated December 18, 2026. Awaiting approval and creation. Private · nathan_rooney · 16 tracks · [Order data](hard-bop-preview.json)
+[Listen on Spotify](https://open.spotify.com/playlist/34pXzHISNKQhAoBaGmDuVl) · Exact order verified December 18, 2026. Private · nathan_rooney · 16 tracks · [Order data](hard-bop-preview.json)
 
 | Guide | Spotify | Date | Artist | Title | Historical edition | Transfer |
 |---:|---:|---|---|---|---|---|

@@ -184,5 +184,54 @@
     "places": [
       "los-angeles"
     ]
+  },
+  {
+    "id": "noone-rita-mathieu-1941",
+    "date": "1941-02-15",
+    "status": "documented",
+    "claim": "Down Beat named Rita Mathieu as Noone’s wife in 1941. The profile leaves her connection to Hines’s Apex-era golf recollection unresolved.",
+    "people": [
+      "jimmie-noone",
+      "rita-mathieu"
+    ],
+    "evidence": [
+      {
+        "source": "noone-downbeat-1941",
+        "locator": "February 15, 1941, Noone profile"
+      }
+    ]
+  },
+  {
+    "id": "noone-neff-first-paying-job",
+    "date": "1913",
+    "status": "recollection",
+    "claim": "Noone recalled that he got his first paid clarinet job when he arrived to lend Sidney Bechet a clarinet and Bechet did not appear, as reported by Gushee from Neff’s interview.",
+    "people": [
+      "jimmie-noone",
+      "sidney-bechet",
+      "freddie-keppard"
+    ],
+    "evidence": [
+      {
+        "source": "noone-gushee",
+        "locator": "The Final Season, pp. 222–223, reporting Wesley M. Neff, Jazz Information, October 4, 1940"
+      }
+    ]
+  },
+  {
+    "id": "noone-jackson-park-tournament-restriction",
+    "date": "1920",
+    "status": "documented",
+    "claim": "The Chicago Commission on Race Relations documented a new Jackson Park tournament entry requirement for club affiliation with the Western Golf Association, which excluded the Black golfers who had organized the Windy City Golf Association. The report supplies context for Hines’s separate account of early-morning play.",
+    "people": [
+      "jimmie-noone",
+      "earl-hines"
+    ],
+    "evidence": [
+      {
+        "source": "noone-jackson-park-commission",
+        "locator": "Racial Contacts, p. 277"
+      }
+    ]
   }
 ]

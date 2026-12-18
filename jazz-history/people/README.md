@@ -6,6 +6,8 @@
 
 ## Portrait drafts
 
+- Jimmie Noone · [Who had the tune?](jimmie-noone-sketch.md) · sketch with “Apex Blues”
+
 - Louis Armstrong · [The solo Earl Hines wouldn’t play](louis-armstrong-portrait-1928.md) · [Earlier portrait](louis-armstrong-revised.md#the-solo-earl-hines-wouldnt-play) · [Expanded draft](louis-armstrong-portrait-expanded.md) · [When the band comes in (original)](louis-armstrong-portrait.md)
 - Sidney Bechet · [The price of the sheet music](sidney-bechet-portrait.md) · [Focused listening drafts](sidney-bechet-listening.md)
 - Mary Lou Williams · [A job for the saxophones](mary-lou-williams-portrait.md) · [Focused listening drafts](mary-lou-williams-listening.md)

@@ -1,6 +1,7 @@
 {
   "asOf": "2026-12-15",
   "sources": {
+    "jazzdisco.org · v21s01": "https://www.jazzdisco.org/hal-mckusick/discography/",
     "fremeaux.com · dominoes15": "https://www.fremeaux.com/img/cms/Livret%2032P%20Doo%20Wop%20FA5888.pdf#page=23",
     "loc.gov · paulford15": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/HowHighTheMoon.pdf#page=3",
     "78discography.com · bostic15": "https://www.78discography.com/King4000.htm",
@@ -48622,6 +48623,7 @@
       },
       "note": "Put the last titles back to back and hear a second route through a familiar form. The variations in pace and attack offer a smaller-scale close to a year otherwise full of conspicuous experiments. The same Modern Art reissue carries Blues Out, IM-3841. This and Blues In are distinct performances with Pepper and Tucker.",
       "secondPass": false
-    }
+    },
+    {"id":"1956-12-31-the-blues-train","date":"1956-12-31","artist":"Hal McKusick Jazz Workshop","title":"The Blues Train","edition":"RCA Victor LPM-1366 · G2JB9797","ref":"jazzdisco.org · v21s01","note":"Try following Barry Galbraith’s guitar through the sound of Hal McKusick’s alto and Art Farmer’s trumpet. A chord has a brief life in this company. The choice of where to put it can tell the horns as much about the beat as a stroke on the drums. The December 31 workshop performance is on the original RCA track list and the Cross-Section Cool reissue.","pass":2,"secondPass":true,"spotify":{"uri":"spotify:track:0PWxk8Ah8EuuisgsB3bFEO","title":"The Blues Train","artists":["Hal McKusick"],"album":"Cross-Section Cool: The Modern Jazz of Hal McKusick","albumId":"1o1GleAsgBPtjP065DfwNo","albumReleaseDate":"2025-12-12","discNumber":1,"trackNumber":7,"durationMs":256236,"isrc":"NLHR52301812","playable":true,"url":"https://open.spotify.com/track/0PWxk8Ah8EuuisgsB3bFEO"}}
   ]
 }

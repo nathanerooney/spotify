@@ -94,8 +94,7 @@ export function audit(pool, current, previous) {
   });
 }
 
-export function review(key) {
-  const volume = volumes[key];
+export function review(key, volume = volumes[key]) {
   const rows = selectVolume(volume);
   const {payload, omitted} = prepare(volume);
   const minutes = Math.round(rows.flatMap(tracks).reduce((sum,t) => sum + t.durationMs,0) / 60000);

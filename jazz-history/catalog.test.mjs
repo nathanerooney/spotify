@@ -1,10 +1,46 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { audit, catalog, poolReport, prepare, review, search, selectVolume, volumes } from './catalog.mjs';
+import { audit, catalog, poolReport, prepare, review as currentReview, search, selectVolume, volumes as currentVolumes } from './catalog.mjs';
 
 const read = name => readFileSync(new URL(name, import.meta.url), 'utf8').replaceAll('\r\n','\n');
 const pool = JSON.parse(read('volume-02/source.json'));
+// Earlier preview tests exercise the original release orders and snapshots.
+const volumes = structuredClone(currentVolumes);
+const baseline = JSON.parse(read('Jazz-History-01-20.json'));
+const originalSnapshots = {
+  "10": "AAAAAVR8P4cFdP5VdWXBc1/flMntQ4aN",
+  "12": "AAAAAV0gDE2PvLLKj95FdffC1VzakVW6",
+  "13": "AAAAAWsg6MdUD/1cZb/7ONliJfe75c1K",
+  "14": "AAAAAY9MWaCII/tfd0nCX+zAY+dxuGhD",
+  "15": "AAAAAZA7y3pgcldVQr7Gy1uRPF4YvzXM",
+  "19": "AAAAAYIZymg719U7UUrcs2D1+lonnMJY",
+  "20": "AAAAAssoTrlygnuZwCwvw9jyrF6adJJF",
+  "04": "AAAAA/ruhrxOKNhi9IdWBFFAmYDxHAJ2",
+  "05": "AAAAAX5RweHaCnF/GjHkPGwUhl6hVwTQ",
+  "09": "AAAAAea9KWpxwXz66vOo8jL15sGSfFTK"
+};
+for (const [key, snapshotId] of Object.entries(originalSnapshots)) {
+  const { name, entries } = baseline.volumes[Number(key)-1];
+  Object.assign(volumes[key], { name, snapshotId, order: entries.map(e => e.id) });
+}
+const review = key => currentReview(key, volumes[key]);
+
+test('year-end catalog preserves chronological sequence and matches verified playlists', () => {
+  const latest = JSON.parse(read('Jazz-History-01-20-year-end.json'));
+  const ids = data => data.volumes.flatMap(v => v.entries.map(e => e.id));
+  assert.deepEqual(ids(latest), [...ids(baseline), '1956-12-31-the-blues-train']);
+  for (const key of Object.keys(originalSnapshots)) {
+    const v = latest.volumes[Number(key)-1];
+    const live = currentVolumes[key];
+    assert.equal(live.name, v.name);
+    assert.deepEqual(live.order, v.entries.map(e => e.id));
+    const uris = v.entries.flatMap(e => [e.spotify, ...e.additionalSpotify ?? []].filter(Boolean).map(t => t.uri));
+    assert.deepEqual(prepare(live).payload.uris, uris);
+    assert.equal(uris.length, v.spotifyCount);
+  }
+});
+
 const first = volumes['01'], second = volumes['02'];
 
 test('the Spotify order reproduces the verified comparison with local choices kept separate', () => {

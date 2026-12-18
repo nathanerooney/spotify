@@ -10,7 +10,7 @@ When the last selected session falls on **December 16–31**, review the rest of
 
 Use the historical guide, including gaps, to set the years. Title playlists **Jazz History Vol. NN — YYYY** or **Jazz History Vol. NN — YYYY–YYYY**. Keep thematic headings in the book and listening notes.
 
-### Pending changes from the Volume 20 snapshot
+### Year-end reconciliation from the Volume 20 snapshot
 
 Run `node jazz-history/year-end.mjs` for the offline audit or supply a volume number for its proposed order with original guide positions. Match by recording ID. Keep the supplied research files and Spotify verification snapshots as the baseline until reconciliation.
 
@@ -24,9 +24,7 @@ Run `node jazz-history/year-end.mjs` for the offline audit or supply a volume nu
 | 21 | 22 | Dec 31, 1957 · “Seventy-Six Trombones” | 1958 |
 | 22 | 23 | Dec 30, 1958 · “Nine-Eight,” “Mary Don’t You Weep (Parts 1 and 2),” “Alone Together” | 1959 |
 
-Volume 24 already covers 1960. Start Volume 25 on January 1, 1961. The saved titles of 19 and 20 also need years (1955 and 1956). Confirm live names before renaming.
-
-When API access returns, compare the affected playlists with their saved snapshots and reconcile any intervening edits. Check the new match on the account. Preserve playlist IDs, verify additions before removing originals, and read back each final URI sequence and title. Update affected descriptions, guides, catalog orders and consolidated exports after verification. Recheck split tracks and shared sides separately from guide totals.
+On December 18, 2026 the ten affected playlists through Volume 20 were verified in place, including their year titles and full URI orders. The two 1947 gaps moved only in the catalog. Use the [current index](README.md) for corrected guides. The original 01–20 export remains the input for the offline audit. Volumes 21–24 use the revised orders of 105, 114, 104 and 113 entries. Volume 25 begins January 1, 1961.
 
 ## Where Volume 4 begins
 

@@ -1,0 +1,2662 @@
+{
+  "name": "Jazz History Vol. 21 — 1957",
+  "asOf": "2026-12-18",
+  "state": "Candidates only. Refresh account eligibility in the exact playlist plan before creation.",
+  "entries": [
+    {
+      "id": "1957-01-03-moonlight-in-vermont",
+      "guide": 1,
+      "artist": "Billie Holiday And Her Orchestra",
+      "title": "Moonlight In Vermont",
+      "date": "1957-01-03",
+      "edition": "Verve MGV-8197 · 20499-7",
+      "spotifyPosition": 1,
+      "spotify": {
+        "uri": "spotify:track:1tnNrJSjlmGuzA2uMguXLX",
+        "title": "Moonlight In Vermont",
+        "artists": [
+          "Billie Holiday"
+        ],
+        "album": "Body and Soul",
+        "albumId": "3aJNsCTs6AlnGcLs2b6Rc3",
+        "albumReleaseDate": "1957-01-01",
+        "discNumber": 1,
+        "trackNumber": 8,
+        "durationMs": 227613,
+        "isrc": "USPR35705202",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1tnNrJSjlmGuzA2uMguXLX"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-01-03-im-walkin",
+      "guide": 2,
+      "artist": "Fats Domino",
+      "title": "I’m Walkin’",
+      "date": "1957-01-03",
+      "edition": "Imperial 5428",
+      "spotifyPosition": 2,
+      "spotify": {
+        "uri": "spotify:track:3MfrGI80EffOjR8feu9oHY",
+        "title": "I'm Walkin' - Remastered",
+        "artists": [
+          "Fats Domino"
+        ],
+        "album": "The Complete Imperial Singles",
+        "albumId": "6iaRjczTCIO23qM07qxMXs",
+        "albumReleaseDate": "2017-04-28",
+        "discNumber": 3,
+        "trackNumber": 15,
+        "durationMs": 129752,
+        "isrc": "USEM30100732",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3MfrGI80EffOjR8feu9oHY"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-01-07-body-and-soul",
+      "guide": 3,
+      "artist": "Billie Holiday And Her Orchestra",
+      "title": "Body And Soul",
+      "date": "1957-01-07",
+      "edition": "Verve MGV-8197 · 20507-1",
+      "spotifyPosition": 3,
+      "spotify": {
+        "uri": "spotify:track:7c7yHHFdYkqBzS1DG3UIFq",
+        "title": "Body And Soul",
+        "artists": [
+          "Billie Holiday"
+        ],
+        "album": "Body and Soul",
+        "albumId": "3aJNsCTs6AlnGcLs2b6Rc3",
+        "albumReleaseDate": "1957-01-01",
+        "discNumber": 1,
+        "trackNumber": 1,
+        "durationMs": 378400,
+        "isrc": "USPR35700159",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7c7yHHFdYkqBzS1DG3UIFq"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-01-13-ultramarine",
+      "guide": 4,
+      "artist": "Hank Mobley Quintet",
+      "title": "Ultramarine",
+      "date": "1957-01-13",
+      "edition": "Blue Note BLP 1544 · tk.6",
+      "spotifyPosition": 4,
+      "spotify": {
+        "uri": "spotify:track:5N93Sa4uIoRMHAs1JrMLhc",
+        "title": "Ultra Marine",
+        "artists": [
+          "Hank Mobley"
+        ],
+        "album": "Hank Mobley And His All Stars",
+        "albumId": "4qbeCa51ksGDzl0m9BpZVA",
+        "albumReleaseDate": "1957",
+        "discNumber": 1,
+        "trackNumber": 2,
+        "durationMs": 638093,
+        "isrc": "USBN29600498",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5N93Sa4uIoRMHAs1JrMLhc"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-01-19-youd-be-so-nice-to-come-home-to",
+      "guide": 5,
+      "artist": "Art Pepper Quartet",
+      "title": "You'd Be So Nice To Come Home To",
+      "date": "1957-01-19",
+      "edition": "Contemporary C3532",
+      "spotifyPosition": 5,
+      "spotify": {
+        "uri": "spotify:track:71KwWlZvuikRRORNH3xvCq",
+        "title": "You'd Be So Nice to Come Home To",
+        "artists": [
+          "Art Pepper"
+        ],
+        "album": "Art Pepper Meets The Rhythm Section (OJC Remaster)",
+        "albumId": "0KVlRrpun0BBnfJFeVTLfX",
+        "albumReleaseDate": "1957",
+        "discNumber": 1,
+        "trackNumber": 1,
+        "durationMs": 327773,
+        "isrc": "USC4R0916779",
+        "playable": true,
+        "url": "https://open.spotify.com/track/71KwWlZvuikRRORNH3xvCq"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-01-19-straight-life",
+      "guide": 6,
+      "artist": "Art Pepper Quartet",
+      "title": "Straight Life",
+      "date": "1957-01-19",
+      "edition": "Contemporary C3532",
+      "spotifyPosition": 6,
+      "spotify": {
+        "uri": "spotify:track:14UJaIeHw2jFYbzkkMp8N4",
+        "title": "Straight Life",
+        "artists": [
+          "Art Pepper"
+        ],
+        "album": "Art Pepper Meets The Rhythm Section (OJC Remaster)",
+        "albumId": "0KVlRrpun0BBnfJFeVTLfX",
+        "albumReleaseDate": "1957",
+        "discNumber": 1,
+        "trackNumber": 5,
+        "durationMs": 244346,
+        "isrc": "USC4R0916783",
+        "playable": true,
+        "url": "https://open.spotify.com/track/14UJaIeHw2jFYbzkkMp8N4"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-01-21-school-day",
+      "guide": 7,
+      "artist": "Chuck Berry",
+      "title": "School Day",
+      "date": "1957-01-21",
+      "edition": "Chess 1653",
+      "spotifyPosition": 7,
+      "spotify": {
+        "uri": "spotify:track:3RYwxAkUbHCzCmX8M0C0Zd",
+        "title": "School Day (Ring Ring Goes The Bell)",
+        "artists": [
+          "Chuck Berry"
+        ],
+        "album": "After School Session",
+        "albumId": "74l3iTVn21XoY6VZJ0FpkH",
+        "albumReleaseDate": "1957-05-01",
+        "discNumber": 1,
+        "trackNumber": 1,
+        "durationMs": 160693,
+        "isrc": "USMC15619965",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3RYwxAkUbHCzCmX8M0C0Zd"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-01-31-love-me-or-leave-me",
+      "guide": 8,
+      "artist": "Anita O'Day And Her Rhythm Section",
+      "title": "Love Me Or Leave Me",
+      "date": "1957-01-31",
+      "edition": "Verve MGV-2086 · 20685",
+      "spotifyPosition": 8,
+      "spotify": {
+        "uri": "spotify:track:2DdQwgjF6pdSx6V4tirwBH",
+        "title": "Love Me Or Leave Me",
+        "artists": [
+          "Anita O'Day",
+          "Oscar Peterson Quartet"
+        ],
+        "album": "Anita Sings The Most",
+        "albumId": "3kInD4ls57TJY4ATGDIqAS",
+        "albumReleaseDate": "1957-01-01",
+        "discNumber": 1,
+        "trackNumber": 4,
+        "durationMs": 156693,
+        "isrc": "USGR19905241",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2DdQwgjF6pdSx6V4tirwBH"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-02-06-tribute-to-brownie",
+      "guide": 9,
+      "artist": "Cannonball Adderley Quintet",
+      "title": "Tribute To Brownie",
+      "date": "1957-02-06",
+      "edition": "EmArcy MG-36110 · 14639",
+      "spotifyPosition": 9,
+      "spotify": {
+        "uri": "spotify:track:0xpl6I0X5690Ta3yFRBvn4",
+        "title": "Tribute To Brownie",
+        "artists": [
+          "Cannonball Adderley"
+        ],
+        "album": "Sophisticated Swing",
+        "albumId": "2HSXNwybsegzhAgASpZcHD",
+        "albumReleaseDate": "1957-08-08",
+        "discNumber": 1,
+        "trackNumber": 4,
+        "durationMs": 212000,
+        "isrc": "USPR35705160",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0xpl6I0X5690Ta3yFRBvn4"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-02-11-ritual",
+      "guide": 10,
+      "artist": "Art Blakey And The Jazz Messengers",
+      "title": "Ritual",
+      "date": "1957-02-11",
+      "edition": "Pacific Jazz PJM-402",
+      "spotifyPosition": 10,
+      "spotify": {
+        "uri": "spotify:track:1qpibV1yzTvdZaXXwqt7sQ",
+        "title": "Ritual",
+        "artists": [
+          "The Jazz Messengers",
+          "Art Blakey"
+        ],
+        "album": "Ritual",
+        "albumId": "7GFnXENCG8GZBhYQFGAnYY",
+        "albumReleaseDate": "1957-01-01",
+        "discNumber": 1,
+        "trackNumber": 5,
+        "durationMs": 600693,
+        "isrc": "USBN25700357",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1qpibV1yzTvdZaXXwqt7sQ"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-02-13-the-clown",
+      "guide": 11,
+      "artist": "The Charles Mingus Jazz Workshop",
+      "title": "The Clown",
+      "date": "1957-02-13",
+      "edition": "Atlantic LP 1260 · 2452",
+      "spotifyPosition": 11,
+      "spotify": {
+        "uri": "spotify:track:4tz4jJ60322cmfDcAcsz6s",
+        "title": "The Clown",
+        "artists": [
+          "Charles Mingus"
+        ],
+        "album": "The Clown",
+        "albumId": "2XtydLjClSxUt6uMA9Zhpb",
+        "albumReleaseDate": "1957",
+        "discNumber": 1,
+        "trackNumber": 4,
+        "durationMs": 729039,
+        "isrc": "USAT20000724",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4tz4jJ60322cmfDcAcsz6s"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-02-13-all-the-things-you-are",
+      "guide": 12,
+      "artist": "Jimmy Smith",
+      "title": "All The Things You Are",
+      "date": "1957-02-13",
+      "edition": "Blue Note BLP 1556 · tk.4",
+      "spotifyPosition": 12,
+      "spotify": {
+        "uri": "spotify:track:6tDCc1NB8tdiakQdQMBEqW",
+        "title": "All The Things You Are - Rudy Van Gelder Edition/2005 Digital Remaster",
+        "artists": [
+          "Jimmy Smith"
+        ],
+        "album": "The Sound Of Jimmy Smith",
+        "albumId": "2h7gzgJFLKT5dV8gYpwMbx",
+        "albumReleaseDate": "2005-01-01",
+        "discNumber": 1,
+        "trackNumber": 4,
+        "durationMs": 337053,
+        "isrc": "USBN20300523",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6tDCc1NB8tdiakQdQMBEqW"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-02-14-all-of-me",
+      "guide": 13,
+      "artist": "Sarah Vaughan And Her Trio",
+      "title": "All Of Me",
+      "date": "1957-02-14",
+      "edition": "EmArcy MG-36109 · 14671-4",
+      "spotifyPosition": 13,
+      "spotify": {
+        "uri": "spotify:track:0f2HoOAhmbJdO26eZGLqIV",
+        "title": "All Of Me",
+        "artists": [
+          "Sarah Vaughan"
+        ],
+        "album": "Swingin' Easy",
+        "albumId": "3uja6kKhz0bUcAZ7lTHvju",
+        "albumReleaseDate": "1957-03-01",
+        "discNumber": 1,
+        "trackNumber": 5,
+        "durationMs": 198360,
+        "isrc": "USPR35770214",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0f2HoOAhmbJdO26eZGLqIV"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-02-15-young-blood",
+      "guide": 14,
+      "artist": "The Coasters",
+      "title": "Young Blood",
+      "date": "1957-02-15",
+      "edition": "Atco 6087 · 3691",
+      "spotifyPosition": 14,
+      "spotify": {
+        "uri": "spotify:track:4gZHsHrJAcLvDaKgmzgiGr",
+        "title": "Young Blood - 2007 Remaster; Remastered",
+        "artists": [
+          "The Coasters"
+        ],
+        "album": "There's A Riot Goin' On: The Coasters On Atco",
+        "albumId": "1oi6aLPgSAwv3352Jtmjku",
+        "albumReleaseDate": "2007-12-07",
+        "discNumber": 1,
+        "trackNumber": 19,
+        "durationMs": 140826,
+        "isrc": "USAT20701903",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4gZHsHrJAcLvDaKgmzgiGr"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-02-15-searchin",
+      "guide": 15,
+      "artist": "The Coasters",
+      "title": "Searchin'",
+      "date": "1957-02-15",
+      "edition": "Atco 6087 · 3692",
+      "spotifyPosition": 15,
+      "spotify": {
+        "uri": "spotify:track:4s9cYjOdN7uFCp4vBksHuU",
+        "title": "Searchin' - 2007 Remaster; Remastered",
+        "artists": [
+          "The Coasters"
+        ],
+        "album": "There's A Riot Goin' On: The Coasters On Atco",
+        "albumId": "1oi6aLPgSAwv3352Jtmjku",
+        "albumReleaseDate": "2007-12-07",
+        "discNumber": 1,
+        "trackNumber": 20,
+        "durationMs": 166186,
+        "isrc": "USAT20701904",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4s9cYjOdN7uFCp4vBksHuU"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-02-22-cubano-chant",
+      "guide": 16,
+      "artist": "The Art Blakey Percussion Ensemble",
+      "title": "Cubano Chant",
+      "date": "1957-02-22",
+      "edition": "Columbia CL 1002 · CO57065",
+      "spotifyPosition": 16,
+      "spotify": {
+        "uri": "spotify:track:2W9gAqqbLRgz21Vay79cdR",
+        "title": "Cubano Chant",
+        "artists": [
+          "Art Blakey Percussion Ensemble"
+        ],
+        "album": "Drum Suite",
+        "albumId": "2CgSZdTszbz1BFoKyrIMq7",
+        "albumReleaseDate": "1956",
+        "discNumber": 1,
+        "trackNumber": 2,
+        "durationMs": 237453,
+        "isrc": "USSM15700479",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2W9gAqqbLRgz21Vay79cdR"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-03-07-back-country-suite-blues-young-man-blues",
+      "guide": 17,
+      "artist": "Mose Allison Trio",
+      "title": "Back Country Suite · Blues (Young Man Blues)",
+      "date": "1957-03-07",
+      "edition": "Prestige PRLP 7091 · 1128",
+      "spotifyPosition": 17,
+      "spotify": {
+        "uri": "spotify:track:1IYxnRoeWW1TdAZdG25GHi",
+        "title": "Back Country Suite: Blues (aka Young Man's Blues)",
+        "artists": [
+          "Mose Allison"
+        ],
+        "album": "Allison Wonderland: The Mose Allison Anthology",
+        "albumId": "3fzjaWslFMzeMEmiZblXk9",
+        "albumReleaseDate": "1994-06-21",
+        "discNumber": 1,
+        "trackNumber": 1,
+        "durationMs": 86866,
+        "isrc": "USAT20106159",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1IYxnRoeWW1TdAZdG25GHi"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-03-07-im-an-old-cowhand",
+      "guide": 18,
+      "artist": "Sonny Rollins Trio",
+      "title": "I'm An Old Cowhand",
+      "date": "1957-03-07",
+      "edition": "Contemporary C3530",
+      "spotifyPosition": 18,
+      "spotify": {
+        "uri": "spotify:track:6VRSZGxuhPGOCgUUAnAaUw",
+        "title": "I'm an Old Cowhand",
+        "artists": [
+          "Sonny Rollins"
+        ],
+        "album": "Way Out West (OJC Remaster)",
+        "albumId": "6pWgCHxQp3DYbPKxduwvmC",
+        "albumReleaseDate": "1957",
+        "discNumber": 1,
+        "trackNumber": 1,
+        "durationMs": 343120,
+        "isrc": "USC4R0916789",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6VRSZGxuhPGOCgUUAnAaUw"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-03-07-come-gone",
+      "guide": 19,
+      "artist": "Sonny Rollins Trio",
+      "title": "Come, Gone",
+      "date": "1957-03-07",
+      "edition": "Contemporary C3530",
+      "spotifyPosition": 19,
+      "spotify": {
+        "uri": "spotify:track:2oJjaOVax627pSZPCk2Zwq",
+        "title": "Come, Gone",
+        "artists": [
+          "Sonny Rollins"
+        ],
+        "album": "Way Out West (OJC Remaster)",
+        "albumId": "6pWgCHxQp3DYbPKxduwvmC",
+        "albumReleaseDate": "1957",
+        "discNumber": 1,
+        "trackNumber": 3,
+        "durationMs": 472800,
+        "isrc": "USC4R0916791",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2oJjaOVax627pSZPCk2Zwq"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-03-08-funk-in-deep-freeze",
+      "guide": 20,
+      "artist": "Hank Mobley Quintet",
+      "title": "Funk In Deep Freeze",
+      "date": "1957-03-08",
+      "edition": "Blue Note BLP 1550 · tk.6",
+      "spotifyPosition": 20,
+      "spotify": {
+        "uri": "spotify:track:65m2qfkz8HGD6ng4g8xyMk",
+        "title": "Funk In Deep Freeze - Rudy Van Gelder Edition/Digital Remaster/2008",
+        "artists": [
+          "Hank Mobley"
+        ],
+        "album": "Hank Mobley Quintet (Remastered)",
+        "albumId": "56h5AtHRt7XJISUiOK1VHb",
+        "albumReleaseDate": "1957",
+        "discNumber": 1,
+        "trackNumber": 1,
+        "durationMs": 410506,
+        "isrc": "USBN20800409",
+        "playable": true,
+        "url": "https://open.spotify.com/track/65m2qfkz8HGD6ng4g8xyMk"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-03-12-reincarnation-of-a-love-bird",
+      "guide": 21,
+      "artist": "The Charles Mingus Jazz Workshop",
+      "title": "Reincarnation Of A Love Bird",
+      "date": "1957-03-12",
+      "edition": "Atlantic LP 1260 · 2457",
+      "spotifyPosition": 21,
+      "spotify": {
+        "uri": "spotify:track:1RbjCI9KYt7kDNmlcDprdO",
+        "title": "Reincarnation of a Lovebird",
+        "artists": [
+          "Charles Mingus"
+        ],
+        "album": "The Clown",
+        "albumId": "2XtydLjClSxUt6uMA9Zhpb",
+        "albumReleaseDate": "1957",
+        "discNumber": 1,
+        "trackNumber": 3,
+        "durationMs": 512106,
+        "isrc": "USAT20000723",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1RbjCI9KYt7kDNmlcDprdO"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-03-12-haitian-fight-song",
+      "guide": 22,
+      "artist": "The Charles Mingus Jazz Workshop",
+      "title": "Haitian Fight Song",
+      "date": "1957-03-12",
+      "edition": "Atlantic LP 1260 · 2458",
+      "spotifyPosition": 22,
+      "spotify": {
+        "uri": "spotify:track:7iRXxr5SlW13UYlVg2V6Zt",
+        "title": "Haitian Fight Song",
+        "artists": [
+          "Charles Mingus"
+        ],
+        "album": "The Clown",
+        "albumId": "2XtydLjClSxUt6uMA9Zhpb",
+        "albumReleaseDate": "1957",
+        "discNumber": 1,
+        "trackNumber": 1,
+        "durationMs": 721600,
+        "isrc": "USAT20000721",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7iRXxr5SlW13UYlVg2V6Zt"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-03-18-blues-waltz",
+      "guide": 23,
+      "artist": "Max Roach Quintet",
+      "title": "Blues Waltz",
+      "date": "1957-03-18",
+      "edition": "EmArcy MG-36108 · 15177",
+      "spotifyPosition": 23,
+      "spotify": {
+        "uri": "spotify:track:53k9bTNIfTNouJeyzbLXux",
+        "title": "Blues Waltz",
+        "artists": [
+          "Max Roach"
+        ],
+        "album": "Jazz In 3/4 Time",
+        "albumId": "4k6xcHwjne1bmePxq7H6Do",
+        "albumReleaseDate": "1957-01-01",
+        "discNumber": 1,
+        "trackNumber": 1,
+        "durationMs": 391373,
+        "isrc": "USGR10000230",
+        "playable": true,
+        "url": "https://open.spotify.com/track/53k9bTNIfTNouJeyzbLXux"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-03-24-i-remember-clifford",
+      "guide": 24,
+      "artist": "Lee Morgan Sextet",
+      "title": "I Remember Clifford",
+      "date": "1957-03-24",
+      "edition": "Blue Note BLP 1557 · tk.5",
+      "spotifyPosition": 24,
+      "spotify": {
+        "uri": "spotify:track:6KawDsALZTY6FA8CE1NLZK",
+        "title": "I Remember Clifford - Rudy Van Gelder Edition / Remastered 2007",
+        "artists": [
+          "Lee Morgan"
+        ],
+        "album": "Volume 3",
+        "albumId": "63pHpN0nqkNbaeP2UEexY0",
+        "albumReleaseDate": "1957-04-01",
+        "discNumber": 1,
+        "trackNumber": 3,
+        "durationMs": 429040,
+        "isrc": "USBN20700508",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6KawDsALZTY6FA8CE1NLZK"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-04-05-monks-mood-studio",
+      "guide": 25,
+      "artist": "Thelonious Monk with John Coltrane and Wilbur Ware",
+      "title": "Monk’s Mood (studio)",
+      "date": "1957-04-05",
+      "edition": "Riverside RLP 12-235",
+      "spotifyPosition": 25,
+      "spotify": {
+        "uri": "spotify:track:1wE2ymi2JozhpaFYXKN06c",
+        "title": "Monk's Mood",
+        "artists": [
+          "Thelonious Monk"
+        ],
+        "album": "Thelonious Himself",
+        "albumId": "1sCBMyXWxylwSVXJp7gyPT",
+        "albumReleaseDate": "1957",
+        "discNumber": 1,
+        "trackNumber": 9,
+        "durationMs": 473373,
+        "isrc": "USC4R0816925",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1wE2ymi2JozhpaFYXKN06c"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-04-05-ameena",
+      "guide": 26,
+      "artist": "Yusef Lateef Quintet",
+      "title": "Ameena",
+      "date": "1957-04-05",
+      "edition": "Savoy MG-12115 · SYL70010",
+      "spotifyPosition": null,
+      "spotify": null,
+      "decision": "Savoy MG-12115, SYL70010 (Stable Mates). No confirmed transfer for this performance."
+    },
+    {
+      "id": "1957-04-06-the-way-you-look-tonight",
+      "guide": 27,
+      "artist": "Johnny Griffin Septet",
+      "title": "The Way You Look Tonight",
+      "date": "1957-04-06",
+      "edition": "Blue Note BLP 1559 · tk.3",
+      "spotifyPosition": 26,
+      "spotify": {
+        "uri": "spotify:track:48LBp3r6onaYB7UDGOPXgI",
+        "title": "The Way You Look Tonight - Remastered 2009",
+        "artists": [
+          "Johnny Griffin",
+          "John Coltrane"
+        ],
+        "album": "A Blowing Session (Remastered 2009)",
+        "albumId": "0G0HYSDx02OthwWPCDU7xR",
+        "albumReleaseDate": "1957-09-01",
+        "discNumber": 1,
+        "trackNumber": 1,
+        "durationMs": 581026,
+        "isrc": "USBN29801118",
+        "playable": true,
+        "url": "https://open.spotify.com/track/48LBp3r6onaYB7UDGOPXgI"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-04-14-misterioso",
+      "guide": 28,
+      "artist": "Sonny Rollins with Thelonious Monk",
+      "title": "Misterioso",
+      "date": "1957-04-14",
+      "edition": "Blue Note BLP 1558 · tk.12",
+      "spotifyPosition": 27,
+      "spotify": {
+        "uri": "spotify:track:1J5kO1Iyuo9GUkKpVOLmo6",
+        "title": "Misterioso - Rudy Van Gelder Edition/1999 Remaster/24 Bit Masteringr",
+        "artists": [
+          "Sonny Rollins"
+        ],
+        "album": "Volume Two",
+        "albumId": "7JJjXLVOKnpL94UVRIKksn",
+        "albumReleaseDate": "1957",
+        "discNumber": 1,
+        "trackNumber": 3,
+        "durationMs": 564320,
+        "isrc": "USBN29800743",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1J5kO1Iyuo9GUkKpVOLmo6"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-04-16-functional-take-2",
+      "guide": 29,
+      "artist": "Thelonious Monk Solo",
+      "title": "Functional (take 2)",
+      "date": "1957-04-16",
+      "edition": "Riverside RLP 12-235",
+      "spotifyPosition": 28,
+      "spotify": {
+        "uri": "spotify:track:3x5piyDEPQIFxmZ7K8BrXd",
+        "title": "Functional - Remastered 2025",
+        "artists": [
+          "Thelonious Monk"
+        ],
+        "album": "Thelonious Himself (Remastered 2025)",
+        "albumId": "3NdDvZ47hsduOiAS8rXPM3",
+        "albumReleaseDate": "1957",
+        "discNumber": 1,
+        "trackNumber": 3,
+        "durationMs": 561539,
+        "isrc": "USC4R2449264",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3x5piyDEPQIFxmZ7K8BrXd"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-04-19-j-m-s-dream-doll",
+      "guide": 30,
+      "artist": "Mal Waldron Sextet",
+      "title": "J.M.'s Dream Doll",
+      "date": "1957-04-19",
+      "edition": "Prestige PRLP 7111 · 1200",
+      "spotifyPosition": 29,
+      "spotify": {
+        "uri": "spotify:track:6vO6tUs5wwrvB9WgyoUU5S",
+        "title": "J.M.'s Dream Doll",
+        "artists": [
+          "Mal Waldron"
+        ],
+        "album": "Mal/2",
+        "albumId": "5vzleKas4cFGl4IjiVKvad",
+        "albumReleaseDate": "2023-07-28",
+        "discNumber": 1,
+        "trackNumber": 2,
+        "durationMs": 520068,
+        "isrc": "USC4R0920166",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6vO6tUs5wwrvB9WgyoUU5S"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-04-24-such-sweet-thunder",
+      "guide": 31,
+      "artist": "Duke Ellington and His Orchestra",
+      "title": "Such Sweet Thunder",
+      "date": "1957-04-24",
+      "edition": "Columbia CL 1033 · title track",
+      "spotifyPosition": 30,
+      "spotify": {
+        "uri": "spotify:track:5jTKRe6q1XvY9Qu9B96KTE",
+        "title": "Such Sweet Thunder (Cleo)",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Such Sweet Thunder (Expanded Edition)",
+        "albumId": "2atnsiXP0oFjUE7SGFdzNA",
+        "albumReleaseDate": "1957-09-03",
+        "discNumber": 1,
+        "trackNumber": 1,
+        "durationMs": 199306,
+        "isrc": "USSM15700547",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5jTKRe6q1XvY9Qu9B96KTE"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-04-28-billumba-palo-congo",
+      "guide": 32,
+      "artist": "Sabu All Stars",
+      "title": "Billumba-Palo Congo",
+      "date": "1957-04-28",
+      "edition": "Blue Note BLP 1561 · tk.4",
+      "spotifyPosition": 31,
+      "spotify": {
+        "uri": "spotify:track:1d39Nce0j9qewOqZ7J0CRt",
+        "title": "Billumba-Palo Congo",
+        "artists": [
+          "Sabu"
+        ],
+        "album": "Palo Congo",
+        "albumId": "0yPE5s2h0XF9Umc6ENEKE8",
+        "albumReleaseDate": "1957",
+        "discNumber": 1,
+        "trackNumber": 2,
+        "durationMs": 369200,
+        "isrc": "USBN29600606",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1d39Nce0j9qewOqZ7J0CRt"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-05-02-st-louis-blues",
+      "guide": 33,
+      "artist": "The Dave Brubeck Quartet",
+      "title": "St. Louis Blues",
+      "date": "1957-05-02",
+      "edition": "Columbia CL 1034 · HCO40231",
+      "spotifyPosition": 32,
+      "spotify": {
+        "uri": "spotify:track:1DRcQRLcixZCSQWCOO02NL",
+        "title": "St. Louis Blues (From \"Jazz Goes to Junior College\")",
+        "album": "Classic Album Collection: Jazz Goes to Junior College; Jazz Impressions of the U.S.A.; Brubeck Plays Brubeck; Dave Digs Disney",
+        "albumId": "0xkAbLnqm4dYTgqWBmVmXx",
+        "artists": [
+          "Dave Brubeck"
+        ],
+        "durationMs": 505586,
+        "isrc": "NLEM80827871",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1DRcQRLcixZCSQWCOO02NL"
+      },
+      "decision": "Jazz Goes to Junior College, 8:26."
+    },
+    {
+      "id": "1957-05-03-the-star-crossed-lovers",
+      "guide": 34,
+      "artist": "Duke Ellington and His Orchestra",
+      "title": "The Star-Crossed Lovers",
+      "date": "1957-05-03",
+      "edition": "Columbia CL 1033 · original LP",
+      "spotifyPosition": 33,
+      "spotify": {
+        "uri": "spotify:track:7fZbgJGvU0fCpli7OORs1e",
+        "title": "The Star-Crossed Lovers (aka Pretty Girl)",
+        "artists": [
+          "Duke Ellington"
+        ],
+        "album": "Such Sweet Thunder (Expanded Edition)",
+        "albumId": "2atnsiXP0oFjUE7SGFdzNA",
+        "albumReleaseDate": "1957-09-03",
+        "discNumber": 1,
+        "trackNumber": 9,
+        "durationMs": 240000,
+        "isrc": "USSM15700555",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7fZbgJGvU0fCpli7OORs1e"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-05-06-the-maids-of-cadiz",
+      "guide": 35,
+      "artist": "Miles Davis With Gil Evans Orchestra",
+      "title": "The Maids Of Cadiz",
+      "date": "1957-05-06",
+      "edition": "Columbia CL 1041 · CO57917",
+      "spotifyPosition": 34,
+      "spotify": {
+        "uri": "spotify:track:7ablfXkbdnSyz69x19Jw0u",
+        "title": "The Maids of Cadiz",
+        "artists": [
+          "Miles Davis",
+          "Gil Evans"
+        ],
+        "album": "Miles Ahead (Expanded Edition)",
+        "albumId": "6WOddaa5Vqp8gQZic8ZUw9",
+        "albumReleaseDate": "1957-11",
+        "discNumber": 1,
+        "trackNumber": 2,
+        "durationMs": 233440,
+        "isrc": "USSM15700146",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7ablfXkbdnSyz69x19Jw0u"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-05-08-the-back-beat",
+      "guide": 36,
+      "artist": "Horace Silver Quintet",
+      "title": "The Back Beat",
+      "date": "1957-05-08",
+      "edition": "Blue Note BLP 1562 · tk.7",
+      "spotifyPosition": 35,
+      "spotify": {
+        "uri": "spotify:track:1S0BXP29fCajdb85Z9wE8Y",
+        "title": "The Back Beat - Remastered 1999/Rudy Van Gelder Edition",
+        "artists": [
+          "Horace Silver"
+        ],
+        "album": "The Stylings Of Silver (The Rudy Van Gelder Edition)",
+        "albumId": "7qaTLsGB0H8AJPvUs98CcO",
+        "albumReleaseDate": "1957",
+        "discNumber": 1,
+        "trackNumber": 2,
+        "durationMs": 383133,
+        "isrc": "USBN29900080",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1S0BXP29fCajdb85Z9wE8Y"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-05-08-home-cookin",
+      "guide": 37,
+      "artist": "Horace Silver Quintet",
+      "title": "Home Cookin'",
+      "date": "1957-05-08",
+      "edition": "Blue Note BLP 1562 · tk.17",
+      "spotifyPosition": 36,
+      "spotify": {
+        "uri": "spotify:track:6QzARXbdztTRu42kQigY96",
+        "title": "Home Cookin' - Remastered 1999/Rudy Van Gelder Edition",
+        "artists": [
+          "Horace Silver"
+        ],
+        "album": "The Stylings Of Silver (The Rudy Van Gelder Edition)",
+        "albumId": "7qaTLsGB0H8AJPvUs98CcO",
+        "albumReleaseDate": "1957",
+        "discNumber": 1,
+        "trackNumber": 4,
+        "durationMs": 388160,
+        "isrc": "USBN29900082",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6QzARXbdztTRu42kQigY96"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-05-10-my-ship",
+      "guide": 38,
+      "artist": "Miles Davis With Gil Evans Orchestra",
+      "title": "My Ship",
+      "date": "1957-05-10",
+      "edition": "Columbia CL 1041 · CO57933",
+      "spotifyPosition": 37,
+      "spotify": {
+        "uri": "spotify:track:5uattXQqELLUodThUant0Y",
+        "title": "My Ship - Mono Version",
+        "artists": [
+          "Miles Davis"
+        ],
+        "album": "Miles Ahead (Mono Version)",
+        "albumId": "4ZhmiWgc0KsRjV5samK6wG",
+        "albumReleaseDate": "1957-01-01",
+        "discNumber": 1,
+        "trackNumber": 4,
+        "durationMs": 270749,
+        "isrc": "USSM11206451",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5uattXQqELLUodThUant0Y"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-05-14-blue-monk",
+      "guide": 39,
+      "artist": "Art Blakey And The Jazz Messengers With Thelonious Monk",
+      "title": "Blue Monk",
+      "date": "1957-05-14",
+      "edition": "Atlantic LP 1278 · 2560",
+      "spotifyPosition": 38,
+      "spotify": {
+        "uri": "spotify:track:0OU3JsG8FJsKsKhIlZi71B",
+        "title": "Blue Monk (with Thelonious Monk) - 2022 Remaster",
+        "artists": [
+          "Art Blakey & The Jazz Messengers",
+          "Thelonious Monk"
+        ],
+        "album": "Art Blakey's Jazz Messengers (with Thelonious Monk)",
+        "albumId": "4LDDC0qycqg3LnywOqm46c",
+        "albumReleaseDate": "1958",
+        "discNumber": 1,
+        "trackNumber": 3,
+        "durationMs": 468710,
+        "isrc": "USRH12102599",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0OU3JsG8FJsKsKhIlZi71B"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-05-15-evidence",
+      "guide": 40,
+      "artist": "Art Blakey And The Jazz Messengers With Thelonious Monk",
+      "title": "Evidence",
+      "date": "1957-05-15",
+      "edition": "Atlantic LP 1278 · 2564",
+      "spotifyPosition": 39,
+      "spotify": {
+        "uri": "spotify:track:1xHiaMeHYCV93PIeWhqRc1",
+        "title": "Evidence (with Thelonious Monk) - 2022 Remaster",
+        "artists": [
+          "Art Blakey & The Jazz Messengers",
+          "Thelonious Monk"
+        ],
+        "album": "Art Blakey's Jazz Messengers (with Thelonious Monk)",
+        "albumId": "4LDDC0qycqg3LnywOqm46c",
+        "albumReleaseDate": "1958",
+        "discNumber": 1,
+        "trackNumber": 1,
+        "durationMs": 404246,
+        "isrc": "USRH12102597",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1xHiaMeHYCV93PIeWhqRc1"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-05-23-blues-for-pablo",
+      "guide": 41,
+      "artist": "Miles Davis With Gil Evans Orchestra",
+      "title": "Blues For Pablo",
+      "date": "1957-05-23",
+      "edition": "Columbia CL 1041 · CO58018",
+      "spotifyPosition": 40,
+      "spotify": {
+        "uri": "spotify:track:5N35TdVXLc6wc7ehCgsQlX",
+        "title": "Blues for Pablo",
+        "artists": [
+          "Miles Davis"
+        ],
+        "album": "Miles Ahead (Expanded Edition)",
+        "albumId": "6WOddaa5Vqp8gQZic8ZUw9",
+        "albumReleaseDate": "1957-11",
+        "discNumber": 1,
+        "trackNumber": 6,
+        "durationMs": 317893,
+        "isrc": "USSM15700150",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5N35TdVXLc6wc7ehCgsQlX"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-05-23-springsville",
+      "guide": 42,
+      "artist": "Miles Davis With Gil Evans Orchestra",
+      "title": "Springsville",
+      "date": "1957-05-23",
+      "edition": "Columbia CL 1041 · CO58019",
+      "spotifyPosition": 41,
+      "spotify": {
+        "uri": "spotify:track:4kML1OCLMXpEaWAgExXVdb",
+        "title": "Springsville",
+        "artists": [
+          "Miles Davis"
+        ],
+        "album": "Miles Ahead (Expanded Edition)",
+        "albumId": "6WOddaa5Vqp8gQZic8ZUw9",
+        "albumReleaseDate": "1957-11",
+        "discNumber": 1,
+        "trackNumber": 1,
+        "durationMs": 207293,
+        "isrc": "USSM15700145",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4kML1OCLMXpEaWAgExXVdb"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-05-28-swanee-river-rock",
+      "guide": 43,
+      "artist": "Ray Charles",
+      "title": "Swanee River Rock",
+      "date": "1957-05-28",
+      "edition": "Atlantic 1154 · 2706",
+      "spotifyPosition": 42,
+      "spotify": {
+        "uri": "spotify:track:4ndaYSvev64epFoRPkRFVH",
+        "title": "Swanee River Rock (Talkin' 'Bout That River) - 2016 Mono Remaster",
+        "artists": [
+          "Ray Charles"
+        ],
+        "album": "The Atlantic Studio Albums in Mono (Remaster)",
+        "albumId": "4ii0ALT2bCqLKbojGjYpse",
+        "albumReleaseDate": "2016-09-23",
+        "discNumber": 3,
+        "trackNumber": 7,
+        "durationMs": 137355,
+        "isrc": "USRH11602546",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4ndaYSvev64epFoRPkRFVH"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-05-31-straight-street",
+      "guide": 44,
+      "artist": "John Coltrane Sextet",
+      "title": "Straight Street",
+      "date": "1957-05-31",
+      "edition": "Prestige PRLP 7105 · 1292",
+      "spotifyPosition": 43,
+      "spotify": {
+        "uri": "spotify:track:6fdLlJJC7D4wkeRVAXR6tK",
+        "title": "Straight Street - Rudy Van Gelder Remaster",
+        "artists": [
+          "John Coltrane"
+        ],
+        "album": "Coltrane [Rudy Van Gelder Remaster]",
+        "albumId": "012Zmc4xCOiJaR4wlnbtWg",
+        "albumReleaseDate": "1957",
+        "discNumber": 1,
+        "trackNumber": 4,
+        "durationMs": 377013,
+        "isrc": "USC4R0918953",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6fdLlJJC7D4wkeRVAXR6tK"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-05-31-violets-for-your-furs",
+      "guide": 45,
+      "artist": "John Coltrane Sextet",
+      "title": "Violets For Your Furs",
+      "date": "1957-05-31",
+      "edition": "Prestige PRLP 7105 · 1296",
+      "spotifyPosition": 44,
+      "spotify": {
+        "uri": "spotify:track:1Rw4pwzS1yBPlncFAuIGlU",
+        "title": "Violets For Your Furs - Rudy Van Gelder Remaster",
+        "artists": [
+          "John Coltrane"
+        ],
+        "album": "Coltrane [Rudy Van Gelder Remaster]",
+        "albumId": "012Zmc4xCOiJaR4wlnbtWg",
+        "albumReleaseDate": "1957",
+        "discNumber": 1,
+        "trackNumber": 2,
+        "durationMs": 375066,
+        "isrc": "USC4R0918951",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1Rw4pwzS1yBPlncFAuIGlU"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-06-01-you-send-me",
+      "guide": 46,
+      "artist": "Sam Cooke",
+      "title": "You Send Me",
+      "date": "1957-06-01",
+      "edition": "Keen 3-4013",
+      "spotifyPosition": 45,
+      "spotify": {
+        "uri": "spotify:track:6gbv4ESVucR3K9jSlRVNn3",
+        "title": "You Send Me",
+        "artists": [
+          "Sam Cooke"
+        ],
+        "album": "The Best of Sam Cooke",
+        "albumId": "2Dpw2XUAsBvuNdNLarNzz8",
+        "albumReleaseDate": "1962",
+        "discNumber": 1,
+        "trackNumber": 1,
+        "durationMs": 164675,
+        "isrc": "USRC10501171",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6gbv4ESVucR3K9jSlRVNn3"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-06-18-revelations",
+      "guide": 47,
+      "artist": "George Russell with Gunther Schuller",
+      "title": "Revelations",
+      "date": "1957-06-18",
+      "edition": "Columbia WL 127 · CO58202",
+      "spotifyPosition": 46,
+      "spotify": {
+        "uri": "spotify:track:5QPyxZVLskrSpcVP59BFSl",
+        "title": "Revelations (First Movement)",
+        "artists": [
+          "Charles Mingus"
+        ],
+        "album": "The Birth of the Third Stream",
+        "albumId": "1Nt6JycMb7GYCmlnmPUkNU",
+        "albumReleaseDate": "1996-08-27",
+        "discNumber": 1,
+        "trackNumber": 4,
+        "durationMs": 722680,
+        "isrc": "USSM15700101",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5QPyxZVLskrSpcVP59BFSl"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-06-25-i-got-it-bad-and-that-aint-good",
+      "guide": 48,
+      "artist": "Ella Fitzgerald With Duke Ellington And His Orchestra",
+      "title": "I Got It Bad And That Ain't Good",
+      "date": "1957-06-25",
+      "edition": "Verve MGV-4009-2 · 21037-6",
+      "spotifyPosition": 47,
+      "spotify": {
+        "uri": "spotify:track:6OmPbarO5M0mtpkwtZaJ0h",
+        "title": "I Got It Bad (And That Ain't Good)",
+        "artists": [
+          "Ella Fitzgerald"
+        ],
+        "album": "Ella Fitzgerald Sings The Duke Ellington Song Book",
+        "albumId": "25eBsQypjHakiWu1OnPHCX",
+        "albumReleaseDate": "1957-01-01",
+        "discNumber": 4,
+        "trackNumber": 4,
+        "durationMs": 374880,
+        "isrc": "USF095725770",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6OmPbarO5M0mtpkwtZaJ0h"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-06-25-well-you-neednt",
+      "guide": 49,
+      "artist": "Thelonious Monk Septet",
+      "title": "Well, You Needn’t",
+      "date": "1957-06-25/1957-06-26",
+      "edition": "Riverside RLP 12-242 · full master",
+      "spotifyPosition": 48,
+      "spotify": {
+        "uri": "spotify:track:7kyVr98xvHWhoitiv6tEAX",
+        "title": "Well, You Needn't",
+        "artists": [
+          "Thelonious Monk Septet"
+        ],
+        "album": "Monk's Music [Original Jazz Classics Remasters]",
+        "albumId": "30b7gEVQNhrs74WkZl8Qo3",
+        "albumReleaseDate": "1957",
+        "discNumber": 1,
+        "trackNumber": 2,
+        "durationMs": 683666,
+        "isrc": "USC4R1016903",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7kyVr98xvHWhoitiv6tEAX"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-06-25-ruby-my-dear-hawkins",
+      "guide": 50,
+      "artist": "Thelonious Monk with Coleman Hawkins",
+      "title": "Ruby, My Dear (Hawkins)",
+      "date": "1957-06-25/1957-06-26",
+      "edition": "Riverside RLP 12-242",
+      "spotifyPosition": 49,
+      "spotify": {
+        "uri": "spotify:track:1eTQ71HjPFKRrmbhown8gz",
+        "title": "Ruby, My Dear",
+        "artists": [
+          "Thelonious Monk Septet",
+          "Coleman Hawkins"
+        ],
+        "album": "Monk's Music",
+        "albumId": "5VTHqe7GnSKHRqq9qF8O5G",
+        "albumReleaseDate": "1957",
+        "discNumber": 1,
+        "trackNumber": 3,
+        "durationMs": 323893,
+        "isrc": "USFI85600027",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1eTQ71HjPFKRrmbhown8gz"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-06-27-caravan",
+      "guide": 51,
+      "artist": "Ella Fitzgerald With Duke Ellington And His Orchestra",
+      "title": "Caravan",
+      "date": "1957-06-27",
+      "edition": "Verve MGV-4008-2 · 21064-8",
+      "spotifyPosition": 50,
+      "spotify": {
+        "uri": "spotify:track:2lzLNdKCnKALHryzHXsWfW",
+        "title": "Caravan",
+        "artists": [
+          "Ella Fitzgerald",
+          "Duke Ellington"
+        ],
+        "album": "Ella Fitzgerald Sings The Duke Ellington Song Book",
+        "albumId": "25eBsQypjHakiWu1OnPHCX",
+        "albumReleaseDate": "1957-01-01",
+        "discNumber": 1,
+        "trackNumber": 4,
+        "durationMs": 235226,
+        "isrc": "USPR35702485",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2lzLNdKCnKALHryzHXsWfW"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-07-ruby-my-dear-coltrane",
+      "guide": 52,
+      "artist": "Thelonious Monk Quartet",
+      "title": "Ruby, My Dear (Coltrane)",
+      "date": "1957-07",
+      "edition": "Jazzland JLP 46",
+      "spotifyPosition": 51,
+      "spotify": {
+        "uri": "spotify:track:1BMirA3vwj2NLamWkJsVYq",
+        "title": "Ruby, My Dear",
+        "artists": [
+          "Thelonious Monk",
+          "John Coltrane"
+        ],
+        "album": "Thelonious Monk with John Coltrane (OJC Remaster)",
+        "albumId": "5WqkiRiXHyiML0QkLjqooy",
+        "albumReleaseDate": "1961",
+        "discNumber": 1,
+        "trackNumber": 1,
+        "durationMs": 381520,
+        "isrc": "USFI86100163",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1BMirA3vwj2NLamWkJsVYq"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-07-trinkle-tinkle",
+      "guide": 53,
+      "artist": "Thelonious Monk Quartet",
+      "title": "Trinkle, Tinkle",
+      "date": "1957-07",
+      "edition": "Jazzland JLP 46",
+      "spotifyPosition": 52,
+      "spotify": {
+        "uri": "spotify:track:20Fjir47YvWiroyPIqqeuj",
+        "title": "Trinkle, Tinkle",
+        "artists": [
+          "Thelonious Monk",
+          "John Coltrane"
+        ],
+        "album": "Thelonious Monk with John Coltrane (OJC Remaster)",
+        "albumId": "5WqkiRiXHyiML0QkLjqooy",
+        "albumReleaseDate": "1961",
+        "discNumber": 1,
+        "trackNumber": 2,
+        "durationMs": 399826,
+        "isrc": "USFI86100164",
+        "playable": true,
+        "url": "https://open.spotify.com/track/20Fjir47YvWiroyPIqqeuj"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-07-04-bourbon-street-parade",
+      "guide": 54,
+      "artist": "George Lewis Band At Newport",
+      "title": "Bourbon Street Parade",
+      "date": "1957-07-04",
+      "edition": "Verve MGV-8232",
+      "spotifyPosition": 53,
+      "spotify": {
+        "uri": "spotify:track:63HzHoa3WgqYLBnF6yY8qd",
+        "title": "Bourbon Street Parade - Live At The Newport Jazz Festival, 1957",
+        "artists": [
+          "George Lewis Band"
+        ],
+        "album": "The Best Of Newport '57: 50th Anniversary Collection",
+        "albumId": "6gR8rT3niRH7BJxKE3T6yl",
+        "albumReleaseDate": "2007-08-07",
+        "discNumber": 1,
+        "trackNumber": 1,
+        "durationMs": 437133,
+        "isrc": "USUM70743417",
+        "playable": true,
+        "url": "https://open.spotify.com/track/63HzHoa3WgqYLBnF6yY8qd"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-07-04-air-mail-special",
+      "guide": 55,
+      "artist": "Ella Fitzgerald At Newport",
+      "title": "Air Mail Special",
+      "date": "1957-07-04",
+      "edition": "Verve MGV-8234",
+      "spotifyPosition": 54,
+      "spotify": {
+        "uri": "spotify:track:63cIlxLyt9kEQ6VZOe2l52",
+        "title": "Airmail Special - Live At The Newport Jazz Festival, 1957",
+        "artists": [
+          "Ella Fitzgerald"
+        ],
+        "album": "At Newport (Expanded Edition)",
+        "albumId": "3FQcqIONBs90hjRTPl92pz",
+        "albumReleaseDate": "1958-01-01",
+        "discNumber": 1,
+        "trackNumber": 9,
+        "durationMs": 274066,
+        "isrc": "USGR19905401",
+        "playable": true,
+        "url": "https://open.spotify.com/track/63cIlxLyt9kEQ6VZOe2l52"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-07-05-splittin-rays-ways",
+      "guide": 56,
+      "artist": "Gigi Gryce and Donald Byrd Jazz Lab at Newport",
+      "title": "Splittin' (Ray's Ways)",
+      "date": "1957-07-05",
+      "edition": "Verve MGV-8238",
+      "spotifyPosition": 55,
+      "spotify": {
+        "uri": "spotify:track:7o4HPQqVX8IrBAbXJwa0eg",
+        "title": "Splittin' (Ray's Way)",
+        "artists": [
+          "The Gigi Gryce-Donald Byrd Jazz Laboratory"
+        ],
+        "album": "At Newport",
+        "albumId": "0VqlafuKyZxhTWoucVelG5",
+        "albumReleaseDate": "1957-01-01",
+        "discNumber": 1,
+        "trackNumber": 4,
+        "durationMs": 512013,
+        "isrc": "USGR10200419",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7o4HPQqVX8IrBAbXJwa0eg"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-07-05-blues-for-toshiko",
+      "guide": 57,
+      "artist": "Toshiko Akiyoshi Trio at Newport",
+      "title": "Blues For Toshiko",
+      "date": "1957-07-05",
+      "edition": "Verve MGV-8236",
+      "spotifyPosition": null,
+      "spotify": null,
+      "decision": "Newport 1957 performance unconfirmed. Exclude the studio and later festival versions."
+    },
+    {
+      "id": "1957-07-06-johnny-come-lately",
+      "guide": 58,
+      "artist": "The Cecil Taylor Quartet At Newport",
+      "title": "Johnny Come Lately",
+      "date": "1957-07-06",
+      "edition": "Verve MGV-8238",
+      "spotifyPosition": 56,
+      "spotify": {
+        "uri": "spotify:track:0re28tod6JekkGvEcQjyAw",
+        "title": "Johnny Come Lately - Live Version",
+        "artists": [
+          "Cecil Taylor Quartet"
+        ],
+        "album": "At Newport",
+        "albumId": "0VqlafuKyZxhTWoucVelG5",
+        "albumReleaseDate": "1957-01-01",
+        "discNumber": 1,
+        "trackNumber": 1,
+        "durationMs": 433826,
+        "isrc": "USPR35708021",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0re28tod6JekkGvEcQjyAw"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-07-06-manteca",
+      "guide": 59,
+      "artist": "The Dizzy Gillespie Band At Newport",
+      "title": "Manteca",
+      "date": "1957-07-06",
+      "edition": "Verve MGV-8242",
+      "spotifyPosition": 57,
+      "spotify": {
+        "uri": "spotify:track:21Hs1Luiz9evoOIlmkrOw8",
+        "title": "Manteca - Live",
+        "artists": [
+          "Dizzy Gillespie"
+        ],
+        "album": "Dizzy Gillespie At Newport",
+        "albumId": "5fGj14UbUEMl2v8tu7sqi4",
+        "albumReleaseDate": "1957-01-01",
+        "discNumber": 1,
+        "trackNumber": 4,
+        "durationMs": 431800,
+        "isrc": "USPR35700127",
+        "playable": true,
+        "url": "https://open.spotify.com/track/21Hs1Luiz9evoOIlmkrOw8"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-07-06-zodiac-suite-virgo-libra-aries",
+      "guide": 60,
+      "artist": "Mary Lou Williams with Dizzy Gillespie and His Orchestra",
+      "title": "Zodiac Suite · Virgo / Libra / Aries",
+      "date": "1957-07-06",
+      "edition": "Verve MGV-8244",
+      "spotifyPosition": 58,
+      "spotify": {
+        "uri": "spotify:track:0u6wLglEUlMqoA5WJTH7AN",
+        "title": "Selections From \"Zodiac Suite\" - Live At Newport Jazz Festival, 1957",
+        "artists": [
+          "Dizzy Gillespie"
+        ],
+        "album": "At Newport (Live at Newport Jazz Festival, 1957 / Expanded Edition)",
+        "albumId": "40uojcqOk5czLzsO4P2OOV",
+        "albumReleaseDate": "1992-08-18",
+        "discNumber": 1,
+        "trackNumber": 7,
+        "durationMs": 628853,
+        "isrc": "USGR10080001",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0u6wLglEUlMqoA5WJTH7AN"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-07-07-walk-over-gods-heaven",
+      "guide": 61,
+      "artist": "The Drinkard Singers At Newport",
+      "title": "Walk Over God's Heaven",
+      "date": "1957-07-07",
+      "edition": "Verve MGV-8245",
+      "spotifyPosition": null,
+      "spotify": null,
+      "decision": "No confirmed transfer of the Drinkard Singers at Newport in 1957."
+    },
+    {
+      "id": "1957-07-07-lester-leaps-in",
+      "guide": 62,
+      "artist": "Count Basie with Lester Young at Newport",
+      "title": "Lester Leaps In",
+      "date": "1957-07-07",
+      "edition": "Verve MGV-8243",
+      "spotifyPosition": 59,
+      "spotify": {
+        "uri": "spotify:track:0OUsEaYmPwD1weD1KKuXzd",
+        "title": "Lester Leaps In - Live (1957/Newport)",
+        "album": "Count Basie At Newport",
+        "albumId": "1KXe32eHnzcToTtopFHgnV",
+        "artists": [
+          "Count Basie"
+        ],
+        "durationMs": 182666,
+        "isrc": "USF095725950",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0OUsEaYmPwD1weD1KKuXzd"
+      },
+      "decision": "Live at Newport 1957."
+    },
+    {
+      "id": "1957-07-18-ysabels-table-dance",
+      "guide": 63,
+      "artist": "Charles Mingus Sextet",
+      "title": "Ysabel's Table Dance",
+      "date": "1957-07-18",
+      "edition": "RCA Victor LPM-2533 · H4JB5226-3B/4/5/9",
+      "spotifyPosition": 60,
+      "spotify": {
+        "uri": "spotify:track:7kGvc588uslsZbDm5SLq69",
+        "title": "Ysabel's Table Dance - 1957/62 Master Takes",
+        "artists": [
+          "Charles Mingus"
+        ],
+        "album": "Tijuana Moods",
+        "albumId": "2NyUOqPkjx1p329TWeeCIO",
+        "albumReleaseDate": "1962",
+        "discNumber": 1,
+        "trackNumber": 2,
+        "durationMs": 628933,
+        "isrc": "USBB10100560",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7kGvc588uslsZbDm5SLq69"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-07-21-dial-s-for-sonny",
+      "guide": 64,
+      "artist": "Sonny Clark Sextet",
+      "title": "Dial \"S\" For Sonny",
+      "date": "1957-07-21",
+      "edition": "Blue Note BLP 1570 · tk.8",
+      "spotifyPosition": 61,
+      "spotify": {
+        "uri": "spotify:track:3NPsdexEJZGYoix4wKyyIg",
+        "title": "Dial S For Sonny - Rudy Van Gelder Edition / 2004 Remaster",
+        "artists": [
+          "Sonny Clark"
+        ],
+        "album": "Dial S For Sonny",
+        "albumId": "7xd0RVxMTA86eXK5OAScEa",
+        "albumReleaseDate": "1957",
+        "discNumber": 1,
+        "trackNumber": 1,
+        "durationMs": 446266,
+        "isrc": "USBN20400511",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3NPsdexEJZGYoix4wKyyIg"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-08-02-blues-in-time",
+      "guide": 65,
+      "artist": "The Gerry Mulligan - Paul Desmond Quartet",
+      "title": "Blues In Time",
+      "date": "1957-08-02",
+      "edition": "Verve MGV-8246 · 21222",
+      "spotifyPosition": 62,
+      "spotify": {
+        "uri": "spotify:track:73tCdOviS1FnkduPiWZUKf",
+        "title": "Blues In Time",
+        "artists": [
+          "Gerry Mulligan",
+          "Paul Desmond Quartet"
+        ],
+        "album": "Blues In Time",
+        "albumId": "4IUNUxPQYA2AglEfqDYogv",
+        "albumReleaseDate": "1957-12-01",
+        "discNumber": 1,
+        "trackNumber": 1,
+        "durationMs": 541946,
+        "isrc": "USPR35712057",
+        "playable": true,
+        "url": "https://open.spotify.com/track/73tCdOviS1FnkduPiWZUKf"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-08-04-bone-bari",
+      "guide": 66,
+      "artist": "Curtis Fuller Quintet",
+      "title": "Bone & Bari",
+      "date": "1957-08-04",
+      "edition": "Blue Note BLP 1572 · tk.5",
+      "spotifyPosition": 63,
+      "spotify": {
+        "uri": "spotify:track:6KaE7hUtHGr7OT40PyRUb5",
+        "title": "Bone & Bari",
+        "artists": [
+          "Curtis Fuller"
+        ],
+        "album": "Bone & Bari",
+        "albumId": "2d9XC9aY7CiBUvsBiEaF3u",
+        "albumReleaseDate": "1958-01-01",
+        "discNumber": 1,
+        "trackNumber": 3,
+        "durationMs": 377000,
+        "isrc": "USBN29600688",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6KaE7hUtHGr7OT40PyRUb5"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-08-06-september-in-the-rain",
+      "guide": 67,
+      "artist": "Sarah Vaughan With Her Trio",
+      "title": "September In The Rain",
+      "date": "1957-08-06",
+      "edition": "Mercury MG-20326 · 15739",
+      "spotifyPosition": 64,
+      "spotify": {
+        "uri": "spotify:track:2C9icrgOR4FM12JIZRbGbt",
+        "title": "September In The Rain - Live At Mister Kelly's, Chicago / 1957",
+        "artists": [
+          "Sarah Vaughan"
+        ],
+        "album": "Sarah Vaughan At Mister Kelly's (Live / Expanded Edition)",
+        "albumId": "4HXhOHapnfYAFUuQqBWQ3L",
+        "albumReleaseDate": "1957-08-06",
+        "discNumber": 1,
+        "trackNumber": 1,
+        "durationMs": 214426,
+        "isrc": "USPR35770258",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2C9icrgOR4FM12JIZRbGbt"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-08-15-eclypso",
+      "guide": 68,
+      "artist": "Tommy Flanagan Trio",
+      "title": "Eclypso",
+      "date": "1957-08-15",
+      "edition": "Prestige PRLP 7134 · mr1399",
+      "spotifyPosition": 65,
+      "spotify": {
+        "uri": "spotify:track:1Lfo2VxOoQzv4inyZUf3r8",
+        "title": "Eclypso",
+        "album": "Overseas Blues",
+        "albumId": "2FeGcthCDIvjYLqCtAb9Us",
+        "artists": [
+          "Tommy Flanagan Trio"
+        ],
+        "durationMs": 360440,
+        "isrc": "DEVU52674104",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1Lfo2VxOoQzv4inyZUf3r8"
+      },
+      "decision": "Overseas trio program with Delarna and Beat’s Up."
+    },
+    {
+      "id": "1957-08-18-summertime",
+      "guide": 69,
+      "artist": "Ella Fitzgerald and Louis Armstrong with Russell Garcia",
+      "title": "Summertime",
+      "date": "1957-08-18",
+      "edition": "Verve MGV-4011-2 · 21290-3",
+      "spotifyPosition": 66,
+      "spotify": {
+        "uri": "spotify:track:2gNjmvuQiEd2z9SqyYi8HH",
+        "title": "Summertime",
+        "artists": [
+          "Ella Fitzgerald",
+          "Louis Armstrong"
+        ],
+        "album": "Porgy And Bess",
+        "albumId": "1vvnTmmNWnGmqvVFjVIINf",
+        "albumReleaseDate": "1958-01-01",
+        "discNumber": 1,
+        "trackNumber": 2,
+        "durationMs": 298133,
+        "isrc": "USMC10111963",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2gNjmvuQiEd2z9SqyYi8HH"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-08-23-traneing-in",
+      "guide": 70,
+      "artist": "John Coltrane With The Red Garland Trio",
+      "title": "Traneing In",
+      "date": "1957-08-23",
+      "edition": "Prestige PRLP 7123 · 1340",
+      "spotifyPosition": 67,
+      "spotify": {
+        "uri": "spotify:track:3ElsUq6RmSiShk6mj9MaHh",
+        "title": "Traneing In - Remastered 2026",
+        "artists": [
+          "John Coltrane",
+          "Red Garland Trio"
+        ],
+        "album": "John Coltrane With The Red Garland Trio (Remastered 2026)",
+        "albumId": "7zmXaETki0NDufIVoWcIZG",
+        "albumReleaseDate": "2026-10-09",
+        "discNumber": 1,
+        "trackNumber": 1,
+        "durationMs": 753908,
+        "isrc": "USC4R2601623",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3ElsUq6RmSiShk6mj9MaHh"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-08-24-the-golden-striker",
+      "guide": 71,
+      "artist": "The Modern Jazz Quartet",
+      "title": "The Golden Striker",
+      "date": "1957-08-24",
+      "edition": "Atlantic LP 1284 · 2715",
+      "spotifyPosition": 68,
+      "spotify": {
+        "uri": "spotify:track:1IZeQxPsFAqN7XCcvwwZ3z",
+        "title": "The Golden Striker - Remastered Version",
+        "artists": [
+          "The Modern Jazz Quartet"
+        ],
+        "album": "The Best of the Modern Jazz Quartet",
+        "albumId": "5czxc3Y88J5agZsBLuLGQb",
+        "albumReleaseDate": "1970",
+        "discNumber": 1,
+        "trackNumber": 2,
+        "durationMs": 217053,
+        "isrc": "USAT20706683",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1IZeQxPsFAqN7XCcvwwZ3z"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-09-01-sonnys-crib",
+      "guide": 72,
+      "artist": "Sonny Clark Sextet",
+      "title": "Sonny's Crib",
+      "date": "1957-09-01",
+      "edition": "Blue Note BLP 1576 · tk.3",
+      "spotifyPosition": 69,
+      "spotify": {
+        "uri": "spotify:track:5HEqECJO7Pm0WeTFT6AdiZ",
+        "title": "Sonny's Crib - Remastered 1998",
+        "artists": [
+          "Sonny Clark",
+          "John Coltrane"
+        ],
+        "album": "Sonny's Crib",
+        "albumId": "469Y1IVCrttWSp2qQYzioA",
+        "albumReleaseDate": "1998-01-01",
+        "discNumber": 1,
+        "trackNumber": 4,
+        "durationMs": 811306,
+        "isrc": "USBN28700162",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5HEqECJO7Pm0WeTFT6AdiZ"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-09-12-soul-brothers",
+      "guide": 73,
+      "artist": "Ray Charles And Milt Jackson",
+      "title": "Soul Brothers",
+      "date": "1957-09-12",
+      "edition": "Atlantic LP 1279 · 2734",
+      "spotifyPosition": 70,
+      "spotify": {
+        "uri": "spotify:track:6sPZj7EuBDR20hY8IxhVzA",
+        "title": "Soul Brothers",
+        "artists": [
+          "Ray Charles",
+          "Milt Jackson"
+        ],
+        "album": "Soul Brothers/Soul Meeting",
+        "albumId": "2Z6yn7wRwdABNIbFhYX5Aa",
+        "albumReleaseDate": "1989-02-14",
+        "discNumber": 2,
+        "trackNumber": 1,
+        "durationMs": 574573,
+        "isrc": "USAT20105577",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6sPZj7EuBDR20hY8IxhVzA"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-09-15-blue-train",
+      "guide": 74,
+      "artist": "John Coltrane Sextet",
+      "title": "Blue Train",
+      "date": "1957-09-15",
+      "edition": "Blue Note BLP 1577 · tk.9/8",
+      "spotifyPosition": 71,
+      "spotify": {
+        "uri": "spotify:track:3CABfEMOTXoF4HoBm4HsWH",
+        "title": "Blue Train",
+        "artists": [
+          "John Coltrane"
+        ],
+        "album": "Blue Train: The Complete Masters",
+        "albumId": "4bdyaPEbYeZtlCLfWzDpTI",
+        "albumReleaseDate": "2022-09-16",
+        "discNumber": 1,
+        "trackNumber": 1,
+        "durationMs": 643226,
+        "isrc": "USBN21200591",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3CABfEMOTXoF4HoBm4HsWH"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-09-15-moments-notice",
+      "guide": 75,
+      "artist": "John Coltrane Sextet",
+      "title": "Moment's Notice",
+      "date": "1957-09-15",
+      "edition": "Blue Note BLP 1577 · tk.6",
+      "spotifyPosition": 72,
+      "spotify": {
+        "uri": "spotify:track:5wr3ZjjTD59F3vWknhk2fJ",
+        "title": "Moment's Notice",
+        "artists": [
+          "John Coltrane"
+        ],
+        "album": "Blue Train: The Complete Masters",
+        "albumId": "4bdyaPEbYeZtlCLfWzDpTI",
+        "albumReleaseDate": "2022-09-16",
+        "discNumber": 1,
+        "trackNumber": 2,
+        "durationMs": 549733,
+        "isrc": "USBN21200592",
+        "playable": true,
+        "url": "https://open.spotify.com/track/5wr3ZjjTD59F3vWknhk2fJ"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-09-15-lazy-bird",
+      "guide": 76,
+      "artist": "John Coltrane Sextet",
+      "title": "Lazy Bird",
+      "date": "1957-09-15",
+      "edition": "Blue Note BLP 1577 · tk.3",
+      "spotifyPosition": 73,
+      "spotify": {
+        "uri": "spotify:track:32hNMOEDH91WkI3LYtNfde",
+        "title": "Lazy Bird",
+        "album": "Blue Train: The Complete Masters",
+        "albumId": "4bdyaPEbYeZtlCLfWzDpTI",
+        "artists": [
+          "John Coltrane"
+        ],
+        "durationMs": 427213,
+        "isrc": "USBN21200595",
+        "playable": true,
+        "url": "https://open.spotify.com/track/32hNMOEDH91WkI3LYtNfde"
+      },
+      "decision": "Blue Train, disc 1 track 5, master."
+    },
+    {
+      "id": "1957-09-22-blues-for-philly-joe",
+      "guide": 77,
+      "artist": "Sonny Rollins Quartet",
+      "title": "Blues For Philly Joe",
+      "date": "1957-09-22",
+      "edition": "Blue Note BLP 4001 · tk.19",
+      "spotifyPosition": 74,
+      "spotify": {
+        "uri": "spotify:track:0gYVHFAlcb42DZ5cQQh4nj",
+        "title": "Blues For Philly Joe - Remastered",
+        "album": "Newk's Time",
+        "albumId": "61ZMZem0tvxv63NqN8mesY",
+        "artists": [
+          "Sonny Rollins"
+        ],
+        "durationMs": 404146,
+        "isrc": "USBN20300955",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0gYVHFAlcb42DZ5cQQh4nj"
+      },
+      "decision": "Selected by recording and release."
+    },
+    {
+      "id": "1957-10-10-prayer-to-the-east",
+      "guide": 78,
+      "artist": "Yusef Lateef Quintet",
+      "title": "Prayer To The East",
+      "date": "1957-10-10",
+      "edition": "Savoy MG-12117 · 70145",
+      "spotifyPosition": 75,
+      "spotify": {
+        "uri": "spotify:track:6hkeU5YqtjjNZcG4Yb83le",
+        "title": "Prayer To The East",
+        "album": "Prayer To The East",
+        "albumId": "2FIjBadC3XToP2JkmIIRlP",
+        "artists": [
+          "Yusef Lateef"
+        ],
+        "durationMs": 498933,
+        "isrc": "JPCO05701800",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6hkeU5YqtjjNZcG4Yb83le"
+      },
+      "decision": "Selected by recording and release."
+    },
+    {
+      "id": "1957-10-10-jambangle",
+      "guide": 79,
+      "artist": "Gil Evans & Ten",
+      "title": "Jambangle",
+      "date": "1957-10-10",
+      "edition": "Prestige PRLP 7120 · 1356",
+      "spotifyPosition": 76,
+      "spotify": {
+        "uri": "spotify:track:0tO0b2dTibu6sJAqZ6ESXA",
+        "title": "Jambangle",
+        "album": "Gil Evans & Ten",
+        "albumId": "5lRD22VpY5wk2HFCubwdXk",
+        "artists": [
+          "Gil Evans"
+        ],
+        "durationMs": 297866,
+        "isrc": "USFI85800089",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0tO0b2dTibu6sJAqZ6ESXA"
+      },
+      "decision": "Selected by recording and release."
+    },
+    {
+      "id": "1957-10-10-pennies-from-heaven",
+      "guide": 80,
+      "artist": "Stan Getz And The Oscar Peterson Trio",
+      "title": "Pennies From Heaven",
+      "date": "1957-10-10",
+      "edition": "Verve MGV-8251 · 21581-3",
+      "spotifyPosition": 77,
+      "spotify": {
+        "uri": "spotify:track:1cKieOitNWqzxDdOboOzHy",
+        "title": "Pennies From Heaven",
+        "album": "Stan Getz And The Oscar Peterson Trio",
+        "albumId": "4RDtTAyYRJAKACSEGMgrqD",
+        "artists": [
+          "Stan Getz",
+          "Oscar Peterson Trio"
+        ],
+        "durationMs": 311813,
+        "isrc": "USF095700190",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1cKieOitNWqzxDdOboOzHy"
+      },
+      "decision": "Selected by recording and release."
+    },
+    {
+      "id": "1957-10-13-be-bop",
+      "guide": 81,
+      "artist": "Sonny Clark Trio",
+      "title": "Be-Bop",
+      "date": "1957-10-13",
+      "edition": "Blue Note BLP 1579 · tk.8",
+      "spotifyPosition": 78,
+      "spotify": {
+        "uri": "spotify:track:0RiMzV6y8RkOoVNBcMyvZx",
+        "title": "Be-Bop - Remastered 2001/Rudy Van Gelder Edition",
+        "album": "Sonny Clark Trio (Remastered 2001/Rudy Van Gelder Edition)",
+        "albumId": "0dSFSlppCQph48h0RE52iH",
+        "artists": [
+          "Sonny Clark Trio"
+        ],
+        "durationMs": 594040,
+        "isrc": "USBN20100481",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0RiMzV6y8RkOoVNBcMyvZx"
+      },
+      "decision": "Selected by recording and release."
+    },
+    {
+      "id": "1957-10-17-lush-life",
+      "guide": 82,
+      "artist": "Ella Fitzgerald",
+      "title": "Lush Life",
+      "date": "1957-10-17",
+      "edition": "Verve MGV-4009-2 · 21776-11",
+      "spotifyPosition": 79,
+      "spotify": {
+        "uri": "spotify:track:6nKeLkmlyK3ooDoDUxZVgP",
+        "title": "Lush Life",
+        "album": "Ella Fitzgerald Sings The Duke Ellington Song Book",
+        "albumId": "25eBsQypjHakiWu1OnPHCX",
+        "artists": [
+          "Ella Fitzgerald",
+          "Oscar Peterson"
+        ],
+        "durationMs": 220013,
+        "isrc": "USPR35700099",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6nKeLkmlyK3ooDoDUxZVgP"
+      },
+      "decision": "Selected by recording and release."
+    },
+    {
+      "id": "1957-10-21-lil-darlin",
+      "guide": 83,
+      "artist": "Count Basie and His Orchestra",
+      "title": "Li’l Darlin’",
+      "date": "1957-10-21",
+      "edition": "Roulette R-52003 · Neal Hefti",
+      "spotifyPosition": 80,
+      "spotify": {
+        "uri": "spotify:track:3uaf8ImF1NTmRe2FFbqxd5",
+        "title": "Lil' Darlin'",
+        "album": "The Atomic Mr Basie",
+        "albumId": "03M3VID0s2wANlxJIJBWKb",
+        "artists": [
+          "Count Basie Orchestra",
+          "Joe Williams",
+          "Lambert, Hendricks & Ross"
+        ],
+        "durationMs": 288173,
+        "isrc": "GBAYE5800511",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3uaf8ImF1NTmRe2FFbqxd5"
+      },
+      "decision": "Selected by recording and release."
+    },
+    {
+      "id": "1957-10-22-splanky",
+      "guide": 84,
+      "artist": "Count Basie and His Orchestra",
+      "title": "Splanky",
+      "date": "1957-10-22",
+      "edition": "Roulette R-52003 · Neal Hefti",
+      "spotifyPosition": 81,
+      "spotify": {
+        "uri": "spotify:track:3Y0LpU5kqQ3vSZvwcGjl1M",
+        "title": "Splanky",
+        "album": "The Atomic Mr Basie",
+        "albumId": "03M3VID0s2wANlxJIJBWKb",
+        "artists": [
+          "Count Basie"
+        ],
+        "durationMs": 217373,
+        "isrc": "GBAYE5700327",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3Y0LpU5kqQ3vSZvwcGjl1M"
+      },
+      "decision": "Selected by recording and release."
+    },
+    {
+      "id": "1957-10-28-strong-man",
+      "guide": 85,
+      "artist": "Abbey Lincoln With The Riverside Jazz Stars",
+      "title": "Strong Man",
+      "date": "1957-10-28",
+      "edition": "Riverside RLP 12-251",
+      "spotifyPosition": 82,
+      "spotify": {
+        "uri": "spotify:track:3BRGl3RbkIFEf0qmBi9SQq",
+        "title": "Strong Man",
+        "album": "That's Him (Keepnews Collection)",
+        "albumId": "4om7If6ANdXsuyM4lf2bMW",
+        "artists": [
+          "Abbey Lincoln"
+        ],
+        "durationMs": 305200,
+        "isrc": "USC4R0816757",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3BRGl3RbkIFEf0qmBi9SQq"
+      },
+      "decision": "Selected by recording and release."
+    },
+    {
+      "id": "1957-10-28-dont-explain",
+      "guide": 86,
+      "artist": "Abbey Lincoln With The Riverside Jazz Stars",
+      "title": "Don't Explain",
+      "date": "1957-10-28",
+      "edition": "Riverside RLP 12-251",
+      "spotifyPosition": 83,
+      "spotify": {
+        "uri": "spotify:track:6ieG4FYFDMMMgZicnOilBT",
+        "title": "Don't Explain",
+        "album": "That's Him (Keepnews Collection)",
+        "albumId": "4om7If6ANdXsuyM4lf2bMW",
+        "artists": [
+          "Abbey Lincoln"
+        ],
+        "durationMs": 403120,
+        "isrc": "USC4R0816765",
+        "playable": true,
+        "url": "https://open.spotify.com/track/6ieG4FYFDMMMgZicnOilBT"
+      },
+      "decision": "Selected by recording and release."
+    },
+    {
+      "id": "1957-11-03-a-night-in-tunisia-afternoon-take",
+      "guide": 87,
+      "artist": "Sonny Rollins Trio",
+      "title": "A Night In Tunisia (afternoon take)",
+      "date": "1957-11-03",
+      "edition": "Blue Note BLP 1581 · tk.2",
+      "spotifyPosition": 84,
+      "spotify": {
+        "uri": "spotify:track:62B7LKJDsk4R2FjS4XQdBU",
+        "title": "A Night In Tunisia - Afternoon Take / Live At The Village Vanguard/1957",
+        "album": "A Night At The Village Vanguard (The Complete Masters)",
+        "albumId": "4ZsJnvskaNpZ03ynI0mqlH",
+        "artists": [
+          "Sonny Rollins"
+        ],
+        "durationMs": 482133,
+        "isrc": "USUM72401224",
+        "playable": true,
+        "url": "https://open.spotify.com/track/62B7LKJDsk4R2FjS4XQdBU"
+      },
+      "decision": "Complete Masters, afternoon take.",
+      "alternateChecked": {
+        "uri": "spotify:track:4wIoYZ3KgaMLkZI9cgQFIp",
+        "title": "A Night In Tunisia - Live At The Village Vanguard/1957 - Afternoon Take",
+        "album": "A Night At The Village Vanguard (Live)",
+        "albumId": "4lZ0JM0RUD4jddNbD63O7b",
+        "artists": [
+          "Sonny Rollins"
+        ],
+        "durationMs": 463800,
+        "isrc": "USBN28600107",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4wIoYZ3KgaMLkZI9cgQFIp"
+      }
+    },
+    {
+      "id": "1957-11-03-a-night-in-tunisia-evening-take",
+      "guide": 88,
+      "artist": "Sonny Rollins Trio",
+      "title": "A Night In Tunisia (evening take)",
+      "date": "1957-11-03",
+      "edition": "Blue Note BN-LA475-H2 · tk.6",
+      "spotifyPosition": 85,
+      "spotify": {
+        "uri": "spotify:track:3fWqK9TBNsNkEuDbEjQJsR",
+        "title": "A Night In Tunisia - Evening Take / Live At The Village Vanguard/1957",
+        "album": "A Night At The Village Vanguard (The Complete Masters)",
+        "albumId": "4ZsJnvskaNpZ03ynI0mqlH",
+        "artists": [
+          "Sonny Rollins"
+        ],
+        "durationMs": 534520,
+        "isrc": "USUM72401226",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3fWqK9TBNsNkEuDbEjQJsR"
+      },
+      "decision": "Complete Masters, evening take."
+    },
+    {
+      "id": "1957-11-03-softly-as-in-a-morning-sunrise",
+      "guide": 89,
+      "artist": "Sonny Rollins Trio",
+      "title": "Softly As In A Morning Sunrise",
+      "date": "1957-11-03",
+      "edition": "Blue Note BLP 1581 · tk.12",
+      "spotifyPosition": 86,
+      "spotify": {
+        "uri": "spotify:track:1W32BCv7DMJJu2SZAWb1Da",
+        "title": "Softly As In A Morning Sunrise - Evening Take / Live At The Village Vanguard/1957",
+        "album": "A Night At The Village Vanguard (The Complete Masters)",
+        "albumId": "4ZsJnvskaNpZ03ynI0mqlH",
+        "artists": [
+          "Sonny Rollins"
+        ],
+        "durationMs": 415560,
+        "isrc": "USUM72401228",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1W32BCv7DMJJu2SZAWb1Da"
+      },
+      "decision": "Complete Masters, evening performance.",
+      "alternateChecked": {
+        "uri": "spotify:track:2xgcW6K2Y6GFOqMUOOek0c",
+        "title": "Softly, As In A Morning Sunrise - Live At The Village Vanguard/1957 - Evening Take",
+        "album": "THIS IS BLUE NOTE by Request",
+        "albumId": "1qUioluFUV3tqtfLdpuV8W",
+        "artists": [
+          "Sonny Rollins"
+        ],
+        "durationMs": 458893,
+        "isrc": "USBN28600111",
+        "playable": true,
+        "url": "https://open.spotify.com/track/2xgcW6K2Y6GFOqMUOOek0c"
+      }
+    },
+    {
+      "id": "1957-11-03-sonnymoon-for-two",
+      "guide": 90,
+      "artist": "Sonny Rollins Trio",
+      "title": "Sonnymoon For Two",
+      "date": "1957-11-03",
+      "edition": "Blue Note BLP 1581 · tk.13",
+      "spotifyPosition": 87,
+      "spotify": {
+        "uri": "spotify:track:4gQ5xMu2qK9LnL9aQburQ5",
+        "title": "Sonnymoon For Two - Live At The Village Vanguard/1957",
+        "album": "A Night At The Village Vanguard (The Complete Masters)",
+        "albumId": "4ZsJnvskaNpZ03ynI0mqlH",
+        "artists": [
+          "Sonny Rollins"
+        ],
+        "durationMs": 546320,
+        "isrc": "USUM72401223",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4gQ5xMu2qK9LnL9aQburQ5"
+      },
+      "decision": "Complete Masters, track 5."
+    },
+    {
+      "id": "1957-11-08-parchman-farm",
+      "guide": 91,
+      "artist": "Mose Allison Trio",
+      "title": "Parchman Farm",
+      "date": "1957-11-08",
+      "edition": "Prestige PRLP 7121 · 1391",
+      "spotifyPosition": 88,
+      "spotify": {
+        "uri": "spotify:track:7pQQzqKO99KICwaN7jVdOe",
+        "title": "Parchman Farm",
+        "album": "Local Color",
+        "albumId": "0CeyHNnXvSDfk3y4V8z1sK",
+        "artists": [
+          "Mose Allison"
+        ],
+        "durationMs": 197866,
+        "isrc": "USFI87300080",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7pQQzqKO99KICwaN7jVdOe"
+      },
+      "decision": "Selected by recording and release."
+    },
+    {
+      "id": "1957-11-15-all-mornin-long",
+      "guide": 92,
+      "artist": "The Red Garland Quintet Featuring John Coltrane And Donald Byrd",
+      "title": "All Mornin' Long",
+      "date": "1957-11-15",
+      "edition": "Prestige PRLP 7130 · 1401",
+      "spotifyPosition": 89,
+      "spotify": {
+        "uri": "spotify:track:18i2PmcTWEpoDsh9ZMJKLr",
+        "title": "All Mornin' Long",
+        "album": "All Mornin' Long",
+        "albumId": "6lgtAjnHni2mKnMwYfpA3u",
+        "artists": [
+          "Red Garland Quintet",
+          "John Coltrane",
+          "Donald Byrd",
+          "George Joyner",
+          "Arthur Taylor"
+        ],
+        "durationMs": 1218066,
+        "isrc": "USFI85800406",
+        "playable": true,
+        "url": "https://open.spotify.com/track/18i2PmcTWEpoDsh9ZMJKLr"
+      },
+      "decision": "Selected by recording and release."
+    },
+    {
+      "id": "1957-11-15-after-hours",
+      "guide": 93,
+      "artist": "Jimmy Smith Trio",
+      "title": "After Hours",
+      "date": "1957-11-15",
+      "edition": "Blue Note BLP 1585 · tk.13",
+      "spotifyPosition": 90,
+      "spotify": {
+        "uri": "spotify:track:1zCsqCHvdc1uLFNO10Onsz",
+        "title": "After Hours - Live At Smalls' Paradise, Harlem, NYC, 1957 / Remastered 1999 / Rudy Van Gelder Edition",
+        "album": "Groovin' At Small's Paradise (Remastered 1999 / Rudy Van Gelder Edition)",
+        "albumId": "2TbQOjAog0PlzTM20EmK1k",
+        "artists": [
+          "Jimmy Smith"
+        ],
+        "durationMs": 658986,
+        "isrc": "USBN29900039",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1zCsqCHvdc1uLFNO10Onsz"
+      },
+      "decision": "Selected by recording and release."
+    },
+    {
+      "id": "1957-11-29-monks-mood-carnegie-hall",
+      "guide": 94,
+      "artist": "Thelonious Monk Quartet",
+      "title": "Monk’s Mood (Carnegie Hall)",
+      "date": "1957-11-29",
+      "edition": "Carnegie Hall · early show",
+      "spotifyPosition": null,
+      "spotify": null,
+      "decision": "Spotify market restriction on the Carnegie Hall performance.",
+      "restricted": {
+        "uri": "spotify:track:79MgyQQ1Jdk7KuAKlPrQmU",
+        "title": "Monk's Mood - Live At Carnegie Hall, New York/1957",
+        "album": "At Carnegie Hall",
+        "albumId": "3x38mYlwkm6L6vYIn0Hzqk",
+        "artists": [
+          "Thelonious Monk Quartet",
+          "John Coltrane"
+        ],
+        "durationMs": 472133,
+        "isrc": "USBN20500233",
+        "playable": false,
+        "url": "https://open.spotify.com/track/79MgyQQ1Jdk7KuAKlPrQmU",
+        "restrictions": {
+          "reason": "market"
+        }
+      }
+    },
+    {
+      "id": "1957-11-29-crepuscule-with-nellie",
+      "guide": 95,
+      "artist": "Thelonious Monk Quartet",
+      "title": "Crepuscule with Nellie",
+      "date": "1957-11-29",
+      "edition": "Carnegie Hall · early show",
+      "spotifyPosition": null,
+      "spotify": null,
+      "decision": "Spotify market restriction on the Carnegie Hall performance.",
+      "restricted": {
+        "uri": "spotify:track:7zzFNNxVD0h0ctAT08H0pa",
+        "title": "Crepescule With Nellie - Live At Carnegie Hall, New York/1957",
+        "album": "At Carnegie Hall",
+        "albumId": "3x38mYlwkm6L6vYIn0Hzqk",
+        "artists": [
+          "Thelonious Monk Quartet",
+          "John Coltrane"
+        ],
+        "durationMs": 266890,
+        "isrc": "USBN20500235",
+        "playable": false,
+        "url": "https://open.spotify.com/track/7zzFNNxVD0h0ctAT08H0pa",
+        "restrictions": {
+          "reason": "market"
+        }
+      }
+    },
+    {
+      "id": "1957-11-29-bye-ya",
+      "guide": 96,
+      "artist": "Thelonious Monk Quartet",
+      "title": "Bye-Ya",
+      "date": "1957-11-29",
+      "edition": "Carnegie Hall · late show",
+      "spotifyPosition": null,
+      "spotify": null,
+      "decision": "Spotify market restriction on the Carnegie Hall performance.",
+      "restricted": {
+        "uri": "spotify:track:11yhsD6e0nLqNtv5rvr7Ny",
+        "title": "Bye-Ya - Live At Carnegie Hall, New York/1957",
+        "album": "At Carnegie Hall",
+        "albumId": "3x38mYlwkm6L6vYIn0Hzqk",
+        "artists": [
+          "Thelonious Monk Quartet",
+          "John Coltrane"
+        ],
+        "durationMs": 391066,
+        "isrc": "USBN20500238",
+        "playable": false,
+        "url": "https://open.spotify.com/track/11yhsD6e0nLqNtv5rvr7Ny",
+        "restrictions": {
+          "reason": "market"
+        }
+      }
+    },
+    {
+      "id": "1957-12-02-the-swamp-people",
+      "guide": 97,
+      "artist": "The Jimmy Giuffre 3",
+      "title": "The Swamp People",
+      "date": "1957-12-02",
+      "edition": "Mosaic MQ10-176 · 2850",
+      "spotifyPosition": 91,
+      "spotify": {
+        "uri": "spotify:track:27yMKkzZ6sLCMO0YksIuoG",
+        "title": "The Swamp People",
+        "album": "The Swamp People",
+        "albumId": "0NHmAbZCFqmBWlRPT153zP",
+        "artists": [
+          "The Jimmy Giuffre Trio"
+        ],
+        "durationMs": 336493,
+        "isrc": "GBBLY0900970",
+        "playable": true,
+        "url": "https://open.spotify.com/track/27yMKkzZ6sLCMO0YksIuoG"
+      },
+      "decision": "Selected by recording and release."
+    },
+    {
+      "id": "1957-12-04-ge-ne-rique",
+      "guide": 98,
+      "artist": "Miles Davis",
+      "title": "Générique",
+      "date": "1957-12-04/1957-12-05",
+      "edition": "Ascenseur pour l’échafaud · film master",
+      "spotifyPosition": 92,
+      "spotify": {
+        "uri": "spotify:track:3I1LsXYKMeWbdgJgADH8yY",
+        "title": "Générique - Bande originale du film \"Ascenseur pour l'échafaud\"",
+        "album": "Ascenseur pour l'échafaud",
+        "albumId": "0aoOdlpGLfNCUFhQu7UIs2",
+        "artists": [
+          "Miles Davis"
+        ],
+        "durationMs": 168512,
+        "isrc": "FRZ035800010",
+        "playable": true,
+        "url": "https://open.spotify.com/track/3I1LsXYKMeWbdgJgADH8yY"
+      },
+      "decision": "Selected by recording and release."
+    },
+    {
+      "id": "1957-12-08-fine-and-mellow",
+      "guide": 99,
+      "artist": "Billie Holiday with the Sound of Jazz All Stars",
+      "title": "Fine and Mellow",
+      "date": "1957-12-08",
+      "edition": "CBS · live telecast",
+      "spotifyPosition": 93,
+      "spotify": {
+        "uri": "spotify:track:7db7ofy09K72rIvBSNCH7H",
+        "title": "Fine and Mellow",
+        "artists": [
+          "Billie Holiday"
+        ],
+        "album": "Ken Burns Jazz-The Story Of America's Music",
+        "albumId": "0tkHAqSxNJI2qCJeAEUSQ6",
+        "albumReleaseDate": "2000-05-07",
+        "discNumber": 3,
+        "trackNumber": 23,
+        "durationMs": 481026,
+        "isrc": "USSM10014589",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7db7ofy09K72rIvBSNCH7H"
+      },
+      "decision": "Retained by recording ID."
+    },
+    {
+      "id": "1957-12-19-the-eternal-triangle",
+      "guide": 100,
+      "artist": "Dizzy Gillespie with Sonny Rollins and Sonny Stitt",
+      "title": "The Eternal Triangle",
+      "date": "1957-12-19",
+      "edition": "Verve MGV-8262 · 21857",
+      "spotifyPosition": 94,
+      "spotify": {
+        "uri": "spotify:track:4mOm6RKl2jHzRbGxhEkMxB",
+        "title": "The Eternal Triangle",
+        "album": "Sonny Side Up",
+        "albumId": "5oNoDsIeu8Gty0kxJ7o0fo",
+        "artists": [
+          "Dizzy Gillespie",
+          "Sonny Rollins",
+          "Sonny Stitt"
+        ],
+        "durationMs": 857052,
+        "isrc": "USPR35712091",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4mOm6RKl2jHzRbGxhEkMxB"
+      },
+      "decision": "Selected by recording and release."
+    },
+    {
+      "id": "1957-12-27-two-bones-and-a-pick",
+      "guide": 101,
+      "artist": "T-Bone Walker",
+      "title": "Two Bones And A Pick",
+      "date": "1957-12-27",
+      "edition": "Atlantic LP 8020 · 2904",
+      "spotifyPosition": 95,
+      "spotify": {
+        "uri": "spotify:track:73X2vSUxJZZvByEx5FzWk7",
+        "title": "Two Bones and a Pick",
+        "album": "T-Bone Blues",
+        "albumId": "1YPBXkcPa4KYio6Ziyp7d3",
+        "artists": [
+          "T-Bone Walker"
+        ],
+        "durationMs": 172506,
+        "isrc": "USAT20001459",
+        "playable": true,
+        "url": "https://open.spotify.com/track/73X2vSUxJZZvByEx5FzWk7"
+      },
+      "decision": "Selected by recording and release."
+    },
+    {
+      "id": "1957-12-30-send-me-to-the-lectric-chair",
+      "guide": 102,
+      "artist": "Dinah Washington With Eddie Chamblee Orchestra",
+      "title": "Send Me to the ’Lectric Chair",
+      "date": "1957-12-30",
+      "edition": "EmArcy MG-36130 · 16710",
+      "spotifyPosition": 96,
+      "spotify": {
+        "uri": "spotify:track:7Jo4UffqcJKUAfCiFReLGw",
+        "title": "Send Me To The 'Lectric Chair",
+        "album": "Dinah Washington Sings Bessie Smith",
+        "albumId": "1Y8JyTROex2Hxgd3bN05PR",
+        "artists": [
+          "Dinah Washington"
+        ],
+        "durationMs": 197026,
+        "isrc": "USPR35770210",
+        "playable": true,
+        "url": "https://open.spotify.com/track/7Jo4UffqcJKUAfCiFReLGw"
+      },
+      "decision": "Selected by recording and release."
+    },
+    {
+      "id": "1957-12-30-bock-to-bock",
+      "guide": 103,
+      "artist": "The Montgomery Brothers and Five Others",
+      "title": "Bock To Bock",
+      "date": "1957-12-30",
+      "edition": "World Pacific PJ-1240",
+      "spotifyPosition": 97,
+      "spotify": {
+        "uri": "spotify:track:1DTUjd3GNRPC24acnFIH2p",
+        "title": "Bock To Bock",
+        "album": "Fingerpickin'",
+        "albumId": "1Yw8mrHJidYFoq5L0zur1t",
+        "artists": [
+          "Wes Montgomery"
+        ],
+        "durationMs": 608000,
+        "isrc": "USBN29600682",
+        "playable": true,
+        "url": "https://open.spotify.com/track/1DTUjd3GNRPC24acnFIH2p"
+      },
+      "decision": "Fingerpickin’ track 3."
+    },
+    {
+      "id": "1957-12-30-finger-pickin",
+      "guide": 104,
+      "artist": "Wes Montgomery Quartet",
+      "title": "Finger Pickin'",
+      "date": "1957-12-30",
+      "edition": "World Pacific X-651 · ST-2021",
+      "spotifyPosition": 98,
+      "spotify": {
+        "uri": "spotify:track:0VjDun3cERArdkaOHU72F9",
+        "title": "Fingerpickin'",
+        "album": "Fingerpickin'",
+        "albumId": "1Yw8mrHJidYFoq5L0zur1t",
+        "artists": [
+          "Wes Montgomery"
+        ],
+        "durationMs": 152266,
+        "isrc": "USBN29600980",
+        "playable": true,
+        "url": "https://open.spotify.com/track/0VjDun3cERArdkaOHU72F9"
+      },
+      "decision": "Fingerpickin’ track 7."
+    },
+    {
+      "id": "1957-12-31-seventy-six-trombones",
+      "guide": 105,
+      "artist": "Jimmy Giuffre and His Music Men",
+      "title": "Seventy-Six Trombones",
+      "date": "1957-12-31",
+      "edition": "Atlantic LP 1276 · 2888",
+      "spotifyPosition": 99,
+      "spotify": {
+        "uri": "spotify:track:4tSxJ0XuM6BmrsMvUTSNXm",
+        "title": "Seventy Six Trombones",
+        "album": "The Music Man",
+        "albumId": "3lKMuEYn5gGSH78BCxsWo0",
+        "artists": [
+          "Jimmy Giuffre"
+        ],
+        "durationMs": 185733,
+        "isrc": "USAT20500931",
+        "playable": true,
+        "url": "https://open.spotify.com/track/4tSxJ0XuM6BmrsMvUTSNXm"
+      },
+      "decision": "Selected by recording and release."
+    }
+  ]
+}

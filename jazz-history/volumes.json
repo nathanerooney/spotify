@@ -1,11 +1,8 @@
 {
   "10": {
-    "name": "Jazz History Vol. 10 — 1944–1945",
-    "description": "From Sarah Vaughan’s Interlude to Charlie Parker’s Ko-Ko. Hear bebop take shape alongside big bands, piano portraits and jump blues.",
+    "name": "Jazz History Vol. 10 — 1945",
+    "description": "From Midriff to Charlie Parker’s Ko-Ko. Hear bebop take shape alongside big bands, piano portraits and jump blues.",
     "order": [
-      "1944-12-31-signing-off",
-      "1944-12-31-interlude",
-      "1944-12-31-east-of-the-sun",
       "1945-01-02-midriff",
       "1945-01-02-mood-to-be-wooed",
       "1945-01-09-i-cant-get-started",
@@ -104,8 +101,8 @@
       "1945-11-26-ko-ko"
     ],
     "playlistId": "6794QPlsObJzrPqwugDlvS",
-    "snapshotId": "AAAAAVR8P4cFdP5VdWXBc1/flMntQ4aN",
-    "verifiedOn": "2026-12-15"
+    "snapshotId": "AAAABM2iCcnf8NyJDISSez5NVC91jVOE",
+    "verifiedOn": "2026-12-18"
   },
   "11": {
     "name": "Jazz History Vol. 11 — 1945–1946",
@@ -345,18 +342,18 @@
       "1947-12-27-summer-sequence-part-4",
       "1947-12-23-good-rockin-tonight",
       "1947-12-30-squeeze-me",
-      "1947-12-30-manteca"
+      "1947-12-30-manteca",
+      "1947-12-31-bama-lama-lam",
+      "1947-12-31-spooky-boogie"
     ],
     "playlistId": "0WUYyl9YHDuPxPOvB3zPGT",
-    "snapshotId": "AAAAAV0gDE2PvLLKj95FdffC1VzakVW6",
-    "verifiedOn": "2026-12-16"
+    "snapshotId": "AAAAA39WCmB3stvPnLzMm2e+h0QRPBPQ",
+    "verifiedOn": "2026-12-18"
   },
   "13": {
-    "name": "Jazz History Vol. 13 — 1947–1949",
-    "description": "From Wini Brown to Charlie Parker with strings. Follow a hit from the Orioles to Dinah Washington, hear Machito build “Tanga” and meet Brubeck in San Francisco and Peterson at Carnegie Hall.",
+    "name": "Jazz History Vol. 13 — 1948–1949",
+    "description": "From Ammons Stomp to Charlie Parker with strings. Follow a hit from the Orioles to Dinah Washington, hear Machito build Tanga and meet Brubeck in San Francisco and Peterson at Carnegie Hall.",
     "order": [
-      "1947-12-31-bama-lama-lam",
-      "1947-12-31-spooky-boogie",
       "1948-01-04-ammons-stomp",
       "1948-02-28-oop-pap-ada",
       "1948-02-28-two-bass-hit",
@@ -471,12 +468,12 @@
       "1949-11-30-just-friends"
     ],
     "playlistId": "038Cp2UtgZMqZB3vb3ppoJ",
-    "snapshotId": "AAAAAWsg6MdUD/1cZb/7ONliJfe75c1K",
-    "verifiedOn": "2026-12-16"
+    "snapshotId": "AAAABF8xUV0WlzHXZ0PNURL3688EZyxg",
+    "verifiedOn": "2026-12-18"
   },
   "14": {
     "name": "Jazz History Vol. 14 — 1949–1950",
-    "description": "From a three-minute argument to the Afro-Cuban Jazz Suite. Hear Little Esther and the Robins, Miles Davis’s nonet, Ella Fitzgerald with Ellis Larkins, Ellington and Machito.",
+    "description": "From Camp Meeting Bounce to Sixty Minute Man. Hear Little Esther and the Robins, Miles Davis’s nonet, Ella Fitzgerald with Ellis Larkins, Ellington and Machito.",
     "order": [
       "1949-12-01-camp-meeting-bounce",
       "1949-12-01-double-crossing-blues",
@@ -594,18 +591,18 @@
       "1950-12-18-sophisticated-lady",
       "1950-12-18-solitude",
       "1950-12-21-davenport-blues",
-      "1950-12-21-afro-cuban-jazz-suite"
+      "1950-12-21-afro-cuban-jazz-suite",
+      "1950-12-30-cool-kid",
+      "1950-12-30-sixty-minute-man"
     ],
     "playlistId": "3A4NInORs5vJYON9pisMr2",
-    "snapshotId": "AAAAAY9MWaCII/tfd0nCX+zAY+dxuGhD",
-    "verifiedOn": "2026-12-16"
+    "snapshotId": "AAAABZjJnZC3WAQq/P5o+WyxhAGlNohL",
+    "verifiedOn": "2026-12-18"
   },
   "15": {
-    "name": "Jazz History Vol. 15 — 1950–1951",
-    "description": "Who keeps the beat? From Bengt Hallberg and the Dominoes to Bud Powell’s three takes, the electric blues, and Ben Webster’s Old Folks.",
+    "name": "Jazz History Vol. 15 — 1951",
+    "description": "Who keeps the beat? From How High the Moon to Bud Powell’s three takes, the electric blues and Ben Webster’s Old Folks.",
     "order": [
-      "1950-12-30-cool-kid",
-      "1950-12-30-sixty-minute-man",
       "1951-01-04-how-high-the-moon",
       "1951-01-10-flamingo",
       "1951-01-10-mambo-boogie",
@@ -716,8 +713,8 @@
       "1951-12-27-old-folks"
     ],
     "playlistId": "0g3QjOjv79ncL97POxBe4i",
-    "snapshotId": "AAAAAZA7y3pgcldVQr7Gy1uRPF4YvzXM",
-    "verifiedOn": "2026-12-16"
+    "snapshotId": "AAAAAw0YW47QsvhVDbgskKt8h2APw4hH",
+    "verifiedOn": "2026-12-18"
   },
   "16": {
     "name": "Jazz History Vol. 16 — 1952",
@@ -1026,7 +1023,7 @@
     "verifiedOn": "2026-12-17"
   },
   "19": {
-    "name": "Jazz History Vol. 19 — Four instruments in conversation, or a singer and a single guitar",
+    "name": "Jazz History Vol. 19 — 1955",
     "description": "Room for another voice. The Modern Jazz Quartet, Brown and Roach, Basie, the new Miles Davis Quintet and the singers find different ways to place a voice in an ensemble. Chicago and New Orleans singles show how much could happen on one short side.",
     "order": [
       "1955-01-09-la-ronde-suite",
@@ -1122,12 +1119,12 @@
       "1955-12-26-dear-old-stockholm"
     ],
     "playlistId": "6MOGjNkzX31hAXRSEHNy7a",
-    "snapshotId": "AAAAAYIZymg719U7UUrcs2D1+lonnMJY",
-    "verifiedOn": "2026-12-17"
+    "snapshotId": "AAAAA8Zv/SEeQyc7WOMgRhXRtLCMsSrB",
+    "verifiedOn": "2026-12-18"
   },
   "20": {
-    "name": "Jazz History Vol. 20 — Hard bop, Newport and the workshop",
-    "description": "",
+    "name": "Jazz History Vol. 20 — 1956",
+    "description": "From Gertrude’s Bounce to The Blues Train. Jazz in 1956, with Clifford Brown, Count Basie and Hal McKusick.",
     "order": [
       "1956-01-04-gertrudes-bounce",
       "1956-01-04-shiny-stockings",
@@ -1227,11 +1224,12 @@
       "1956-12-21-foolin-myself",
       "1956-10-21-fellow-delegates",
       "1956-12-28-blues-in",
-      "1956-12-28-blues-out"
+      "1956-12-28-blues-out",
+      "1956-12-31-the-blues-train"
     ],
     "playlistId": "7DiIY3slCQdi5VgWzQRMal",
-    "snapshotId": "AAAAAssoTrlygnuZwCwvw9jyrF6adJJF",
-    "verifiedOn": "2026-12-17"
+    "snapshotId": "AAAABZ9zj+fuI1bmk1V+m/QdoLad1B4x",
+    "verifiedOn": "2026-12-18"
   },
   "01": {
     "name": "Jazz History Vol. 01 — 1913–1925 (Comparison)",
@@ -1590,7 +1588,7 @@
   },
   "04": {
     "name": "Jazz History Vol. 04 — 1932–1935",
-    "description": "From Delta Bound to My Blue Heaven. Stride piano, vocal jazz, the Hot Club of France, Western swing and the rise of the swing orchestra.",
+    "description": "From Delta Bound to The Music Goes ’Round and Around. Stride piano, vocal jazz, the Hot Club of France, Western swing and the rise of the swing orchestra.",
     "order": [
       "1932-12-21-delta-bound",
       "1932-12-29-doin-the-new-low-down-12810",
@@ -1703,17 +1701,17 @@
       "1935-11-21-old-man-mose",
       "1935-12-03-spreadin-rhythm-around",
       "1935-12-19-solitude",
-      "1935-12-23-my-blue-heaven"
+      "1935-12-23-my-blue-heaven",
+      "1935-12-24-the-music-goes-round-and-around"
     ],
     "playlistId": "3LjdRwvGZB8dTrObGZLaty",
-    "snapshotId": "AAAAA/ruhrxOKNhi9IdWBFFAmYDxHAJ2",
-    "verifiedOn": "2026-12-14"
+    "snapshotId": "AAAABSTwQfU4EMLBCqSPYoBsVnmgq8MI",
+    "verifiedOn": "2026-12-18"
   },
   "05": {
-    "name": "Jazz History Vol. 05 — 1935–1938",
-    "description": "From Frank Froeba and Jack Purvis on December 24, 1935 to Benny Goodman’s Carnegie Hall concert on January 16, 1938. Swing on records, in ballrooms and on the road.",
+    "name": "Jazz History Vol. 05 — 1936–1938",
+    "description": "From the January 1936 recording of The Music Goes ’Round and Around to Benny Goodman’s Carnegie Hall concert. Swing on records, in ballrooms and on the road.",
     "order": [
-      "1935-12-24-the-music-goes-round-and-around",
       "1936-01-18-the-music-goes-round-and-around",
       "1936-01-18-rhythm-saved-the-world",
       "1936-01-24-stompin-at-the-savoy",
@@ -1823,8 +1821,8 @@
       "1938-01-16-big-johns-special"
     ],
     "playlistId": "2c51nomblOjafA9FIion9P",
-    "snapshotId": "AAAAAX5RweHaCnF/GjHkPGwUhl6hVwTQ",
-    "verifiedOn": "2026-12-14"
+    "snapshotId": "AAAABKMmNV3kv6f+nI+jsF5IOj0+ct4E",
+    "verifiedOn": "2026-12-18"
   },
   "06": {
     "name": "Jazz History Vol. 06 — 1938–1939",
@@ -2186,7 +2184,7 @@
   },
   "09": {
     "name": "Jazz History Vol. 09 — 1942–1944",
-    "description": "From the King Cole Trio and Ellington’s 1943 Carnegie Hall concert through the wartime turn to bebop, Jazz at the Philharmonic and Sidney Bechet’s Blue Horizon.",
+    "description": "From the King Cole Trio through the wartime turn to bebop, Jazz at the Philharmonic and Sarah Vaughan’s December 1944 session.",
     "order": [
       "1942-08-29-who-wouldnt-love-you",
       "1942-09-28-things-aint-what-they-used-to-be",
@@ -2290,10 +2288,13 @@
       "1944-12-01-i-didnt-know-about-you",
       "1944-12-19-little-benny-king-kong",
       "1944-12-20-st-louis-blues",
-      "1944-12-20-blue-horizon"
+      "1944-12-20-blue-horizon",
+      "1944-12-31-signing-off",
+      "1944-12-31-interlude",
+      "1944-12-31-east-of-the-sun"
     ],
     "playlistId": "5J4Zfr2pKP8vKo4KeQ4Qh7",
-    "snapshotId": "AAAAAea9KWpxwXz66vOo8jL15sGSfFTK",
-    "verifiedOn": "2026-12-15"
+    "snapshotId": "AAAABJdXwlnMN8KHXuYGc5XOCtrcUOQP",
+    "verifiedOn": "2026-12-18"
   }
 }

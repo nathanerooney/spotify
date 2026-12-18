@@ -1,4 +1,74 @@
 {
+  "loc-europe-bio": {
+    "author": "Library of Congress",
+    "title": "James Reese Europe biography",
+    "url": "https://www.loc.gov/item/n82063334/james-reese-europe/",
+    "notes": "people/james-reese-europe.md",
+    "access": "Institutional summary of theater work, the Clef Club and the Castle association."
+  },
+  "carnegie-clef-1912": {
+    "author": "Carnegie Hall Rose Archives",
+    "title": "Complete program of the Clef Club Orchestra concert, May 2, 1912",
+    "url": "https://collections.carnegiehall.org/CS.aspx?IID=2RRM1TRL1ZRL&PN=1901&VBID=2RRMLBFEWNN22&VP3=SearchResult",
+    "notes": "people/james-reese-europe.md",
+    "access": "Primary program held by the Rose Archives."
+  },
+  "baylor-europe-castles": {
+    "author": "Baylor University Special Collections",
+    "title": "The First ‘King of Jazz’ – James Reese Europe",
+    "url": "https://sites.baylor.edu/aschub/2024/02/26/the-first-king-of-jazz-james-reese-europe/",
+    "notes": "people/james-reese-europe.md",
+    "access": "Collection essay and guide to Europe’s sheet music for the Castles."
+  },
+  "castle-modern-dancing": {
+    "author": "Vernon and Irene Castle, with an introduction by Elisabeth Marbury",
+    "title": "Modern Dancing",
+    "url": "https://en.wikisource.org/wiki/Modern_Dancing",
+    "notes": "people/james-reese-europe.md",
+    "access": "Digitized transcription of the 1914 manual. Marbury’s introduction is promotional testimony."
+  },
+  "welburn-europe": {
+    "author": "Ron Welburn",
+    "title": "James Reese Europe and the Infancy of Jazz Criticism",
+    "url": "https://www.jazzstudiesonline.org/files/jso/resources/pdf/7%20James%20Reese%20Europe.pdf",
+    "notes": "people/james-reese-europe.md",
+    "access": "Black Music Research Journal, vol. 7, 1987. Reproduces passages from the period press."
+  },
+  "loc-castle-house-sheet": {
+    "author": "Library of Congress",
+    "title": "Castle house rag, 1914 sheet music",
+    "url": "https://www.loc.gov/item/2023867082/",
+    "notes": "people/james-reese-europe.md",
+    "access": "Digitized period sheet music, with composer and arranger cataloged."
+  },
+  "loc-castle-house-disc": {
+    "author": "Library of Congress National Jukebox",
+    "title": "The Castles in Europe one-step / Castle House rag",
+    "url": "https://www.loc.gov/item/jukebox-134538/",
+    "notes": "people/james-reese-europe.md",
+    "access": "Digital transfer and catalog record for the original Victor side."
+  },
+  "bolig-victor-35372": {
+    "author": "John R. Bolig",
+    "title": "The Victor Black Label Discography, 12-inch Series",
+    "url": "https://adp-assets.library.ucsb.edu/BoligBlackLabelDiscography_12inch.pdf#page=146",
+    "notes": "people/james-reese-europe.md",
+    "access": "Discographical entry for Victor 35372."
+  },
+  "sager-castle-house": {
+    "author": "David Sager",
+    "title": "The Castles in Europe One-Step (Castle House Rag)",
+    "url": "https://www.loc.gov/static/programs/national-recording-preservation-board/documents/Castle-House-Rag.pdf",
+    "notes": "people/james-reese-europe.md",
+    "access": "Registry essay describing the sound, orchestration, title and drum feature."
+  },
+  "sutton-castle-house": {
+    "author": "Allan Sutton",
+    "title": "Ragtime on Records, 1894–1950, fifth edition",
+    "url": "https://mainspringpress.org/wp-content/uploads/2026/05/RAGTIME_ed5-v2.pdf#page=80",
+    "notes": "people/james-reese-europe.md",
+    "access": "Discography reporting the Victor ledger title, pressings and an interpolation. Ledger checked through Sutton."
+  },
   "lahm-biography": {
     "author": "Louis Armstrong House Museum",
     "title": "Louis Armstrong biography",

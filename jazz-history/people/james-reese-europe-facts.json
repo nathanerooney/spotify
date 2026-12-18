@@ -1,0 +1,199 @@
+[
+  {
+    "id": "europe-new-york",
+    "date": "1904",
+    "status": "reported",
+    "claim": "Europe moved to New York and found work as a pianist before writing for Black musical theater.",
+    "people": [
+      "james-reese-europe"
+    ],
+    "organizations": [],
+    "evidence": [
+      {
+        "source": "loc-europe-bio",
+        "locator": "Early career"
+      }
+    ],
+    "recordings": []
+  },
+  {
+    "id": "europe-clef-club",
+    "date": "1910",
+    "status": "corroborated",
+    "claim": "Europe helped organize the Clef Club, which helped Black musicians secure paid engagements and provided a place to meet.",
+    "people": [
+      "james-reese-europe"
+    ],
+    "organizations": [
+      "clef-club"
+    ],
+    "evidence": [
+      {
+        "source": "loc-europe-bio",
+        "locator": "Clef Club"
+      },
+      {
+        "source": "sager-castle-house",
+        "locator": "Opening discussion of the club’s functions"
+      }
+    ],
+    "recordings": []
+  },
+  {
+    "id": "europe-carnegie",
+    "date": "1912-05-02",
+    "status": "documented",
+    "claim": "The Clef Club Orchestra presented a concert of Black music at Carnegie Hall in association with the Music School Settlement for Colored People.",
+    "people": [
+      "james-reese-europe"
+    ],
+    "organizations": [
+      "clef-club",
+      "music-school-settlement-for-colored-people"
+    ],
+    "evidence": [
+      {
+        "source": "carnegie-clef-1912",
+        "locator": "Program and event record"
+      }
+    ],
+    "recordings": []
+  },
+  {
+    "id": "europe-castles",
+    "date": "1914",
+    "status": "corroborated",
+    "claim": "By 1914 Europe was musical director for Vernon and Irene Castle and supplied music for specific social dances.",
+    "people": [
+      "james-reese-europe",
+      "vernon-castle",
+      "irene-castle"
+    ],
+    "organizations": [],
+    "evidence": [
+      {
+        "source": "baylor-europe-castles",
+        "locator": "First meeting and the 1914 sheet music collection"
+      },
+      {
+        "source": "sager-castle-house",
+        "locator": "Discussion of the Castles and their orchestra"
+      }
+    ],
+    "recordings": [
+      "jh-003"
+    ],
+    "qualification": "Baylor places the encounter in fall 1913. This claim dates the established association."
+  },
+  {
+    "id": "europe-castle-house-school",
+    "date": "1914",
+    "status": "documented",
+    "claim": "In the Castles’ dance manual, Elisabeth Marbury described securing the couple to run the dancing at Castle House and characterized the one-step taught there.",
+    "people": [
+      "james-reese-europe",
+      "elisabeth-marbury",
+      "irene-castle",
+      "vernon-castle"
+    ],
+    "organizations": [
+      "castle-house"
+    ],
+    "evidence": [
+      {
+        "source": "castle-modern-dancing",
+        "locator": "Marbury’s introduction"
+      }
+    ],
+    "recordings": [],
+    "qualification": "Use as the school’s public account of its teaching and promotion."
+  },
+  {
+    "id": "europe-tribune-dances",
+    "date": "1914-11",
+    "status": "reported",
+    "claim": "In a Tribune interview, Europe credited Black musicians and dancers with playing and dancing the new dances before white society adopted them.",
+    "people": [
+      "james-reese-europe"
+    ],
+    "organizations": [],
+    "evidence": [
+      {
+        "source": "welburn-europe",
+        "locator": "pp. 39 and 44, quotation and citation to the November 22 Tribune, section 3, p. 7"
+      }
+    ],
+    "recordings": [],
+    "qualification": "Read through Welburn’s reproduction. Original newspaper page pending."
+  },
+  {
+    "id": "europe-castle-house-take",
+    "date": "1914-02-10",
+    "status": "documented",
+    "claim": "Europe’s Society Orchestra recorded the side at New York on February 10, 1914. Victor issued C-14433-3 as 35372.",
+    "people": [
+      "james-reese-europe"
+    ],
+    "organizations": [
+      "victor-talking-machine-company",
+      "europes-society-orchestra"
+    ],
+    "evidence": [
+      {
+        "source": "bolig-victor-35372",
+        "locator": "Victor 35372 listing"
+      },
+      {
+        "source": "loc-castle-house-disc",
+        "locator": "Item metadata and audio"
+      }
+    ],
+    "recordings": [
+      "jh-003"
+    ]
+  },
+  {
+    "id": "europe-castle-house-titles",
+    "date": "1914",
+    "status": "disputed",
+    "claim": "Sager attributes the alternate Victor title to a mix-up, while Sutton reports an interpolation and a combined title in the Victor ledger.",
+    "people": [
+      "james-reese-europe"
+    ],
+    "organizations": [],
+    "evidence": [
+      {
+        "source": "sager-castle-house",
+        "locator": "Title discussion"
+      },
+      {
+        "source": "sutton-castle-house",
+        "locator": "Victor C-14433-3 entry"
+      }
+    ],
+    "recordings": [
+      "jh-003"
+    ]
+  },
+  {
+    "id": "europe-castle-house-gilmore",
+    "date": "1914-02-10",
+    "status": "reported",
+    "claim": "Sager identifies a sixteen-bar stop chorus featuring Buddy Gilmore late in the Victor performance.",
+    "people": [
+      "james-reese-europe",
+      "buddy-gilmore"
+    ],
+    "organizations": [],
+    "evidence": [
+      {
+        "source": "sager-castle-house",
+        "locator": "Final paragraph, following the later strains"
+      }
+    ],
+    "recordings": [
+      "jh-003"
+    ],
+    "qualification": "Listening map taken from the essay. Original transfer and cue times pending."
+  }
+]

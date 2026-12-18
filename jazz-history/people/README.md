@@ -23,6 +23,7 @@ These research profiles support the book and the style playlists. Each begins wi
 
 | Person | Starting point |
 | --- | --- |
+| [James Reese Europe](james-reese-europe.md) | How the Clef Club secured work, what the Castles needed from a dance orchestra and what Buddy Gilmore adds to “Castle House Rag” |
 | [Joe “King” Oliver](joe-king-oliver.md) | The Lincoln Gardens dance band, the two-cornet partnership and the music that traveled into other orchestras |
 | [Clarence Williams](clarence-williams.md) | How publishing, accompanying singers and organizing sessions came together in the Blue Five |
 | [Fletcher Henderson](fletcher-henderson.md) | How the orchestra made room for soloists and how its arrangements traveled |

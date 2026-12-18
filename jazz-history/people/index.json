@@ -1,5 +1,29 @@
 [
   {
+    "id": "james-reese-europe",
+    "name": "James Reese Europe",
+    "profile": "james-reese-europe.md",
+    "facts": "james-reese-europe-facts.json",
+    "status": "research-draft",
+    "recordings": [
+      {
+        "volume": 1,
+        "guide": "1",
+        "title": "Down Home Rag"
+      },
+      {
+        "volume": 1,
+        "guide": "2",
+        "title": "Too Much Mustard"
+      },
+      {
+        "volume": 1,
+        "guide": "3",
+        "title": "Castle House Rag"
+      }
+    ]
+  },
+  {
     "id": "joe-king-oliver",
     "name": "Joe “King” Oliver",
     "profile": "joe-king-oliver.md",

@@ -676,5 +676,33 @@
     "url": "https://folkways.si.edu/the-new-orleans-wanderers/perdido-street-blues/jazz-ragtime/music/track/smithsonian",
     "access": "Streaming reference. Cross-check personnel and original matrix in Rust.",
     "notes": "people/johnny-dodds.md"
+  },
+  "dodds-raeburn-brothers": {
+    "author": "Bruce Boyd Raeburn",
+    "title": "The Dodds Brothers",
+    "url": "https://64parishes.org/the-dodds-brothers",
+    "access": "Summarizes Baby’s recollections of Johnny at rehearsals and on the bandstand.",
+    "notes": "people/johnny-dodds.md#research-for-draft-2"
+  },
+  "dodds-rust-brunswick": {
+    "author": "Brian Rust",
+    "title": "Jazz and Ragtime Records, sixth edition, p. 454",
+    "url": "https://mainspringpress.org/wp-content/uploads/2026/01/RUST_JRR-6.pdf#page=455",
+    "access": "Documents both Brunswick 3567 matrices and the E-22725 reissue.",
+    "notes": "people/johnny-dodds.md#research-for-draft-2"
+  },
+  "dodds-red-hot-april": {
+    "author": "Red Hot Jazz Archive",
+    "title": "Johnny Dodds’ Black Bottom Stompers",
+    "url": "https://syncopatedtimes.com/johnny-dodds-black-bottom-stompers/",
+    "access": "Catalogs separate April recordings and gives the E-22726 comparison transfer.",
+    "notes": "people/johnny-dodds.md#research-for-draft-2"
+  },
+  "dodds-mainspring-22725": {
+    "author": "Allan Sutton, Mainspring Press",
+    "title": "Some Early March 2026 Arrivals",
+    "url": "https://78-records.com/2026/03/03/the-mainspring-78-rpm-record-collection-some-early-march-2026-arrivals-butterbeans-susie-jabbo-smiths-rhythm-aces-johnny-dodds-black-bottom-stompers-coon-sanders-orchestra/",
+    "access": "Streaming reference explicitly identified as E-22725.",
+    "notes": "people/johnny-dodds.md#research-for-draft-2"
   }
 }

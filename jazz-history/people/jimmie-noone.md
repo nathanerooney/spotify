@@ -35,7 +35,16 @@ The Volume 2 assignments establish catalog references. These listening prompts d
 
 ## What belongs in the manuscript
 
-[Who had the tune?](jimmie-noone-sketch.md) follows “What Hines kept.” For the listening check, use Volume 2 guide 93. Kenney identifies wide intervals on “Apex Blues.” Verify the overlap of a clarinet leap with Poston’s melodic line on the linked transfer and record the cue here before publication.
+[The other side of the record, Draft 2](jimmie-noone-sketch-draft-2.md) follows “What Hines kept.” [Who had the tune?, Draft 1](jimmie-noone-sketch.md) remains for comparison. Its Spotify listening prompt is still pending.
+
+### Draft 2 listening check
+
+Codex, December 17, 2026. Heard both archival transfers in full and replayed the closing passages. Verified for these transfers only. The earlier planning notes below predate this check. The Spotify editions remain unidentified at take level.
+
+- **Guide 93, “Apex Blues,” C-2258-B.** [Brunswick 80023 A, collector reports 2258 B in the runout](https://archive.org/details/ApexBlues). Two short statements punctuated by a dry click, then three linked figures before the click returns (0:01–0:10). The clipped reed pairs from about 2:12 give way around 2:33–2:40 to a descending flourish, a bright sustained upper clarinet sound and a quick return to coordinated short attacks. The piano comparison describes the effect of the two reeds. The click’s source is left open.
+- **Guide 94, “Sweet Lorraine,” C-2268-C.** [Red Hot Jazz discography](https://syncopatedtimes.com/jimmie-noones-apex-club-orchestra/) identifies the [second transfer](https://web.archive.org/web/20191030202107id_/http://www.redhotjazz.com/songs/noone/SweetLorraine.ra) as Vocalion 1207, take C. Piano break at about 2:29–2:34. Reeds rise together twice, with a quick ripple in the upper part around 2:37–2:38 and a sustained, gently wavering tone in the corresponding descent around 2:41–2:43. Attribution follows the two reed parts and personnel in Rust. Timing follows the archived audio, independent of the paired video.
+
+### Earlier sketch plan
 
 Try a short **biographical sketch with focused listening**, placed after “What Hines kept” in Part II. Start with the Apex as a working room and give Poston an audible job before describing Noone’s freedom. Use “Apex Blues” as the single main listening stop, with “Four or Five Times” available if the vocal changes the account of how the two players shared a tune. Hines’s golf recollection can show what an after-hours job did to the rest of the day, provided the passage still follows Noone and Poston. A later return could follow Noone to the El Rado and then to Hollywood, where his former collaborators Bud Scott and Zutty Singleton appear with him in the radio band. The contemporary *Billboard* obituary connects his last club work with his radio work. [Broadcast discography](https://www.fellers.se/Kid/1944-45_Orson_Welles.html) · [Billboard, April 29, 1944, p. 33](https://www.worldradiohistory.com/Archive-All-Music/Billboard/40s/1944/Billboard-1944-04-29.pdf#page=33)
 

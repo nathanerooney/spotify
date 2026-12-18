@@ -585,5 +585,33 @@
     "url": "https://www.newyorker.com/magazine/1964/03/14/jazz-concerts",
     "notes": "people/earl-hines.md",
     "access": "Consulted the contemporary review excerpt on Hines's Little Theater engagement."
+  },
+  "noone-st-cyr": {
+    "author": "Johnny St. Cyr",
+    "title": "Hogan Jazz Archive oral history digest, August 27, 1958",
+    "url": "https://musicrising.tulane.edu/wp-content/uploads/sites/3/2018/07/J.-ST.CYR-8-27-1958.pdf#page=5",
+    "notes": "people/jimmie-noone.md",
+    "access": "Read the Cook personnel and Keppard recollections in the interview digest."
+  },
+  "noone-kenney": {
+    "author": "William Howland Kenney",
+    "title": "Chicago Jazz: A Cultural History, 1904–1930 (Oxford, 1993)",
+    "url": "https://www.scribd.com/document/409346763/Chicago-jazz-pdf",
+    "notes": "people/jimmie-noone.md",
+    "access": "Consulted the reproduced text on Apex clientele, the ensemble and subsequent engagements. Defender coverage is cited through Kenney."
+  },
+  "noone-loc-apex": {
+    "author": "Library of Congress",
+    "title": "Baseball’s Greatest Hits exhibition checklist, October 14, 2023",
+    "url": "https://www.loc.gov/static/research-centers/performing-arts/documents/BaseballsGreatestHits_10_14_2023.pdf#page=21",
+    "notes": "people/jimmie-noone.md",
+    "access": "Read the lead-sheet entry and venue summary."
+  },
+  "noone-billboard": {
+    "author": "The Billboard",
+    "title": "Obituary of Jimmie Noone, April 29, 1944",
+    "url": "https://www.worldradiohistory.com/Archive-All-Music/Billboard/40s/1944/Billboard-1944-04-29.pdf#page=33",
+    "notes": "people/jimmie-noone.md",
+    "access": "Read the contemporary obituary on death, Hollywood engagement and radio work."
   }
 }

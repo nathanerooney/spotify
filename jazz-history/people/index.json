@@ -144,5 +144,17 @@
       { "volume": 4, "guide": "7", "title": "Rosetta" },
       { "volume": 6, "guide": "102", "title": "Piano Man" }
     ]
+  },
+  {
+    "id": "jimmie-noone",
+    "name": "Jimmie Noone",
+    "profile": "jimmie-noone.md",
+    "facts": "jimmie-noone-facts.json",
+    "status": "research-draft",
+    "recordings": [
+      { "volume": 2, "guide": "83", "title": "Four or Five Times" },
+      { "volume": 2, "guide": "93", "title": "Apex Blues" },
+      { "volume": 2, "guide": "94", "title": "Sweet Lorraine" }
+    ]
   }
 ]

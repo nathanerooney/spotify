@@ -1,0 +1,188 @@
+[
+  {
+    "id": "noone-st-cyr-learning-clarinet",
+    "status": "recollection",
+    "claim": "St. Cyr recalled that Freddie Keppard took young Noone on jobs, found him a clarinet and arranged lessons with George Baquet.",
+    "people": [
+      "jimmie-noone",
+      "johnny-st-cyr",
+      "freddie-keppard",
+      "george-baquet"
+    ],
+    "evidence": [
+      {
+        "source": "noone-st-cyr",
+        "locator": "August 27, 1958, reel II, p. 5"
+      }
+    ]
+  },
+  {
+    "id": "noone-poston-cook-recording",
+    "date": "1926-06-22",
+    "status": "documented",
+    "claim": "Noone and Poston recorded together in Chicago in Cookie’s Gingersnaps, alongside Keppard, Fred Garland, Kenneth Anderson and Johnny St. Cyr.",
+    "people": [
+      "jimmie-noone",
+      "joe-poston",
+      "doc-cook",
+      "johnny-st-cyr",
+      "freddie-keppard"
+    ],
+    "evidence": [
+      {
+        "source": "hines-rust",
+        "locator": "Cookie’s Gingersnaps, June 22, 1926, 9771-B among the session matrices"
+      },
+      {
+        "source": "noone-st-cyr",
+        "locator": "August 27, 1958, reel I, lists Cook personnel and associates Poston with Alexandria"
+      }
+    ],
+    "places": [
+      "chicago"
+    ]
+  },
+  {
+    "id": "noone-apex-hines-work",
+    "status": "recollection",
+    "claim": "Hines recalled filling in for a week before staying with Noone, playing midnight to 6 a.m., and sometimes going directly to Jackson Park to play golf with Noone and his wife.",
+    "people": [
+      "jimmie-noone",
+      "earl-hines",
+      "joe-poston",
+      "johnny-wells"
+    ],
+    "evidence": [
+      {
+        "source": "hines-dance",
+        "locator": "The World of Earl Hines, pp. 56–57"
+      }
+    ],
+    "organizations": [
+      "apex-club"
+    ],
+    "places": [
+      "chicago",
+      "jackson-park"
+    ]
+  },
+  {
+    "id": "noone-first-apex-vocalion",
+    "date": "1928-05-16",
+    "status": "documented",
+    "claim": "The first Apex Orchestra session in Rust lists Noone, Joe Poston, Earl Hines, Bud Scott and Johnny Wells. Rust credits both Noone and Poston with vocals on Four or Five Times.",
+    "people": [
+      "jimmie-noone",
+      "joe-poston",
+      "earl-hines",
+      "bud-scott",
+      "johnny-wells"
+    ],
+    "evidence": [
+      {
+        "source": "hines-rust",
+        "locator": "Jimmie Noone, Chicago, May 16, 1928, C-1939"
+      }
+    ],
+    "recordings": [
+      "1928-05-16-four-or-five-times"
+    ]
+  },
+  {
+    "id": "noone-postons-melodic-role",
+    "status": "reported",
+    "claim": "Kenney describes Poston carrying the melody while Noone improvises around it, with the piano and rhythm section supporting the two-reed front line.",
+    "people": [
+      "jimmie-noone",
+      "joe-poston",
+      "earl-hines",
+      "johnny-wells"
+    ],
+    "evidence": [
+      {
+        "source": "noone-kenney",
+        "locator": "Chapter 8, Apex Club Orchestra discussion, pp. 140–141"
+      }
+    ]
+  },
+  {
+    "id": "noone-apex-blues-lead-sheet",
+    "date": "1928",
+    "status": "documented",
+    "claim": "The Library of Congress identifies a deposited lead sheet of Apex Blues crediting James Noone, Joe Poston and Earl Hines.",
+    "people": [
+      "jimmie-noone",
+      "joe-poston",
+      "earl-hines"
+    ],
+    "evidence": [
+      {
+        "source": "noone-loc-apex",
+        "locator": "Apex Blues (Block Busters), M1366.N66 A6 1928 Case, copyright EU1232"
+      }
+    ],
+    "recordings": [
+      "1928-08-23-apex-blues"
+    ]
+  },
+  {
+    "id": "noone-sweet-lorraine-issued-takes",
+    "date": "1928-08-23",
+    "status": "documented",
+    "claim": "Rust lists Sweet Lorraine from the August session as take B on Brunswick 80023 and take C on Vocalion 1207.",
+    "people": [
+      "jimmie-noone",
+      "joe-poston",
+      "earl-hines",
+      "lawson-buford"
+    ],
+    "evidence": [
+      {
+        "source": "hines-rust",
+        "locator": "Jimmie Noone, August 23, 1928, C-2268-B and C-2268-C"
+      }
+    ],
+    "recordings": [
+      "1928-08-23-sweet-lorraine"
+    ]
+  },
+  {
+    "id": "noone-after-apex",
+    "status": "reported",
+    "claim": "Kenney reports that Noone continued leading a sextet at other Chicago venues after the Apex closed, including the El Rado, which drew a predominantly Black clientele.",
+    "people": [
+      "jimmie-noone"
+    ],
+    "evidence": [
+      {
+        "source": "noone-kenney",
+        "locator": "Chapter 9, p. 154, note 16"
+      }
+    ],
+    "organizations": [
+      "apex-club",
+      "el-rado"
+    ],
+    "places": [
+      "chicago"
+    ]
+  },
+  {
+    "id": "noone-death-hollywood",
+    "date": "1944-04-19",
+    "status": "documented",
+    "claim": "The Billboard reported Noone’s death in Los Angeles while engaged at Hollywood’s Streets of Paris. Its obituary also notes his performances on Orson Welles’s radio show.",
+    "people": [
+      "jimmie-noone"
+    ],
+    "evidence": [
+      {
+        "source": "noone-billboard",
+        "locator": "April 29, 1944, p. 33"
+      }
+    ],
+    "places": [
+      "los-angeles"
+    ]
+  }
+]

@@ -1,5 +1,7 @@
 # Jazz History
 
+[Master outline for the four books](BOOK-OUTLINE.md) · [Listening volumes by year and chapter](BOOK-OUTLINE.md#listening-volumes-by-year-and-chapter) · [Drafts and research status](BOOK-OUTLINE.md#passage-register) · [Editorial plan](BOOK-PLAN.md)
+
 [Research approach and copy-ready continuation prompt](RESEARCH.md)
 
 [Year-end rule and verified Spotify changes](RESEARCH.md#december-cutoffs) · Run `node jazz-history/year-end.mjs 21` for the revised Volume 21 order. Use the revised order for matching. The original workbooks and saved matches retain their source numbering.

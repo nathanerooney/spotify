@@ -4,17 +4,17 @@ status: mapping
 title: Jazz History book plan
 slug: 2026-12-13-jazz-history-book
 created: 2026-12-13
-updated: 2026-12-15
+updated: 2026-12-19
 owner: Nathan
 source_request: Jazz History book planning discussion
-primary_workspace: C:/Personal/spotify
+primary_workspace: C:/Projects/spotify
 destination_kind: owner-repo-plan
 destination_consumer: Nathan and future Jazz History editors
-destination_completion_condition: A small sourced packet demonstrates that the recording notes, context profiles, and listening cues can support a chapter in continuous prose.
+destination_completion_condition: The editor accepts the four-book structure, its connection to the listening series and the annotation format for chapter research.
 intended_spec_target: Jazz History editorial plan
 mutation_boundary: "planning-only"
-budget: One outline, a four-recording Volume 2 pilot, and a first pass through all 446 listening positions in Volumes 1–4.
-next_action: D1 — review the annotation depth before carrying the format into the remaining volumes.
+budget: One planning pass across the four books, the existing thirty listening volumes and the future coverage needed through the present.
+next_action: D2 — review the book divisions and chapter balance against the master outline.
 ---
 
 # Jazz History book plan
@@ -23,27 +23,13 @@ Write a chronological history for a curious listener. Build each chapter around 
 
 ## The book’s arc
 
-The history begins before the first recordings in the collection and will extend at least into the 1980s, probably further. The ten listening volumes assembled so far cover 1913 through late 1945. [Listening collection](README.md)
+Start with the [master outline](BOOK-OUTLINE.md). It sets out four books, from the roots of jazz to the present, with continuous chapter numbers. The [listening index](BOOK-OUTLINE.md#listening-volumes-by-year-and-chapter) maps the collection to those chapters and separates catalog entries, proposed orders and future research. The [passage register](BOOK-OUTLINE.md#passage-register) preserves the earlier Roman numerals for existing links and identifies where each piece fits now. This file holds the editorial method, the detailed opening and the questions still under review.
 
-Follow musicians as they find new ways to play together and bring that music to new audiences. In the early parts, dance, travel and recording help carry distinct local practices between cities and onto records. The swing chapters enlarge the story to touring orchestras, arrangers, radio and film. The wartime chapters follow several lines into the middle of the 1940s, including the small groups and repertoire through which readers will encounter bebop. In the later parts, the story follows musicians as they change the language of improvisation, form their own institutions, and make jazz in new settings across generations and places.
+Follow the musicians’ work, the sounds they chose and the people who could hear them. Test the proposed boundaries at the end of 1944, 1959 and 1979 by reading a chapter on either side. A reader should be able to start at any book. A returning reader should hear a familiar performance differently. The [voice guide](BOOK-VOICE.md) and [opening pages](opening.md) provide examples of how much explanation to give.
 
-Each part can end with a discovery that changes how we hear an earlier performance. The chapter groupings below are provisional. Scenes and practices overlap, and a style can stay active long after a later chapter introduces another one.
+### A comparison to save for Book 4
 
-| Part | Proposed chapters and questions | Listening material |
-| --- | --- | --- |
-| **I. Roots and early jazz** | Musical life before the surviving records. Ragtime, blues, and dance music. New Orleans and the routes musicians traveled. Early recording and the sound of the ensemble. | Volume 1, with opening context that precedes its 1913 starting point. |
-| **II. The recorded jazz age** | Hot Five and Hot Seven. Blues and popular singing. Morton, Bix and Tram, and early Ellington and Henderson. Territory bands, stride, and Afro-Caribbean exchange. | Volumes 2–3, with possible return visits to Volume 1 to hear shared songs and players. |
-| **III. The swing era** | Arrangers, big bands, and dancing. Kansas City and touring networks. Small groups and the singer’s record. Return to Carnegie Hall in the context of radio and the dance business. Follow film, broadcasts and wartime changes in recording into the next part. | Volumes 4–9 and the swing material in Volume 10. |
-| **IV. Bebop and postwar jazz** | The jam session and modern small group. Bebop phrasing, rhythm, and repertoire. Afro-Cuban jazz. Cool jazz, hard bop, and the role of the LP and independent labels. | The early recorded examples extend from Volume 7 through Volume 10. Later coverage is planned. |
-| **V. Modal jazz, the avant-garde, and new institutions** | Modal approaches, collective improvisation, and free jazz. Artist-led organizations and the relationship of music to the political and social movements around it. | Future research. |
-| **VI. Electric jazz and expanding scenes** | Fusion, jazz-funk, and new studio practices. Acoustic continuities. Exchanges and local scenes across Africa, Europe, Latin America, and elsewhere. | Future research. International exchanges should also appear wherever earlier chapters call for them. |
-| **VII. Jazz across generations** | Give the 1980s room for several stories. How did musicians choose between writing new music, revisiting the jazz repertory and taking up songs on the radio? Follow those choices into clubs, festivals, schools and recording studios. | Explore hip-hop and sampling, international scenes and digital distribution as the history continues beyond the 1980s. The closing period is open. |
-
-Thread a few questions through the whole book. Who shapes the sound as a player, singer, composer, arranger, or bandleader? How do migration, race, working conditions, audiences, and the economics of venues and labels affect what gets played and heard? Which instruments, recording formats, and distribution channels change the music people can hear? Bring each question into the narrative through specific evidence.
-
-### Part VII · A comparison to save for the 1980s
-
-When the narrative reaches Miles Davis’s “Time After Time” on *You’re Under Arrest* (1985), recall Chapter 5’s pairing of Ethel Waters and Bix Beiderbecke on “I’m Coming Virginia.” What does a listener who knows Cyndi Lauper’s record supply the moment the trumpet begins? Follow the song into Davis’s concert repertoire. How does a current hit become a piece a band can keep coming back to? [Volume 2 pilot](volume-02/book-pilot.md) · [Miles Davis album notes](https://www.milesdavis.com/albums/youre-under-arrest/)
+When the narrative reaches Miles Davis’s “Time After Time” on *You’re Under Arrest* (1985) in Chapter 38, recall Chapter 5’s pairing of Ethel Waters and Bix Beiderbecke on “I’m Coming Virginia.” What does a listener who knows Cyndi Lauper’s record supply the moment the trumpet begins? Follow the song into Davis’s concert repertoire. How does a current hit become a piece a band can keep coming back to? [Volume 2 pilot](volume-02/book-pilot.md) · [Miles Davis album notes](https://www.milesdavis.com/albums/youre-under-arrest/)
 
 ## Opening sequence
 
@@ -59,7 +45,7 @@ Start with two versions of “Down Home Rag” in the same Victor catalog. Ask h
 
 ### Chapter 1 — Music for a room full of dancers
 
-Begin with the work of keeping a room dancing. Follow the overlapping worlds of ragtime, blues and popular entertainment through a few documented jobs, venues and audiences. Bring in James Reese Europe’s “Castle House Rag” once the reader knows what a dance orchestra was there to do. Use that recording to ask what the ensemble contributes to a shared pulse. End with a question the next chapter can pursue. What happens to a dance style when the musicians who play it travel? [Volume 1 notes](volume-01/book-notes.md)
+Begin with the work of keeping a room dancing. Give the years before the listening collection a substantial place here and in Chapter 2. Follow African and Caribbean continuities and new practices in Black American life through slavery, emancipation and Reconstruction. Use accounts of social dance, spirituals, work songs, brass bands and minstrelsy to ask who could perform in public, on whose terms and for which audiences. Treat each as a practice with its own history. Follow the overlapping worlds of ragtime, blues and popular entertainment through a few documented jobs, venues and audiences. Bring in James Reese Europe’s “Castle House Rag” once the reader knows what a dance orchestra was there to do. Use that recording to ask what the ensemble contributes to a shared pulse. End with a question the next chapter can pursue. What happens to a dance style when the musicians who play it travel? [Volume 1 notes](volume-01/book-notes.md)
 
 ### Chapter 2 — New Orleans and the routes out
 
@@ -71,24 +57,24 @@ Trace how different performances reached the catalog. Set the Original Dixieland
 
 ### Chapter 4 — Making room inside the band
 
-Begin with King Oliver’s Creole Jazz Band. Follow the work of lead, reply and accompaniment through a performance such as “Dipper Mouth Blues,” then use Jelly Roll Morton’s piano “King Porter Stomp” to introduce a piece whose arrangement will change as it travels. Bring Louis Armstrong into view through his work with other players. A short sidebar could help readers follow two lines in an ensemble before they turn to the soloist’s choices in the next part. [Volume 1 notes](volume-01/book-notes.md)
+Begin with King Oliver’s Creole Jazz Band. Follow the work of lead, reply and accompaniment through a performance such as “Dipper Mouth Blues,” then use Jelly Roll Morton’s piano “King Porter Stomp” to introduce a piece whose arrangement will change as it travels. Follow Armstrong through the New York sessions with Bechet, Henderson and Redman. End with Lil Hardin’s negotiations and the first Hot Five session. [Chicago–New York–Chicago, Draft 2](chicago-new-york-chicago-draft-2.md) supplies the bridge to Chapter 5. [Volume 1 notes](volume-01/book-notes.md)
 
 ### Chapter 5 — Making a tune your own
 
-Carry the question of musical space into the recorded jazz age. Begin with a singer’s treatment of a line in “I’m Coming Virginia,” then follow the tune into the Trumbauer recording with Bix Beiderbecke and Eddie Lang. Use the two “West End Blues” recordings to widen the question from phrasing to the shape of a whole performance. Weave publishers, labels and the choices of accompanists into the narrative where they explain how a piece traveled or what a performer could do with it. The existing pilot supplies the comparisons for an optional sidebar on musical time. [Volume 2 pilot](volume-02/book-pilot.md)
+Carry the question of musical space into the recorded jazz age. Begin with a singer’s treatment of a line in “I’m Coming Virginia,” then follow the tune into the Trumbauer recording with Bix Beiderbecke and Eddie Lang. Give Morton and Dodds a chance to answer from Chicago. Use the two “West End Blues” recordings to widen the question from phrasing to the shape of a whole performance. Let the piano chorus carry readers into Chapter 6. Weave publishers, labels and the choices of accompanists into the narrative where they explain how a piece traveled or what a performer could do with it. The existing pilot supplies the comparisons for an optional sidebar on musical time. [Volume 2 pilot](volume-02/book-pilot.md)
 
 ## How a chapter works
 
 1. **Build around a historical question.** Find an opening that gives it urgency. A decision, a gathering, a job or a musical phrase may supply that opening. For the late 1920s, a familiar tune can raise a chapter’s question about how an individual performer claims space within a band.
 2. **Develop the story in continuous prose.** Refer to particular recordings at the point where hearing them helps. Bring in a biography, a venue, a label, or a recording technique where it explains something in the music or how it reached listeners.
 3. **Give a concept a listening sidebar when it needs one.** Give the recording references, a short sequence of specific cues, and one question readers can answer by ear. An optional transcription can clarify a phrase or rhythm. Teach the same idea through listening cues so the reader can follow without reading music.
-4. **Use a capstone when closing a part invites a longer comparison.** Revisit recordings from several chapters and ask what the listener can now hear across years or scenes. “King Porter Stomp” can trace the changing scale of an arrangement from Morton through two Henderson recordings to Goodman. Use the four versions to discuss what persists as well as what changes. [Volume 1](volume-01/listening.md) · [Volume 2](volume-02/listening.md) · [Volume 3](volume-03/listening.md) · [Volume 4](volume-04/listening.md)
+4. **Use a capstone when a group of chapters invites a longer comparison.** Revisit recordings from several chapters and ask what the listener can now hear across years or scenes. “King Porter Stomp” can trace the changing scale of an arrangement from Morton through two Henderson recordings to Goodman. Use the four versions to discuss what persists as well as what changes. [Volume 1](volume-01/listening.md) · [Volume 2](volume-02/listening.md) · [Volume 3](volume-03/listening.md) · [Volume 4](volume-04/listening.md)
 
 The [voice guide](BOOK-VOICE.md#voice-at-different-scales) describes the work of the prologue, introduction, parts, chapters and listening passages. The chronological Spotify volumes serve both reading and general listening. The book can jump to a recording or call for a comparison across volumes. A playlist volume can support multiple chapters, and a chapter can draw on multiple playlists.
 
 ## Research notes to collect
 
-Reuse the [catalog](catalog.json) for recording identity and sources, and [volume orders](volumes.json) for sequence. Volume 4 material currently lives in the [draft](volume-04/draft.json). Match editorial notes to the stable recording ID where one exists. Keep an unresolved candidate’s identity provisional until the performance is established.
+Reuse the [catalog](catalog.json) for recording identity and sources, and [volume orders](volumes.json) for sequence. Use each volume’s draft and proposed order until its performances enter the consolidated catalog. Match editorial notes to the stable recording ID where one exists. Keep an unresolved candidate’s identity provisional until the performance is established.
 
 | Component | What to capture |
 | --- | --- |
@@ -110,21 +96,21 @@ The [Volume 2 book pilot](volume-02/book-pilot.md) pairs the two “I’m Coming
 
 - Use a chapter or volume playlist for continuous listening and a direct track link for each example in the text. Display the title, performer, and recording date so the recording can still be located if a link changes. Playlist position is a reader aid. The recording ID connects the prose, notes, and playlist data.
 - Use YouTube where footage, an interview, a demonstration, or a verified recording unavailable on Spotify adds something necessary. Label whether a link is the same historical performance, a different performance used for comparison, or contextual material. Keep the uploader, URL, any verified cue time, and date checked with the note.
-- Store cue times with the exact transfer. If playback is unresolved, keep the historical performance and flag playback for review. The Spotify pause affects platform checks and playlist work. The score, source, biography, and editorial work can proceed from the material already saved.
+- Store cue times with the exact transfer. If playback is unresolved, keep the historical performance and flag playback for review. Record any platform gap separately from the status of the historical evidence.
 
 ## From the collection to the manuscript
 
 Continue building the recording notes, biographies, regional histories and evidence about the music business across the intended span. Keep a place for musicians and scenes poorly represented on record. Use the [Volume 2 pilot](volume-02/book-pilot.md), [Carnegie Hall drafts](BOOK-VOICE.md#comparing-these-drafts) and [opening pages](opening.md) as ways to try out the voice while the collection grows.
 
-Once the material reaches the later decades, read across the whole collection before drafting the continuous history. Decide where the story ends, which developments deserve a chapter and how much space each period needs. Write the chapters, then return to the prologue and introduction with the ending in hand.
+Read across the collection at each proposed book break. Test a chapter’s scale against the evidence and give each book a satisfying close. Return to the prologue and introduction with the final contemporary scene in hand.
 
 ### Portraits and focused listening in the outline
 
-Build the chronological outline before drafting the continuous narrative. For each section, identify the historical change it needs to explain and the evidence that can make it audible or concrete. Keep a pointer to each portrait, scene, or focused listening passage that might belong there, with a note on what it contributes and whether it is drafted or proposed.
+Update the [master outline](BOOK-OUTLINE.md) as chapter assignments change. For each section, identify the historical change it needs to explain and the evidence that can make it audible or concrete. Keep a pointer to each portrait, scene, or focused listening passage that might belong there, with a note on what it contributes and whether it is drafted or proposed.
 
 Work through key figures one at a time. Begin with the local research library and pursue deeper sources where they can change or enrich the account. Save sourced biographical claims, first-person material, key contributions, and the relevant recordings. Use that evidence to draft the sketches and listening passages the book may need. Give each passage a purpose and a provisional place in the outline. Some musicians will have one such moment. Others will recur at several points because they help explain different developments.
 
-Follow the [reading order and editorial forms](BOOK-OUTLINE.md) for the Armstrong, Bechet and Williams pilots. Each entry identifies its place in the history, the people and recordings it draws on, and its draft status. Use the [people directory](people/README.md) to compare the revisions with the earlier versions.
+Use the [passage register and editorial forms](BOOK-OUTLINE.md#passage-register) for the Armstrong, Bechet and Williams pilots and subsequent portraits. Each entry identifies its place in the history, the people and recordings it draws on, and its draft status. Use the [people directory](people/README.md) to compare the revisions with the earlier versions.
 
 When the continuous draft is written, read each piece with the paragraphs around it. Revise the entry and exit, trim background the reader already knows, and check that the passage carries the historical argument forward.
 
@@ -137,7 +123,7 @@ When the continuous draft is written, read each piece with the paragraphs around
 
 ## Planning status
 
-The outline and note formats are working proposals. The current [listening collection](README.md) covers 1913–1945. The eventual endpoint, chapter boundaries and balance of the narrative depend on the later material.
+The historical scope runs from the origins of jazz through the present. The [master outline](BOOK-OUTLINE.md) is the working reference. Its chapter divisions and the depth of the notes remain editorial proposals.
 
 | ID | Type | Task and expected output | Owner | Blocks | Status and evidence |
 | --- | --- | --- | --- | --- | --- |
@@ -148,11 +134,13 @@ The outline and note formats are working proposals. The current [listening colle
 | R5 | research | Annotate all 107 Volume 2 positions in playlist order, retaining the four pilot paragraphs and citing sources. | Codex | Volume 2 annotation review | Closed. See the [complete first pass](volume-02/book-notes.md) and the [source register](BOOK-SOURCES.md). |
 | R6 | research | Annotate all 122 Volume 3 positions in playlist order and cite the recording and listening sources. | Codex | Volume 3 annotation review | Closed. See the [complete first pass](volume-03/book-notes.md) and the [source register](BOOK-SOURCES.md). |
 | R7 | research | Annotate all 112 Volume 4 draft positions, including the individual sides of extended recordings, and cite sources. | Codex | Volume 4 annotation review | Closed. See the [draft book notes](volume-04/book-notes.md) and the [source register](BOOK-SOURCES.md). |
-| D1 | decision | Review the packet and agree on the expected depth of a recording note and chapter sidebar. | Nathan | Editorial plan adoption | Open. |
-| Q1 | open-question | Revisit later chapter divisions and decide how far beyond the 1980s to carry the history as coverage grows. | Nathan | Later parts of the manuscript | Deferred until there is enough repertoire to decide. |
+| D1 | decision | Review the packet and agree on the expected depth of a recording note and chapter sidebar. | Nathan | Editorial format adoption | Open. [Volume 2 pilot](volume-02/book-pilot.md) |
+| Q1 | open-question | How far beyond the 1980s should the history go? | Nathan | R8 | Closed. The requested span reaches contemporary jazz. Date the edition at the final editorial pass. |
+| R8 | research | Reconcile the historical span, four proposed books, chapter questions, surviving drafts and listening coverage. | Codex | D2 | Closed. [Master outline](BOOK-OUTLINE.md), [catalog](Jazz-History-01-26.json), [proposals](README.md#proposed-volumes-for-19631966) and [passage placements](BOOK-OUTLINE.md#passage-register). |
+| D2 | decision | Review the three book breaks and the space given to the origins and the contemporary decades. | Nathan | Adoption of the book divisions | Open. [Four-book proposal](BOOK-OUTLINE.md). Chapter titles and counts can still change as evidence accumulates. |
 
-**Current frontier.** D1 remains open for Nathan’s feedback on the format. One open owner decision and one deferred question. The plan is in mapping status.
+**Current frontier.** Two open owner decisions, D2 on the divisions and D1 on annotation depth. No blocked research or outstanding setup for this planning pass. Review D2 first. The outline is the working reference while the divisions are under review.
 
-**Promotion trace.** R1 informs the chapter structure, outline, and note fields above. R2 supplies the [worked packet](volume-02/book-pilot.md) for the editorial format decision. R3 supplies the [opening Volume 1 notes](volume-01/book-notes.md) for the first chapter. The [existing playlist research workflow](RESEARCH.md) remains the reference for sequencing and Spotify approval.
+**Evidence and decisions.** R1–R7 established the format and first set of annotations. Their counts describe the source drafts. For current positions use the [year-end reconciliation](RESEARCH.md#december-cutoffs). Q1 and R8 extend the earlier pilot to a whole series. The [listening index](BOOK-OUTLINE.md#listening-volumes-by-year-and-chapter) gives every existing guide a home. The [future listening ranges](BOOK-OUTLINE.md#future-listening) illustrate scale only. No future volume numbers, performances or publication dates are fixed by the forecast.
 
-**Editorial plan adoption.** The workspace, intended editors, outline, and planning boundary are documented. Adoption awaits the reviewed sample packet and Nathan’s confirmation. Later part boundaries are deferred.
+**Adoption.** The editor, workspace, evidence and scope are identified. The structural proposal awaits D2 and the note format awaits D1. No prototype or setup is required. Drafting new chapters, choosing a final performance cutoff, clearing rights, creating playlists and producing editions are separate work. Keep planning status at mapping until the editor confirms the divisions and format.
